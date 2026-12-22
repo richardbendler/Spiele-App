@@ -1,5 +1,5 @@
 
-:root { --accent: #E5A93C; --accent-dark: #9A6A12; --bg: #FBF6EE; --ink: #231C18;
+:root { --accent: #E08E3C; --accent-dark: #A8601C; --bg: #FBF6EE; --ink: #1C1714;
         --muted: #5b6270; --line: rgba(0,0,0,0.09); --card: #fff; }
 * { box-sizing: border-box; }
 body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
