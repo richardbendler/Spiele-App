@@ -9,10 +9,13 @@ import { appStyles } from '../../styles';
 const { width, height } = Dimensions.get('window');
 const CARD_WIDTH = 50;
 const CARD_HEIGHT = 70;
-// Auf dem iPad (und anderen großen Bildschirmen) wäre der Ring sonst höher als der Platz
-const VERTICAL_RADIUS = Math.min(Math.min(width, height) * 0.6, height * 0.3 - CARD_HEIGHT / 2);
+const OFFSET = 28;
+// Platz für den Kreis: Bildschirm minus Kopfzeile (84), Beschreibung (190) und Ränder.
+// Aufgedeckte Karten rücken um OFFSET nach außen und dürfen die Kopfzeile nicht überdecken.
+const DECK_HALF = (height - 84 - 20 - 190 - 60) / 2;
+// Auf dem iPad (und anderen großen Bildschirmen) wäre der Ring sonst höher als der Platz – deshalb begrenzt.
+const VERTICAL_RADIUS = Math.max(90, Math.min(Math.min(width, height) * 0.6, DECK_HALF - OFFSET - CARD_HEIGHT / 2 - 6));
 const HORIZONTAL_RADIUS = VERTICAL_RADIUS / 2;
-const OFFSET = CARD_WIDTH + 10;
 
 const suitImages = {
   Hearts: require('../../assets/images/icons/cards/Hearts.png'),
@@ -202,7 +205,7 @@ const Kingscup = () => {
           </Animated.View>
           <Text style={appStyles.winnerText}>{kingscupCopy.winnerTitle}</Text>
           <Text
-            style={[appStyles.textNormal1, { fontStyle: 'italic', color: 'black', width: '80%', textAlign: 'center' }]}
+            style={[appStyles.textNormal1, { fontStyle: 'italic', color: '#A89A8C', width: '80%', textAlign: 'center' }]}
           >
             {kingscupCopy.winnerDescription}
           </Text>
@@ -350,7 +353,7 @@ const styles = StyleSheet.create({
     height: '30%',
   },
   descriptionWindow: {
-    minHeight: 130,
+    minHeight: 190,
     width: '100%',
     maxWidth: 640,
     alignSelf: 'center',
