@@ -21,9 +21,9 @@ const translations = {
       listHint:
         'In der Liste könnt ihr markieren, ob Personen Alkohol trinken oder nicht. Wer nicht trinkt, bekommt keine Trinkaufgaben.',
       listHeader: 'Wer ist dabei:',
-      sliderCurrent: 'Wie betrunken seid ihr gerade?',
-      sliderCurrentLabel: 'Aktuell:',
-      sliderDesired: 'Wie betrunken möchtet ihr werden?',
+      sliderCurrent: 'Wie ist die Stimmung gerade?',
+      sliderCurrentLabel: 'Gerade:',
+      sliderDesired: 'Wie wild soll der Abend werden?',
       sliderDesiredLabel: 'Ziel:',
       sliderFamiliarity: 'Wie gut kennt ihr euch schon?',
       sliderFamiliarityLabel: 'Vibe:',
@@ -35,16 +35,16 @@ const translations = {
     },
     scales: {
       drunkenness: [
-        'Stocknüchtern',
-        'Gerade angefangen',
-        'Erste Wirkung',
-        'Leicht angetrunken',
+        'Ganz entspannt',
+        'Gerade angekommen',
+        'Langsam warm',
+        'Gute Laune',
         'Schon gut drauf',
-        'Doller angetrunken',
-        'Ziemlich angetrunken',
-        'Wackelige Knie',
-        'Richtig betrunken',
-        'Kurz vorm Filmriss',
+        'Richtig in Fahrt',
+        'Partystimmung',
+        'Ausgelassen',
+        'Volle Party',
+        'Wilder geht es nicht',
       ],
       familiarity: [
         'Gerade kennengelernt',
@@ -65,7 +65,7 @@ const translations = {
       remove: 'Entfernen',
     },
     theOne: {
-      infoTitle: 'The One!',
+      infoTitle: 'Picology',
       info:
         'Bestimmt eine Moderatorin oder einen Moderator. Diese Person behält das Handy, liest jede Aufgabe vor und tippt auf Weiter. Die Karten passen sich wie gewohnt eurem Pegel, Ziel und Vibe an.',
       noEligiblePrompt:
@@ -84,10 +84,10 @@ const translations = {
       comingSoon: 'Bald verfügbar',
       games: {
         theOne: {
-          title: 'The One',
+          title: 'Picology',
           parameters: 'Trinklevel: ★★☆☆☆ (2/5)\\nKennenlernen: ★★★☆☆ (3/5)',
           description:
-            'Der einfachste aller Spiele: Macht einfach, was auf dem Bildschirm steht! Ein Mix aus Wahrheit & Pflicht, Wer würde am ehesten, Kategorien und vielem mehr – und natürlich Trinken!',
+            'Unser Klassiker: Macht einfach, was auf dem Bildschirm steht. Ein bunter Mix aus Wahrheit oder Pflicht, „Wer würde am ehesten“, Kategorien, Mini-Spielen und Regeln für die Runde, passend zu eurer Stimmung.',
         },
         skala: {
           title: 'Skala',
@@ -105,7 +105,7 @@ const translations = {
           title: 'Schöneberg',
           parameters: 'Trinklevel: ★★☆☆☆ (2/5)\\nKennenlernen: ★★★☆☆ (3/5)',
           description:
-            'Ausgefallene Bars, Cafés und Geschichten aus Berlins buntestem Kiez. Mehr Infos folgen bald!',
+            'Höher, niedriger oder gleich? Legt Karten an die Reihen an. Ein Fehler leert die Reihe, und du trinkst so viele Schlucke, wie Karten drin lagen.',
         },
         mäxchen: {
           title: 'Mäxchen',
@@ -139,7 +139,7 @@ const translations = {
           title: 'Six by Six',
           parameters: 'Trinklevel: ★★☆☆☆ (2/5)\\nKennenlernen: ★★★☆☆ (3/5)',
           description:
-            'Würfelt euch über das 6x6-Feld. Landet ihr auf einem Getränk, wird getrunken. Regeln folgen bald.',
+            '36 verdeckte Karten, reihum aufdecken: Trinkkarte oder frei. Bei Rot bist du nochmal dran, bei Schwarz die nächste Person.',
         },
         activity: {
           title: 'Activity',
@@ -150,7 +150,7 @@ const translations = {
         horseRace: {
           title: 'Pferderennen',
           parameters: 'Trinklevel: ★★☆☆☆ (2/5)\\nKennenlernen: ★★★☆☆ (3/5)',
-          description: 'Wettet auf euer Lieblingspferd und feuert es an – Regeln folgen bald.',
+          description: 'Setzt Schlucke auf euer Ass und deckt Karten auf, bis das erste Pferd im Ziel ist. Wer richtig getippt hat, verteilt doppelt.',
         },
         kopfpoker: {
           title: 'Kopfpoker',
@@ -160,7 +160,7 @@ const translations = {
         partyBoard: {
           title: 'Bar-Odyssee',
           parameters: 'Trinklevel: ★★☆☆☆ (2/5)\\nKennenlernen: ★★★☆☆ (3/5)',
-          description: 'Rundenbasiertes Brettspiel: echte Gruppen-Challenges entscheiden die Reihenfolge, dann würfelt ihr auf einen Rundkurs mit Trink-, Duell-, Wahrheit-oder-Pflicht- und The-One-Feldern. Wer zuerst 5 Sterne sammelt, gewinnt.',
+          description: 'Rundenbasiertes Brettspiel: echte Gruppen-Challenges entscheiden die Reihenfolge, dann würfelt ihr auf einen Rundkurs mit Trink-, Duell-, Wahrheit-oder-Pflicht- und Picology-Feldern. Wer zuerst 5 Sterne sammelt, gewinnt.',
         },
         secretMission: {
           title: 'Geheime Mission',
@@ -170,7 +170,7 @@ const translations = {
         drinkCounter: {
           title: 'Getränkezähler',
           parameters: 'Praktisches Extra',
-          description: 'Behalte deinen eigenen Konsum im Blick, logge Drinks schnell und erhalte eine Promille-Schätzung.',
+          description: 'Behalte deine eigenen Getränke im Blick und trage sie mit einem Tipp ein. Die Promille-Schätzung ist nur grob und sagt nichts darüber, ob du fahren darfst.',
         },
       },
     },
@@ -184,15 +184,15 @@ const translations = {
       dareLabel: 'Pflicht!',
     },
     manyQuestions: {
-      infoTitle: '100 questions!',
+      infoTitle: '100 Fragen',
       end: 'Ihr seid am Ende der Fragen angekommen!',
       next: 'Nächste Aussage',
       rules:
         'Eine Person startet und liest die Frage leise für sich. Danach gibt sie das Handy verdeckt an die Person weiter, auf die die Aussage am ehesten zutrifft. Die gewählte Person kann überlegen, ob die Aussage auf eine andere Person besser passt. Sobald eine Person akzeptiert oder zum zweiten Mal das Handy hat, muss sie vorlesen und trinken. Danach macht diese Person mit der nächsten Aussage weiter.',
     },
     picoloGame: {
-      nextButton: 'Am Rad drehen',
-      infoTitle: 'The One!',
+      nextButton: 'Nächste Karte',
+      infoTitle: 'Picology',
       revealHint: 'Tippe auf die Karte, um sie aufzudecken.',
     },
     whoWould: {
@@ -238,7 +238,7 @@ const translations = {
       listHint:
         'Use the list to mark who drinks alcohol. Players who opt out will not receive drink tasks.',
       listHeader: 'Who is playing:',
-      sliderCurrent: 'How tipsy are you right now?',
+      sliderCurrent: 'What is the mood right now?',
       sliderCurrentLabel: 'Current:',
       sliderDesired: 'How bold do you want the night to get?',
       sliderDesiredLabel: 'Goal:',
@@ -252,16 +252,16 @@ const translations = {
     },
     scales: {
       drunkenness: [
-        'Stone sober',
-        'Just getting started',
-        'Starting to feel it',
-        'Lightly buzzed',
-        'Nicely buzzed',
-        'Getting tipsy',
-        'Pretty tipsy',
-        'Wobbly legs',
-        'Properly drunk',
-        'On the brink',
+        'Totally chill',
+        'Just arrived',
+        'Warming up',
+        'Good mood',
+        'In good spirits',
+        'Getting into it',
+        'Party mood',
+        'Exuberant',
+        'Full party',
+        'As wild as it gets',
       ],
       familiarity: [
         'Just met tonight',
@@ -282,7 +282,7 @@ const translations = {
       remove: 'Remove',
     },
     theOne: {
-      infoTitle: 'The One!',
+      infoTitle: 'Picology',
       info:
         'Choose one moderator who keeps the phone, reads each prompt aloud, and taps Next. The prompts still adapt to how tipsy you are, your target level, and how well you all know each other.',
       noEligiblePrompt:
@@ -301,10 +301,10 @@ const translations = {
       comingSoon: 'Coming soon',
       games: {
         theOne: {
-          title: 'The One',
+          title: 'Picology',
           parameters: 'Drink level: ★★★☆☆ (3/5)\nGetting to know each other: ★★★☆☆ (3/5)',
           description:
-            'The simplest party classic: Do whatever the screen says! A mix of truth or dare, "Who is most likely", categories, and of course, drinking!',
+            'Our classic: just do what the screen says. A colourful mix of truth or dare, "Who is most likely", categories, mini games and rules for the round, tuned to your mood.',
         },
         skala: {
           title: 'Scale',
@@ -322,7 +322,7 @@ const translations = {
           title: 'Schöneberg',
           parameters: 'Drink level: ★★★★☆ (4/5)\nGetting to know each other: ★☆☆☆☆ (1/5)',
           description:
-            "Stories and spots from Berlin's most colourful district. More details coming soon!",
+            "Higher, lower or equal? Add cards to the rows. One wrong guess clears the row, and you drink one sip per card in it.",
         },
         mäxchen: {
           title: 'Mäxchen',
@@ -342,7 +342,7 @@ const translations = {
             'Line up according to outrageous categories – but one person already knows the right order.',
         },
         whoWould: {
-          title: 'Wer würde am ehesten?',
+          title: 'Who Would Most Likely?',
           parameters: 'Drink level: ★★★☆☆ (3/5)\nGetting to know each other: ★★★☆☆ (3/5)',
           description:
             '“Who is most likely?”—pass the phone face down and reveal who you really meant.',
@@ -351,7 +351,7 @@ const translations = {
           title: 'Six by Six',
           parameters: 'Drink level: ★★★★★ (5/5)\nGetting to know each other: ★☆☆☆☆ (1/5)',
           description:
-            'Roll across the 6x6 grid. Land on a drink, take a drink. Rules coming soon.',
+            '36 face-down cards, flip them in turn: drink card or safe. Red means go again, black passes to the next person.',
         },
         activity: {
           title: 'Activity',
@@ -362,7 +362,7 @@ const translations = {
         horseRace: {
           title: 'Horse Race',
           parameters: 'Drink level: ★★★★☆ (4/5)\nGetting to know each other: ★☆☆☆☆ (1/5)',
-          description: 'Bet on your favourite horse and cheer it on – rules coming soon.',
+          description: 'Bet sips on your ace and flip cards until the first horse crosses the line. Whoever picked the winner hands out double.',
         },
         kopfpoker: {
           title: 'Forehead Poker',
@@ -372,7 +372,7 @@ const translations = {
         partyBoard: {
           title: 'Bar Odyssey',
           parameters: 'Drink level: ★★☆☆☆ (2/5)\nGetting to know each other: ★★★☆☆ (3/5)',
-          description: 'Round-based board game: real group challenges set the turn order, then you roll around a loop full of drink, duel, truth-or-dare, and The One tiles. First to 5 stars wins.',
+          description: 'Round-based board game: real group challenges set the turn order, then you roll around a loop full of drink, duel, truth-or-dare, and Picology tiles. First to 5 stars wins.',
         },
         secretMission: {
           title: 'Secret Mission',
@@ -382,7 +382,7 @@ const translations = {
         drinkCounter: {
           title: 'Drink Counter',
           parameters: 'Practical extra',
-          description: 'Stay on top of your own drinks, log them quickly and get a promille estimate.',
+          description: 'Keep track of your own drinks and log them with one tap. The blood alcohol estimate is rough and says nothing about whether you can drive.',
         },
       },
     },
@@ -396,15 +396,15 @@ const translations = {
       dareLabel: 'Dare!',
     },
     manyQuestions: {
-      infoTitle: '100 questions!',
+      infoTitle: '100 Questions',
       end: 'You have reached the end of the questions!',
       next: 'Next statement',
       rules:
         'One person starts and reads the statement silently. Pass the phone face down to whoever it fits best. That person can redirect it if it fits someone else better. Once someone accepts or the phone returns to them, they read it aloud, drink, and draw the next statement.',
     },
     picoloGame: {
-      nextButton: 'Spin the wheel',
-      infoTitle: 'The One!',
+      nextButton: 'Next card',
+      infoTitle: 'Picology',
       revealHint: 'Tap to reveal the card.',
     },
     whoWould: {

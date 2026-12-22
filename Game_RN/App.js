@@ -39,6 +39,25 @@ import NeverHaveIEverGame from "./src/games/NeverHaveIEver";
 import PartyBoardGame from "./src/games/PartyBoardGame";
 import SixBySixGame from "./src/games/SixBySix";
 import SecretMission from "./src/games/SecretMission";
+import { withGameChrome } from "./src/components/GameChrome";
+
+// Alle Spiele bekommen oben links „Zurück“ und „Regeln“
+const G = {
+  PicoloGame: withGameChrome(PicoloGame),
+  ManyQuestionsGame: withGameChrome(ManyQuestionsGame),
+  Kingscup: withGameChrome(Kingscup),
+  MaexchenGame: withGameChrome(MaexchenGame),
+  DrinkCounter: withGameChrome(DrinkCounter),
+  Activity: withGameChrome(Activity),
+  SpinTheBottle: withGameChrome(SpinTheBottle),
+  HorseRace: withGameChrome(HorseRace),
+  Schoeneberg: withGameChrome(Schoeneberg),
+  WhoWouldLikelyGame: withGameChrome(WhoWouldLikelyGame),
+  NeverHaveIEverGame: withGameChrome(NeverHaveIEverGame),
+  PartyBoardGame: withGameChrome(PartyBoardGame),
+  SixBySixGame: withGameChrome(SixBySixGame),
+  SecretMission: withGameChrome(SecretMission),
+};
 
 //Import des Contextes -> Verwaltet globale Variablen
 import { VariablesContext } from "./VariablesContext";
@@ -458,24 +477,24 @@ export default function App() {
             <Stack.Screen name="MainMenu" component={MainMenu} options={{ cardStyle: {} }} />
             <Stack.Screen name="AddPlayer" component={AddPlayer} />
             <Stack.Screen name="PreGameSettings" component={PreGameSettings} />
-            <Stack.Screen name="PicoloGame" component={PicoloGame} initialParams={{ theOneData: approvedTheOnePrompts }} />
-            <Stack.Screen name="ManyQuestionsGame" component={ManyQuestionsGame} initialParams={{ manyQuestionsData: shuffledManyQuestions }} />
-            <Stack.Screen name="WhoWouldLikelyGame" component={WhoWouldLikelyGame} />
-            <Stack.Screen name="NeverHaveIEverGame" component={NeverHaveIEverGame} />
-            <Stack.Screen name="Kingscup" component={Kingscup} />
-            <Stack.Screen name="MaexchenGame" component={MaexchenGame} />
-            <Stack.Screen name="Activity" component={Activity} initialParams={{ words: orderedActivityWords }} />
-            <Stack.Screen name="DrinkCounter" component={DrinkCounter} />
+            <Stack.Screen name="PicoloGame" component={G.PicoloGame} initialParams={{ theOneData: approvedTheOnePrompts }} />
+            <Stack.Screen name="ManyQuestionsGame" component={G.ManyQuestionsGame} initialParams={{ manyQuestionsData: shuffledManyQuestions }} />
+            <Stack.Screen name="WhoWouldLikelyGame" component={G.WhoWouldLikelyGame} />
+            <Stack.Screen name="NeverHaveIEverGame" component={G.NeverHaveIEverGame} />
+            <Stack.Screen name="Kingscup" component={G.Kingscup} />
+            <Stack.Screen name="MaexchenGame" component={G.MaexchenGame} />
+            <Stack.Screen name="Activity" component={G.Activity} initialParams={{ words: orderedActivityWords }} />
+            <Stack.Screen name="DrinkCounter" component={G.DrinkCounter} />
             <Stack.Screen
               name="SpinTheBottle"
-              component={SpinTheBottle}
+              component={G.SpinTheBottle}
               initialParams={{ textsWahrheitSpinTheBottle: spinTheBottleTruths, textsPflichtSpinTheBottle: spinTheBottleDares }}
             />
-            <Stack.Screen name="HorseRace" component={HorseRace} />
-            <Stack.Screen name="Schoeneberg" component={Schoeneberg} />
-            <Stack.Screen name="SixBySixGame" component={SixBySixGame} />
-            <Stack.Screen name="PartyBoardGame" component={PartyBoardGame} />
-            <Stack.Screen name="SecretMission" component={SecretMission} />
+            <Stack.Screen name="HorseRace" component={G.HorseRace} />
+            <Stack.Screen name="Schoeneberg" component={G.Schoeneberg} />
+            <Stack.Screen name="SixBySixGame" component={G.SixBySixGame} />
+            <Stack.Screen name="PartyBoardGame" component={G.PartyBoardGame} />
+            <Stack.Screen name="SecretMission" component={G.SecretMission} />
           </Stack.Navigator>
         </NavigationContainer>
         <LanguageToggle />

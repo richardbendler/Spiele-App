@@ -27,7 +27,7 @@ const kingscupCopyByLanguage = {
     rules:
       'Vorbereitung: Besorgt euch ein leeres Glas. Außerdem sollte jede spielende Person ein Getränk haben.\n\nZieht reihum nacheinander eine Karte und führt die unten angezeigte Aktion aus.\n\nKönige: Wählt GENAU EINE der beiden Varianten. ENTWEDER klassische Kingscup-Regel (jeder König füllt den Cup zu einem Drittel, der vierte trinkt ihn) ODER Daumenkönig: Die Person mit dem zuletzt gezogenen König darf jederzeit unauffällig den Daumen auf den Tisch legen. Wer dann als Letzte*r ebenfalls den Daumen legt, trinkt. Die Geste darf beliebig oft wiederholt werden, bis ein neuer König gezogen wird.',
     startPromptTitle: 'Tippe auf eine Karte, um zu starten!',
-    startPromptSubtitle: 'Tippe oben links auf Info, um die Spielanleitung zu lesen.',
+    startPromptSubtitle: 'Die Spielanleitung findest du oben links unter „Regeln“.',
     fallbackTitle: 'Kingscup',
     fallbackSubtitle: 'Keine Aktion für diese Karte gefunden.',
     winnerTitle: 'Spiel vorbei!',
@@ -39,7 +39,7 @@ const kingscupCopyByLanguage = {
     rules:
       'Setup: Grab an empty glass and make sure everyone has a drink.\n\nTake turns drawing cards and carry out the action shown below.\n\nKings: Choose ONE mode. EITHER classic Kings Cup (each king pours one third into the cup; the fourth king drinks it) OR Thumb King: Whoever drew the latest king may quietly place their thumb on the table at any time. The last person to copy the gesture drinks. The thumb gesture may be triggered any number of times until a new king is drawn.',
     startPromptTitle: 'Tap a card to start!',
-    startPromptSubtitle: 'Tap the info button in the top left to read the rules.',
+    startPromptSubtitle: 'Find the rules in the top left under “Rules”.',
     fallbackTitle: 'Kings Cup',
     fallbackSubtitle: 'No action found for this card.',
     winnerTitle: 'Game over!',

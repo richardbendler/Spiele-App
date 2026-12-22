@@ -4,7 +4,10 @@ import { VariablesContext } from '../../../VariablesContext';
 
 // Lightweight pulse/arrow hint near the info button (top-left)
 // Shows briefly after mount, then fades out. pointerEvents=none.
-const InfoHint = ({ durationMs = 2200, offsetTop = 26, offsetLeft = 70 }) => {
+// Abgeschaltet: Der Knopf „Regeln“ oben links (GameChrome) ist immer sichtbar
+const InfoHint = () => null;
+// eslint-disable-next-line no-unused-vars
+const InfoHintOld = ({ durationMs = 2200, offsetTop = 26, offsetLeft = 70 }) => {
   const { language } = useContext(VariablesContext);
   const [visible, setVisible] = useState(true);
   const scale = useRef(new Animated.Value(0.8)).current;
