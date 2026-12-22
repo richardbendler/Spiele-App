@@ -162,7 +162,7 @@ const TruthOrDareCard = ({
 
   return (
     <View style={styles.cardContainer}>
-      <Text style={styles.prefaceText}>{preface}</Text>
+      <Text android_hyphenationFrequency="normal" style={styles.prefaceText}>{preface}</Text>
       <View style={styles.choiceRow}>
         <TouchableOpacity
           style={[styles.choiceButton, choice === 'truth' && styles.choiceButtonActive]}
@@ -332,7 +332,7 @@ const TimerCard = ({
 
   return (
     <View style={styles.cardContainer}>
-      {description ? <Text style={styles.prefaceText}>{description}</Text> : null}
+      {description ? <Text android_hyphenationFrequency="normal" style={styles.prefaceText}>{description}</Text> : null}
       <Text style={styles.timerValue}>{timeLeft.toString().padStart(2, '0')} s</Text>
       <TouchableOpacity
         style={[styles.choiceButton, running && styles.choiceButtonActive]}
@@ -373,9 +373,9 @@ const VoteCard = ({ payload, language }) => {
       : 'Take a secret vote. The minority drinks.');
   return (
     <View style={styles.cardContainer}>
-      <Text style={styles.prefaceText}>{promptText}</Text>
+      <Text android_hyphenationFrequency="normal" style={styles.prefaceText}>{promptText}</Text>
       {payload.penalty ? (
-        <Text style={styles.highlightText}>{localize(payload.penalty, language)}</Text>
+        <Text android_hyphenationFrequency="normal" style={styles.highlightText}>{localize(payload.penalty, language)}</Text>
       ) : null}
     </View>
   );
@@ -429,13 +429,13 @@ const ButternCard = ({
 
   return (
     <View style={styles.cardContainer}>
-      <Text style={styles.prefaceText}>
+      <Text android_hyphenationFrequency="normal" style={styles.prefaceText}>
         {language === 'de' ? `${target.name} ist dran` : `${target.name}, you're up`}
       </Text>
       {selectedBucket?.label ? (
         <Text style={styles.helperText}>{localize(selectedBucket.label, language)}</Text>
       ) : null}
-      <Text style={styles.highlightText}>{topic || '—'}</Text>
+      <Text android_hyphenationFrequency="normal" style={styles.highlightText}>{topic || '—'}</Text>
       <Text style={styles.helperText}>
         {language === 'de'
           ? `Zähl in 30 Sekunden so viele Begriffe zu diesem Thema auf, wie dir einfallen. Für jeden passenden Begriff darfst du ${reward} ${reward === 1 ? 'Schluck' : 'Schlucke'} verteilen. Die Runde zählt mit.`
@@ -551,7 +551,7 @@ const TeamChallengeCard = ({ payload, language, players, promptId }) => {
       <Text style={styles.sectionLabel}>{language === 'de' ? 'Team B' : 'Team B'}</Text>
       <Text style={styles.sectionBody}>{teamBLabel}</Text>
       {showChallenge ? (
-        <Text style={styles.prefaceText}>{challengeText}</Text>
+        <Text android_hyphenationFrequency="normal" style={styles.prefaceText}>{challengeText}</Text>
       ) : (
         <TouchableOpacity
           style={styles.revealButton}
@@ -573,9 +573,9 @@ const VirusCard = ({ payload, language }) => {
       <Text style={styles.virusTitle}>
         {localize(payload.title, language) || (language === 'de' ? 'Virus!' : 'Virus!')}
       </Text>
-      <Text style={styles.prefaceText}>{localize(payload.rule, language)}</Text>
+      <Text android_hyphenationFrequency="normal" style={styles.prefaceText}>{localize(payload.rule, language)}</Text>
       {payload.penalty ? (
-        <Text style={styles.highlightText}>{localize(payload.penalty, language)}</Text>
+        <Text android_hyphenationFrequency="normal" style={styles.highlightText}>{localize(payload.penalty, language)}</Text>
       ) : null}
       {payload.durationHint ? (
         <Text style={styles.helperText}>{localize(payload.durationHint, language)}</Text>

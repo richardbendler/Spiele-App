@@ -103,7 +103,7 @@ const ManyQuestionsGame = ({ route }) => {
                   <Text style={styles.chipText}>{language === 'de' ? '100 Fragen' : '100 Questions'}</Text>
                 </View>
               {contentVisible ? (
-                <Text style={styles.questionText}>{questionText || copy.end}</Text>
+                <Text android_hyphenationFrequency="normal" style={styles.questionText}>{questionText || copy.end}</Text>
               ) : null}
               <Text style={styles.cardHint}>
                 {language === 'de'

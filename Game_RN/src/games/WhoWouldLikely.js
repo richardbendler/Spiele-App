@@ -85,7 +85,7 @@ const WhoWouldLikelyGame = () => {
                   <Text style={styles.chipText}>{language === 'de' ? 'Wer würde am ehesten' : 'Most likely'}</Text>
                 </View>
                 {contentVisible ? (
-                  <Text style={styles.questionText}>{questionText}</Text>
+                  <Text android_hyphenationFrequency="normal" style={styles.questionText}>{questionText}</Text>
                 ) : null}
               </Animated.View>
             </View>

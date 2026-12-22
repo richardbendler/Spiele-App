@@ -134,7 +134,7 @@ const SecretMission = () => {
         >
           <View style={[styles.card, styles.cardBack]}>
             <View style={[styles.chip, { backgroundColor: '#B784D7' }]}><Text style={styles.chipText}>{de ? 'DEINE MISSION' : 'YOUR MISSION'}</Text></View>
-            <Text style={styles.missionText}>{missionText}</Text>
+            <Text android_hyphenationFrequency="normal" style={styles.missionText}>{missionText}</Text>
             <Text style={styles.rewardText}>
               {de ? 'Geschafft? Dann verteile einen Schluck.' : 'Done it? Hand out one sip.'}
             </Text>

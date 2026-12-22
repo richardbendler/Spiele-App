@@ -89,7 +89,7 @@ const NeverHaveIEverGame = () => {
                   <Text style={styles.chipText}>{language === 'de' ? 'Ich hab noch nie' : 'Never have I ever'}</Text>
                 </View>
                 {contentVisible ? (
-                  <Text style={styles.statementText}>{statementText}</Text>
+                  <Text android_hyphenationFrequency="normal" style={styles.statementText}>{statementText}</Text>
                 ) : null}
               </Animated.View>
             </View>

@@ -313,6 +313,7 @@ const SpinTheBottle = ({ route }) => {
           </View>
         ) : null}
         <Text
+          android_hyphenationFrequency="normal"
           style={[
             styles.resultText,
             resultMeta.big && styles.resultTextBig,
