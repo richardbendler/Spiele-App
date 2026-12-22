@@ -57,8 +57,8 @@ const StartMenu = ({ navigation }) => {
         imageStyle={styles.heroImage}
       >
         <LinearGradient
-          colors={['rgba(28,23,20,0.55)', 'rgba(28,23,20,0.15)', 'rgba(28,23,20,0.85)', colors.bg]}
-          locations={[0, 0.25, 0.75, 1]}
+          colors={['rgba(28,23,20,0.95)', 'rgba(28,23,20,0.6)', 'rgba(28,23,20,0.1)', 'rgba(28,23,20,0.85)', colors.bg]}
+          locations={[0, 0.2, 0.42, 0.78, 1]}
           style={StyleSheet.absoluteFill}
         />
         <View style={[styles.brandRow, { marginTop: SAFE.top + 20 }]}>
@@ -152,7 +152,7 @@ const styles = StyleSheet.create({
   heroImage: { resizeMode: 'cover' },
   brandRow: { flexDirection: 'row', alignItems: 'center', gap: 10, paddingHorizontal: 24 },
   brandMark: { width: 36, height: 36, borderRadius: 11, backgroundColor: colors.accent, alignItems: 'center', justifyContent: 'center' },
-  brandName: { color: colors.text, fontFamily: fonts.extrabold, fontSize: 15, letterSpacing: 3 },
+  brandName: { color: colors.text, fontFamily: fonts.extrabold, fontSize: 15, letterSpacing: 3, textShadowColor: 'rgba(0,0,0,0.6)', textShadowRadius: 6 },
 
   content: { paddingHorizontal: 24, paddingTop: 4 },
   title: { color: colors.text, fontFamily: fonts.extrabold, fontSize: 44, letterSpacing: -1 },
