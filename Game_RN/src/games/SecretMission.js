@@ -1,9 +1,9 @@
 import React, { useContext, useMemo, useRef, useState } from 'react';
-import { View, Text, TouchableOpacity, ImageBackground, StyleSheet, Animated, Easing } from 'react-native';
+import { View, Text, TouchableOpacity, StyleSheet, Animated, Easing } from 'react-native';
 import { appStyles } from '../../styles';
 import InfoText from './sublements/InfoText';
 import TutorialOverlay from './sublements/TutorialOverlay';
-import InfoHint from './sublements/InfoHint';
+import { MaterialCommunityIcons } from '@expo/vector-icons';
 import { VariablesContext } from '../../VariablesContext';
 import { useTranslation } from '../i18n';
 import { secretMissions } from '../data/secretMissions';
@@ -103,100 +103,102 @@ const SecretMission = () => {
 
   const isHidden = !revealed;
 
+  const de = language === 'de';
+
   return (
-    <View style={[{ flex: 1 }, { backgroundColor: '#1C1714' }]}>
-      <View style={appStyles.completeScreenGameContainer}>
-        <View style={appStyles.gameContainer}>
-          <Animated.View style={[styles.cardWrapper]}>
-            {/* FRONT (hidden) */}
-            <Animated.View style={[StyleSheet.absoluteFill, styles.cardFace, { transform: [{ rotateY: spin }], opacity: frontOpacity }]}> 
-              <Animated.View style={[styles.card, { transform: [{ scale: pulseScale }] }]}> 
-                <Text style={styles.cardTitle}>{labels.title}</Text>
-                {finished ? (
-                  <Text style={styles.endText}>{labels.end}</Text>
-                ) : (
-                  <Text style={styles.hintText}>{language === 'de' ? 'Nur aufdecken, wenn du dran bist. Danach verstecken.' : 'Reveal only on your turn. Then hide again.'}</Text>
-                )}
-              </Animated.View>
-            </Animated.View>
-
-            {/* BACK (revealed) */}
-            <Animated.View style={[StyleSheet.absoluteFill, styles.cardFace, { transform: [{ rotateY: spinBack }], opacity: backOpacity }]}>
-              <View style={styles.card}>
-                <Text style={styles.rewardText}>
-                  {language === 'de' ? '🍹 Belohnung: Bei Erfüllung 1 Schluck verteilen' : '🍹 Reward: give away 1 sip once completed'}
-                </Text>
-                <Text style={styles.missionText}>{missionText}</Text>
-              </View>
-            </Animated.View>
+    <View style={styles.root}>
+      <View style={styles.cardArea}>
+        {/* Vorderseite (verdeckt) */}
+        <Animated.View
+          pointerEvents={revealed ? 'none' : 'auto'}
+          style={[StyleSheet.absoluteFill, styles.cardFace, { transform: [{ rotateY: spin }], opacity: frontOpacity }]}
+        >
+          <Animated.View style={[styles.card, styles.cardFront, { transform: [{ scale: pulseScale }] }]}>
+            <View style={styles.chip}><Text style={styles.chipText}>{de ? 'STRENG GEHEIM' : 'TOP SECRET'}</Text></View>
+            <MaterialCommunityIcons name="incognito" size={64} color="#E08E3C" />
+            <Text style={styles.cardTitle}>{finished ? (de ? 'Alle Missionen verteilt' : 'All missions handed out') : `${de ? 'Mission' : 'Mission'} ${index + 1}`}</Text>
+            <Text style={styles.hintText}>
+              {finished
+                ? labels.end
+                : de
+                  ? 'Gib das Handy der nächsten Person. Nur sie schaut hin und deckt auf.'
+                  : 'Hand the phone to the next person. Only they look and reveal.'}
+            </Text>
           </Animated.View>
+        </Animated.View>
 
-          {/* Controls */}
-          <View style={styles.controls}>
-            {finished ? (
-              <TouchableOpacity onPress={restartGame} style={[appStyles.gameActionButton, { paddingHorizontal: 24, paddingVertical: 12 }]}>
-                <Text style={appStyles.gameActionButtonText}>{language === 'de' ? 'Neu starten' : 'Restart'}</Text>
-              </TouchableOpacity>
-            ) : isHidden ? (
-              <TouchableOpacity onPress={onReveal} style={[appStyles.gameActionButton, { paddingHorizontal: 24, paddingVertical: 12 }]}>
-                <Text style={appStyles.gameActionButtonText}>{labels.reveal}</Text>
-              </TouchableOpacity>
-            ) : (
-              <TouchableOpacity onPress={onHide} style={[appStyles.gameActionButton, { backgroundColor: '#B784D7', paddingHorizontal: 24, paddingVertical: 12 }]}>
-                <Text style={appStyles.gameActionButtonText}>{labels.hide}</Text>
-              </TouchableOpacity>
-            )}
+        {/* Rückseite (Mission) */}
+        <Animated.View
+          pointerEvents={revealed ? 'auto' : 'none'}
+          style={[StyleSheet.absoluteFill, styles.cardFace, { transform: [{ rotateY: spinBack }], opacity: backOpacity }]}
+        >
+          <View style={[styles.card, styles.cardBack]}>
+            <View style={[styles.chip, { backgroundColor: '#B784D7' }]}><Text style={styles.chipText}>{de ? 'DEINE MISSION' : 'YOUR MISSION'}</Text></View>
+            <Text style={styles.missionText}>{missionText}</Text>
+            <Text style={styles.rewardText}>
+              {de ? 'Geschafft? Dann verteile einen Schluck.' : 'Done it? Hand out one sip.'}
+            </Text>
           </View>
-
-          <InfoText header={labels.infoHeader} rules={labels.info} />
-          <InfoHint />
-          <TutorialOverlay
-            visible={tutorialEnabled}
-            steps={[
-              { text: language === 'de' ? 'Jede Person bekommt eine geheime Mission für den Abend. Tippe auf Aufdecken, um deine zu sehen.' : 'Each player gets a secret mission for the evening. Tap Reveal to view yours.', placement: 'bottom' },
-              { text: language === 'de' ? 'Verdecke die Karte wieder und gib das Handy weiter. Erfuelle deine Mission irgendwann im Laufe des Abends.' : 'Hide the card again and pass the phone. Complete your mission at any time during the evening.', placement: 'top' },
-            ]}
-            stepIndex={tutorialStep}
-            onNext={() => setTutorialStep((s) => Math.min(1, s + 1))}
-            onClose={() => setTutorialEnabled(false)}
-          />
-        </View>
+        </Animated.View>
       </View>
+
+      <View style={styles.controls}>
+        {finished ? (
+          <TouchableOpacity onPress={restartGame} style={[appStyles.gameActionButton, styles.button]}>
+            <Text style={appStyles.gameActionButtonText}>{de ? 'Neue Runde' : 'New round'}</Text>
+          </TouchableOpacity>
+        ) : isHidden ? (
+          <TouchableOpacity onPress={onReveal} style={[appStyles.gameActionButton, styles.button]}>
+            <Text style={appStyles.gameActionButtonText}>{labels.reveal}</Text>
+          </TouchableOpacity>
+        ) : (
+          <TouchableOpacity onPress={onHide} style={[styles.button, styles.ghostButton]}>
+            <Text style={styles.ghostButtonText}>{de ? 'Gemerkt – verdecken und weitergeben' : 'Got it – hide and pass on'}</Text>
+          </TouchableOpacity>
+        )}
+      </View>
+
+      <InfoText header={labels.infoHeader} rules={labels.info} />
+      <TutorialOverlay
+        visible={tutorialEnabled}
+        steps={[
+          { text: de ? 'Jede Person bekommt eine geheime Mission für den Abend. Tippe auf Aufdecken, um deine zu sehen.' : 'Each player gets a secret mission for the evening. Tap Reveal to view yours.', placement: 'bottom' },
+          { text: de ? 'Verdecke die Karte wieder und gib das Handy weiter. Erfülle deine Mission irgendwann im Laufe des Abends, ohne dass es auffällt.' : 'Hide the card again and pass the phone. Complete your mission at some point during the evening without being caught.', placement: 'top' },
+        ]}
+        stepIndex={tutorialStep}
+        onNext={() => setTutorialStep((s) => Math.min(1, s + 1))}
+        onClose={() => setTutorialEnabled(false)}
+      />
     </View>
   );
 };
 
 const styles = StyleSheet.create({
-  cardWrapper: { width: '100%', alignItems: 'center', justifyContent: 'center', flex: 1 },
-  cardFace: { backfaceVisibility: 'hidden', alignItems: 'center', justifyContent: 'center' },
+  root: { flex: 1, backgroundColor: '#1C1714', paddingTop: 84, paddingHorizontal: 18, paddingBottom: 28 },
+  cardArea: { flex: 1, maxHeight: 620 },
+  cardFace: { backfaceVisibility: 'hidden' },
   card: {
-    width: '100%',
-    maxWidth: 720,
+    flex: 1,
+    borderRadius: 28,
+    borderWidth: 1.5,
+    backgroundColor: '#26201B',
     alignItems: 'center',
     justifyContent: 'center',
-    paddingHorizontal: 24,
-    paddingVertical: 12,
-    backgroundColor: 'transparent',
+    paddingHorizontal: 28,
+    paddingVertical: 48,
   },
-  cardTitle: { color: '#fff', fontFamily: 'Manrope_700Bold', fontSize: 24, textAlign: 'center' },
-  hintText: { color: 'rgba(255,255,255,0.8)', fontFamily: 'Manrope_500Medium', fontSize: 14, marginTop: 10, textAlign: 'center' },
-  endText: { color: '#fff', fontFamily: 'Manrope_700Bold', fontSize: 16, marginTop: 8, textAlign: 'center' },
-  rewardText: {
-    color: '#E08E3C',
-    fontFamily: 'Manrope_700Bold',
-    fontSize: 14,
-    textAlign: 'center',
-    marginBottom: 14,
-    paddingHorizontal: 16,
-    paddingVertical: 6,
-    borderRadius: 14,
-    borderWidth: 1,
-    borderColor: 'rgba(224,142,60,0.5)',
-    backgroundColor: 'rgba(224,142,60,0.12)',
-    overflow: 'hidden',
-  },
-  missionText: { color: '#F5E9D7', fontFamily: 'Manrope_700Bold', fontSize: 20, lineHeight: 28, textAlign: 'center' },
-  controls: { paddingVertical: 16 },
+  cardFront: { borderColor: '#E08E3C' },
+  cardBack: { borderColor: '#B784D7' },
+  chip: { position: 'absolute', top: 18, left: 18, paddingHorizontal: 12, paddingVertical: 6, borderRadius: 999, backgroundColor: '#E08E3C' },
+  chipText: { fontFamily: 'Manrope_800ExtraBold', fontSize: 12, letterSpacing: 0.8, color: '#1C1714' },
+  cardTitle: { color: '#F3ECE4', fontFamily: 'Manrope_800ExtraBold', fontSize: 26, textAlign: 'center', marginTop: 18 },
+  hintText: { color: '#A89A8C', fontFamily: 'Manrope_500Medium', fontSize: 15, lineHeight: 21, marginTop: 10, textAlign: 'center' },
+  missionText: { color: '#F3ECE4', fontFamily: 'Manrope_700Bold', fontSize: 24, lineHeight: 32, textAlign: 'center' },
+  rewardText: { position: 'absolute', bottom: 22, left: 24, right: 24, color: '#A89A8C', fontFamily: 'Manrope_600SemiBold', fontSize: 13, textAlign: 'center' },
+  controls: { paddingTop: 18 },
+  button: { alignSelf: 'stretch', height: 58, justifyContent: 'center', alignItems: 'center', borderRadius: 20 },
+  ghostButton: { borderWidth: 1.5, borderColor: '#3A312A', backgroundColor: '#26201B' },
+  ghostButtonText: { color: '#F3ECE4', fontFamily: 'Manrope_800ExtraBold', fontSize: 16 },
 });
 
 export default SecretMission;

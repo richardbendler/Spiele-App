@@ -10,7 +10,7 @@ export const secretMissions = [
   { id: 9009, de: 'Bring jemanden zum Lachen, ohne ein Wort zu sagen.', en: 'Make someone laugh without saying a single word.' },
   { id: 9010, de: 'Erzähl eine kleine, harmlose Notlüge und lös sie später am Abend auf.', en: 'Tell a small, harmless white lie and reveal it later tonight.' },
   { id: 9011, de: 'Frag jemanden nach seinem Sternzeichen und tu so, als würdest du daraus etwas lesen.', en: 'Ask someone their star sign and pretend to read something into it.' },
-  { id: 9012, de: 'Verleih jemandem einen ausgedachten Ehrentitel für den Abend (z. B. „Bar-Königin").', en: 'Give someone a made-up title of honor for the night (e.g. "Bar Royalty").' },
+  { id: 9012, de: 'Verleih jemandem einen ausgedachten Ehrentitel für den Abend (z. B. „Bar-Königin“).', en: 'Give someone a made-up title of honor for the night (e.g. "Bar Royalty").' },
   { id: 9013, de: 'Frag jemanden nach seinem Lieblingswort und benutze es bei jeder Gelegenheit.', en: 'Ask someone for their favorite word and use it every chance you get.' },
   { id: 9014, de: 'Halte eine spontane 15-Sekunden-Rede an die Runde.', en: 'Give a spontaneous 15-second speech to the group.' },
   { id: 9015, de: 'Bring jemanden dazu, dir ein (harmloses) Geheimnis zu verraten.', en: 'Get someone to tell you a (harmless) secret.' },
