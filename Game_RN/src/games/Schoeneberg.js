@@ -151,7 +151,7 @@ const Schoeneberg = () => {
       equal: language === 'de' ? 'Gleich' : 'Equal',
       streak: language === 'de' ? 'Richtig in Folge' : 'Correct in a row',
       passTurn: language === 'de' ? 'Abgeben' : 'Pass turn',
-      wrong: (n) => (language === 'de' ? `Falsch! Trinke ${n} Schluck(e)` : `Wrong! Drink ${n} sip(s)`),
+      wrong: (n) => (language === 'de' ? (n === 1 ? 'Falsch! Trinke 1 Schluck' : `Falsch! Trinke ${n} Schlucke`) : (n === 1 ? 'Wrong! Drink 1 sip' : `Wrong! Drink ${n} sips`)),
     };
   }, [copy, language]);
 

@@ -15,10 +15,14 @@ import { stripRedundantPrefix } from "../utils/promptText";
 import InfoHint from './sublements/InfoHint';
 
 const formatTemplate = (template, values = {}) => {
-  return template.replace(/\{\{(\w+)\}\}/g, (_, key) => {
-    const value = values[key];
-    return value !== undefined && value !== null ? String(value) : "";
-  });
+  return template
+    .replace(/\{\{(\w+)\}\}/g, (_, key) => {
+      const value = values[key];
+      return value !== undefined && value !== null ? String(value) : "";
+    })
+    // "1 Schluck(e)" / "2 sip(s)" in echte Ein- und Mehrzahl auflösen
+    .replace(/(\d+) Schluck\(e\)/g, (_, n) => (n === "1" ? "1 Schluck" : `${n} Schlucke`))
+    .replace(/(\d+) ((?:\w+ )?)sip\(s\)/g, (_, n, mid) => `${n} ${mid}${n === "1" ? "sip" : "sips"}`);
 };
 
 const pickRandom = (list, fallback) => {
@@ -282,6 +286,7 @@ const PartyBoardGame = ({ navigation }) => {
   const [round, setRound] = useState(1);
   const [order, setOrder] = useState(() => players.map((_, index) => index));
   const [activeIndex, setActiveIndex] = useState(0);
+  const [lastRoll, setLastRoll] = useState(null);
   const [phase, setPhase] = useState("setup"); // setup | minigame | turn | event | finished
   const [currentChallenge, setCurrentChallenge] = useState(null);
   const [pendingEvent, setPendingEvent] = useState(null);
@@ -403,6 +408,7 @@ const PartyBoardGame = ({ navigation }) => {
       addLogEntry(formatTemplate(pickRandom(FLAVOR.start, FLAVOR.start[0])[lang], { player: playerName(activePlayerIdx) }));
     }
     addLogEntry(formatTemplate(copy.turn.rollResult, { player: playerName(activePlayerIdx), roll }));
+    setLastRoll(roll);
 
     const rawType = BOARD_TYPES[newPos];
     const type = normalizedType(rawType);
@@ -662,9 +668,10 @@ const PartyBoardGame = ({ navigation }) => {
 
     if (phase === "event" && pendingEvent) {
       const p = pendingEvent;
+      const rollNote = lastRoll ? `🎲 ${formatTemplate(copy.turn.rollResult, { player: playerName(p.playerIndex), roll: lastRoll })}` : null;
       if (p.type === "bonus") {
         return (
-          <ModalCard>
+          <ModalCard note={rollNote}>
             <Text style={styles.overlayTitle}>{TYPE_META.bonus.icon} {copy.legend.entries.bonus.title}</Text>
             <Text style={styles.overlayBody}>{formatTemplate(p.flavor[lang], { player: playerName(p.playerIndex), coins: p.coins })}</Text>
             <TouchableOpacity style={styles.overlayButton} onPress={resolveBonus}>
@@ -675,7 +682,7 @@ const PartyBoardGame = ({ navigation }) => {
       }
       if (p.type === "drink") {
         return (
-          <ModalCard>
+          <ModalCard note={rollNote}>
             <Text style={styles.overlayTitle}>{TYPE_META.drink.icon} {copy.legend.entries.drink.title}</Text>
             <Text style={styles.overlayBody}>{formatTemplate(p.flavor[lang], { player: playerName(p.playerIndex), sips: p.sips })}</Text>
             <TouchableOpacity style={styles.overlayButton} onPress={resolveDrink}>
@@ -686,7 +693,7 @@ const PartyBoardGame = ({ navigation }) => {
       }
       if (p.type === "star") {
         return (
-          <ModalCard>
+          <ModalCard note={rollNote}>
             <Text style={styles.overlayTitle}>{TYPE_META.star.icon} {copy.legend.entries.star.title}</Text>
             <Text style={styles.overlayBody}>{copy.legend.entries.star.body}</Text>
             <TouchableOpacity style={styles.overlayButton} onPress={resolveStar}>
@@ -697,7 +704,7 @@ const PartyBoardGame = ({ navigation }) => {
       }
       if (p.type === "warp") {
         return (
-          <ModalCard>
+          <ModalCard note={rollNote}>
             <Text style={styles.overlayTitle}>{TYPE_META.warp.icon} {copy.legend.entries.warp.title}</Text>
             <Text style={styles.overlayBody}>{formatTemplate(p.flavor[lang], { player: playerName(p.playerIndex) })}</Text>
             <TouchableOpacity style={styles.overlayButton} onPress={resolveWarp}>
@@ -708,7 +715,7 @@ const PartyBoardGame = ({ navigation }) => {
       }
       if (p.type === "lounge") {
         return (
-          <ModalCard>
+          <ModalCard note={rollNote}>
             <Text style={styles.overlayTitle}>{TYPE_META.lounge.icon} {copy.legend.entries.lounge.title}</Text>
             <Text style={styles.overlayBody}>{formatTemplate(p.flavor[lang], { player: playerName(p.playerIndex) })}</Text>
             <TouchableOpacity style={styles.overlayButton} onPress={resolveLounge}>
@@ -719,7 +726,7 @@ const PartyBoardGame = ({ navigation }) => {
       }
       if (p.type === "theOne") {
         return (
-          <ModalCard>
+          <ModalCard note={rollNote}>
             <Text style={styles.overlayTitle}>{TYPE_META.theOne.icon} {copy.legend.entries.theOne.title}</Text>
             <Text style={styles.overlaySubtitle}>{playerName(p.playerIndex)}</Text>
             <Text style={styles.overlayBody}>{promptText(p.entry, "—")}</Text>
@@ -733,7 +740,7 @@ const PartyBoardGame = ({ navigation }) => {
       if (p.type === "truthOrDare") {
         if (p.stage === "choice") {
           return (
-            <ModalCard>
+            <ModalCard note={rollNote}>
               <Text style={styles.overlayTitle}>{TYPE_META.truthOrDare.icon} {copy.legend.entries.truthOrDare.title}</Text>
               <Text style={styles.overlayBody}>{formatTemplate(copy.events.truthOrDareChoice, { player: playerName(p.playerIndex) })}</Text>
               <View style={styles.playerButtonWrap}>
@@ -748,7 +755,7 @@ const PartyBoardGame = ({ navigation }) => {
           );
         }
         return (
-          <ModalCard>
+          <ModalCard note={rollNote}>
             <Text style={styles.overlayTitle}>
               {TYPE_META.truthOrDare.icon} {p.kind === "truth" ? copy.events.truthOrDareTruth : copy.events.truthOrDareDare}
             </Text>
@@ -763,7 +770,7 @@ const PartyBoardGame = ({ navigation }) => {
       }
       if (p.type === "duel") {
         return (
-          <ModalCard>
+          <ModalCard note={rollNote}>
             <Text style={styles.overlayTitle}>{TYPE_META.duel.icon} {formatTemplate(copy.events.duelPrompt, { player: playerName(p.playerIndex), opponent: playerName(p.opponentIndex) })}</Text>
             <Text style={styles.overlayBody}>{promptText(p.challenge, "—")}</Text>
             <Text style={styles.overlayFootnote}>{formatTemplate(copy.events.duelReward, { opponent: playerName(p.opponentIndex) })}</Text>
@@ -784,7 +791,7 @@ const PartyBoardGame = ({ navigation }) => {
     if (phase === "finished") {
       const winnerScore = scores[winnerIndex] ?? { stars: 0 };
       return (
-        <ModalCard>
+        <ModalCard note={rollNote}>
           <Text style={styles.overlayTitle}>{copy.finished.title}</Text>
           <Text style={styles.overlaySubtitle}>{formatTemplate(copy.finished.winner, { player: playerName(winnerIndex ?? 0), stars: winnerScore.stars ?? 0 })}</Text>
           <Text style={styles.overlayBody}>{copy.finished.body}</Text>
@@ -916,11 +923,14 @@ const PartyBoardGame = ({ navigation }) => {
   );
 };
 
-function ModalCard({ children }) {
+function ModalCard({ children, note }) {
   return (
     <View style={styles.overlayBackdrop}>
       <ScrollView contentContainerStyle={styles.overlayScroll}>
-        <View style={styles.overlayCard}>{children}</View>
+        <View style={styles.overlayCard}>
+          {note ? <Text style={styles.overlayNote}>{note}</Text> : null}
+          {children}
+        </View>
       </ScrollView>
     </View>
   );
@@ -1048,6 +1058,7 @@ const styles = StyleSheet.create({
     borderWidth: 1,
     borderColor: "rgba(224,142,60,0.4)",
   },
+  overlayNote: { color: "#E08E3C", fontSize: 13, fontFamily: "Manrope_700Bold", marginBottom: 6 },
   overlayTitle: { color: "#FFFFFF", fontSize: 20, fontFamily: "Manrope_800ExtraBold", marginBottom: 8 },
   overlaySubtitle: { color: "#E08E3C", fontSize: 15, fontFamily: "Manrope_600SemiBold", marginBottom: 10 },
   overlayBody: { color: "rgba(255,255,255,0.88)", fontSize: 15, lineHeight: 21, marginBottom: 4, fontFamily: "Manrope_500Medium" },
