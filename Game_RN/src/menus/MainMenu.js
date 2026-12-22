@@ -114,8 +114,8 @@ function MainMenu({ navigation }) {
   }, [navigation]);
 
   return (
-    <View style={styles.root}>
-      <ScrollView contentContainerStyle={[styles.scroll, { paddingTop: SAFE.top + 16, paddingBottom: SAFE.bottom + 32 }]} showsVerticalScrollIndicator={false}>
+    <View style={[styles.root, { paddingTop: SAFE.top }]}>
+      <ScrollView contentContainerStyle={[styles.scroll, { paddingTop: 16, paddingBottom: SAFE.bottom + 32 }]} showsVerticalScrollIndicator={false}>
         <View style={styles.topRow}>
           <TouchableOpacity onPress={() => navigation.goBack()} style={styles.backButton} accessibilityLabel={de ? 'Zurück' : 'Back'} hitSlop={10}>
             <MaterialCommunityIcons name="chevron-left" size={28} color={colors.text} />
