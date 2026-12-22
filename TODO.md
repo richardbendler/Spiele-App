@@ -12,21 +12,6 @@ Stand: 22.12.2026. Ganz oben stehen die offenen Schritte in der richtigen Reihen
 
 ## Offene Schritte
 
-- [ ] **1. Ich, dringend: Datenschutz-URL in der Play Console reparieren** (1 Minute)
-  - Die alte Adresse `https://datenschutz-theone.blankiball.de` liefert einen Fehler (404). Google kann die App deshalb jederzeit wegen fehlender Datenschutzerklärung sperren
-  - Play Console (https://play.google.com/console) → **The One – Trinkspielbar** → links **Richtlinien und Programme → App-Inhalte** → **Datenschutzerklärung** → „Verwalten“
-  - Eintragen: `https://trinkspielbar.bendlerstudios.de/datenschutz` → **Speichern**
-
-- [ ] **2. Ich: dem Dienstkonto erlauben, Store-Eintrag und Testerlisten zu ändern** (2 Minuten)
-  - Play Console → links unten **Nutzer und Berechtigungen** → `play-console-releases@play-console-access-504713.iam.gserviceaccount.com` anklicken → Tab **App-Berechtigungen** → bei **The One – Trinkspielbar** und **Sport for Screen Time** „Berechtigungen bearbeiten“
-  - Zusätzlich anhaken: **„App-Präsenz im Play Store verwalten“** und **„Test-Tracks verwalten und Testerlisten bearbeiten“** → **Anwenden** → **Änderungen speichern**
-  - Claude Bescheid sagen. Claude spielt dann die neuen Texte ein: Deutsch überarbeitet, Englisch neu (bisher gab es nur Deutsch)
-
-- [ ] **3. Ich: App-Datenschutz bei Apple ausfüllen** (2 Minuten, vor der Prüfung nötig)
-  - App Store Connect (https://appstoreconnect.apple.com) → Apps → **The One - Trinkspielbar** → links **App-Datenschutz** → „Los geht's“ bzw. „Bearbeiten“
-  - Frage „Erfasst du oder deine Drittanbieter Daten aus dieser App?“: **„Nein, wir erfassen keine Daten aus dieser App“** → **Speichern** → oben rechts **Veröffentlichen**
-  - Begründung: Die App hat kein Konto und keinen Server und sendet nichts ins Netz. Alles bleibt auf dem Handy
-
 - [ ] **4. Claude: Android-Version mit Altersabfrage und Schema bauen, testen, in den internen Test; Produktion nach deinem OK**
   - Lokal in WSL, Emulator-Durchlauf, dann in den **internen Test**. In die Produktion erst nach deinem OK. Der alte Entwurf 62 im Produktions-Track wird dabei ersetzt
 
@@ -34,8 +19,6 @@ Stand: 22.12.2026. Ganz oben stehen die offenen Schritte in der richtigen Reihen
   - Build 3 (22.12.) hat noch kein `theone://` und noch nicht die Korrekturen für iPhone und iPad vom 22.12. Texte und alle Bilder (iPhone und iPad, Deutsch und Englisch) sind schon hochgeladen. **Vor jedem iOS-Build fragt Claude dich** (15 im Monat für alle drei Apps zusammen, am 22.12. noch 7 übrig). Veröffentlichung automatisch nach Freigabe
 
 - [ ] **6. Claude, sobald The One im App Store steht:** in Pubology `APP_THEONE_IOS_ID` setzen und deployen, damit die Karte in Pubology auch auf dem iPhone erscheint
-
-- [ ] **7. Ich: Entscheiden, ob The One umbenannt wird** (Vorschläge von Claude im Bericht vom 22.12.). Name und Untertitel lassen sich bei Apple mit der nächsten Version ändern, bei Google jederzeit. Paketname und Bundle-ID bleiben
 
 ## Antworten auf deine Fragen
 
@@ -61,6 +44,8 @@ Stand: 22.12.2026. Ganz oben stehen die offenen Schritte in der richtigen Reihen
 
 ## Erledigt
 
+- **22.12.2026** Ich: Datenschutz-URL in der Play Console umgestellt, Dienstkonto-Rechte erweitert, App-Datenschutz bei Apple („Keine Daten erfasst“) veröffentlicht
+- **22.12.2026** Ich: Neuer Name „Pubology Barspiele“, das Spiel „The One“ heißt künftig „Picology“
 - **22.12.2026** Claude: Stand in beiden Stores erfasst (Google: Produktion, Apple: Version 1.0 leer, Builds abgelaufen)
 - **22.12.2026** Claude: Altersabfrage beim ersten Start, Hinweis mit Link zu kenn-dein-limit.de, Bewertungsknopf je nach Plattform, Version 1.1.0, URL-Schema `theone://`
 - **22.12.2026** Claude: App Store Connect: Version 1.1.0, Texte Deutsch und Englisch, Untertitel, Schlüsselwörter, Kategorie Spiele (Karten, Gelegenheitsspiele) und Unterhaltung, Altersfreigabe 18+, Prüfungsangaben mit Hinweisen zu Richtlinie 1.4.3
