@@ -9,8 +9,9 @@ import { appStyles } from '../../styles';
 const { width, height } = Dimensions.get('window');
 const CARD_WIDTH = 50;
 const CARD_HEIGHT = 70;
-const HORIZONTAL_RADIUS = Math.min(width, height) * 0.3;
-const VERTICAL_RADIUS = Math.min(width, height) * 0.6;
+// Auf dem iPad (und anderen großen Bildschirmen) wäre der Ring sonst höher als der Platz
+const VERTICAL_RADIUS = Math.min(Math.min(width, height) * 0.6, height * 0.34 - CARD_HEIGHT / 2);
+const HORIZONTAL_RADIUS = VERTICAL_RADIUS / 2;
 const OFFSET = CARD_WIDTH + 10;
 
 const suitImages = {

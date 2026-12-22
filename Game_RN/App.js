@@ -3,6 +3,11 @@ import { NavigationContainer } from "@react-navigation/native";
 import { createStackNavigator, CardStyleInterpolators } from "@react-navigation/stack";
 import AsyncStorage from "@react-native-async-storage/async-storage";
 import { View, TouchableOpacity, Text, StyleSheet } from "react-native";
+import { initialWindowMetrics } from "react-native-safe-area-context";
+
+// Abstand zu Notch/Dynamic Island und Home-Balken. Die App läuft nur im Hochformat, die Werte ändern sich also nicht
+const SAFE = initialWindowMetrics?.insets ?? { top: 0, bottom: 0 };
+const GAME_CARD_STYLE = { paddingTop: SAFE.top, paddingBottom: SAFE.bottom, backgroundColor: "#366350" };
 
 //Import der Datenbankvorlagen
 // import { getGameData } from './src/general'; // API_RESTORE_STEP: uncomment to fetch texts from the server again
@@ -446,10 +451,11 @@ export default function App() {
             screenOptions={{
               cardStyleInterpolator: CardStyleInterpolators.forHorizontalIOS,
               headerShown: false,
+              cardStyle: GAME_CARD_STYLE,
             }}
           >
-            <Stack.Screen name="StartMenu" component={StartMenu} />
-            <Stack.Screen name="MainMenu" component={MainMenu} />
+            <Stack.Screen name="StartMenu" component={StartMenu} options={{ cardStyle: {} }} />
+            <Stack.Screen name="MainMenu" component={MainMenu} options={{ cardStyle: {} }} />
             <Stack.Screen name="AddPlayer" component={AddPlayer} />
             <Stack.Screen name="PreGameSettings" component={PreGameSettings} />
             <Stack.Screen name="PicoloGame" component={PicoloGame} initialParams={{ theOneData: approvedTheOnePrompts }} />
