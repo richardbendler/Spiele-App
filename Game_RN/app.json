@@ -1,16 +1,16 @@
 {
   "expo": {
-    "name": "The One",
+    "name": "PubologyGames",
     "slug": "Trinkspiel_RN",
     "scheme": "theone",
-    "version": "1.1.0",
+    "version": "1.2.0",
     "orientation": "portrait",
-    "icon": "./assets/images/logo/logo_weinglas.png",
+    "icon": "./assets/images/logo/pubology_games_icon.png",
     "userInterfaceStyle": "light",
     "splash": {
-      "image": "./assets/images/logo/logo_weinglas.png",
+      "image": "./assets/images/logo/pubology_games_splash.png",
       "resizeMode": "contain",
-      "backgroundColor": "#366350"
+      "backgroundColor": "#1C1714"
     },
     "assetBundlePatterns": [
       "**/*"
@@ -27,8 +27,9 @@
     },
     "android": {
       "adaptiveIcon": {
-        "foregroundImage": "./assets/images/logo/adaptive_logo_weinglas.png",
-        "backgroundColor": "#366350"
+        "foregroundImage": "./assets/images/logo/pubology_games_adaptive.png",
+        "monochromeImage": "./assets/images/logo/pubology_games_monochrome.png",
+        "backgroundColor": "#DA8A3E"
       },
       "permissions": [
         "android.permission.INTERNET"
@@ -44,6 +45,7 @@
       "eas": {
         "projectId": "4d547569-94ac-4d42-9c81-ce22f29f0460"
       }
-    }
+    },
+    "backgroundColor": "#1C1714"
   }
 }

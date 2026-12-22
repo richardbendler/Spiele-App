@@ -4,6 +4,7 @@ import { createStackNavigator, CardStyleInterpolators } from "@react-navigation/
 import AsyncStorage from "@react-native-async-storage/async-storage";
 import { View, TouchableOpacity, Text, StyleSheet } from "react-native";
 import { initialWindowMetrics } from "react-native-safe-area-context";
+import { StatusBar } from "expo-status-bar";
 
 // Abstand zu Notch/Dynamic Island und Home-Balken. Die App läuft nur im Hochformat, die Werte ändern sich also nicht
 const SAFE = initialWindowMetrics?.insets ?? { top: 0, bottom: 0 };
@@ -449,7 +450,8 @@ export default function App() {
         setTutorialEnabled,
       }}
     >
-      <View style={{ flex: 1 }}>
+      <View style={{ flex: 1, backgroundColor: "#1C1714" }}>
+        <StatusBar style="light" />
         <NavigationContainer
           ref={navigationRef}
           onReady={() => {
