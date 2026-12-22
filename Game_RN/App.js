@@ -356,6 +356,9 @@ export default function App() {
     loadDrinkData();
   }, []);
 
+  const [players, setPlayers] = useState([]);
+  const playersLoadedRef = React.useRef(false);
+
   useEffect(() => {
     const loadStoredPlayers = async () => {
       try {
@@ -363,17 +366,21 @@ export default function App() {
         if (storedPlayers) {
           const parsed = JSON.parse(storedPlayers);
           if (Array.isArray(parsed)) {
-            setPlayers(parsed);
+            setPlayers((current) => (current.length > 0 ? current : parsed));
           }
         }
       } catch (error) {
         console.error('Fehler beim Laden der Spielernamen', error);
+      } finally {
+        playersLoadedRef.current = true;
       }
     };
     loadStoredPlayers();
   }, []);
 
   useEffect(() => {
+    // Erst speichern, wenn die gespeicherte Liste geladen ist, sonst überschreibt die leere Startliste sie
+    if (!playersLoadedRef.current) return;
     const persistPlayers = async () => {
       try {
         await AsyncStorage.setItem('theOne_players', JSON.stringify(players));
@@ -386,7 +393,6 @@ export default function App() {
 
   const Stack = createStackNavigator();
   const [infoVisible, setInfoVisible] = useState(false);
-  const [players, setPlayers] = useState([]);
   // Sprache: gespeicherte Wahl, sonst Gerätesprache (Deutsch für de, sonst Englisch)
   const deviceLanguage = (Intl.DateTimeFormat().resolvedOptions().locale || "de").toLowerCase().startsWith("de") ? "de" : "en";
   const [language, setLanguageState] = useState(deviceLanguage);

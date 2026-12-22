@@ -430,20 +430,16 @@ const ButternCard = ({
   return (
     <View style={styles.cardContainer}>
       <Text style={styles.prefaceText}>
-        {language === 'de'
-          ? `Buttern-Runde für ${target.name}`
-          : `\"Butter\" round for ${target.name}`}
+        {language === 'de' ? `${target.name} ist dran` : `${target.name}, you're up`}
       </Text>
       {selectedBucket?.label ? (
         <Text style={styles.helperText}>{localize(selectedBucket.label, language)}</Text>
       ) : null}
-      <Text style={styles.highlightText}>
-        {language === 'de' ? 'Thema:' : 'Topic:'} {topic || '—'}
-      </Text>
+      <Text style={styles.highlightText}>{topic || '—'}</Text>
       <Text style={styles.helperText}>
         {language === 'de'
-          ? `Für jede richtige Antwort darf ${target.name} ${reward} Schluck verteilen.`
-          : `For every correct answer, ${target.name} hands out ${reward} sips.`}
+          ? `Zähl in 30 Sekunden so viele Begriffe zu diesem Thema auf, wie dir einfallen. Für jeden passenden Begriff darfst du ${reward} ${reward === 1 ? 'Schluck' : 'Schlucke'} verteilen. Die Runde zählt mit.`
+          : `Name as many things on this topic as you can in 30 seconds. For every valid one you hand out ${reward} ${reward === 1 ? 'sip' : 'sips'}. The group keeps count.`}
       </Text>
     </View>
   );
@@ -685,7 +681,7 @@ const styles = StyleSheet.create({
   },
   highlightText: {
     fontFamily: 'Manrope_700Bold',
-    color: '#FFD700',
+    color: '#E08E3C',
     fontSize: 18,
     textAlign: 'center',
     paddingHorizontal: 12,
@@ -693,7 +689,7 @@ const styles = StyleSheet.create({
   virusTitle: {
     fontFamily: 'Manrope_700Bold',
     fontSize: 28,
-    color: '#FF6347',
+    color: '#E07A6B',
   },
 });
 

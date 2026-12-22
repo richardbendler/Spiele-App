@@ -158,9 +158,16 @@ const PicoloGame = ({ route }) => {
     }
   }, [currentQuestion]);
 
-  // Neue Karte: kurz von unten einblenden
+  // Neue Karte: kurz von unten einblenden. Die erste Karte nicht, denn während der
+  // Bildschirm hereinfährt, geht die native Animation verloren und die Karte bliebe unsichtbar.
+  const animateCardRef = useRef(false);
   useEffect(() => {
     if (!hasQuestions) return;
+    if (!animateCardRef.current) {
+      animateCardRef.current = true;
+      cardAnim.setValue(1);
+      return;
+    }
     cardAnim.setValue(0);
     Animated.timing(cardAnim, {
       toValue: 1,

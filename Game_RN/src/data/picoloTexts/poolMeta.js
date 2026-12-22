@@ -117,7 +117,7 @@ const poolMeta = {
     id: 18,
     name: 'Buttern',
     color: '#577590',
-    label: { de: 'Buttern', en: 'Buttern' },
+    label: { de: 'Aufzählen', en: 'Rapid list' },
   },
   directChallenge: {
     key: 'direct-challenge',
