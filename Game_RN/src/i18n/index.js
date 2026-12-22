@@ -70,7 +70,7 @@ const translations = {
     theOne: {
       infoTitle: 'Picology',
       info:
-        'Bestimmt eine Moderatorin oder einen Moderator. Diese Person behält das Handy, liest jede Aufgabe vor und tippt auf Weiter. Die Karten passen sich wie gewohnt eurem Pegel, Ziel und Vibe an.',
+        'Bestimmt eine Moderatorin oder einen Moderator. Diese Person behält das Handy, liest jede Aufgabe vor und tippt auf Weiter. Die Karten passen sich eurer Stimmung an und wie gut ihr euch kennt.',
       noEligiblePrompt:
         'Es gibt aktuell keine Aufgaben, die zu euren Einstellungen passen. Passt die Filter an oder fügt neue Aufgaben hinzu.',
       revealHint: 'Tippe, um die Karte aufzudecken.',
@@ -290,7 +290,7 @@ const translations = {
     theOne: {
       infoTitle: 'Picology',
       info:
-        'Choose one moderator who keeps the phone, reads each prompt aloud, and taps Next. The prompts still adapt to how tipsy you are, your target level, and how well you all know each other.',
+        'Choose one moderator who keeps the phone, reads each card aloud, and taps Next. The cards adapt to your mood and how well you all know each other.',
       noEligiblePrompt:
         'No prompts match your current settings. Adjust the sliders or add more prompts.',
       revealHint: 'Tap to flip the next card.',
