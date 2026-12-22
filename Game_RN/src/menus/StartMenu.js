@@ -2,7 +2,7 @@ import React, { useContext, useEffect, useState } from 'react';
 import { View, Text, StyleSheet, TouchableOpacity, ImageBackground, Linking, Modal, ActivityIndicator } from 'react-native';
 import AsyncStorage from '@react-native-async-storage/async-storage';
 import { LinearGradient } from 'expo-linear-gradient';
-import { MaterialCommunityIcons } from '@expo/vector-icons';
+import { GameIcon, UIIcon } from '../components/GameIcons';
 import { initialWindowMetrics } from 'react-native-safe-area-context';
 import { STORE_URL, rateLabel } from '../utils/rating';
 import { VariablesContext } from '../../VariablesContext';
@@ -63,7 +63,7 @@ const StartMenu = ({ navigation }) => {
         />
         <View style={[styles.brandRow, { marginTop: SAFE.top + 20 }]}>
           <View style={styles.brandMark}>
-            <MaterialCommunityIcons name="dice-5-outline" size={22} color={colors.onAccent} />
+            <GameIcon name="die" size={26} tone="onAccent" />
           </View>
           <Text style={styles.brandName}>PUBOLOGY</Text>
           <View style={{ flex: 1 }} />
@@ -87,11 +87,11 @@ const StartMenu = ({ navigation }) => {
 
         <TouchableOpacity onPress={() => navigation.navigate('MainMenu')} style={styles.primary} activeOpacity={0.88}>
           <Text style={styles.primaryLabel}>{t('startMenu')?.playButton ?? (de ? 'Spielen' : 'Play')}</Text>
-          <MaterialCommunityIcons name="arrow-right" size={22} color={colors.onAccent} />
+          <UIIcon name="arrowRight" size={20} color={colors.onAccent} />
         </TouchableOpacity>
 
         <TouchableOpacity onPress={() => navigation.navigate('DrinkCounter')} style={styles.secondary} activeOpacity={0.88}>
-          <MaterialCommunityIcons name="cup-outline" size={20} color={colors.accent} />
+          <GameIcon name="drinkCounter" size={24} />
           <Text style={styles.secondaryLabel}>{de ? 'Getränkezähler' : 'Drink counter'}</Text>
         </TouchableOpacity>
 
@@ -101,7 +101,7 @@ const StartMenu = ({ navigation }) => {
             <Text style={styles.footerLink} onPress={() => Linking.openURL(LIMIT_URL)}>kenn-dein-limit.de</Text>
           </Text>
           <TouchableOpacity onPress={() => Linking.openURL(STORE_URL)} activeOpacity={0.7} style={styles.rateRow}>
-            <MaterialCommunityIcons name="star-outline" size={16} color={colors.muted} />
+            <UIIcon name="star" size={14} color={colors.muted} />
             <Text style={styles.rateLabel}>{rateLabel(language)}</Text>
           </TouchableOpacity>
         </View>

@@ -2,6 +2,7 @@ import React, { useContext, useEffect, useMemo, useState, useCallback } from 're
 import { View, Text, TouchableOpacity, StyleSheet, ImageBackground, ScrollView, TextInput, Modal, Alert, useWindowDimensions } from 'react-native';
 import AsyncStorage from '@react-native-async-storage/async-storage';
 import { VariablesContext } from '../../VariablesContext';
+import { DrinkIcon } from '../components/GameIcons';
 import InfoText from './sublements/InfoText';
 import InfoHint from './sublements/InfoHint';
 import TutorialOverlay from './sublements/TutorialOverlay';
@@ -30,10 +31,7 @@ const NAME_ICON_SUGGESTIONS = [
   { pattern: /biermix|radler|shandy/i, icon: '\uD83C\uDF7A' },
   { pattern: /alkoholfrei|wasser|soft|saft|juice/i, icon: '\uD83D\uDCA7' },
 ];
-const EMOJI_CHOICES = [
-  '\uD83C\uDF7A','\uD83C\uDF77','\uD83C\uDF79','\uD83E\uDD43','\uD83C\uDF78','\uD83E\uDD42','\uD83E\uDD64','\uD83D\uDCA7','\u26A1','\u2728','\u2615','\uD83C\uDF75',
-  '\uD83C\uDF76','\uD83C\uDF7E','\uD83C\uDF7D','\uD83C\uDF64','\uD83C\uDF63','\uD83C\uDF5A','\uD83C\uDF4E','\uD83C\uDF52','\uD83C\uDF53','\uD83C\uDF6D','\uD83C\uDF82','\uD83C\uDF89'
-];
+const EMOJI_CHOICES = ['\uD83C\uDF7A','\uD83C\uDF77','\uD83E\uDD42','\uD83C\uDF78','\uD83C\uDF79','\uD83E\uDD43','\uD83E\uDD64','\u26A1','\uD83D\uDCA7'];
 
 const DrinkCounter = () => {
   const { drinkCatalog, setDrinkCatalog, drinkLog, setDrinkLog, tutorialEnabled, setTutorialEnabled } = useContext(VariablesContext);
@@ -377,7 +375,7 @@ const DrinkCounter = () => {
               const bg = drink.color || palette[index % palette.length];
               return (
                 <TouchableOpacity key={drink.id} onPress={() => logDrink(drink)} style={[styles.quickTile, windowWidth < 360 ? styles.quickTileTwo : styles.quickTileThree, { borderColor: bg }]} activeOpacity={0.88}>
-                  <Text style={styles.quickIcon}>{resolveIcon(drink)}</Text>
+                  <View style={styles.quickIcon}><DrinkIcon drink={drink} size={34} /></View>
                   <Text style={styles.quickTitle}>{drink.name}</Text>
                   <Text style={styles.quickMeta}>{drink.abv}% | {drink.volumeMl} ml</Text>
                 </TouchableOpacity>
@@ -395,7 +393,7 @@ const DrinkCounter = () => {
         <View style={styles.manageCard}>
           {(drinkCatalog || []).map((drink) => (
             <View key={drink.id} style={styles.manageRow}>
-              <View style={styles.manageIconPill}><Text style={styles.manageIcon}>{resolveIcon(drink)}</Text></View>
+              <View style={styles.manageIconPill}><DrinkIcon drink={drink} size={24} /></View>
               <View style={styles.manageInfo}>
                 <Text style={styles.manageName}>{drink.name}</Text>
                 <Text style={styles.manageMeta}>{drink.abv}% • {drink.volumeMl} ml</Text>
@@ -424,11 +422,11 @@ const DrinkCounter = () => {
               <TextInput style={styles.formInputHalf} placeholder="ml" placeholderTextColor="rgba(255,255,255,0.4)" keyboardType="numeric" value={form.volume} onChangeText={(v)=>setForm((f)=>({ ...f, volume: v }))} />
             </View>
           </View>
-          <Text style={[styles.sectionDescription, { marginTop: 8 }]}>{t('Emoji auswählen (optional):', 'Pick an emoji (optional):')}</Text>
+          <Text style={[styles.sectionDescription, { marginTop: 8 }]}>{t('Glas auswählen (optional):', 'Pick a glass (optional):')}</Text>
           <View style={styles.emojiPickerRow}>
             {EMOJI_CHOICES.map((e) => (
               <TouchableOpacity key={e} onPress={() => setForm((prev) => ({ ...prev, icon: prev.icon === e ? '' : e }))} style={[styles.emojiChip, form.icon === e ? styles.emojiChipActive : null]} activeOpacity={0.85}>
-                <Text style={styles.emojiChar}>{e}</Text>
+                <DrinkIcon drink={{ icon: e }} size={30} color={palette[(drinkCatalog?.length || 0) % palette.length]} />
               </TouchableOpacity>
             ))}
           </View>
@@ -567,7 +565,7 @@ const styles = StyleSheet.create({
   quickTile: { backgroundColor: '#26201B', borderWidth: 1.5, borderRadius: 14, padding: 8, minHeight: 90, position: 'relative', justifyContent: 'flex-end', marginBottom: 12 },
   quickTileThree: { width: '33.3333%' },
   quickTileTwo: { width: '50%' },
-  quickIcon: { fontSize: 22, marginBottom: 6 },
+  quickIcon: { marginBottom: 6 },
   quickTitle: { color: '#F3ECE4', fontSize: 13, fontFamily: 'Manrope_700Bold' },
   quickMeta: { color: '#A89A8C', fontSize: 10, marginTop: 1 },
   emptyQuickText: { color: 'rgba(255,255,255,0.5)', fontFamily: 'Manrope_500Medium', fontSize: 13 },

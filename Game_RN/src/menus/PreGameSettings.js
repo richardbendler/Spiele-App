@@ -72,7 +72,7 @@ const PreGameSettings = ({ navigation, route }) => {
           />
         </Card>
 
-        <PrimaryButton label={copy.startButton} icon="arrow-right" onPress={startGame} style={{ marginTop: 10 }} />
+        <PrimaryButton label={copy.startButton} icon="arrowRight" onPress={startGame} style={{ marginTop: 10 }} />
       </ScrollView>
     </View>
   );

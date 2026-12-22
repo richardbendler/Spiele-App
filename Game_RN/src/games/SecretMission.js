@@ -3,7 +3,7 @@ import { View, Text, TouchableOpacity, StyleSheet, Animated, Easing } from 'reac
 import { appStyles } from '../../styles';
 import InfoText from './sublements/InfoText';
 import TutorialOverlay from './sublements/TutorialOverlay';
-import { MaterialCommunityIcons } from '@expo/vector-icons';
+import { GameIcon } from '../components/GameIcons';
 import { VariablesContext } from '../../VariablesContext';
 import { useTranslation } from '../i18n';
 import { secretMissions } from '../data/secretMissions';
@@ -115,7 +115,7 @@ const SecretMission = () => {
         >
           <Animated.View style={[styles.card, styles.cardFront, { transform: [{ scale: pulseScale }] }]}>
             <View style={styles.chip}><Text style={styles.chipText}>{de ? 'STRENG GEHEIM' : 'TOP SECRET'}</Text></View>
-            <MaterialCommunityIcons name="incognito" size={64} color="#E08E3C" />
+            <GameIcon name="secretMission" size={84} tone="default" />
             <Text style={styles.cardTitle}>{finished ? (de ? 'Alle Missionen verteilt' : 'All missions handed out') : `${de ? 'Mission' : 'Mission'} ${index + 1}`}</Text>
             <Text style={styles.hintText}>
               {finished

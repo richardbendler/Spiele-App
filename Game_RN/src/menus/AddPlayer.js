@@ -1,6 +1,6 @@
 import React, { useState, useContext, useCallback, useMemo, useEffect, useRef } from "react";
 import { View, Text, TextInput, TouchableOpacity, Alert, ScrollView, StyleSheet } from "react-native";
-import { MaterialCommunityIcons } from "@expo/vector-icons";
+import { UIIcon } from "../components/GameIcons";
 import { initialWindowMetrics } from "react-native-safe-area-context";
 import { colors, fonts, radius } from "../theme";
 import { ScreenHeader, Card, SectionTitle, SliderBlock, PrimaryButton, GhostButton } from "../components/ui";
@@ -51,7 +51,7 @@ const PlayerInput = React.memo(function PlayerInput({ onAddPlayer, copy, atLimit
           disabled={atLimit}
           accessibilityLabel={copy.addButton}
         >
-          <MaterialCommunityIcons name="plus" size={26} color={colors.onAccent} />
+          <UIIcon name="plus" size={22} color={colors.onAccent} />
         </TouchableOpacity>
       </View>
       {atLimit ? <Text style={styles.limit}>{copy.limitReached}</Text> : null}
@@ -159,7 +159,7 @@ const AddPlayer = ({ navigation, route }) => {
           )}
           <PlayerInput onAddPlayer={handleAddPlayer} copy={playerInputCopy} atLimit={atPlayerLimit} />
           {players.length > 0 ? (
-            <GhostButton label={addPlayerText.clearAll} icon="trash-can-outline" onPress={handleClearPlayers} style={styles.clear} />
+            <GhostButton label={addPlayerText.clearAll} icon="trash" onPress={handleClearPlayers} style={styles.clear} />
           ) : null}
         </Card>
 
@@ -192,7 +192,7 @@ const AddPlayer = ({ navigation, route }) => {
 
         <PrimaryButton
           label={addPlayerText.startButton}
-          icon="arrow-right"
+          icon="arrowRight"
           onPress={startGame}
           style={{ marginTop: 10 }}
           disabled={players.length < 2}

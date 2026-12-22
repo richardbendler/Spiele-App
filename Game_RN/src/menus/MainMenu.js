@@ -1,6 +1,6 @@
 import React, { useState, useContext, useMemo, useCallback } from 'react';
 import { View, Text, StyleSheet, TouchableOpacity, ScrollView, useWindowDimensions, Linking, Modal, Pressable } from 'react-native';
-import { MaterialCommunityIcons } from '@expo/vector-icons';
+import { GameIcon, UIIcon } from '../components/GameIcons';
 import { initialWindowMetrics } from 'react-native-safe-area-context';
 import { STORE_URL, rateLabel } from '../utils/rating';
 import { VariablesContext } from '../../VariablesContext';
@@ -11,18 +11,18 @@ const SAFE = initialWindowMetrics?.insets ?? { top: 0, bottom: 0 };
 
 // Reihenfolge der Spiele. key = interner Name, i18n = Schlüssel in mainMenu.games, route = Ziel
 const GAMES = [
-  { key: 'The One', i18n: 'theOne', icon: 'cards-outline', drink: 3, social: 3, route: 'AddPlayer', params: { nextGame: 'PicoloGame', showScales: true } },
-  { key: 'Kingscup', i18n: 'kingscup', icon: 'crown-outline', drink: 3, social: 1, route: 'Kingscup' },
-  { key: 'HorseRace', i18n: 'horseRace', icon: 'horse-variant', drink: 4, social: 1, route: 'HorseRace' },
-  { key: 'ManyQuestionsGame', i18n: 'manyQuestions', icon: 'comment-question-outline', drink: 1, social: 4, route: 'PreGameSettings', params: { nextGame: 'ManyQuestionsGame' } },
-  { key: 'WerWuerde', i18n: 'whoWould', icon: 'hand-pointing-right', drink: 3, social: 3, route: 'PreGameSettings', params: { nextGame: 'WhoWouldLikelyGame' } },
-  { key: 'IchHabNochNie', i18n: 'neverHaveIEver', icon: 'hand-back-left-outline', drink: 2, social: 3, route: 'PreGameSettings', params: { nextGame: 'NeverHaveIEverGame' } },
-  { key: 'SpinTheBottle', i18n: 'spinTheBottle', icon: 'bottle-wine-outline', drink: 3, social: 3, route: 'PreGameSettings', params: { nextGame: 'SpinTheBottle' } },
-  { key: 'MaexchenGame', i18n: 'maexchen', icon: 'dice-multiple-outline', drink: 3, social: 1, route: 'MaexchenGame' },
-  { key: 'Schoeneberg', i18n: 'schoeneberg', icon: 'swap-vertical', drink: 4, social: 1, route: 'Schoeneberg' },
-  { key: 'Geheime Mission', i18n: 'secretMission', icon: 'incognito', drink: 2, social: 3, route: 'SecretMission' },
-  { key: '6by6', i18n: 'sixBySix', icon: 'view-grid-outline', drink: 5, social: 1, route: 'SixBySixGame' },
-  { key: 'PartyBoardGame', i18n: 'partyBoard', icon: 'map-marker-path', drink: 2, social: 3, route: 'AddPlayer', params: { nextGame: 'PartyBoardGame', showScales: false } },
+  { key: 'The One', i18n: 'theOne', icon: 'picology', drink: 3, social: 3, route: 'AddPlayer', params: { nextGame: 'PicoloGame', showScales: true } },
+  { key: 'Kingscup', i18n: 'kingscup', icon: 'kingscup', drink: 3, social: 1, route: 'Kingscup' },
+  { key: 'HorseRace', i18n: 'horseRace', icon: 'horseRace', drink: 4, social: 1, route: 'HorseRace' },
+  { key: 'ManyQuestionsGame', i18n: 'manyQuestions', icon: 'manyQuestions', drink: 1, social: 4, route: 'PreGameSettings', params: { nextGame: 'ManyQuestionsGame' } },
+  { key: 'WerWuerde', i18n: 'whoWould', icon: 'whoWould', drink: 3, social: 3, route: 'PreGameSettings', params: { nextGame: 'WhoWouldLikelyGame' } },
+  { key: 'IchHabNochNie', i18n: 'neverHaveIEver', icon: 'neverHaveIEver', drink: 2, social: 3, route: 'PreGameSettings', params: { nextGame: 'NeverHaveIEverGame' } },
+  { key: 'SpinTheBottle', i18n: 'spinTheBottle', icon: 'spinTheBottle', drink: 3, social: 3, route: 'PreGameSettings', params: { nextGame: 'SpinTheBottle' } },
+  { key: 'MaexchenGame', i18n: 'maexchen', icon: 'maexchen', drink: 3, social: 1, route: 'MaexchenGame' },
+  { key: 'Schoeneberg', i18n: 'schoeneberg', icon: 'schoeneberg', drink: 4, social: 1, route: 'Schoeneberg' },
+  { key: 'Geheime Mission', i18n: 'secretMission', icon: 'secretMission', drink: 2, social: 3, route: 'SecretMission' },
+  { key: '6by6', i18n: 'sixBySix', icon: 'sixBySix', drink: 5, social: 1, route: 'SixBySixGame' },
+  { key: 'PartyBoardGame', i18n: 'partyBoard', icon: 'partyBoard', drink: 2, social: 3, route: 'AddPlayer', params: { nextGame: 'PartyBoardGame', showScales: false } },
 ];
 
 // Kurze Zeile unter dem Namen
@@ -118,7 +118,7 @@ function MainMenu({ navigation }) {
       <ScrollView contentContainerStyle={[styles.scroll, { paddingTop: 16, paddingBottom: SAFE.bottom + 32 }]} showsVerticalScrollIndicator={false}>
         <View style={styles.topRow}>
           <TouchableOpacity onPress={() => navigation.goBack()} style={styles.backButton} accessibilityLabel={de ? 'Zurück' : 'Back'} hitSlop={10}>
-            <MaterialCommunityIcons name="chevron-left" size={28} color={colors.text} />
+            <UIIcon name="chevronLeft" size={24} color={colors.text} />
           </TouchableOpacity>
           <Text style={styles.brand}>PUBOLOGY</Text>
         </View>
@@ -129,13 +129,13 @@ function MainMenu({ navigation }) {
 
         <TouchableOpacity style={styles.counter} onPress={() => navigation.navigate('DrinkCounter')} activeOpacity={0.85}>
           <View style={[styles.iconTile, styles.iconTileAccent]}>
-            <MaterialCommunityIcons name="cup-outline" size={22} color={colors.onAccent} />
+            <GameIcon name="drinkCounter" size={30} tone="onAccent" />
           </View>
           <View style={styles.rowText}>
             <Text style={styles.rowTitle}>{de ? 'Getränkezähler' : 'Drink counter'}</Text>
             <Text style={styles.rowTagline}>{de ? 'Eigene Getränke im Blick behalten' : 'Keep track of your own drinks'}</Text>
           </View>
-          <MaterialCommunityIcons name="chevron-right" size={22} color={colors.faint} />
+          <UIIcon name="chevronRight" size={16} color={colors.faint} />
         </TouchableOpacity>
 
         <View style={[styles.grid, columns === 2 && styles.gridTwo]}>
@@ -147,19 +147,19 @@ function MainMenu({ navigation }) {
               activeOpacity={0.85}
             >
               <View style={styles.iconTile}>
-                <MaterialCommunityIcons name={g.icon} size={22} color={colors.accent} />
+                <GameIcon name={g.icon} size={32} />
               </View>
               <View style={styles.rowText}>
                 <Text style={styles.rowTitle} numberOfLines={1}>{g.title}</Text>
                 <Text style={styles.rowTagline} numberOfLines={1}>{g.tagline}</Text>
               </View>
-              <MaterialCommunityIcons name="chevron-right" size={22} color={colors.faint} />
+              <UIIcon name="chevronRight" size={16} color={colors.faint} />
             </TouchableOpacity>
           ))}
         </View>
 
         <TouchableOpacity onPress={() => Linking.openURL(STORE_URL)} style={styles.rate} activeOpacity={0.7}>
-          <MaterialCommunityIcons name="star-outline" size={16} color={colors.muted} />
+          <UIIcon name="star" size={14} color={colors.muted} />
           <Text style={styles.rateLabel}>{rateLabel(language)}</Text>
         </TouchableOpacity>
       </ScrollView>
@@ -171,7 +171,7 @@ function MainMenu({ navigation }) {
               <View style={styles.sheetHandle} />
               <View style={styles.sheetHeader}>
                 <View style={[styles.iconTile, styles.iconTileLarge]}>
-                  <MaterialCommunityIcons name={selected.icon} size={28} color={colors.accent} />
+                  <GameIcon name={selected.icon} size={40} />
                 </View>
                 <View style={styles.rowText}>
                   <Text style={styles.sheetTitle}>{selected.title}</Text>

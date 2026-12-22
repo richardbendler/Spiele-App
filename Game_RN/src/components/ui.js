@@ -2,7 +2,7 @@
 import React from 'react';
 import { View, Text, TouchableOpacity, StyleSheet } from 'react-native';
 import Slider from '@react-native-community/slider';
-import { MaterialCommunityIcons } from '@expo/vector-icons';
+import { UIIcon } from './GameIcons';
 import { colors, fonts, radius } from '../theme';
 
 export const ScreenHeader = ({ onBack, backLabel = 'Zurück', title, subtitle }) => (
@@ -10,7 +10,7 @@ export const ScreenHeader = ({ onBack, backLabel = 'Zurück', title, subtitle })
     <View style={styles.topRow}>
       {onBack ? (
         <TouchableOpacity onPress={onBack} style={styles.back} accessibilityLabel={backLabel} hitSlop={10}>
-          <MaterialCommunityIcons name="chevron-left" size={28} color={colors.text} />
+          <UIIcon name="chevronLeft" size={24} color={colors.text} />
         </TouchableOpacity>
       ) : <View />}
       <Text style={styles.brand}>PUBOLOGY</Text>
@@ -57,13 +57,13 @@ export const PrimaryButton = ({ label, onPress, disabled, style, icon }) => (
     style={[styles.primary, disabled && styles.disabled, style]}
   >
     <Text style={styles.primaryLabel}>{label}</Text>
-    {icon ? <MaterialCommunityIcons name={icon} size={20} color={colors.onAccent} /> : null}
+    {icon ? <UIIcon name={icon} size={18} color={colors.onAccent} /> : null}
   </TouchableOpacity>
 );
 
 export const GhostButton = ({ label, onPress, icon, style }) => (
   <TouchableOpacity onPress={onPress} activeOpacity={0.8} style={[styles.ghost, style]}>
-    {icon ? <MaterialCommunityIcons name={icon} size={16} color={colors.muted} /> : null}
+    {icon ? <UIIcon name={icon} size={15} color={colors.muted} strokeWidth={3.6} /> : null}
     <Text style={styles.ghostLabel}>{label}</Text>
   </TouchableOpacity>
 );

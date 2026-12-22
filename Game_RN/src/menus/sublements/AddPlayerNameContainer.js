@@ -2,7 +2,7 @@ import React, { useContext, useMemo } from "react";
 import { View, Text, TouchableOpacity, StyleSheet } from "react-native";
 import { VariablesContext } from "../../../VariablesContext";
 import { useTranslation } from "../../i18n";
-import { MaterialCommunityIcons } from "@expo/vector-icons";
+import { UIIcon } from "../../components/GameIcons";
 import { colors, fonts, radius } from "../../theme";
 
 const NameContainer = ({ playerObject }) => {
@@ -48,7 +48,7 @@ const NameContainer = ({ playerObject }) => {
         </TouchableOpacity>
       </View>
       <TouchableOpacity onPress={() => removePlayer(playerObject)} style={styles.remove} hitSlop={8} accessibilityLabel={labels.remove}>
-        <MaterialCommunityIcons name="close" size={18} color={colors.faint} />
+        <UIIcon name="close" size={14} color={colors.faint} />
       </TouchableOpacity>
     </View>
   );

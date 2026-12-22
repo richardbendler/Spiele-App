@@ -1,5 +1,6 @@
 import React, { useState, useContext, useEffect, useRef } from 'react';
 import { View, Text, TouchableOpacity, StyleSheet, Image, Dimensions, ImageBackground, Animated } from 'react-native';
+import { GameIcon } from '../components/GameIcons';
 import InfoText from './sublements/InfoText';
 import TutorialOverlay from './sublements/TutorialOverlay';
 import InfoHint from './sublements/InfoHint';
@@ -201,7 +202,7 @@ const Kingscup = () => {
               { transform: [{ scale: celebrationScale }], opacity: celebrationOpacity },
             ]}
           >
-            <Text style={styles.celebrationIcon}>👑</Text>
+            <GameIcon name="crown" size={70} tone="onAccent" />
           </Animated.View>
           <Text style={appStyles.winnerText}>{kingscupCopy.winnerTitle}</Text>
           <Text

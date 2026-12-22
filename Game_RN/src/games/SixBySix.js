@@ -116,11 +116,11 @@ const SixBySixGame = () => {
     const cardLabel = `${formatRankLabel(cell.rank)} ${SUIT_SYMBOL[cell.suit]}`;
     const isRed = SUIT_COLOR[cell.suit] === 'red';
     const turnText = isRed
-      ? (language === 'en' ? '🔴 Red — go again!' : '🔴 Rot — du bist nochmal dran!')
-      : (language === 'en' ? '⚫ Black — pass the phone on.' : '⚫ Schwarz — gib weiter.');
+      ? (language === 'en' ? 'Red — go again!' : 'Rot — du bist nochmal dran!')
+      : (language === 'en' ? 'Black — pass the phone on.' : 'Schwarz — gib weiter.');
     const outcomeText = cell.type === 'drink'
-      ? (language === 'en' ? `🍹 Drink! ${formatDrinkText(cell.value)}` : `🍹 Trinken! ${formatDrinkText(cell.value)}`)
-      : (language === 'en' ? '✅ Safe — nothing happens.' : '✅ Frei — nichts passiert.');
+      ? (language === 'en' ? `Drink! ${formatDrinkText(cell.value)}` : `Trinken! ${formatDrinkText(cell.value)}`)
+      : (language === 'en' ? 'Safe — nothing happens.' : 'Frei — nichts passiert.');
     return { coord, cardLabel, outcomeText, turnText, isDrink: cell.type === 'drink' };
   };
 

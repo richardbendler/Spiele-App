@@ -12,6 +12,7 @@ import { VariablesContext } from "../../VariablesContext";
 import { appStyles } from "../../styles";
 import InfoText from "./sublements/InfoText";
 import { stripRedundantPrefix } from "../utils/promptText";
+import { GameIcon } from "../components/GameIcons";
 import InfoHint from './sublements/InfoHint';
 
 const formatTemplate = (template, values = {}) => {
@@ -65,16 +66,16 @@ const BOARD_LAYOUT = (() => {
 })();
 
 const TYPE_META = {
-  start: { icon: "🏁", backgroundColor: "rgba(68, 86, 105, 0.85)", borderColor: "#E08E3C" },
-  bonus: { icon: "💰", backgroundColor: "rgba(38, 68, 52, 0.85)", borderColor: "rgba(149, 213, 178, 0.8)" },
-  drink: { icon: "🍹", backgroundColor: "rgba(125, 53, 62, 0.85)", borderColor: "rgba(249, 144, 155, 0.45)" },
-  star: { icon: "⭐", backgroundColor: "rgba(150, 102, 60, 0.85)", borderColor: "rgba(255, 214, 137, 0.5)" },
-  warp: { icon: "🌀", backgroundColor: "rgba(46, 70, 100, 0.85)", borderColor: "rgba(147, 206, 255, 0.45)" },
-  duel: { icon: "⚔️", backgroundColor: "rgba(92, 60, 112, 0.85)", borderColor: "rgba(214, 154, 255, 0.42)" },
-  truthOrDare: { icon: "🎯", backgroundColor: "rgba(72, 52, 92, 0.85)", borderColor: "rgba(204, 153, 255, 0.45)" },
-  theOne: { icon: "🃏", backgroundColor: "rgba(54, 66, 105, 0.85)", borderColor: "rgba(124, 167, 255, 0.45)" },
-  lounge: { icon: "💺", backgroundColor: "rgba(45, 57, 76, 0.85)", borderColor: "rgba(180, 190, 205, 0.3)" },
-  default: { icon: "•", backgroundColor: "#302822", borderColor: "rgba(255, 255, 255, 0.08)" },
+  start: { icon: "tileStart", backgroundColor: "#3A312A", borderColor: "#E08E3C" },
+  bonus: { icon: "tileBonus", backgroundColor: "#2E4A3E", borderColor: "rgba(126, 190, 150, 0.7)" },
+  drink: { icon: "tileDrink", backgroundColor: "#5A302C", borderColor: "rgba(224, 122, 107, 0.7)" },
+  star: { icon: "tileStar", backgroundColor: "#5C4322", borderColor: "rgba(224, 142, 60, 0.8)" },
+  warp: { icon: "tileWarp", backgroundColor: "#2C4550", borderColor: "rgba(125, 179, 194, 0.65)" },
+  duel: { icon: "tileDuel", backgroundColor: "#46334E", borderColor: "rgba(183, 132, 215, 0.65)" },
+  truthOrDare: { icon: "tileTruthOrDare", backgroundColor: "#4F3A2B", borderColor: "rgba(217, 160, 102, 0.65)" },
+  theOne: { icon: "tileTheOne", backgroundColor: "#383750", borderColor: "rgba(156, 154, 217, 0.65)" },
+  lounge: { icon: "tileLounge", backgroundColor: "#322A24", borderColor: "rgba(243, 236, 228, 0.18)" },
+  default: { icon: null, backgroundColor: "#302822", borderColor: "rgba(255, 255, 255, 0.08)" },
 };
 
 const FLAVOR = {
@@ -165,7 +166,7 @@ const BASE_COPY = {
     board: { title: "Der Rundkurs", hint: "Farben zeigen den Feldtyp, Initialen die Position aller Spieler*innen." },
     finished: {
       title: "Spiel vorbei!",
-      winner: "🏆 {{player}} gewinnt mit {{stars}} Sternen!",
+      winner: "{{player}} gewinnt mit {{stars}} Sternen!",
       body: "Danke fürs Mitspielen - startet jederzeit eine neue Runde.",
     },
     info: {
@@ -225,7 +226,7 @@ const BASE_COPY = {
     board: { title: "The Loop", hint: "Colors show the tile type, initials show where everyone stands." },
     finished: {
       title: "Game Over!",
-      winner: "🏆 {{player}} wins with {{stars}} stars!",
+      winner: "{{player}} wins with {{stars}} stars!",
       body: "Thanks for playing - start a new round any time.",
     },
     info: {
@@ -668,11 +669,11 @@ const PartyBoardGame = ({ navigation }) => {
 
     if (phase === "event" && pendingEvent) {
       const p = pendingEvent;
-      const rollNote = lastRoll ? `🎲 ${formatTemplate(copy.turn.rollResult, { player: playerName(p.playerIndex), roll: lastRoll })}` : null;
+      const rollNote = lastRoll ? `${formatTemplate(copy.turn.rollResult, { player: playerName(p.playerIndex), roll: lastRoll })}` : null;
       if (p.type === "bonus") {
         return (
           <ModalCard note={rollNote}>
-            <Text style={styles.overlayTitle}>{TYPE_META.bonus.icon} {copy.legend.entries.bonus.title}</Text>
+            <View style={styles.titleRow}><GameIcon name={TYPE_META.bonus.icon} size={26} /><Text style={[styles.overlayTitle, styles.titleRowText]}>{copy.legend.entries.bonus.title}</Text></View>
             <Text style={styles.overlayBody}>{formatTemplate(p.flavor[lang], { player: playerName(p.playerIndex), coins: p.coins })}</Text>
             <TouchableOpacity style={styles.overlayButton} onPress={resolveBonus}>
               <Text style={styles.overlayButtonText}>{copy.buttons.continue}</Text>
@@ -683,7 +684,7 @@ const PartyBoardGame = ({ navigation }) => {
       if (p.type === "drink") {
         return (
           <ModalCard note={rollNote}>
-            <Text style={styles.overlayTitle}>{TYPE_META.drink.icon} {copy.legend.entries.drink.title}</Text>
+            <View style={styles.titleRow}><GameIcon name={TYPE_META.drink.icon} size={26} /><Text style={[styles.overlayTitle, styles.titleRowText]}>{copy.legend.entries.drink.title}</Text></View>
             <Text style={styles.overlayBody}>{formatTemplate(p.flavor[lang], { player: playerName(p.playerIndex), sips: p.sips })}</Text>
             <TouchableOpacity style={styles.overlayButton} onPress={resolveDrink}>
               <Text style={styles.overlayButtonText}>{copy.buttons.continue}</Text>
@@ -694,7 +695,7 @@ const PartyBoardGame = ({ navigation }) => {
       if (p.type === "star") {
         return (
           <ModalCard note={rollNote}>
-            <Text style={styles.overlayTitle}>{TYPE_META.star.icon} {copy.legend.entries.star.title}</Text>
+            <View style={styles.titleRow}><GameIcon name={TYPE_META.star.icon} size={26} /><Text style={[styles.overlayTitle, styles.titleRowText]}>{copy.legend.entries.star.title}</Text></View>
             <Text style={styles.overlayBody}>{copy.legend.entries.star.body}</Text>
             <TouchableOpacity style={styles.overlayButton} onPress={resolveStar}>
               <Text style={styles.overlayButtonText}>{copy.buttons.continue}</Text>
@@ -705,7 +706,7 @@ const PartyBoardGame = ({ navigation }) => {
       if (p.type === "warp") {
         return (
           <ModalCard note={rollNote}>
-            <Text style={styles.overlayTitle}>{TYPE_META.warp.icon} {copy.legend.entries.warp.title}</Text>
+            <View style={styles.titleRow}><GameIcon name={TYPE_META.warp.icon} size={26} /><Text style={[styles.overlayTitle, styles.titleRowText]}>{copy.legend.entries.warp.title}</Text></View>
             <Text style={styles.overlayBody}>{formatTemplate(p.flavor[lang], { player: playerName(p.playerIndex) })}</Text>
             <TouchableOpacity style={styles.overlayButton} onPress={resolveWarp}>
               <Text style={styles.overlayButtonText}>{copy.buttons.continue}</Text>
@@ -716,7 +717,7 @@ const PartyBoardGame = ({ navigation }) => {
       if (p.type === "lounge") {
         return (
           <ModalCard note={rollNote}>
-            <Text style={styles.overlayTitle}>{TYPE_META.lounge.icon} {copy.legend.entries.lounge.title}</Text>
+            <View style={styles.titleRow}><GameIcon name={TYPE_META.lounge.icon} size={26} /><Text style={[styles.overlayTitle, styles.titleRowText]}>{copy.legend.entries.lounge.title}</Text></View>
             <Text style={styles.overlayBody}>{formatTemplate(p.flavor[lang], { player: playerName(p.playerIndex) })}</Text>
             <TouchableOpacity style={styles.overlayButton} onPress={resolveLounge}>
               <Text style={styles.overlayButtonText}>{copy.buttons.continue}</Text>
@@ -727,7 +728,7 @@ const PartyBoardGame = ({ navigation }) => {
       if (p.type === "theOne") {
         return (
           <ModalCard note={rollNote}>
-            <Text style={styles.overlayTitle}>{TYPE_META.theOne.icon} {copy.legend.entries.theOne.title}</Text>
+            <View style={styles.titleRow}><GameIcon name={TYPE_META.theOne.icon} size={26} /><Text style={[styles.overlayTitle, styles.titleRowText]}>{copy.legend.entries.theOne.title}</Text></View>
             <Text style={styles.overlaySubtitle}>{playerName(p.playerIndex)}</Text>
             <Text style={styles.overlayBody}>{promptText(p.entry, "—")}</Text>
             <Text style={styles.overlayFootnote}>{copy.events.theOneReward}</Text>
@@ -741,7 +742,7 @@ const PartyBoardGame = ({ navigation }) => {
         if (p.stage === "choice") {
           return (
             <ModalCard note={rollNote}>
-              <Text style={styles.overlayTitle}>{TYPE_META.truthOrDare.icon} {copy.legend.entries.truthOrDare.title}</Text>
+              <View style={styles.titleRow}><GameIcon name={TYPE_META.truthOrDare.icon} size={26} /><Text style={[styles.overlayTitle, styles.titleRowText]}>{copy.legend.entries.truthOrDare.title}</Text></View>
               <Text style={styles.overlayBody}>{formatTemplate(copy.events.truthOrDareChoice, { player: playerName(p.playerIndex) })}</Text>
               <View style={styles.playerButtonWrap}>
                 <TouchableOpacity style={styles.playerButton} onPress={() => chooseTruthOrDare("truth")}>
@@ -756,9 +757,10 @@ const PartyBoardGame = ({ navigation }) => {
         }
         return (
           <ModalCard note={rollNote}>
-            <Text style={styles.overlayTitle}>
-              {TYPE_META.truthOrDare.icon} {p.kind === "truth" ? copy.events.truthOrDareTruth : copy.events.truthOrDareDare}
-            </Text>
+            <View style={styles.titleRow}>
+              <GameIcon name={TYPE_META.truthOrDare.icon} size={26} />
+              <Text style={[styles.overlayTitle, styles.titleRowText]}>{p.kind === "truth" ? copy.events.truthOrDareTruth : copy.events.truthOrDareDare}</Text>
+            </View>
             <Text style={styles.overlaySubtitle}>{playerName(p.playerIndex)}</Text>
             <Text style={styles.overlayBody}>{promptText(p.entry, "—")}</Text>
             <Text style={styles.overlayFootnote}>{copy.events.truthOrDareReward}</Text>
@@ -771,7 +773,7 @@ const PartyBoardGame = ({ navigation }) => {
       if (p.type === "duel") {
         return (
           <ModalCard note={rollNote}>
-            <Text style={styles.overlayTitle}>{TYPE_META.duel.icon} {formatTemplate(copy.events.duelPrompt, { player: playerName(p.playerIndex), opponent: playerName(p.opponentIndex) })}</Text>
+            <View style={styles.titleRow}><GameIcon name={TYPE_META.duel.icon} size={26} /><Text style={[styles.overlayTitle, styles.titleRowText]}>{formatTemplate(copy.events.duelPrompt, { player: playerName(p.playerIndex), opponent: playerName(p.opponentIndex) })}</Text></View>
             <Text style={styles.overlayBody}>{promptText(p.challenge, "—")}</Text>
             <Text style={styles.overlayFootnote}>{formatTemplate(copy.events.duelReward, { opponent: playerName(p.opponentIndex) })}</Text>
             <Text style={[styles.overlayBody, { marginTop: 12 }]}>{copy.events.duelQuestion}</Text>
@@ -839,7 +841,7 @@ const PartyBoardGame = ({ navigation }) => {
                     >
                       <Text style={styles.boardIndex}>{String(cell.index + 1).padStart(2, "0")}</Text>
                       <View style={styles.boardSymbolWrap}>
-                        <Text style={styles.boardSymbol}>{theme.icon}</Text>
+                        {theme.icon ? <GameIcon name={theme.icon} size={24} tone="light" /> : null}
                       </View>
                       <View style={styles.boardOccupants}>
                         {occupantIndices.length === 0 ? (
@@ -867,7 +869,7 @@ const PartyBoardGame = ({ navigation }) => {
             return (
               <View key={type} style={styles.legendRow}>
                 <View style={[styles.legendSwatch, { backgroundColor: theme.backgroundColor, borderColor: theme.borderColor }]}>
-                  <Text style={styles.legendIcon}>{theme.icon}</Text>
+                  {theme.icon ? <GameIcon name={theme.icon} size={18} tone="light" /> : null}
                 </View>
                 <View style={styles.legendTextBlock}>
                   <Text style={styles.legendTitle}>{item.title}</Text>
@@ -893,8 +895,8 @@ const PartyBoardGame = ({ navigation }) => {
                     <Text style={styles.scorePosition}>{formatTemplate(copy.scoreboard.position, { index: positionIndex + 1 })}</Text>
                   </View>
                   <View style={styles.scoreValueColumn}>
-                    <Text style={styles.scoreValue}>⭐ {score?.stars ?? 0}</Text>
-                    <Text style={styles.scoreValue}>💰 {score?.coins ?? 0}</Text>
+                    <View style={styles.scoreRow}><GameIcon name="tileStar" size={13} /><Text style={styles.scoreValue}>{score?.stars ?? 0}</Text></View>
+                    <View style={styles.scoreRow}><GameIcon name="tileBonus" size={13} /><Text style={styles.scoreValue}>{score?.coins ?? 0}</Text></View>
                   </View>
                 </View>
               );
@@ -1058,6 +1060,9 @@ const styles = StyleSheet.create({
     borderWidth: 1,
     borderColor: "rgba(224,142,60,0.4)",
   },
+  titleRow: { flexDirection: "row", alignItems: "center", gap: 10, marginBottom: 8 },
+  titleRowText: { flex: 1, marginBottom: 0 },
+  scoreRow: { flexDirection: "row", alignItems: "center", gap: 5 },
   overlayNote: { color: "#E08E3C", fontSize: 13, fontFamily: "Manrope_700Bold", marginBottom: 6 },
   overlayTitle: { color: "#FFFFFF", fontSize: 20, fontFamily: "Manrope_800ExtraBold", marginBottom: 8 },
   overlaySubtitle: { color: "#E08E3C", fontSize: 15, fontFamily: "Manrope_600SemiBold", marginBottom: 10 },
