@@ -286,7 +286,7 @@ const Schoeneberg = () => {
   };
 
   return (
-    <ImageBackground source={require('../../assets/images/bar/table.png')} style={{ flex: 1 }}>
+    <View style={[{ flex: 1 }, { backgroundColor: '#1C1714' }]}>
       <View style={appStyles.completeScreenGameContainer}>
         <View style={appStyles.gameContainer}>
 
@@ -480,7 +480,7 @@ const Schoeneberg = () => {
           </View>
         ) : null}
       </View>
-    </ImageBackground>
+    </View>
   );
 };
 

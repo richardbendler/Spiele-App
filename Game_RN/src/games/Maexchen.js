@@ -318,7 +318,7 @@ const MaexchenGame = () => {
   }, [announcedIndex, announcedCode, myRollCode, maxLegalIndex, copy, getCombinationLabel]);
 
   return (
-    <ImageBackground source={require('../../assets/images/bar/table.png')} style={{ flex: 1 }}>
+    <View style={[{ flex: 1 }, { backgroundColor: '#1C1714' }]}>
       <ScrollView contentContainerStyle={styles.container} showsVerticalScrollIndicator={false}>
         <View style={styles.headerRow}>
           <Text style={appStyles.textHeader1}>{copy.title}</Text>
@@ -402,7 +402,7 @@ const MaexchenGame = () => {
         onNext={() => setTutorialStep((s) => (s + 1) % 2)}
         onClose={() => setTutorialEnabled(false)}
       />
-    </ImageBackground>
+    </View>
   );
 };
 

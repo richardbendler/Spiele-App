@@ -270,7 +270,7 @@ const DrinkCounter = () => {
   };
 
   return (
-    <ImageBackground source={require('../../assets/images/bar/table.png')} style={styles.background}>
+    <View style={[styles.background, { backgroundColor: '#1C1714' }]}>
       <View style={styles.overlay} />
       <TouchableOpacity onPress={() => setProfileVisible(true)} style={styles.profileFab}>
         <Text style={styles.profileFabLabel}>{t('Profil', 'Profile')}</Text>
@@ -506,7 +506,7 @@ const DrinkCounter = () => {
           </View>
         </View>
       </Modal>
-    </ImageBackground>
+    </View>
   );
 };
 

@@ -614,7 +614,7 @@ const PartyBoardGame = ({ navigation }) => {
 
   if (players.length < 2) {
     return (
-      <ImageBackground source={require("../../assets/images/bar/table.png")} style={{ flex: 1 }}>
+      <View style={[{ flex: 1 }, { backgroundColor: '#1C1714' }]}>
         <View style={styles.centeredContainer}>
           <Text style={styles.emptyTitle}>{copy.title}</Text>
           <Text style={styles.emptySubtitle}>{copy.needPlayers}</Text>
@@ -622,7 +622,7 @@ const PartyBoardGame = ({ navigation }) => {
             <Text style={appStyles.chalkboardButtonText}>{copy.addPlayers}</Text>
           </TouchableOpacity>
         </View>
-      </ImageBackground>
+      </View>
     );
   }
 
@@ -798,7 +798,7 @@ const PartyBoardGame = ({ navigation }) => {
   };
 
   return (
-    <ImageBackground source={require("../../assets/images/bar/table.png")} style={{ flex: 1 }}>
+    <View style={[{ flex: 1 }, { backgroundColor: '#1C1714' }]}>
       <ScrollView contentContainerStyle={styles.container}>
         <View style={styles.header}>
           <Text style={appStyles.textHeader1}>{copy.title}</Text>
@@ -911,7 +911,7 @@ const PartyBoardGame = ({ navigation }) => {
 
       <InfoText header={copy.info.title} rules={copy.info.body} />
       <InfoHint />
-    </ImageBackground>
+    </View>
   );
 };
 

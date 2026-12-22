@@ -190,7 +190,7 @@ const Kingscup = () => {
 
   if (finished) {
     return (
-      <ImageBackground source={require('../../assets/images/bar/table.png')} style={{ flex: 1 }}>
+      <View style={[{ flex: 1 }, { backgroundColor: '#1C1714' }]}>
         <View style={appStyles.winnerScreen}>
           <Animated.View
             style={[
@@ -210,12 +210,12 @@ const Kingscup = () => {
             <Text style={appStyles.restartButtonText}>{kingscupCopy.restartLabel}</Text>
           </TouchableOpacity>
         </View>
-      </ImageBackground>
+      </View>
     );
   }
 
   return (
-    <ImageBackground source={require("../../assets/images/bar/table.png")} style={{flex: 1}}>
+    <View style={[{flex: 1}, { backgroundColor: '#1C1714' }]}>
       <View style={styles.container}>
 
 
@@ -281,7 +281,7 @@ const Kingscup = () => {
           onClose={() => setTutorialEnabled(false)}
         />
       </View>
-      </ImageBackground>
+      </View>
   );
 };
 

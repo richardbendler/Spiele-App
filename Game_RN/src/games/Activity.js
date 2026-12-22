@@ -86,6 +86,6 @@ export default Activity;
 const styles = StyleSheet.create({
   background: {
     flex: 1,
-    backgroundColor: '#366350',
+    backgroundColor: '#1C1714',
   },
 });

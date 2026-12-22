@@ -222,7 +222,7 @@ const App = () => {
   const started = discardPile.length > 0;
 
   return (
-    <ImageBackground source={require('../../assets/images/bar/table.png')} style={{ flex: 1 }}>
+    <View style={[{ flex: 1 }, { backgroundColor: '#1C1714' }]}>
       <View style={styles.root}>
         <View style={styles.board}>
           {field.map((col, c) => (
@@ -290,7 +290,7 @@ const App = () => {
         />
         <InfoHint />
       </View>
-    </ImageBackground>
+    </View>
   );
 };
 

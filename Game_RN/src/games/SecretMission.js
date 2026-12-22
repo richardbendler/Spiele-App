@@ -104,7 +104,7 @@ const SecretMission = () => {
   const isHidden = !revealed;
 
   return (
-    <ImageBackground source={require('../../assets/images/bar/table.png')} style={{ flex: 1 }}>
+    <View style={[{ flex: 1 }, { backgroundColor: '#1C1714' }]}>
       <View style={appStyles.completeScreenGameContainer}>
         <View style={appStyles.gameContainer}>
           <Animated.View style={[styles.cardWrapper]}>
@@ -162,7 +162,7 @@ const SecretMission = () => {
           />
         </View>
       </View>
-    </ImageBackground>
+    </View>
   );
 };
 

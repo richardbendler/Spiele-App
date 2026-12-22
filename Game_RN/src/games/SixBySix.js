@@ -135,7 +135,7 @@ const SixBySixGame = () => {
   };
 
   return (
-    <ImageBackground source={require('../../assets/images/bar/table.png')} style={{ flex: 1 }}>
+    <View style={[{ flex: 1 }, { backgroundColor: '#1C1714' }]}>
       <View style={styles.overlay}>
         <ScrollView contentContainerStyle={styles.scrollContent} showsVerticalScrollIndicator={false}>
           <View style={styles.header}>
@@ -227,7 +227,7 @@ const SixBySixGame = () => {
           onClose={() => setTutorialEnabled(false)}
         />
       </View>
-    </ImageBackground>
+    </View>
   );
 };
 
