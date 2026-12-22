@@ -1,5 +1,6 @@
 import { Dimensions , View, Text, TouchableOpacity, StyleSheet, ImageBackground, Image } from 'react-native';
 import React, { useState, useContext, useEffect } from 'react';
+import { initialWindowMetrics } from 'react-native-safe-area-context';
 
 import { appStyles } from '../../styles';
 import TutorialOverlay from './sublements/TutorialOverlay';
@@ -9,6 +10,18 @@ import { VariablesContext } from '../../VariablesContext';
 import { useTranslation } from '../i18n';
 const windowWidth = Dimensions.get('window').width;
 const windowHeight = Dimensions.get('window').height;
+const SAFE = initialWindowMetrics?.insets ?? { top: 0, bottom: 0 };
+
+// Spielfeld: 5 Spalten (verdeckte Seitenkarten + 4 Bahnen), 6 Reihen. Größe aus dem freien Platz
+// zwischen Kopfleiste (84) und Knöpfen (etwa 200) berechnen, damit nichts überläuft.
+const GAP = 6;
+const ROWS = 6;
+const COLS = 5;
+const availH = windowHeight - SAFE.top - SAFE.bottom - 84 - 210;
+const availW = Math.min(windowWidth, 640) - 24 - GAP * (COLS + 1);
+const cellH = Math.min((availH - GAP * (ROWS - 1)) / ROWS, (availW / COLS) * 1.4);
+const CELL = { width: Math.floor(cellH / 1.4), height: Math.floor(cellH) };
+const SUIT_COLOR = { '♦': '#D9473B', '♥': '#D9473B', '♠': '#1C1714', '♣': '#1C1714' };
 
 const createDeck = () => {
   const suits = ['♦', '♥', '♠', '♣'];
@@ -162,233 +175,167 @@ const App = () => {
     }
   };
 
+  const de = language === 'de';
+  const suitName = (suit) => ({ '♦': de ? 'Karo' : 'Diamonds', '♥': de ? 'Herz' : 'Hearts', '♠': de ? 'Pik' : 'Spades', '♣': de ? 'Kreuz' : 'Clubs' }[suit] || suit);
+
   if (winner) {
     return (
-      <ImageBackground source={require('../../assets/images/bar/table.png')} style={{ flex: 1 }}>
-        <View style={appStyles.winnerScreen}>
-          <Text style={styles.winnerSuitIcon}>{winner.suit}</Text>
-          <Text style={appStyles.winnerText}>
-            {language === 'de' ? `Gewinner: Ass ${winner.suit}` : `Winner: Ace of ${winner.suit}`}
+      <View style={styles.root}>
+        <View style={styles.winnerWrap}>
+          <View style={styles.winnerCard}>
+            <Text style={[styles.winnerSuit, { color: SUIT_COLOR[winner.suit] }]}>{winner.suit}</Text>
+          </View>
+          <Text style={styles.winnerTitle}>{de ? `${suitName(winner.suit)} gewinnt!` : `${suitName(winner.suit)} wins!`}</Text>
+          <Text style={styles.winnerText}>
+            {de
+              ? 'Wer auf dieses Pferd gesetzt hat, verteilt jetzt doppelt so viele Schlucke, wie er oder sie gesetzt hat.'
+              : 'Everyone who bet on this horse now hands out twice the sips they bet.'}
           </Text>
-          <TouchableOpacity onPress={restartGame} style={[appStyles.restartButton, { marginTop: 24 }]}>
-            <Text style={appStyles.restartButtonText}>{language === 'de' ? 'Spiel neustarten' : 'Restart game'}</Text>
+          <TouchableOpacity onPress={restartGame} style={[appStyles.gameActionButton, { marginTop: 28 }]} activeOpacity={0.88}>
+            <Text style={appStyles.gameActionButtonText}>{de ? 'Neues Rennen' : 'New race'}</Text>
           </TouchableOpacity>
         </View>
-      </ImageBackground>
+      </View>
     );
   }
 
-  return (
-    <ImageBackground source={require("../../assets/images/bar/table.png")} style={{flex: 1}}>
-      <View style={styles.container}>
-      <View style={styles.container}>
-        
-        
-        <View style={styles.field}>
-           <View style={styles.column}>
-              {field[0].map((card, index) => {
-                // Skip the first element
-                if (index === 0) return null;
-                return(
-                <View key={index} style={card ? styles.card : styles.emptyCard}>
-                  {card && !card.isHidden && <Text style={styles.cardText}>{card.value + card.suit}</Text>}
-                  {card && card.isHidden && <Image style={styles.cardBack} source={require('../../assets/images/icons/cards/card-back.png')} resizeMode="contain"/>}
-                </View>)
-              })}
-            </View>
-            <View style={styles.column}>
-              {field[1].map((card, index) => {
-                // Skip the first element
-                if (index === 0) return null;
-                return(
-                <View key={index} style={card ? styles.card : styles.emptyCard}>
-                  {card && <Text style={styles.cardText}>{card.value + card.suit}</Text>}
-                </View>)
-              })}
-            </View>
-            <View style={styles.column}>
-              {field[2].map((card, index) => {
-                // Skip the first element
-                if (index === 0) return null;
-                return(
-                <View key={index} style={card ? styles.card : styles.emptyCard}>
-                  {card && <Text style={styles.cardText}>{card.value + card.suit}</Text>}
-                </View>)
-              })}
-            </View>
-            <View style={styles.column}>
-              {field[3].map((card, index) => {
-                // Skip the first element
-                if (index === 0) return null;
-                return(
-                <View key={index} style={card ? styles.card : styles.emptyCard}>
-                  {card && <Text style={styles.cardText}>{card.value + card.suit}</Text>}
-                </View>)
-              })}
-            </View>
-            <View style={styles.column}>
-              {field[4].map((card, index) => {
-                // Skip the first element
-                if (index === 0) return null;
-                return(
-                <View key={index} style={card ? styles.card : styles.emptyCard}>
-                  {card && <Text style={styles.cardText}>{card.value + card.suit}</Text>}
-                </View>)
-              })}
-            </View>
-          </View>
-        
-        
+  const renderCell = (card, key, column) => {
+    if (!card) {
+      return <View key={key} style={[styles.slot, CELL]} />;
+    }
+    if (card.isHidden) {
+      return (
+        <View key={key} style={[styles.card, CELL]}>
+          <Image style={styles.cardBack} source={require('../../assets/images/icons/cards/card-back.png')} resizeMode="cover" />
+        </View>
+      );
+    }
+    const isAce = card.value === 'A';
+    return (
+      <View key={key} style={[styles.card, CELL, isAce && { borderColor: SUIT_COLOR[card.suit], borderWidth: 2 }]}>
+        <Text style={[styles.cardValue, { color: SUIT_COLOR[card.suit] }]}>{card.value}</Text>
+        <Text style={[styles.cardSuit, { color: SUIT_COLOR[card.suit] }]}>{card.suit}</Text>
+      </View>
+    );
+  };
 
-        <View style={styles.deckArea}>
+  const started = discardPile.length > 0;
+
+  return (
+    <ImageBackground source={require('../../assets/images/bar/table.png')} style={{ flex: 1 }}>
+      <View style={styles.root}>
+        <View style={styles.board}>
+          {field.map((col, c) => (
+            <View key={c} style={[styles.column, c === 0 && styles.sideColumn]}>
+              {col.map((card, index) => (index === 0 ? null : renderCell(card, `${c}-${index}`, c)))}
+            </View>
+          ))}
+        </View>
+        <View style={styles.finishRow}>
+          <Text style={styles.finishText}>{de ? 'Die Pferde laufen nach oben ins Ziel' : 'The horses race to the top'}</Text>
+        </View>
+
+        <View style={styles.controls}>
+          {!started ? (
+            <Text style={styles.hint}>
+              {de
+                ? 'Zuerst wetten: Jede Person setzt Schlucke auf ein Ass und trinkt sie gleich. Dann geht es los.'
+                : 'Bet first: everyone puts sips on an ace and drinks them right away. Then start.'}
+            </Text>
+          ) : (
+            <View style={styles.lastRow}>
+              <Text style={styles.lastLabel}>{de ? 'Zuletzt:' : 'Last card:'}</Text>
+              <View style={styles.lastCard}>
+                <Text style={[styles.lastText, { color: SUIT_COLOR[discardPile[0].suit] }]}>{discardPile[0].value}{discardPile[0].suit}</Text>
+              </View>
+              <Text style={styles.lastLabel}>{de ? `${suitName(discardPile[0].suit)} rückt vor` : `${suitName(discardPile[0].suit)} moves up`}</Text>
+            </View>
+          )}
           <TouchableOpacity
-            style={[appStyles.gameActionButton, autoReveal ? styles.disabledButton : null]}
+            style={[appStyles.gameActionButton, styles.revealButton, autoReveal ? styles.disabledButton : null]}
             onPress={drawCard}
             disabled={autoReveal}
+            activeOpacity={0.88}
           >
-            <Text style={appStyles.gameActionButtonText}>{language === 'de' ? 'Aufdecken' : 'Reveal'}</Text>
+            <Text style={appStyles.gameActionButtonText}>{de ? 'Karte aufdecken' : 'Reveal card'}</Text>
           </TouchableOpacity>
           <TouchableOpacity
             onPress={() => setAutoReveal((prev) => !prev)}
             style={[styles.autoToggle, autoReveal ? styles.autoToggleActive : null]}
+            activeOpacity={0.85}
           >
-            <Text style={styles.autoToggleText}>
-              {autoReveal ? (language === 'de' ? 'Automatisch: EIN (3 Sekunden)' : 'Auto: ON (3s)') : (language === 'de' ? 'Automatisch: AUS' : 'Auto: OFF')}
+            <Text style={[styles.autoToggleText, autoReveal && styles.autoToggleTextActive]}>
+              {autoReveal ? (de ? 'Automatisch an (alle 3 Sekunden)' : 'Auto on (every 3 seconds)') : (de ? 'Automatisch aufdecken' : 'Auto reveal')}
             </Text>
           </TouchableOpacity>
         </View>
 
-        {discardPile.length > 0 && (
-            <View style={[styles.card, {position: 'absolute', right: '3%', bottom: '3%'}]}>
-              <Text style={styles.cardText}>{discardPile[0].value + discardPile[0].suit}</Text>
-            </View>
-          )}
-
-        
         <TutorialOverlay
           visible={tutorialEnabled}
           steps={[
-            { text: (language === 'de' ? 'Setzt euren Tipp auf ein Pferd.' : 'Place your bet on a horse.'), placement: 'top' },
-            { text: (language === 'de' ? 'Startet das Rennen und feuert an.' : 'Start the race and cheer.'), placement: 'bottom' },
+            { text: de ? 'Setzt eure Schlucke auf ein Pferd (Ass).' : 'Bet your sips on a horse (ace).', placement: 'top' },
+            { text: de ? 'Deckt Karten auf. Das Ass in derselben Farbe rückt ein Feld vor.' : 'Reveal cards. The ace of the same suit moves up one space.', placement: 'bottom' },
           ]}
           stepIndex={tutorialStep}
-          onNext={() => setTutorialStep((s)=> Math.min(1, s+1))}
+          onNext={() => setTutorialStep((s) => Math.min(1, s + 1))}
           onClose={() => setTutorialEnabled(false)}
         />
-      </View>
         <InfoText
-          header={language === 'de' ? 'Pferderennen!' : 'Horse Race!'}
+          header={de ? 'Pferderennen' : 'Horse race'}
           rules={
-            language === 'de'
-              ? "Bei Spielstart kann jede Person auf ein Pferd (Ass) eine bestimmte Schluckzahl setzen, z.B. '5 Schlucke auf Herz'. Diese Schlücke müsst ihr direkt selbst trinken. \n\n Jetzt könnt ihr nacheinander Karten aufdecken, das entsprechende Pferd zieht nach vorne. Sind alle Pferde an einer Karte an der Seite vorbei, wird diese aufgedeckt und das entsprechende Pferd muss ein Feld zurück. Sobald ein Pferd die Ziellinie erreicht, dürfen alle Personen, die richtig lagen, das doppelte ihrer Schluckanzahl verteilen."
-              : "At the start, everyone bets a number of sips on a horse (ace), e.g. '5 sips on Hearts'. You drink those sips yourself right away. \n\n Now take turns revealing cards - the matching horse moves forward. Once all horses have passed a hidden side card, it flips over and that horse moves back one space. As soon as a horse crosses the finish line, everyone who bet correctly gets to hand out double their sip count."
+            de
+              ? 'Die vier Asse sind die Pferde. Vor dem Start setzt jede Person eine Zahl Schlucke auf ein Pferd, zum Beispiel „3 auf Herz“, und trinkt sie gleich.\n\nDann deckt ihr nacheinander Karten auf. Das Ass in derselben Farbe rückt ein Feld vor.\n\nLinks liegen verdeckte Karten. Sobald alle Pferde an einer davon vorbei sind, wird sie aufgedeckt, und das Pferd in ihrer Farbe muss ein Feld zurück.\n\nWelches Pferd zuerst oben ankommt, gewinnt. Wer darauf gesetzt hat, verteilt doppelt so viele Schlucke, wie er oder sie gesetzt hat.'
+              : 'The four aces are the horses. Before the start, everyone bets a number of sips on a horse, for example “3 on hearts”, and drinks them right away.\n\nThen take turns revealing cards. The ace of the same suit moves up one space.\n\nOn the left are face-down cards. Once every horse has passed one, it is turned over and the horse of its suit moves back one space.\n\nThe first horse to reach the top wins. Everyone who bet on it hands out twice the sips they bet.'
           }
         />
         <InfoHint />
-        {/** Regeln-Button entfernt (Tutorials ersetzen ihn) */}
-
-    </View>
-    
+      </View>
     </ImageBackground>
   );
 };
 
 const styles = StyleSheet.create({
-  container: {
-    height: '100%',
-    alignItems: 'center',
-    justifyContent: 'center',
-    paddingTop: windowWidth * 0.05,
-  },
-  deckArea: {
-    height: '15%',
-    width: '100%',
-    //flexDirection: 'row',
-    marginBottom: windowWidth * 0.01,
-    alignItems: 'center',
-    justifyContent: 'center',
-  },
-  disabledButton: {
-    opacity: 0.5,
-  },
-  autoToggle: {
-    marginTop: windowWidth * 0.02,
-    borderRadius: 18,
-    paddingVertical: 10,
-    paddingHorizontal: 18,
-    backgroundColor: 'rgba(0,0,0,0.35)',
-  },
-  autoToggleActive: {
-    backgroundColor: 'rgba(229,193,133,0.3)',
-  },
-  autoToggleText: {
-    color: 'white',
-    fontSize: 12,
-    fontFamily: 'Manrope_700Bold',
-    textAlign: 'center',
-  },
-  deck: {
-    width: windowWidth * 0.3,
-    height: windowHeight * 0.115,
-    margin: windowWidth * 0.01,
-    backgroundColor: '#228B22',
-    alignItems: 'center',
-    justifyContent: 'center',
-    borderRadius: 8,
-    marginRight: windowWidth * 0.01,
-  },
-  deckText: {
-    fontSize: 15,
-    color: 'white',
-    fontWeight: 'bold',
-  },
-  field: {
-    height: '85%',
-    flexDirection: 'row',
-    flexWrap: 'wrap',
-    width: windowWidth * 1,// * 360 / 100, // Adjusted width
-    justifyContent: 'center',
-  },
-  column: {
-    flexDirection: 'column',
-    flexWrap: 'wrap',
-    width: windowWidth * 0.19,// * 360 / 100, // Adjusted width
-    justifyContent: 'center',
-  },
+  root: { flex: 1, paddingTop: 84, paddingHorizontal: 12 },
+  board: { flexDirection: 'row', justifyContent: 'center', gap: GAP },
+  column: { gap: GAP },
+  sideColumn: { marginRight: GAP * 2, opacity: 0.95 },
   card: {
-    width: windowWidth * 0.17,
-    height: windowHeight * 0.115,
-    backgroundColor: 'white',
-    margin: windowWidth * 0.01,
+    backgroundColor: '#FFFFFF',
+    borderRadius: 10,
     alignItems: 'center',
     justifyContent: 'center',
+    overflow: 'hidden',
     borderWidth: 1,
-    borderColor: 'black',
-    borderRadius: 8,
+    borderColor: 'rgba(0,0,0,0.15)',
   },
-  cardBack: {
-    width: '100%',
-    height: '100%',
-  },
-  emptyCard: {
-    width: windowWidth * 0.17,
-    height: windowHeight * 0.115,
-    backgroundColor: '#D3D3D3',
-    margin: windowWidth * 0.01,
-    alignItems: 'center',
-    justifyContent: 'center',
+  slot: {
+    backgroundColor: 'rgba(28,23,20,0.35)',
+    borderRadius: 10,
     borderWidth: 1,
-    borderColor: 'black',
-    borderRadius: 8,
+    borderColor: 'rgba(255,255,255,0.12)',
   },
-  cardText: {
-    fontSize: 25,
-    fontWeight: 'bold',
-  },
-  winnerSuitIcon: {
-    fontSize: 64,
-    marginBottom: 12,
-  },
+  cardBack: { width: '100%', height: '100%' },
+  cardValue: { fontSize: 20, fontFamily: 'Manrope_800ExtraBold', lineHeight: 24 },
+  cardSuit: { fontSize: 22, lineHeight: 26 },
+  finishRow: { alignItems: 'center', marginTop: 6 },
+  finishText: { color: 'rgba(243,236,228,0.6)', fontFamily: 'Manrope_600SemiBold', fontSize: 12 },
+  controls: { flex: 1, justifyContent: 'flex-end', alignItems: 'center', paddingBottom: 10 },
+  hint: { color: '#F3ECE4', fontFamily: 'Manrope_600SemiBold', fontSize: 14.5, lineHeight: 20, textAlign: 'center', paddingHorizontal: 18, marginBottom: 4 },
+  lastRow: { flexDirection: 'row', alignItems: 'center', gap: 10, marginBottom: 4 },
+  lastLabel: { color: 'rgba(243,236,228,0.8)', fontFamily: 'Manrope_600SemiBold', fontSize: 14 },
+  lastCard: { backgroundColor: '#FFFFFF', borderRadius: 8, paddingHorizontal: 10, paddingVertical: 4 },
+  lastText: { fontFamily: 'Manrope_800ExtraBold', fontSize: 18 },
+  revealButton: { width: '92%', maxWidth: 520 },
+  disabledButton: { opacity: 0.5 },
+  autoToggle: { marginTop: 2, borderRadius: 999, paddingVertical: 10, paddingHorizontal: 18, backgroundColor: 'rgba(28,23,20,0.55)' },
+  autoToggleActive: { backgroundColor: '#E08E3C' },
+  autoToggleText: { color: '#F3ECE4', fontSize: 13, fontFamily: 'Manrope_700Bold', textAlign: 'center' },
+  autoToggleTextActive: { color: '#1C1714' },
+  winnerWrap: { flex: 1, alignItems: 'center', justifyContent: 'center', paddingHorizontal: 28 },
+  winnerCard: { width: 120, height: 168, borderRadius: 16, backgroundColor: '#FFFFFF', alignItems: 'center', justifyContent: 'center', marginBottom: 24 },
+  winnerSuit: { fontSize: 72 },
+  winnerTitle: { color: '#F3ECE4', fontFamily: 'Manrope_800ExtraBold', fontSize: 30, textAlign: 'center' },
+  winnerText: { color: '#A89A8C', fontFamily: 'Manrope_500Medium', fontSize: 16, lineHeight: 23, textAlign: 'center', marginTop: 10 },
 });
 
 export default App;
