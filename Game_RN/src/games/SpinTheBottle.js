@@ -2,13 +2,10 @@
 import React, { useState, useContext, useRef, useMemo, useEffect } from 'react';
 import { StyleSheet, View, Text, TouchableOpacity, Animated, Image, Dimensions, PanResponder } from 'react-native';
 import { VariablesContext } from '../../VariablesContext';
-import Question from './sublements/Question';
 import { deleteHashtags, shuffleArrayFisherYates } from './sublements/AdjustParamShape';
 import InfoText from './sublements/InfoText';
-import InfoHint from './sublements/InfoHint';
 import TutorialOverlay from './sublements/TutorialOverlay';
-import { appStyles } from '../../styles';
-import HandleFeedback from './sublements/HandleFeedBack';
+import { colors, fonts } from '../theme';
 import { useTranslation } from '../i18n';
 import { orderBySeenPriority, markContentSeen } from '../utils/contentMemory';
 
@@ -269,87 +266,145 @@ const SpinTheBottle = ({ route }) => {
     outputRange: ['-360deg', '360deg']
   });
 
+  const resultMeta = (() => {
+    const de = language === 'de';
+    switch (outcome.type) {
+      case 'sips': {
+        const n = outcome.count;
+        return {
+          chip: de ? 'Schlucke' : 'Sips',
+          color: colors.accent,
+          text: de ? `${n} ${n === 1 ? 'Schluck' : 'Schlucke'} trinken` : `Drink ${n} ${n === 1 ? 'sip' : 'sips'}`,
+          big: true,
+        };
+      }
+      case 'truth':
+        return { chip: de ? 'Wahrheit' : 'Truth', color: '#4E9C95', text: entryText(outcome.entry) };
+      case 'dare':
+        return { chip: de ? 'Pflicht' : 'Dare', color: colors.red, text: entryText(outcome.entry) };
+      case 'spinning':
+        return { chip: null, color: colors.line, text: de ? 'Die Flasche dreht sich …' : 'The bottle is spinning …', muted: true };
+      default:
+        return { chip: null, color: colors.line, text: copy.initialPrompt ?? '', muted: true };
+    }
+  })();
+
+  function entryText(entry) {
+    if (!entry) return '';
+    const value = language === 'en' && entry.content_en ? entry.content_en : entry.content;
+    return deleteHashtags(value || '');
+  }
+
   return (
     <View style={styles.background}>
-
-        <View style={{flex: 1, height:'100%'}}>
-          <View style={{height: '20%', justifyContent: 'center', alignItems: 'center',}}>
-            <Text style={styles.progressLabel}>{progressLabel}</Text>
-          </View>
-
-          <View style={{height: '30%', justifyContent: 'center', alignItems: 'center',}}>
-            <Animated.View 
-              {...panResponder.panHandlers} 
-              style={{ transform: [{ rotate: rotation }] }}
-            >
-              <Image source={require('../../assets/images/bottles/bottle_003.png')} style={styles.bottle} />
-            </Animated.View>
-          </View>
-          
-          <View style={{height: '40%', justifyContent: 'center', alignItems: 'center',}}>
-            <Question question={questionText} />
-          </View>
+      <View style={styles.tableWrap}>
+        <View style={styles.table} {...panResponder.panHandlers}>
+          <View style={styles.tableInner} />
+          <Animated.View style={{ transform: [{ rotate: rotation }] }}>
+            <Image source={require('../../assets/images/bottles/bottle_003.png')} style={styles.bottle} />
+          </Animated.View>
         </View>
-        <View style={{height: '10%', justifyContent: 'center', alignItems: 'center'}}>
-        {(randomSelection === 'truth' || randomSelection === 'dare') && outcome.entry ? (
-          <HandleFeedback texts={[outcome.entry]} textsIndex={0} table={'game_klassiker_questions'}/>
+      </View>
+
+      <View style={[styles.resultCard, { borderColor: resultMeta.color }]}>
+        {resultMeta.chip ? (
+          <View style={[styles.chip, { backgroundColor: resultMeta.color }]}>
+            <Text style={styles.chipText}>{resultMeta.chip.toUpperCase()}</Text>
+          </View>
         ) : null}
-        </View>
-
-        <InfoText header={copy.infoHeader ?? 'Spin the Bottle!'} rules={copy.rules ?? ''} />
-        <InfoHint />
-        <TutorialOverlay
-          visible={tutorialEnabled}
-          steps={[
-            { text: language === 'de' ? 'Legt das Handy in die Mitte auf den Tisch. Dreht die Flasche mit dem Finger (Tippen reicht auch).' : 'Place the phone in the middle on the table. Spin the bottle with your finger (tapping works too).', placement: 'top' },
-            { text: language === 'de' ? 'Auf wen die Flasche zeigt, macht die angezeigte Aufgabe (Schlucke, Wahrheit oder Pflicht).' : 'Whoever it points to does the shown task (sips, truth, or dare).', placement: 'bottom' },
+        <Text
+          style={[
+            styles.resultText,
+            resultMeta.big && styles.resultTextBig,
+            resultMeta.muted && styles.resultTextMuted,
           ]}
-          stepIndex={tutorialStep}
-          onNext={() => setTutorialStep((s) => Math.min(1, s + 1))}
-          onClose={() => setTutorialEnabled(false)}
-        />
-        {/* Regelbutton ausgeblendet für Flaschendrehen */}
+        >
+          {resultMeta.text}
+        </Text>
+      </View>
 
+      <InfoText header={copy.infoHeader ?? 'Spin the Bottle!'} rules={copy.rules ?? ''} />
+      <TutorialOverlay
+        visible={tutorialEnabled}
+        steps={[
+          { text: language === 'de' ? 'Legt das Handy in die Mitte auf den Tisch. Dreht die Flasche mit dem Finger (Tippen reicht auch).' : 'Place the phone in the middle on the table. Spin the bottle with your finger (tapping works too).', placement: 'top' },
+          { text: language === 'de' ? 'Auf wen der Flaschenhals zeigt, macht die Aufgabe unten: Schlucke, Wahrheit oder Pflicht.' : 'Whoever the neck points to does the task below: sips, truth or dare.', placement: 'bottom' },
+        ]}
+        stepIndex={tutorialStep}
+        onNext={() => setTutorialStep((s) => Math.min(1, s + 1))}
+        onClose={() => setTutorialEnabled(false)}
+      />
     </View>
   );
 };
 
-const { height } = Dimensions.get('window');
+const { width, height } = Dimensions.get('window');
+const TABLE = Math.min(width - 40, height * 0.46);
 
 const styles = StyleSheet.create({
   background: {
     flex: 1,
-    backgroundColor: '#366350',
+    backgroundColor: colors.bg,
+    paddingTop: 84,
   },
-  container: {
-    flex: 1,
-    justifyContent: 'center',
+  tableWrap: {
     alignItems: 'center',
+    justifyContent: 'center',
+    paddingVertical: 12,
   },
-  sipsTextDisplay: {
-    fontSize: 30,
+  table: {
+    width: TABLE,
+    height: TABLE,
+    borderRadius: TABLE / 2,
+    backgroundColor: colors.felt,
+    borderWidth: 10,
+    borderColor: '#3B2A1F',
+    alignItems: 'center',
+    justifyContent: 'center',
+    shadowColor: '#000',
+    shadowOpacity: 0.45,
+    shadowRadius: 18,
+    shadowOffset: { width: 0, height: 8 },
+    elevation: 10,
+  },
+  tableInner: {
     position: 'absolute',
-    top: height * 0.1,
-    fontWeight: 'bold',
-    color: 'white',
+    width: TABLE * 0.78,
+    height: TABLE * 0.78,
+    borderRadius: TABLE,
+    borderWidth: 1,
+    borderColor: 'rgba(255,255,255,0.08)',
   },
   bottle: {
-    width: 110,
-    height: 250,
+    width: TABLE * 0.3,
+    height: TABLE * 0.68,
+    resizeMode: 'contain',
   },
-  progressLabel: {
-    position: 'absolute',
-    top: 56,
-    fontSize: 13,
-    color: 'rgba(255,255,255,0.75)',
-    fontFamily: 'Manrope_700Bold',
+  resultCard: {
+    flex: 1,
+    marginHorizontal: 18,
+    marginTop: 12,
+    marginBottom: 28,
+    borderRadius: 28,
+    borderWidth: 1.5,
+    backgroundColor: colors.card,
+    paddingHorizontal: 24,
+    paddingTop: 52,
+    paddingBottom: 24,
+    alignItems: 'center',
+    justifyContent: 'center',
   },
-  hintText: {
-    marginTop: 20,
-    fontSize: 14,
-    fontWeight: 'bold',
-    color: 'white',
-  }
+  chip: { position: 'absolute', top: 18, left: 18, paddingHorizontal: 12, paddingVertical: 6, borderRadius: 999 },
+  chipText: { fontFamily: fonts.extrabold, fontSize: 12, letterSpacing: 0.8, color: colors.onAccent },
+  resultText: {
+    fontFamily: fonts.bold,
+    fontSize: 22,
+    lineHeight: 30,
+    color: colors.text,
+    textAlign: 'center',
+  },
+  resultTextBig: { fontFamily: fonts.extrabold, fontSize: 32, lineHeight: 40 },
+  resultTextMuted: { color: colors.muted, fontSize: 18, lineHeight: 26, fontFamily: fonts.semibold },
 });
 
 export default SpinTheBottle;

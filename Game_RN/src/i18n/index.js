@@ -178,10 +178,10 @@ const translations = {
       },
     },
     spinTheBottleGame: {
-      initialPrompt: 'Dreh die Flasche mit dem Finger! (Tippen reicht auch)',
+      initialPrompt: 'Handy in die Mitte legen und die Flasche drehen. Wischen oder einfach antippen.',
       infoHeader: 'Flaschendrehen!',
       rules:
-        'Dreht die Flasche! (Tippen reicht auch.) Auf wen die Flasche zeigt, muss die angezeigte Aktion ausführen. So einfach ist es...',
+        'Legt das Handy in die Mitte des Tisches und setzt euch im Kreis drumherum. Wer dran ist, dreht die Flasche – wischen oder einfach antippen. Auf wen der Flaschenhals zeigt, macht die Aufgabe, die unten erscheint: Schlucke trinken, eine Wahrheitsfrage ehrlich beantworten oder eine Pflichtaufgabe erledigen. Wer kneift, trinkt zwei Schlucke. Danach dreht die Person, auf die die Flasche gezeigt hat.',
       sipsLabel: 'Schlucke!',
       truthLabel: 'Wahrheit!',
       dareLabel: 'Pflicht!',
@@ -393,10 +393,10 @@ const translations = {
       },
     },
     spinTheBottleGame: {
-      initialPrompt: 'Spin the bottle with your finger! (Tapping works too)',
+      initialPrompt: 'Put the phone in the middle and spin the bottle. Swipe or just tap.',
       infoHeader: 'Spin the Bottle!',
       rules:
-        'Spin the bottle! (Tapping works too.) Whoever it points to has to do the action that appears. That\'s all there is to it...',
+        'Put the phone in the middle of the table and sit around it. Whoever is up spins the bottle – swipe or just tap. Whoever the neck points to does the task shown below: drink sips, answer a truth question honestly or complete a dare. Chickening out costs two sips. Then the person the bottle pointed to spins next.',
       sipsLabel: 'Sips!',
       truthLabel: 'Truth!',
       dareLabel: 'Dare!',
