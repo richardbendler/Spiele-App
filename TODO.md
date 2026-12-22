@@ -27,11 +27,11 @@ Stand: 22.12.2026. Ganz oben stehen die offenen Schritte in der richtigen Reihen
   - Frage „Erfasst du oder deine Drittanbieter Daten aus dieser App?“: **„Nein, wir erfassen keine Daten aus dieser App“** → **Speichern** → oben rechts **Veröffentlichen**
   - Begründung: Die App hat kein Konto und keinen Server und sendet nichts ins Netz. Alles bleibt auf dem Handy
 
-- [ ] **4. Claude: Android-Version mit Altersabfrage und Schema bauen, testen, in die Produktion** (dein OK vom 22.12.)
-  - Lokal in WSL, danach Emulator-Durchlauf, dann direkt in die Produktion. Der alte Entwurf 62 im Produktions-Track wird dabei ersetzt
+- [ ] **4. Claude: Android-Version mit Altersabfrage und Schema bauen, testen, in den internen Test; Produktion nach deinem OK**
+  - Lokal in WSL, Emulator-Durchlauf, dann in den **internen Test**. In die Produktion erst nach deinem OK. Der alte Entwurf 62 im Produktions-Track wird dabei ersetzt
 
 - [ ] **5. Claude: iOS-Build mit Schema, Screenshots (iPhone 6,9 Zoll und iPad 13 Zoll), zur Prüfung einreichen**
-  - Build 3 (22.12.) hat noch kein `theone://`, deshalb kommt ein neuer Build. Veröffentlichung automatisch nach Freigabe
+  - Build 3 (22.12.) hat noch kein `theone://`, deshalb braucht es einen neuen Build. **Vor jedem iOS-Build fragt Claude dich** (15 im Monat für alle drei Apps zusammen). Veröffentlichung automatisch nach Freigabe
 
 - [ ] **6. Claude, sobald The One im App Store steht:** in Pubology `APP_THEONE_IOS_ID` setzen und deployen, damit die Karte in Pubology auch auf dem iPhone erscheint
 
@@ -39,9 +39,11 @@ Stand: 22.12.2026. Ganz oben stehen die offenen Schritte in der richtigen Reihen
 
 ## Antworten auf deine Fragen
 
-**Muss die App noch in den 14-Tage-Test?** Nein. Die Regel gilt für neue Apps von privaten Konten, die noch nie in Produktion waren. The One ist seit Langem öffentlich, neue Versionen gehen direkt in die Produktion.
+**Muss die App noch in den 14-Tage-Test?** Nein. The One liegt im alten Entwicklerkonto (angelegt vor dem 13.11.2023), dort gilt die Pflicht zu 12 Testern über 14 Tage nicht. Kein geschlossener Test, keine Testergruppe. Updates gehen in den internen Test und nach deinem OK in die Produktion.
 
-**Bundle-ID `trinkspiel-01`:** Sie ist keine Reverse-DNS-ID, Apple hat sie aber angenommen, und die App ist damit in App Store Connect angelegt. Ändern ginge nur mit einer komplett neuen App. Für Nutzer ist sie unsichtbar.
+**Kennungen:** Android `com.felsbend.Trinkspiel_RN` bleibt (Pubology öffnet The One darüber). Neues bekommt `de.bendlerstudios.…`.
+
+**Bundle-ID `trinkspiel-01`:** Sie ist keine Reverse-DNS-ID, Apple hat sie aber angenommen, und die App ist damit in App Store Connect angelegt. Ändern ginge nur mit einer komplett neuen App. Für Nutzer ist sie unsichtbar. Deshalb kein `de.bendlerstudios.theone`: Die App existiert schon, es wird nichts neu angelegt (mit dir abgestimmt am 22.12.).
 
 ## TestFlight
 
