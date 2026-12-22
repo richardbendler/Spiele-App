@@ -1,6 +1,7 @@
-import React, { useContext, useMemo } from 'react';
-import { View, Text, StyleSheet, TouchableOpacity, Image, ImageBackground, Linking } from 'react-native';
-import { PLAY_STORE_URL } from '../utils/rating';
+import React, { useContext, useMemo, useEffect, useState } from 'react';
+import { View, Text, StyleSheet, TouchableOpacity, Image, ImageBackground, Linking, Modal } from 'react-native';
+import AsyncStorage from '@react-native-async-storage/async-storage';
+import { STORE_URL, rateLabel } from '../utils/rating';
 import { VariablesContext } from '../../VariablesContext';
 import { useTranslation } from '../i18n';
 
@@ -8,8 +9,26 @@ import { Quicksand_300Light, Quicksand_400Regular, Quicksand_500Medium, Quicksan
 import { Caveat_400Regular, Caveat_500Medium, Caveat_600SemiBold, Caveat_700Bold } from "@expo-google-fonts/caveat";
 import { useFonts } from "expo-font";
 
+// Einmalige Altersabfrage beim ersten Start (Alkohol erst ab 18)
+const AGE_KEY = '@age_confirmed_v1';
+const LIMIT_URL = 'https://www.kenn-dein-limit.de';
+
 const StartMenu = ({ navigation }) => {
   const { language } = useContext(VariablesContext);
+  const [ageState, setAgeState] = useState('loading'); // loading | ask | under18 | ok
+
+  useEffect(() => {
+    AsyncStorage.getItem(AGE_KEY)
+      .then((v) => setAgeState(v === 'true' ? 'ok' : 'ask'))
+      .catch(() => setAgeState('ask'));
+  }, []);
+
+  const confirmAge = async () => {
+    setAgeState('ok');
+    try { await AsyncStorage.setItem(AGE_KEY, 'true'); } catch (_) { /* ignore */ }
+  };
+
+  const de = language === 'de';
   const { t } = useTranslation();
   const startText = useMemo(() => t('startMenu'), [t]);
 
@@ -59,6 +78,9 @@ const StartMenu = ({ navigation }) => {
               {language === 'de' ? 'Hinweis' : 'Heads-up'}
             </Text>
             <Text style={styles.disclaimerCopy}>{startText.disclaimer}</Text>
+            <Text style={styles.disclaimerLink} onPress={() => Linking.openURL(LIMIT_URL)}>
+              {de ? 'Infos und Hilfe: kenn-dein-limit.de' : 'Info and help: kenn-dein-limit.de'}
+            </Text>
           </View>
         ) : null}
 
@@ -87,13 +109,13 @@ const StartMenu = ({ navigation }) => {
 
         {/* Bewertung CTA */}
         <TouchableOpacity
-          onPress={() => Linking.openURL(PLAY_STORE_URL)}
+          onPress={() => Linking.openURL(STORE_URL)}
           style={styles.rateButton}
           activeOpacity={0.88}
         >
           <Text style={styles.rateButtonStar}>★</Text>
           <Text style={styles.rateButtonLabel}>
-            {language === 'de' ? 'Dir gefällt die App? Bewerte uns im Play Store' : 'Enjoy the app? Rate us on Play Store'}
+            {rateLabel(language)}
           </Text>
         </TouchableOpacity>
       </View>
@@ -102,6 +124,41 @@ const StartMenu = ({ navigation }) => {
         <View style={styles.counterTop} />
         <View style={styles.counterFront} />
       </View>
+
+      <Modal visible={ageState === 'ask' || ageState === 'under18'} transparent animationType="fade" onRequestClose={() => {}}>
+        <View style={styles.ageBackdrop}>
+          <View style={styles.ageCard}>
+            {ageState === 'ask' ? (
+              <>
+                <Text style={styles.ageTitle}>{de ? 'Bist du 18 oder älter?' : 'Are you 18 or older?'}</Text>
+                <Text style={styles.ageText}>
+                  {de
+                    ? 'The One enthält Trinkspiele und richtet sich an Erwachsene. Alkohol ist kein Muss: Jeder kann bei den Spielern einstellen, ob er Alkohol trinkt. Wer nicht trinkt, bekommt keine Trinkaufgaben. Trink verantwortungsvoll und kenn deine Grenzen.'
+                    : 'The One contains drinking games and is meant for adults. Alcohol is optional: each player can choose whether they drink. Players who don\'t drink get no drinking tasks. Drink responsibly and know your limits.'}
+                </Text>
+                <TouchableOpacity style={styles.ageYes} onPress={confirmAge} activeOpacity={0.9}>
+                  <Text style={styles.ageYesLabel}>{de ? 'Ja, ich bin 18 oder älter' : 'Yes, I am 18 or older'}</Text>
+                </TouchableOpacity>
+                <TouchableOpacity style={styles.ageNo} onPress={() => setAgeState('under18')} activeOpacity={0.9}>
+                  <Text style={styles.ageNoLabel}>{de ? 'Nein, ich bin jünger' : 'No, I am younger'}</Text>
+                </TouchableOpacity>
+              </>
+            ) : (
+              <>
+                <Text style={styles.ageTitle}>{de ? 'Leider erst ab 18' : 'Sorry, 18+ only'}</Text>
+                <Text style={styles.ageText}>
+                  {de
+                    ? 'Diese App ist nur für Erwachsene gedacht. Komm gerne wieder, wenn du 18 bist.'
+                    : 'This app is meant for adults only. Come back when you are 18.'}
+                </Text>
+                <TouchableOpacity style={styles.ageNo} onPress={() => setAgeState('ask')} activeOpacity={0.9}>
+                  <Text style={styles.ageNoLabel}>{de ? 'Zurück' : 'Back'}</Text>
+                </TouchableOpacity>
+              </>
+            )}
+          </View>
+        </View>
+      </Modal>
     </ImageBackground>
   );
 };
@@ -151,6 +208,16 @@ const styles = StyleSheet.create({
   },
   disclaimerHeading: { color: '#E5C185', fontSize: 12, fontFamily: 'Quicksand_300Bold', letterSpacing: 1, textTransform: 'uppercase' },
   disclaimerCopy: { color: 'rgba(255,255,255,0.8)', fontSize: 12, lineHeight: 18, marginTop: 8, fontFamily: 'Quicksand_300Light' },
+  disclaimerLink: { color: '#E5C185', fontSize: 12, marginTop: 6, textDecorationLine: 'underline', fontFamily: 'Quicksand_300Light' },
+
+  ageBackdrop: { flex: 1, backgroundColor: 'rgba(8,10,14,0.85)', justifyContent: 'center', padding: 28 },
+  ageCard: { backgroundColor: '#231C18', borderRadius: 20, padding: 24, borderWidth: 1, borderColor: 'rgba(229,193,133,0.5)' },
+  ageTitle: { color: '#F5E9D7', fontSize: 22, fontFamily: 'Quicksand_700Bold', textAlign: 'center' },
+  ageText: { color: 'rgba(255,255,255,0.85)', fontSize: 14, lineHeight: 21, marginTop: 14, fontFamily: 'Quicksand_400Regular', textAlign: 'center' },
+  ageYes: { marginTop: 22, backgroundColor: '#F2C77A', borderRadius: 24, paddingVertical: 14, alignItems: 'center' },
+  ageYesLabel: { color: '#231C18', fontSize: 16, fontFamily: 'Quicksand_700Bold' },
+  ageNo: { marginTop: 12, borderRadius: 24, paddingVertical: 12, alignItems: 'center', borderWidth: 1, borderColor: 'rgba(229,193,133,0.55)' },
+  ageNoLabel: { color: '#F5E9D7', fontSize: 14, fontFamily: 'Quicksand_600SemiBold' },
 
   /** Primärer CTA (Button) bewusst deutlich */
   startButtonNew: {

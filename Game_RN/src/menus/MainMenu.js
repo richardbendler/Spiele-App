@@ -9,7 +9,7 @@ import {
   Linking,
   Alert,
 } from 'react-native';
-import { PLAY_STORE_URL } from '../utils/rating';
+import { STORE_URL, rateLabel } from '../utils/rating';
 import { VariablesContext } from '../../VariablesContext';
 import { useTranslation } from '../i18n';
 
@@ -405,10 +405,10 @@ function MainMenu({ navigation }) {
           {sortedGameCards.map((game) => renderGameCard(game))}
         </View>
 
-        <TouchableOpacity onPress={() => Linking.openURL(PLAY_STORE_URL)} style={styles.rateCta} activeOpacity={0.88}>
+        <TouchableOpacity onPress={() => Linking.openURL(STORE_URL)} style={styles.rateCta} activeOpacity={0.88}>
           <Text style={styles.rateCtaStar}>★</Text>
           <Text style={styles.rateCtaLabel}>
-            {language === 'de' ? 'Dir gefällt die App? Bewerte uns im Play Store' : 'Enjoy the app? Rate us on Play Store'}
+            {rateLabel(language)}
           </Text>
         </TouchableOpacity>
       </ScrollView>

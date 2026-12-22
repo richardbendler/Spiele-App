@@ -1,9 +1,19 @@
-import { Alert, Linking } from 'react-native';
+import { Alert, Linking, Platform } from 'react-native';
 import AsyncStorage from '@react-native-async-storage/async-storage';
 
 // Play Store package matches android.package in app.json
 const ANDROID_PACKAGE = 'com.felsbend.Trinkspiel_RN';
 export const PLAY_STORE_URL = `https://play.google.com/store/apps/details?id=${ANDROID_PACKAGE}`;
+// App-ID aus App Store Connect
+const IOS_APP_ID = '6759197408';
+export const APP_STORE_REVIEW_URL = `https://apps.apple.com/app/id${IOS_APP_ID}?action=write-review`;
+
+// Auf iOS darf nicht auf den Play Store verwiesen werden (Apple-Richtlinie 2.3.10)
+export const STORE_URL = Platform.OS === 'ios' ? APP_STORE_REVIEW_URL : PLAY_STORE_URL;
+export const STORE_NAME = Platform.OS === 'ios' ? 'App Store' : 'Play Store';
+export const rateLabel = (language) => (language === 'de'
+  ? `Dir gefällt die App? Bewerte uns im ${STORE_NAME}`
+  : `Enjoy the app? Rate us on the ${STORE_NAME}`);
 
 const KEY_NEVER = 'rating.never';
 const KEY_RATED = 'rating.rated';
@@ -42,7 +52,7 @@ const shouldShowPrompt = async () => {
 };
 
 export const openStore = async () => {
-  try { await Linking.openURL(PLAY_STORE_URL); } catch (_) { /* ignore */ }
+  try { await Linking.openURL(STORE_URL); } catch (_) { /* ignore */ }
 };
 
 export const askForRatingIfEligible = async (language = 'de') => {
@@ -51,8 +61,8 @@ export const askForRatingIfEligible = async (language = 'de') => {
 
   const title = language === 'de' ? 'Dir gefällt die App?' : 'Enjoying the app?';
   const message = language === 'de'
-    ? 'Bewerte uns im Play Store – das hilft uns sehr!'
-    : 'Please rate us on the Play Store — it really helps!';
+    ? `Bewerte uns im ${STORE_NAME} – das hilft uns sehr!`
+    : `Please rate us on the ${STORE_NAME} — it really helps!`;
 
   return new Promise((resolve) => {
     Alert.alert(

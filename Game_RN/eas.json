@@ -20,6 +20,13 @@
       "android": {
         "serviceAccountKeyPath": "../../.keys/play-console-access-504713-dc6c0f3c622b.json",
         "track": "internal"
+      },
+      "ios": {
+        "ascApiKeyPath": "C:/Users/richa/.pubology/AuthKey_G66Z8QF57V.p8",
+        "ascApiKeyId": "G66Z8QF57V",
+        "ascApiKeyIssuerId": "9f86c4f6-b9f4-47fa-8509-1d3f05162cca",
+        "appleTeamId": "5S92G882S9",
+        "ascAppId": "6759197408"
       }
     },
     "production-release": {
