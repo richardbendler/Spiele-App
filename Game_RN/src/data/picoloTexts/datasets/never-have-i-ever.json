@@ -421,7 +421,7 @@
       "manual_approval": 0
     },
     {
-      "de": "Ich hab noch nie mich in der eigenen Wohnung verlaufen gefühlt.",
+      "de": "Ich hab mich noch nie in meiner eigenen Wohnung fremd gefühlt.",
       "en": "I've never felt lost in my own home.",
       "drunkLevel": 2,
       "deepness": 2,
@@ -437,7 +437,7 @@
       "manual_approval": 0
     },
     {
-      "de": "Ich hab noch nie im Kino während des Films eingeschlafen.",
+      "de": "Ich bin noch nie im Kino mitten im Film eingeschlafen.",
       "en": "I've never fallen asleep during a movie at the cinema.",
       "drunkLevel": 2,
       "deepness": 2,
@@ -501,7 +501,7 @@
       "manual_approval": 0
     },
     {
-      "de": "Ich hab noch nie mich für jemand anderen ausgegeben, aus Spaß.",
+      "de": "Ich hab mich noch nie aus Spaß als jemand anderes ausgegeben.",
       "en": "I've never pretended to be someone else, just for fun.",
       "drunkLevel": 2,
       "deepness": 2,
@@ -525,7 +525,7 @@
       "manual_approval": 0
     },
     {
-      "de": "Ich hab noch nie mir eingebildet, krank zu sein, um freizubekommen.",
+      "de": "Ich hab mich noch nie krank gestellt, um mich vor etwas zu drücken.",
       "en": "I've never faked being sick to get out of something.",
       "drunkLevel": 2,
       "deepness": 2,
@@ -565,7 +565,7 @@
       "manual_approval": 0
     },
     {
-      "de": "Ich hab noch nie mich in ein Gespräch eingemischt, das mich nichts anging.",
+      "de": "Ich hab mich noch nie in ein Gespräch eingemischt, das mich nichts anging.",
       "en": "I've never butted into a conversation that wasn't my business.",
       "drunkLevel": 2,
       "deepness": 2,
@@ -589,7 +589,7 @@
       "manual_approval": 0
     },
     {
-      "de": "Ich hab noch nie mich verstellt, wenn ich jemanden getroffen habe, den ich nicht mochte.",
+      "de": "Ich hab mich noch nie verstellt, wenn ich jemanden getroffen habe, den ich nicht mochte.",
       "en": "I've never put on an act meeting someone I didn't like.",
       "drunkLevel": 2,
       "deepness": 2,
@@ -605,7 +605,7 @@
       "manual_approval": 0
     },
     {
-      "de": "Ich hab noch nie mir vorgestellt, wie mein Leben ganz anders verlaufen wäre.",
+      "de": "Ich hab mir noch nie vorgestellt, wie mein Leben ganz anders verlaufen wäre.",
       "en": "I've never imagined my life going completely differently.",
       "drunkLevel": 2,
       "deepness": 2,
@@ -621,7 +621,7 @@
       "manual_approval": 0
     },
     {
-      "de": "Ich hab noch nie absichtlich langsamer gegangen, um jemandem nicht begegnen zu müssen.",
+      "de": "Ich bin noch nie absichtlich langsamer gegangen, um jemandem nicht zu begegnen.",
       "en": "I've never deliberately slowed down to avoid running into someone.",
       "drunkLevel": 2,
       "deepness": 2,
@@ -637,7 +637,7 @@
       "manual_approval": 0
     },
     {
-      "de": "Ich hab noch nie mich über etwas geärgert, das gar nicht so wichtig war.",
+      "de": "Ich hab mich noch nie über etwas geärgert, das gar nicht so wichtig war.",
       "en": "I've never gotten upset about something that wasn't even that important.",
       "drunkLevel": 2,
       "deepness": 2,
@@ -653,7 +653,7 @@
       "manual_approval": 0
     },
     {
-      "de": "Ich hab noch nie mich in ein Fandom reingesteigert, das niemand kannte.",
+      "de": "Ich hab mich noch nie in ein Fandom reingesteigert, das niemand kannte.",
       "en": "I've never gotten deep into a fandom nobody else knew about.",
       "drunkLevel": 2,
       "deepness": 2,
@@ -677,7 +677,7 @@
       "manual_approval": 0
     },
     {
-      "de": "Ich hab noch nie mir ein Ziel gesetzt und es am ersten Tag schon aufgegeben.",
+      "de": "Ich hab mir noch nie ein Ziel gesetzt und es am ersten Tag schon aufgegeben.",
       "en": "I've never set a goal and given up on it on day one.",
       "drunkLevel": 2,
       "deepness": 2,
@@ -709,7 +709,7 @@
       "manual_approval": 0
     },
     {
-      "de": "Ich hab noch nie mich in der eigenen Geschichte verrannt beim Erzählen.",
+      "de": "Ich hab mich noch nie beim Erzählen in meiner eigenen Geschichte verheddert.",
       "en": "I've never gotten tangled up in my own story while telling it.",
       "drunkLevel": 2,
       "deepness": 2,
@@ -725,7 +725,7 @@
       "manual_approval": 0
     },
     {
-      "de": "Ich hab noch nie mich absichtlich in einer Warteschlange vorgedrängelt.",
+      "de": "Ich hab mich noch nie absichtlich in einer Warteschlange vorgedrängelt.",
       "en": "I've never deliberately cut in line.",
       "drunkLevel": 2,
       "deepness": 2,
@@ -749,7 +749,7 @@
       "manual_approval": 0
     },
     {
-      "de": "Ich hab noch nie mich in der Öffentlichkeit für jemand anderen ausgegeben.",
+      "de": "Ich hab mich noch nie in der Öffentlichkeit für jemand anderen ausgegeben.",
       "en": "I've never pretended to be someone else in public.",
       "drunkLevel": 2,
       "deepness": 2,
@@ -765,7 +765,7 @@
       "manual_approval": 0
     },
     {
-      "de": "Ich hab noch nie mich über ein Geschenk gefreut, das ich eigentlich nicht mochte.",
+      "de": "Ich hab noch nie Freude über ein Geschenk gespielt, das ich eigentlich nicht mochte.",
       "en": "I've never pretended to love a gift I didn't actually like.",
       "drunkLevel": 2,
       "deepness": 2,
@@ -789,7 +789,7 @@
       "manual_approval": 0
     },
     {
-      "de": "Ich hab noch nie mir eine Ausrede ausgedacht, um früher ins Bett zu gehen.",
+      "de": "Ich hab mir noch nie eine Ausrede ausgedacht, um früher ins Bett zu gehen.",
       "en": "I've never made up an excuse to go to bed early.",
       "drunkLevel": 2,
       "deepness": 2,
@@ -805,15 +805,15 @@
       "manual_approval": 0
     },
     {
-      "de": "Ich hab noch nie mich in einem Gespräch verloren gefühlt, aber genickt als hätte ich verstanden.",
-      "en": "I've never felt lost in a conversation but nodded like I understood.",
+      "de": "Ich hab noch nie in einem Gespräch genickt, als hätte ich alles verstanden, obwohl ich nichts kapiert habe.",
+      "en": "I've never nodded along in a conversation as if I understood, even though I had no idea.",
       "drunkLevel": 2,
       "deepness": 2,
       "drinking": false,
       "manual_approval": 0
     },
     {
-      "de": "Ich hab noch nie absichtlich langsamer gelaufen, um noch Musik zu Ende zu hören.",
+      "de": "Ich bin noch nie absichtlich langsamer gelaufen, um ein Lied zu Ende zu hören.",
       "en": "I've never deliberately walked slower to finish a song.",
       "drunkLevel": 2,
       "deepness": 2,
@@ -829,7 +829,7 @@
       "manual_approval": 0
     },
     {
-      "de": "Ich hab noch nie mich in ein Gespräch über etwas eingemischt, wovon ich keine Ahnung hatte.",
+      "de": "Ich hab mich noch nie in ein Gespräch über etwas eingemischt, wovon ich keine Ahnung hatte.",
       "en": "I've never jumped into a conversation about something I knew nothing about.",
       "drunkLevel": 2,
       "deepness": 2,
@@ -853,7 +853,7 @@
       "manual_approval": 0
     },
     {
-      "de": "Ich hab noch nie mich vor einem Anruf mental vorbereitet, als wäre es ein großer Auftritt.",
+      "de": "Ich hab mich noch nie vor einem Anruf mental vorbereitet, als wäre es ein großer Auftritt.",
       "en": "I've never mentally prepared for a phone call like it was a big performance.",
       "drunkLevel": 2,
       "deepness": 2,
@@ -869,7 +869,7 @@
       "manual_approval": 0
     },
     {
-      "de": "Ich hab noch nie mich geärgert, weil jemand schneller geantwortet hat als ich erwartet habe.",
+      "de": "Ich hab mich noch nie geärgert, weil jemand schneller geantwortet hat als ich erwartet habe.",
       "en": "I've never gotten annoyed that someone replied faster than I expected.",
       "drunkLevel": 2,
       "deepness": 2,
@@ -877,7 +877,7 @@
       "manual_approval": 0
     },
     {
-      "de": "Ich hab noch nie heimlich stolz auf eine Sache gewesen, die ich nach außen kleingeredet habe.",
+      "de": "Ich war noch nie heimlich stolz auf etwas, das ich vor anderen kleingeredet habe.",
       "en": "I've never secretly been proud of something I downplayed to others.",
       "drunkLevel": 2,
       "deepness": 2,
@@ -901,7 +901,7 @@
       "manual_approval": 0
     },
     {
-      "de": "Ich hab noch nie mich in einem Gespräch verstellt, um interessanter zu wirken.",
+      "de": "Ich hab mich noch nie in einem Gespräch verstellt, um interessanter zu wirken.",
       "en": "I've never put on an act in a conversation to seem more interesting.",
       "drunkLevel": 2,
       "deepness": 2,
@@ -909,7 +909,7 @@
       "manual_approval": 0
     },
     {
-      "de": "Ich hab noch nie mich über eine Kleinigkeit tagelang geärgert.",
+      "de": "Ich hab mich noch nie über eine Kleinigkeit tagelang geärgert.",
       "en": "I've never stayed annoyed about something tiny for days.",
       "drunkLevel": 2,
       "deepness": 2,
@@ -925,7 +925,7 @@
       "manual_approval": 0
     },
     {
-      "de": "Ich hab noch nie mich in eine Warteschlange gestellt, ohne zu wissen wofür.",
+      "de": "Ich hab mich noch nie in eine Warteschlange gestellt, ohne zu wissen wofür.",
       "en": "I've never gotten in a line without knowing what it was for.",
       "drunkLevel": 2,
       "deepness": 2,
@@ -941,7 +941,7 @@
       "manual_approval": 0
     },
     {
-      "de": "Ich hab noch nie mich absichtlich verlaufen, um noch mehr zu sehen.",
+      "de": "Ich hab mich noch nie absichtlich verlaufen, um noch mehr zu sehen.",
       "en": "I've never deliberately gotten lost just to see more of a place.",
       "drunkLevel": 2,
       "deepness": 2,
@@ -957,7 +957,7 @@
       "manual_approval": 0
     },
     {
-      "de": "Ich hab noch nie heimlich stolz auf eine schlechte Angewohnheit gewesen.",
+      "de": "Ich war noch nie heimlich stolz auf eine schlechte Angewohnheit.",
       "en": "I've never secretly been proud of a bad habit.",
       "drunkLevel": 2,
       "deepness": 2,
@@ -965,15 +965,15 @@
       "manual_approval": 0
     },
     {
-      "de": "Ich hab noch nie ein Lied gehört und sofort die Stimmung geändert.",
-      "en": "I've never heard a song and instantly had my mood change.",
+      "de": "Ich hab noch nie ein Lied gehört, das mir sofort die Laune gerettet hat.",
+      "en": "I've never heard a song that instantly saved my mood.",
       "drunkLevel": 2,
       "deepness": 2,
       "drinking": false,
       "manual_approval": 0
     },
     {
-      "de": "Ich hab noch nie mich für ein Foto extra hübsch gemacht, obwohl niemand mitkam.",
+      "de": "Ich hab mich noch nie für ein Foto extra hübsch gemacht, obwohl niemand mitkam.",
       "en": "I've never gotten extra dressed up for a photo even though nobody else was coming.",
       "drunkLevel": 2,
       "deepness": 2,
@@ -981,7 +981,7 @@
       "manual_approval": 0
     },
     {
-      "de": "Ich hab noch nie mich in einem Gespräch verloren, weil ich an etwas anderes gedacht habe.",
+      "de": "Ich hab mich noch nie in einem Gespräch verloren, weil ich an etwas anderes gedacht habe.",
       "en": "I've never zoned out of a conversation because I was thinking about something else.",
       "drunkLevel": 2,
       "deepness": 2,
@@ -997,7 +997,7 @@
       "manual_approval": 0
     },
     {
-      "de": "Ich hab noch nie mich über eine falsche Vorhersage im Wetterbericht geärgert.",
+      "de": "Ich hab mich noch nie über eine falsche Vorhersage im Wetterbericht geärgert.",
       "en": "I've never gotten annoyed at a wrong weather forecast.",
       "drunkLevel": 2,
       "deepness": 2,
@@ -1013,7 +1013,7 @@
       "manual_approval": 0
     },
     {
-      "de": "Ich hab noch nie mich an einem Ort verlaufen, den ich eigentlich gut kenne.",
+      "de": "Ich hab mich noch nie an einem Ort verlaufen, den ich eigentlich gut kenne.",
       "en": "I've never gotten lost in a place I actually know well.",
       "drunkLevel": 2,
       "deepness": 2,
@@ -1029,7 +1029,7 @@
       "manual_approval": 0
     },
     {
-      "de": "Ich hab noch nie mich für eine falsche Antwort entschuldigt, obwohl ich recht hatte.",
+      "de": "Ich hab mich noch nie für eine falsche Antwort entschuldigt, obwohl ich recht hatte.",
       "en": "I've never apologized for a wrong answer even though I was right.",
       "drunkLevel": 2,
       "deepness": 2,
@@ -1045,7 +1045,7 @@
       "manual_approval": 0
     },
     {
-      "de": "Ich hab noch nie mich über meine eigene Reaktion auf etwas gewundert.",
+      "de": "Ich hab mich noch nie über meine eigene Reaktion auf etwas gewundert.",
       "en": "I've never been surprised by my own reaction to something.",
       "drunkLevel": 2,
       "deepness": 2,
@@ -1061,7 +1061,7 @@
       "manual_approval": 0
     },
     {
-      "de": "Ich hab noch nie mich absichtlich in einem Gespräch dumm gestellt.",
+      "de": "Ich hab mich noch nie absichtlich in einem Gespräch dumm gestellt.",
       "en": "I've never deliberately played dumb in a conversation.",
       "drunkLevel": 2,
       "deepness": 2,
@@ -1077,7 +1077,7 @@
       "manual_approval": 0
     },
     {
-      "de": "Ich hab noch nie mich über ein Kompliment mehr gefreut, als ich zugegeben habe.",
+      "de": "Ich hab mich noch nie über ein Kompliment mehr gefreut, als ich zugegeben habe.",
       "en": "I've never been happier about a compliment than I admitted.",
       "drunkLevel": 2,
       "deepness": 2,
@@ -1101,7 +1101,7 @@
       "manual_approval": 0
     },
     {
-      "de": "Ich hab noch nie mich in einem Streit als Erstes entschuldigt, obwohl ich nicht schuld war.",
+      "de": "Ich hab mich noch nie in einem Streit als Erstes entschuldigt, obwohl ich nicht schuld war.",
       "en": "I've never apologized first in an argument even though it wasn't my fault.",
       "drunkLevel": 2,
       "deepness": 2,
@@ -1117,7 +1117,7 @@
       "manual_approval": 0
     },
     {
-      "de": "Ich hab noch nie mich über die eigene Reaktion auf ein Kompliment geschämt.",
+      "de": "Ich hab mich noch nie über die eigene Reaktion auf ein Kompliment geschämt.",
       "en": "I've never been embarrassed by my own reaction to a compliment.",
       "drunkLevel": 2,
       "deepness": 2,
@@ -1133,7 +1133,7 @@
       "manual_approval": 0
     },
     {
-      "de": "Ich hab noch nie mir eine Ausrede ausgedacht, um ein Gespräch zu beenden.",
+      "de": "Ich hab mir noch nie eine Ausrede ausgedacht, um ein Gespräch zu beenden.",
       "en": "I've never made up an excuse to end a conversation.",
       "drunkLevel": 2,
       "deepness": 2,
@@ -1157,8 +1157,8 @@
       "manual_approval": 0
     },
     {
-      "de": "Ich hab noch nie mich über eine falsche Erinnerung gestritten und am Ende recht gehabt.",
-      "en": "I've never argued over a false memory and turned out to be right.",
+      "de": "Ich hab mich noch nie über eine gemeinsame Erinnerung gestritten und am Ende recht gehabt.",
+      "en": "I've never argued about a shared memory and turned out to be right.",
       "drunkLevel": 2,
       "deepness": 2,
       "drinking": false,
@@ -1173,7 +1173,7 @@
       "manual_approval": 0
     },
     {
-      "de": "Ich hab noch nie mich über eine Kleinigkeit stundenlang gefreut.",
+      "de": "Ich hab mich noch nie über eine Kleinigkeit stundenlang gefreut.",
       "en": "I've never been happy about something small for hours.",
       "drunkLevel": 2,
       "deepness": 2,
@@ -1197,7 +1197,7 @@
       "manual_approval": 0
     },
     {
-      "de": "Ich hab noch nie mich absichtlich schlechter gemacht, als ich war, um nicht aufzufallen.",
+      "de": "Ich hab mich noch nie absichtlich schlechter gemacht, als ich war, um nicht aufzufallen.",
       "en": "I've never deliberately downplayed my skills to avoid standing out.",
       "drunkLevel": 2,
       "deepness": 2,
@@ -1213,8 +1213,8 @@
       "manual_approval": 0
     },
     {
-      "de": "Ich hab noch nie mich über eine Vorhersage geirrt und es nie zugegeben.",
-      "en": "I've never been wrong about a prediction and never admitted it.",
+      "de": "Ich hab mich noch nie geirrt und es einfach nie zugegeben.",
+      "en": "I've never been wrong and simply never admitted it.",
       "drunkLevel": 2,
       "deepness": 2,
       "drinking": false,
@@ -1229,7 +1229,7 @@
       "manual_approval": 0
     },
     {
-      "de": "Ich hab noch nie heimlich ein Foto von einer Speisekarte gemacht, um es sich zu merken.",
+      "de": "Ich hab noch nie heimlich eine Speisekarte fotografiert, um mir etwas zu merken.",
       "en": "I've never secretly photographed a menu to remember it.",
       "drunkLevel": 2,
       "deepness": 2,
@@ -1237,7 +1237,7 @@
       "manual_approval": 0
     },
     {
-      "de": "Ich hab noch nie mich extra angestrengt, in einem Gespräch schlau zu klingen.",
+      "de": "Ich hab mich noch nie extra angestrengt, in einem Gespräch schlau zu klingen.",
       "en": "I've never tried extra hard to sound smart in a conversation.",
       "drunkLevel": 2,
       "deepness": 2,
@@ -1253,7 +1253,7 @@
       "manual_approval": 0
     },
     {
-      "de": "Ich hab noch nie mich über eine falsche Erwartung an mich selbst geärgert.",
+      "de": "Ich hab mich noch nie über eine falsche Erwartung an mich selbst geärgert.",
       "en": "I've never gotten frustrated by a false expectation of myself.",
       "drunkLevel": 2,
       "deepness": 2,
@@ -1269,8 +1269,8 @@
       "manual_approval": 0
     },
     {
-      "de": "Ich hab noch nie heimlich stolz auf eine kleine Ausrede gewesen, die funktioniert hat.",
-      "en": "I've never secretly been proud of a small excuse that worked.",
+      "de": "Ich war noch nie heimlich stolz auf eine Ausrede, die funktioniert hat.",
+      "en": "I've never secretly been proud of an excuse that worked.",
       "drunkLevel": 2,
       "deepness": 2,
       "drinking": false,
@@ -1285,7 +1285,7 @@
       "manual_approval": 0
     },
     {
-      "de": "Ich hab noch nie mich über eine Kleinigkeit stundenlang geärgert, obwohl sie egal war.",
+      "de": "Ich hab mich noch nie über eine Kleinigkeit stundenlang geärgert, obwohl sie egal war.",
       "en": "I've never stayed annoyed about something small for hours even though it didn't matter.",
       "drunkLevel": 2,
       "deepness": 2,
@@ -1309,7 +1309,7 @@
       "manual_approval": 0
     },
     {
-      "de": "Ich hab noch nie mich über ein alte Erinnerung mehr gefreut, als ich zeigen wollte.",
+      "de": "Ich hab mich noch nie über eine alte Erinnerung mehr gefreut, als ich zeigen wollte.",
       "en": "I've never been happier about an old memory than I wanted to show.",
       "drunkLevel": 2,
       "deepness": 2,
@@ -1325,7 +1325,7 @@
       "manual_approval": 0
     },
     {
-      "de": "Ich hab noch nie mich über ein Missverständnis kaputtgelacht, statt es aufzuklären.",
+      "de": "Ich hab mich noch nie über ein Missverständnis kaputtgelacht, statt es aufzuklären.",
       "en": "I've never laughed my head off at a misunderstanding instead of clearing it up.",
       "drunkLevel": 2,
       "deepness": 2,
@@ -1349,8 +1349,8 @@
       "manual_approval": 0
     },
     {
-      "de": "Ich hab noch nie mich in einem Streit selbst überzeugt, obwohl ich Unrecht hatte.",
-      "en": "I've never convinced myself I was right in an argument even though I wasn't.",
+      "de": "Ich hab noch nie in einem Streit weiterdiskutiert, obwohl ich längst wusste, dass ich unrecht habe.",
+      "en": "I've never kept arguing even though I already knew I was wrong.",
       "drunkLevel": 2,
       "deepness": 2,
       "drinking": false,
@@ -1365,7 +1365,7 @@
       "manual_approval": 0
     },
     {
-      "de": "Ich hab noch nie mich über eine falsche Wegbeschreibung geärgert, die ich selbst gegeben habe.",
+      "de": "Ich hab mich noch nie über eine falsche Wegbeschreibung geärgert, die ich selbst gegeben habe.",
       "en": "I've never gotten annoyed at wrong directions I gave myself.",
       "drunkLevel": 2,
       "deepness": 2,
@@ -1373,8 +1373,8 @@
       "manual_approval": 0
     },
     {
-      "de": "Ich hab noch nie heimlich ein zweites Mal auf 'Gefällt mir' geklickt, aus Versehen.",
-      "en": "I've never accidentally double-tapped like on something.",
+      "de": "Ich hab noch nie aus Versehen ein uraltes Foto von jemandem geliked.",
+      "en": "I've never accidentally liked someone's ancient photo.",
       "drunkLevel": 2,
       "deepness": 2,
       "drinking": false,
@@ -1389,7 +1389,7 @@
       "manual_approval": 0
     },
     {
-      "de": "Ich hab noch nie mich über meine eigene Reaktion auf ein Foto von früher gewundert.",
+      "de": "Ich hab mich noch nie über meine eigene Reaktion auf ein Foto von früher gewundert.",
       "en": "I've never been surprised by my own reaction to an old photo.",
       "drunkLevel": 2,
       "deepness": 2,
@@ -1405,7 +1405,7 @@
       "manual_approval": 0
     },
     {
-      "de": "Ich hab noch nie mich über ein Kompliment gefreut, das eigentlich nicht mir galt.",
+      "de": "Ich hab mich noch nie über ein Kompliment gefreut, das eigentlich nicht mir galt.",
       "en": "I've never been happy about a compliment that wasn't actually meant for me.",
       "drunkLevel": 2,
       "deepness": 2,
@@ -1429,7 +1429,7 @@
       "manual_approval": 0
     },
     {
-      "de": "Ich hab noch nie mich über eine falsche Zahl im Kopf verrechnet und trotzdem recht behalten.",
+      "de": "Ich hab mich noch nie im Kopf verrechnet und trotzdem das richtige Ergebnis gehabt.",
       "en": "I've never miscalculated something in my head and still ended up right.",
       "drunkLevel": 2,
       "deepness": 2,
@@ -1445,7 +1445,7 @@
       "manual_approval": 0
     },
     {
-      "de": "Ich hab noch nie mich über eine Kleinigkeit an einem schlechten Tag gefreut.",
+      "de": "Ich hab mich noch nie über eine Kleinigkeit an einem schlechten Tag gefreut.",
       "en": "I've never been happy about something small on a bad day.",
       "drunkLevel": 2,
       "deepness": 2,
@@ -1469,7 +1469,7 @@
       "manual_approval": 0
     },
     {
-      "de": "Ich hab noch nie mich über meine eigene Ausrede amüsiert, während ich sie erzählt habe.",
+      "de": "Ich hab mich noch nie über meine eigene Ausrede amüsiert, während ich sie erzählt habe.",
       "en": "I've never been amused by my own excuse while telling it.",
       "drunkLevel": 2,
       "deepness": 2,
@@ -1485,15 +1485,15 @@
       "manual_approval": 0
     },
     {
-      "de": "Ich hab noch nie mich über eine falsche Vermutung geärgert, die sich als richtig herausstellte.",
-      "en": "I've never gotten annoyed at a guess that turned out to be right.",
+      "de": "Ich hab mich noch nie darüber geärgert, dass meine Vermutung richtig war.",
+      "en": "I've never been annoyed that my guess turned out to be right.",
       "drunkLevel": 2,
       "deepness": 2,
       "drinking": false,
       "manual_approval": 0
     },
     {
-      "de": "Ich hab noch nie heimlich stolz auf ein Missgeschick gewesen, weil es eine gute Geschichte wurde.",
+      "de": "Ich war noch nie heimlich stolz auf ein Missgeschick, weil es eine gute Geschichte wurde.",
       "en": "I've never secretly been proud of a mishap because it made a good story.",
       "drunkLevel": 2,
       "deepness": 2,
@@ -1501,15 +1501,15 @@
       "manual_approval": 0
     },
     {
-      "de": "Ich hab noch nie eine Verabredung mit einem falschen Ort verwechselt.",
-      "en": "I've never mixed up the location of a hangout.",
+      "de": "Ich bin noch nie zu einer Verabredung am falschen Ort aufgetaucht.",
+      "en": "I've never shown up to a meetup at the wrong place.",
       "drunkLevel": 2,
       "deepness": 2,
       "drinking": false,
       "manual_approval": 0
     },
     {
-      "de": "Ich hab noch nie mich über eine Kleinigkeit an mir selbst gewundert.",
+      "de": "Ich hab mich noch nie über eine Kleinigkeit an mir selbst gewundert.",
       "en": "I've never been surprised by something small about myself.",
       "drunkLevel": 2,
       "deepness": 2,
@@ -1525,8 +1525,8 @@
       "manual_approval": 0
     },
     {
-      "de": "Ich hab noch nie heimlich das letzte Wort behalten, obwohl ich Unrecht hatte.",
-      "en": "I've never kept the last word even though I was wrong.",
+      "de": "Ich hab noch nie auf dem letzten Wort bestanden, obwohl ich unrecht hatte.",
+      "en": "I've never insisted on having the last word even though I was wrong.",
       "drunkLevel": 2,
       "deepness": 2,
       "drinking": false,
@@ -1541,7 +1541,7 @@
       "manual_approval": 0
     },
     {
-      "de": "Ich hab noch nie mich über ein Kompliment mehr gefreut, als es verdient hätte.",
+      "de": "Ich hab mich noch nie über ein Kompliment mehr gefreut, als es verdient hätte.",
       "en": "I've never been happier about a compliment than it deserved.",
       "drunkLevel": 2,
       "deepness": 2,
@@ -1557,7 +1557,7 @@
       "manual_approval": 0
     },
     {
-      "de": "Ich hab noch nie mich für ein Kompliment bedankt, das ich nicht verstanden habe.",
+      "de": "Ich hab mich noch nie für ein Kompliment bedankt, das ich nicht verstanden habe.",
       "en": "I've never thanked someone for a compliment I didn't understand.",
       "drunkLevel": 2,
       "deepness": 2,
@@ -1573,7 +1573,7 @@
       "manual_approval": 0
     },
     {
-      "de": "Ich hab noch nie mich über die eigene Reaktion auf schlechte Nachrichten gewundert.",
+      "de": "Ich hab mich noch nie über die eigene Reaktion auf schlechte Nachrichten gewundert.",
       "en": "I've never been surprised by my own reaction to bad news.",
       "drunkLevel": 2,
       "deepness": 2,
@@ -1597,7 +1597,7 @@
       "manual_approval": 0
     },
     {
-      "de": "Ich hab noch nie mich über eine falsche Erinnerung an einen Abend gestritten.",
+      "de": "Ich hab mich noch nie über eine falsche Erinnerung an einen Abend gestritten.",
       "en": "I've never argued over a false memory of an evening.",
       "drunkLevel": 2,
       "deepness": 2,
@@ -1613,15 +1613,15 @@
       "manual_approval": 0
     },
     {
-      "de": "Ich hab noch nie eine Verabredung mit einem Fremden verwechselt.",
-      "en": "I've never mixed up plans with the wrong person.",
+      "de": "Ich hab noch nie eine fremde Person angesprochen, weil ich dachte, sie sei meine Verabredung.",
+      "en": "I've never approached a stranger thinking they were my date.",
       "drunkLevel": 2,
       "deepness": 2,
       "drinking": false,
       "manual_approval": 0
     },
     {
-      "de": "Ich hab noch nie mich über ein Kompliment geärgert, weil es zu spät kam.",
+      "de": "Ich hab mich noch nie über ein Kompliment geärgert, weil es zu spät kam.",
       "en": "I've never gotten annoyed at a compliment because it came too late.",
       "drunkLevel": 2,
       "deepness": 2,
@@ -1629,15 +1629,15 @@
       "manual_approval": 0
     },
     {
-      "de": "Ich hab noch nie ein Gespräch beendet, um eine bessere Antwort vorzubereiten.",
-      "en": "I've never ended a conversation to prepare a better comeback.",
+      "de": "Mir ist noch nie erst Stunden nach einem Streit die perfekte Antwort eingefallen.",
+      "en": "I've never come up with the perfect comeback hours after an argument.",
       "drunkLevel": 2,
       "deepness": 2,
       "drinking": false,
       "manual_approval": 0
     },
     {
-      "de": "Ich hab noch nie mich über eine Kleinigkeit an einem guten Tag noch mehr gefreut.",
+      "de": "Ich hab mich noch nie über eine Kleinigkeit an einem guten Tag noch mehr gefreut.",
       "en": "I've never been even happier about a small thing on a good day.",
       "drunkLevel": 2,
       "deepness": 2,
@@ -1645,8 +1645,8 @@
       "manual_approval": 0
     },
     {
-      "de": "Ich hab noch nie heimlich eine Notiz geschrieben, nur um sie nie wieder zu lesen.",
-      "en": "I've never secretly written a note just to never read it again.",
+      "de": "Ich hab noch nie eine Notiz geschrieben und sie danach nie wieder gelesen.",
+      "en": "I've never written a note and then never read it again.",
       "drunkLevel": 2,
       "deepness": 2,
       "drinking": false,
@@ -1661,7 +1661,7 @@
       "manual_approval": 0
     },
     {
-      "de": "Ich hab noch nie mich über meine eigene Stimme in einer Sprachnachricht erschrocken.",
+      "de": "Ich hab mich noch nie über meine eigene Stimme in einer Sprachnachricht erschrocken.",
       "en": "I've never been startled by my own voice in a voice message.",
       "drunkLevel": 2,
       "deepness": 2,
@@ -1677,7 +1677,7 @@
       "manual_approval": 0
     },
     {
-      "de": "Ich hab noch nie mich über ein Missverständnis amüsiert, das eigentlich peinlich war.",
+      "de": "Ich hab mich noch nie über ein Missverständnis amüsiert, das eigentlich peinlich war.",
       "en": "I've never been amused by a misunderstanding that was actually embarrassing.",
       "drunkLevel": 2,
       "deepness": 2,
@@ -1701,8 +1701,8 @@
       "manual_approval": 0
     },
     {
-      "de": "Ich hab noch nie mich über eine falsche Vorhersage gefreut, weil sie besser war als die Wahrheit.",
-      "en": "I've never been happy about a wrong prediction because it was better than the truth.",
+      "de": "Ich hab mich noch nie gefreut, dass der Wetterbericht falsch lag.",
+      "en": "I've never been glad the weather forecast was wrong.",
       "drunkLevel": 2,
       "deepness": 2,
       "drinking": false,

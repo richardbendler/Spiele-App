@@ -105,6 +105,11 @@ const ManyQuestionsGame = ({ route }) => {
               {contentVisible ? (
                 <Text style={styles.questionText}>{questionText || copy.end}</Text>
               ) : null}
+              <Text style={styles.cardHint}>
+                {language === 'de'
+                  ? 'Still lesen, dann das Handy verdeckt der Person geben, auf die es am besten passt.'
+                  : 'Read it silently, then pass the phone face down to whoever it fits best.'}
+              </Text>
             </Animated.View>
           </View>
           <TouchableOpacity onPress={showNextQuestion} style={[appStyles.gameActionButton, styles.nextButton]}>
@@ -119,8 +124,8 @@ const ManyQuestionsGame = ({ route }) => {
         <TutorialOverlay
           visible={tutorialEnabled}
           steps={[
-            { text: language === 'de' ? 'Hier steht die Frage. Lest sie laut vor.' : 'This is the question. Read it aloud.', placement: 'top' },
-            { text: language === 'de' ? 'Tippe hier für die nächste Karte.' : 'Tap here for the next card.', placement: 'bottom' },
+            { text: language === 'de' ? 'Lies die Aussage still. Gib das Handy verdeckt an die Person, zu der sie am besten passt. Die darf es weitergeben, wenn es zu jemand anderem besser passt.' : 'Read the statement silently. Pass the phone face down to whoever it fits best. They may pass it on if it fits someone else better.', placement: 'top' },
+            { text: language === 'de' ? 'Wer das Handy behält, liest laut vor, trinkt und zieht die nächste Karte.' : 'Whoever keeps the phone reads it aloud, drinks and draws the next card.', placement: 'bottom' },
           ]}
           stepIndex={tutorialStep}
           onNext={() => setTutorialStep((s) => Math.min(1, s + 1))}
@@ -132,6 +137,7 @@ const ManyQuestionsGame = ({ route }) => {
 };
 
 const styles = StyleSheet.create({
+  cardHint: { position: 'absolute', bottom: 18, left: 24, right: 24, textAlign: 'center', fontFamily: 'Manrope_500Medium', fontSize: 13, lineHeight: 18, color: '#A89A8C' },
   chip: { position: 'absolute', top: 18, left: 18, paddingHorizontal: 12, paddingVertical: 6, borderRadius: 999 },
   chipText: { color: '#FFFFFF', fontFamily: 'Manrope_800ExtraBold', fontSize: 13, letterSpacing: 0.4, textTransform: 'uppercase' },
   nextButton: { alignSelf: 'stretch', marginHorizontal: 18, marginTop: 8, marginBottom: 8, height: 58, paddingVertical: 0 },
