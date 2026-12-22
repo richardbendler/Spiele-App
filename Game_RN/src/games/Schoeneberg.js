@@ -257,12 +257,18 @@ const Schoeneberg = () => {
   // ohne Ueberlappung in die verfügbare Breite passen würden - statt vorab fix Platz
   // für alle 9 möglichen Slots zu reservieren (was Karten winzig machte, selbst wenn
   // eine Reihe nur 1-2 Karten hat).
-  const { width: screenWidth } = Dimensions.get('window');
+  const { width: screenWidth, height: screenHeight } = Dimensions.get('window');
   const sideWidth = 48;
   const horizontalPadding = 32; // ungefaehres Container-Padding
   const stripWidth = Math.max(0, screenWidth - horizontalPadding - 2 * sideWidth);
-  const cardWidth = 70;
-  const cardHeight = Math.round(cardWidth * 1.4);
+  // Alle 8 Reihen sollen ohne Scrollen auf den Bildschirm passen.
+  const ROWS_TOP = 150;
+  const ROW_GAP = 6;
+  const rowCount = rows.length || 8;
+  // Reihen starten real ca. 40 dp unter ROWS_TOP (Container-Abstand), unten bleibt Luft für die Gestenleiste.
+  const availableHeight = screenHeight - ROWS_TOP - 40 - 56;
+  const cardHeight = Math.max(56, Math.min(98, Math.floor(availableHeight / rowCount - ROW_GAP - 8)));
+  const cardWidth = Math.round(cardHeight / 1.4);
   const fontScale = cardWidth / 48; // 48 war die urspruengliche Basisbreite
   const cardGap = 8;
   const minVisibleFraction = 0.55; // nie mehr als 45% einer Karte verdecken
@@ -415,8 +421,8 @@ const Schoeneberg = () => {
                     handleGuess(rowIndex, side, g);
                   }}
                 />
-                <TouchableOpacity onPress={() => setPending(null)} style={styles.instructionButton}>
-                  <Text style={{ color: '#201a17', fontFamily: 'Manrope_700Bold' }}>
+                <TouchableOpacity onPress={() => setPending(null)} style={styles.cancelButton}>
+                  <Text style={{ color: '#A89A8C', fontFamily: 'Manrope_700Bold' }}>
                     {language === 'de' ? 'Abbrechen' : 'Cancel'}
                   </Text>
                 </TouchableOpacity>
@@ -508,7 +514,7 @@ const styles = StyleSheet.create({
     backgroundColor: 'rgba(240,137,116,0.9)',
   },
   passButtonText: { color: '#201a17', fontFamily: 'Manrope_700Bold' },
-  rowsContainer: { paddingVertical: 8, paddingTop: 180, gap: 10 },
+  rowsContainer: { paddingVertical: 8, paddingTop: 150, gap: 6 },
   row: { flexDirection: 'row', alignItems: 'center', justifyContent: 'center', gap: 10 },
   side: { width: 44, alignItems: 'center', justifyContent: 'center' },
   plusPad: { width: 40, height: 130, borderRadius: 10, borderWidth: 1.5, alignItems: 'center', justifyContent: 'center' },
@@ -533,18 +539,16 @@ const styles = StyleSheet.create({
   cardRank: { fontSize: 16, color: '#222', fontFamily: 'Manrope_700Bold' },
   cardSuit: { fontSize: 14, color: '#222', marginTop: 2, fontFamily: 'Manrope_700Bold' },
   guessBox: {
-    backgroundColor: 'rgba(0,0,0,0.72)',
-    borderRadius: 14,
-    padding: 10,
     flexDirection: 'row',
     gap: 8,
+    alignSelf: 'stretch',
   },
-  guessBtn: { backgroundColor: 'rgba(255,255,255,0.14)', paddingHorizontal: 12, paddingVertical: 8, borderRadius: 12 },
-  guessLabel: { color: '#fff', fontSize: 14 },
+  guessBtn: { flex: 1, alignItems: 'center', backgroundColor: '#E08E3C', paddingVertical: 14, borderRadius: 14 },
+  guessLabel: { color: '#1C1714', fontSize: 15, fontFamily: 'Manrope_800ExtraBold' },
   toast: { position: 'absolute', bottom: 24, left: 0, right: 0, alignItems: 'center' },
   toastText: {
-    backgroundColor: 'rgba(0,0,0,0.8)',
-    color: '#fff',
+    backgroundColor: '#302822',
+    color: '#F3ECE4',
     paddingHorizontal: 14,
     paddingVertical: 10,
     borderRadius: 14,
@@ -581,34 +585,38 @@ const styles = StyleSheet.create({
   },
   modalBox: {
     width: '92%',
-    backgroundColor: 'rgba(24,24,24,0.94)',
-    borderRadius: 18,
+    backgroundColor: '#26201B',
+    borderWidth: 1,
+    borderColor: '#3A312A',
+    borderRadius: 22,
     paddingVertical: 22,
     paddingHorizontal: 18,
     alignItems: 'center',
     gap: 12,
   },
-  modalTitle: { color: '#fff', fontSize: 18, fontFamily: 'Manrope_700Bold', textAlign: 'center' },
+  modalTitle: { color: '#F3ECE4', fontSize: 18, fontFamily: 'Manrope_700Bold', textAlign: 'center' },
   modalClose: {
     marginTop: 8,
-    backgroundColor: 'rgba(240,137,116,0.97)',
-    borderRadius: 12,
-    paddingVertical: 10,
-    paddingHorizontal: 18,
+    alignSelf: 'stretch',
+    alignItems: 'center',
+    backgroundColor: '#E08E3C',
+    borderRadius: 14,
+    paddingVertical: 14,
   },
+  cancelButton: { paddingVertical: 8, paddingHorizontal: 18 },
   // Top header overlay inside the reserved gap
   topHeaderOverlay: {
     position: 'absolute',
-    top: 56,
+    top: 76,
     left: 0,
     right: 0,
-    height: 120,
+    height: 70,
     alignItems: 'center',
     justifyContent: 'center',
     gap: 6,
   },
   topHeaderTitle: { color: '#fff', fontFamily: 'Manrope_700Bold', fontSize: 22 },
-  topHeaderStreak: { color: '#fff', fontFamily: 'Manrope_700Bold', fontSize: 14 },
+  topHeaderStreak: { color: '#A89A8C', fontFamily: 'Manrope_600SemiBold', fontSize: 13 },
   instructionPanel: {
     marginTop: 6,
     paddingHorizontal: 10,
