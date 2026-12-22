@@ -179,11 +179,9 @@ const SixBySixGame = () => {
                         </View>
                       ) : (
                         <View style={styles.cardBackWrap}>
-                          <Image
-                            style={styles.cardBackImage}
-                            source={require('../../assets/images/icons/cards/card-back.png')}
-                            resizeMode="cover"
-                          />
+                          <View style={styles.cardBackInner}>
+                            <Text style={styles.cardBackMark}>◆</Text>
+                          </View>
                           <View style={styles.coordinateWrap}>
                             <Text style={styles.coordinateText}>{`${cell.row}/${cell.col}`}</Text>
                           </View>
@@ -232,13 +230,13 @@ const SixBySixGame = () => {
 };
 
 const styles = StyleSheet.create({
-  overlay: { flex: 1, backgroundColor: 'rgba(0,0,0,0.45)' },
+  overlay: { flex: 1 },
   scrollContent: { paddingHorizontal: 16, paddingTop: 110, paddingBottom: 100, gap: 16 },
   header: { alignItems: 'center', gap: 4 },
   title: { fontSize: 26, color: 'white', fontFamily: 'Manrope_700Bold' },
   miniRule: {
     fontSize: 13,
-    color: '#E5C185',
+    color: '#E08E3C',
     fontFamily: 'Manrope_700Bold',
     textAlign: 'center',
     lineHeight: 18,
@@ -255,8 +253,8 @@ const styles = StyleSheet.create({
   },
   cellActive: {
     borderWidth: 2,
-    borderColor: '#E5C185',
-    shadowColor: '#E5C185',
+    borderColor: '#E08E3C',
+    shadowColor: '#E08E3C',
     shadowOpacity: 0.5,
     shadowRadius: 6,
     shadowOffset: { width: 0, height: 0 },
@@ -266,23 +264,31 @@ const styles = StyleSheet.create({
     flex: 1,
     borderRadius: 8,
     overflow: 'hidden',
-    backgroundColor: '#152A52',
+    backgroundColor: '#302822',
     borderWidth: 1,
-    borderColor: 'rgba(255,255,255,0.15)',
+    borderColor: '#3A312A',
     alignItems: 'center',
     justifyContent: 'flex-end',
   },
-  cardBackImage: { ...StyleSheet.absoluteFillObject },
+  cardBackInner: {
+    ...StyleSheet.absoluteFillObject,
+    margin: 4,
+    borderRadius: 5,
+    borderWidth: 1,
+    borderColor: 'rgba(224,142,60,0.45)',
+    alignItems: 'center',
+    justifyContent: 'center',
+  },
+  cardBackMark: { color: 'rgba(224,142,60,0.7)', fontSize: 14, marginBottom: 10 },
   coordinateWrap: {
-    marginBottom: 3,
-    backgroundColor: 'rgba(0,0,0,0.45)',
+    marginBottom: 5,
     paddingHorizontal: 4,
     paddingVertical: 1,
     borderRadius: 4,
   },
   coordinateText: {
-    color: 'rgba(255,255,255,0.85)',
-    fontSize: 8,
+    color: '#A89A8C',
+    fontSize: 9,
     fontFamily: 'Manrope_700Bold',
   },
   cardFace: {
@@ -302,15 +308,15 @@ const styles = StyleSheet.create({
     position: 'absolute',
     top: 3,
     right: 3,
-    backgroundColor: '#E5C185',
+    backgroundColor: '#E08E3C',
     borderRadius: 8,
     paddingHorizontal: 5,
     paddingVertical: 1,
   },
   drinkBadgeText: { fontSize: 9, fontFamily: 'Manrope_700Bold', color: '#231C18' },
   actionsRow: { flexDirection: 'row', justifyContent: 'center', alignItems: 'center' },
-  resetButton: { paddingHorizontal: 20, paddingVertical: 12, borderRadius: 16, borderWidth: 1, borderColor: 'rgba(229,193,133,0.7)', backgroundColor: 'rgba(9,9,9,0.4)' },
-  resetButtonText: { color: '#E5C185', fontFamily: 'Manrope_700Bold', fontSize: 15 },
+  resetButton: { paddingHorizontal: 20, paddingVertical: 12, borderRadius: 16, borderWidth: 1, borderColor: 'rgba(224,142,60,0.7)', backgroundColor: 'transparent' },
+  resetButtonText: { color: '#E08E3C', fontFamily: 'Manrope_700Bold', fontSize: 15 },
   transientTip: {
     position: 'absolute',
     left: 16,
@@ -328,7 +334,7 @@ const styles = StyleSheet.create({
     shadowOffset: { width: 0, height: 4 },
     elevation: 8,
   },
-  transientTipDrink: { borderColor: '#E5C185' },
+  transientTipDrink: { borderColor: '#E08E3C' },
   transientTipSafe: { borderColor: 'rgba(122,193,178,0.7)' },
   transientTipCoord: {
     color: 'rgba(255,255,255,0.55)',
@@ -344,7 +350,7 @@ const styles = StyleSheet.create({
     textAlign: 'center',
   },
   transientTipTurn: {
-    color: '#E5C185',
+    color: '#E08E3C',
     fontSize: 16,
     lineHeight: 21,
     fontFamily: 'Manrope_700Bold',

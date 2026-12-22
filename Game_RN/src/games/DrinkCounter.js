@@ -554,7 +554,7 @@ const styles = StyleSheet.create({
   bacDetailsBox: { marginTop: 10, borderTopWidth: 1, borderTopColor: 'rgba(255,255,255,0.08)', paddingTop: 10 },
   bacDetailsLine: { color: 'rgba(255,255,255,0.75)', fontSize: 12, marginTop: 2 },
   actionChip: { borderRadius: 14, paddingVertical: 6, paddingHorizontal: 12, backgroundColor: 'rgba(255,255,255,0.06)' },
-  actionChipActive: { backgroundColor: '#E5C185' },
+  actionChipActive: { backgroundColor: '#E08E3C' },
   actionChipText: { color: 'rgba(255,255,255,0.65)', fontSize: 12, fontFamily: 'Manrope_700Bold' },
   actionChipTextActive: { color: '#221B15' },
   removeChip: { borderRadius: 14, paddingVertical: 6, paddingHorizontal: 12, backgroundColor: 'rgba(255,92,92,0.18)', marginLeft: 'auto' },
@@ -566,7 +566,7 @@ const styles = StyleSheet.create({
   formInputHalf: { borderRadius: 12, borderWidth: 1, borderColor: 'rgba(255,255,255,0.12)', color: 'white', paddingHorizontal: 12, paddingVertical: 10 },
   // inline recent edit panel
   editRecentInlineButton: { alignSelf: 'flex-start', marginTop: 10, backgroundColor: 'rgba(255,255,255,0.08)', borderRadius: 14, paddingVertical: 6, paddingHorizontal: 12 },
-  editRecentInlineButtonActive: { backgroundColor: '#E5C185' },
+  editRecentInlineButtonActive: { backgroundColor: '#E08E3C' },
   editRecentInlineLabel: { color: 'rgba(255,255,255,0.85)', fontSize: 12, fontFamily: 'Manrope_700Bold' },
   editRecentInlineLabelActive: { color: '#221B15' },
   inlineRecentPanel: { marginTop: 10, borderTopWidth: 1, borderTopColor: 'rgba(255,255,255,0.08)', paddingTop: 10 },
@@ -592,7 +592,7 @@ const styles = StyleSheet.create({
   modalTitle: { color: 'white', fontSize: 18, fontFamily: 'Manrope_700Bold', marginBottom: 10 },
   formRow: { marginBottom: 12 },
   formInput: { borderRadius: 12, borderWidth: 1, borderColor: 'rgba(255,255,255,0.12)', color: 'white', paddingHorizontal: 12, paddingVertical: 10 },
-  closeModalButton: { marginTop: 12, alignSelf: 'flex-end', backgroundColor: '#E5C185', paddingVertical: 10, paddingHorizontal: 20, borderRadius: 16 },
+  closeModalButton: { marginTop: 12, alignSelf: 'flex-end', backgroundColor: '#E08E3C', paddingVertical: 10, paddingHorizontal: 20, borderRadius: 16 },
   closeModalButtonText: { color: '#231C18', fontFamily: 'Manrope_700Bold', fontSize: 14 },
   // stats modal extra styles
   modalContent: { paddingBottom: 12 },
@@ -605,10 +605,10 @@ const styles = StyleSheet.create({
   modalHint: { color: 'rgba(255,255,255,0.6)', fontSize: 12, marginTop: 6 },
   timelineChart: { flexDirection: 'row', alignItems: 'flex-end', height: 90, gap: 4, marginTop: 8 },
   timelineBar: { flex: 1, backgroundColor: 'rgba(255,255,255,0.08)', borderRadius: 4, overflow: 'hidden' },
-  timelineBarFill: { width: '100%', backgroundColor: '#E5C185' },
+  timelineBarFill: { width: '100%', backgroundColor: '#E08E3C' },
   calendarRow: { flexDirection: 'row', justifyContent: 'space-between', gap: 8, marginTop: 12 },
   calendarCell: { flex: 1, alignItems: 'center', paddingVertical: 10, borderRadius: 12, backgroundColor: 'rgba(255,255,255,0.04)' },
-  calendarCellActive: { backgroundColor: 'rgba(229,193,133,0.18)' },
+  calendarCellActive: { backgroundColor: 'rgba(224,142,60,0.18)' },
   calendarDay: { color: 'rgba(255,255,255,0.7)', fontSize: 12 },
   calendarValue: { color: 'white', fontSize: 16, fontFamily: 'Manrope_700Bold', marginTop: 4 },
   breakdownList: { marginTop: 12, gap: 10 },
@@ -621,7 +621,7 @@ const styles = StyleSheet.create({
   // Emoji picker (ensure multi-row layout)
   emojiPickerRow: { flexDirection: 'row', flexWrap: 'wrap', justifyContent: 'flex-start', alignItems: 'center', marginTop: 8, marginBottom: 6 },
   emojiChip: { borderRadius: 10, paddingVertical: 6, paddingHorizontal: 8, backgroundColor: 'rgba(255,255,255,0.08)', borderWidth: 1, borderColor: 'rgba(255,255,255,0.12)', marginRight: 8, marginBottom: 8 },
-  emojiChipActive: { backgroundColor: '#E5C185', borderColor: '#E5C185' },
+  emojiChipActive: { backgroundColor: '#E08E3C', borderColor: '#E08E3C' },
   emojiChar: { fontSize: 16 },
 });
 

@@ -424,7 +424,9 @@ const styles = StyleSheet.create({
     fontFamily: 'Manrope_500Medium',
   },
   phaseCard: {
-    backgroundColor: 'rgba(0,0,0,0.35)',
+    backgroundColor: '#26201B',
+    borderWidth: 1,
+    borderColor: '#3A312A',
     paddingVertical: 18,
     paddingHorizontal: 20,
     borderRadius: 20,
@@ -453,7 +455,7 @@ const styles = StyleSheet.create({
     marginTop: 4,
   },
   verdictText: {
-    color: '#E5C185',
+    color: '#E08E3C',
     fontSize: 15,
     lineHeight: 20,
     textAlign: 'center',
@@ -490,7 +492,7 @@ const styles = StyleSheet.create({
   },
   resultArea: { minHeight: 22, justifyContent: 'center', alignItems: 'center' },
   resultLabel: {
-    color: '#E5C185',
+    color: '#E08E3C',
     fontSize: 20,
     fontFamily: 'Manrope_700Bold',
     textAlign: 'center',
@@ -536,8 +538,8 @@ const styles = StyleSheet.create({
     opacity: 0.25,
   },
   pickerChipSelected: {
-    backgroundColor: '#E5C185',
-    borderColor: '#E5C185',
+    backgroundColor: '#E08E3C',
+    borderColor: '#E08E3C',
   },
   pickerChipValue: {
     color: 'white',
@@ -557,12 +559,12 @@ const styles = StyleSheet.create({
     paddingVertical: 12,
     borderRadius: 18,
     borderWidth: 1,
-    borderColor: 'rgba(229,193,133,0.6)',
+    borderColor: 'rgba(224,142,60,0.6)',
   },
   secondaryButtonText: {
     fontSize: 16,
     fontFamily: 'Manrope_700Bold',
-    color: '#E5C185',
+    color: '#E08E3C',
   },
 });
 
