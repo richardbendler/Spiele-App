@@ -98,13 +98,16 @@ const ManyQuestionsGame = ({ route }) => {
         <View style={appStyles.gameContainer}>
           
           <View style={styles.questionArea}>
-            <Animated.View style={[styles.cardBox, { opacity: revealAnim, transform: [{ scale: revealAnim.interpolate({ inputRange: [0, 1], outputRange: [0.96, 1] }) }] }]}>
+            <Animated.View style={[styles.cardBox, { borderColor: '#E07A6B' }, { opacity: revealAnim, transform: [{ scale: revealAnim.interpolate({ inputRange: [0, 1], outputRange: [0.96, 1] }) }] }]}>
+                <View style={[styles.chip, { backgroundColor: '#E07A6B' }]}>
+                  <Text style={styles.chipText}>{language === 'de' ? '100 Fragen' : '100 Questions'}</Text>
+                </View>
               {contentVisible ? (
                 <Text style={styles.questionText}>{questionText || copy.end}</Text>
               ) : null}
             </Animated.View>
           </View>
-          <TouchableOpacity onPress={showNextQuestion} style={appStyles.gameActionButton}>
+          <TouchableOpacity onPress={showNextQuestion} style={[appStyles.gameActionButton, styles.nextButton]}>
             <Text style={appStyles.gameActionButtonText}>{language === 'de' ? 'Nächste Karte' : 'Next card'}</Text>
           </TouchableOpacity>
         </View>
@@ -129,15 +132,18 @@ const ManyQuestionsGame = ({ route }) => {
 };
 
 const styles = StyleSheet.create({
+  chip: { position: 'absolute', top: 18, left: 18, paddingHorizontal: 12, paddingVertical: 6, borderRadius: 999 },
+  chipText: { color: '#FFFFFF', fontFamily: 'Manrope_800ExtraBold', fontSize: 13, letterSpacing: 0.4, textTransform: 'uppercase' },
+  nextButton: { alignSelf: 'stretch', marginHorizontal: 18, marginTop: 8, marginBottom: 8, height: 58, paddingVertical: 0 },
   background: {
     flex: 1,
-    backgroundColor: '#366350',
+    backgroundColor: '#1C1714',
   },
   winnerScreen: {
     flex: 1,
     justifyContent: 'center',
     alignItems: 'center',
-    backgroundColor: '#FAD02E',
+    backgroundColor: '#1C1714',
     alignContent: 'center',
   },
   winnerText: {
@@ -153,15 +159,15 @@ const styles = StyleSheet.create({
   questionArea: {
     flex: 1,
     width: '100%',
-    justifyContent: 'center',
-    alignItems: 'center',
-    paddingHorizontal: 28,
+    paddingTop: 84,
+    paddingHorizontal: 18,
+    paddingBottom: 8,
   },
   questionText: {
     textAlign: 'center',
     fontSize: 24,
     lineHeight: 32,
-    color: 'white',
+    color: '#F3ECE4',
     fontFamily: 'Manrope_700Bold',
     backgroundColor: 'transparent',
     textShadowColor: 'transparent',
@@ -170,9 +176,18 @@ const styles = StyleSheet.create({
     includeFontPadding: false,
   },
   cardBox: {
+    flex: 1,
     width: '100%',
-    maxWidth: 720,
+    maxWidth: 640,
+    maxHeight: 620,
+    alignSelf: 'center',
     alignItems: 'center',
+    justifyContent: 'center',
+    paddingHorizontal: 24,
+    paddingVertical: 56,
+    backgroundColor: '#26201B',
+    borderRadius: 28,
+    borderWidth: 1.5,
   },
 });
 

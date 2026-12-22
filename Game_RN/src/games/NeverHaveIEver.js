@@ -75,7 +75,7 @@ const NeverHaveIEverGame = () => {
   const buttonLabel = finished ? copy.restart : (language === 'de' ? 'Nächste Karte' : 'Next card');
 
   return (
-    <ImageBackground source={require('../../assets/images/bar/table.png')} style={{ flex: 1 }}>
+    <View style={{ flex: 1, backgroundColor: '#1C1714' }}>
       <View style={appStyles.completeScreenGameContainer}>
         <View style={appStyles.gameContainer}>
           {finished ? (
@@ -84,7 +84,10 @@ const NeverHaveIEverGame = () => {
             </View>
           ) : (
             <View style={styles.statementWrapper}>
-              <Animated.View style={[styles.cardBox, { opacity: revealAnim, transform: [{ scale: revealAnim.interpolate({ inputRange: [0, 1], outputRange: [0.96, 1] }) }] }]}>
+              <Animated.View style={[styles.cardBox, { borderColor: '#FF9F1C' }, { opacity: revealAnim, transform: [{ scale: revealAnim.interpolate({ inputRange: [0, 1], outputRange: [0.96, 1] }) }] }]}>
+                <View style={[styles.chip, { backgroundColor: '#FF9F1C' }]}>
+                  <Text style={styles.chipText}>{language === 'de' ? 'Ich hab noch nie' : 'Never have I ever'}</Text>
+                </View>
                 {contentVisible ? (
                   <Text style={styles.statementText}>{statementText}</Text>
                 ) : null}
@@ -92,7 +95,7 @@ const NeverHaveIEverGame = () => {
             </View>
           )}
 
-          <TouchableOpacity onPress={advance} style={[appStyles.gameActionButton, { marginTop: 16 }]}>
+          <TouchableOpacity onPress={advance} style={[appStyles.gameActionButton, styles.nextButton]}>
             <Text style={appStyles.gameActionButtonText}>{buttonLabel}</Text>
           </TouchableOpacity>
         </View>
@@ -112,23 +115,26 @@ const NeverHaveIEverGame = () => {
           onClose={() => setTutorialEnabled(false)}
         />
       </View>
-    </ImageBackground>
+    </View>
   );
 };
 
 const styles = StyleSheet.create({
+  chip: { position: 'absolute', top: 18, left: 18, paddingHorizontal: 12, paddingVertical: 6, borderRadius: 999 },
+  chipText: { color: '#FFFFFF', fontFamily: 'Manrope_800ExtraBold', fontSize: 13, letterSpacing: 0.4, textTransform: 'uppercase' },
+  nextButton: { alignSelf: 'stretch', marginHorizontal: 18, marginTop: 8, marginBottom: 8, height: 58, paddingVertical: 0 },
   statementWrapper: {
     flex: 1,
     width: '100%',
-    justifyContent: 'center',
-    alignItems: 'center',
-    paddingHorizontal: 28,
+    paddingTop: 84,
+    paddingHorizontal: 18,
+    paddingBottom: 8,
   },
   statementText: {
     textAlign: 'center',
     fontSize: 24,
     lineHeight: 32,
-    color: 'white',
+    color: '#F3ECE4',
     fontFamily: 'Manrope_700Bold',
     backgroundColor: 'transparent',
     textShadowColor: 'transparent',
@@ -137,9 +143,18 @@ const styles = StyleSheet.create({
     includeFontPadding: false,
   },
   cardBox: {
+    flex: 1,
     width: '100%',
-    maxWidth: 720,
+    maxWidth: 640,
+    maxHeight: 620,
+    alignSelf: 'center',
     alignItems: 'center',
+    justifyContent: 'center',
+    paddingHorizontal: 24,
+    paddingVertical: 56,
+    backgroundColor: '#26201B',
+    borderRadius: 28,
+    borderWidth: 1.5,
   },
   finishedCard: {
     flex: 1,
