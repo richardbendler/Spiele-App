@@ -424,7 +424,7 @@ const styles = StyleSheet.create({
     marginTop: 6,
     textAlign: 'center',
     color: 'rgba(255,255,255,0.7)',
-    fontFamily: 'Quicksand_300Light',
+    fontFamily: 'Manrope_500Medium',
   },
   phaseCard: {
     backgroundColor: 'rgba(0,0,0,0.35)',
@@ -437,7 +437,7 @@ const styles = StyleSheet.create({
   phaseHeadline: {
     color: 'white',
     fontSize: 18,
-    fontFamily: 'Quicksand_300Bold',
+    fontFamily: 'Manrope_700Bold',
     textAlign: 'center',
   },
   phaseBody: {
@@ -445,14 +445,14 @@ const styles = StyleSheet.create({
     fontSize: 14,
     lineHeight: 20,
     textAlign: 'center',
-    fontFamily: 'Quicksand_300Light',
+    fontFamily: 'Manrope_500Medium',
   },
   warningText: {
     color: '#F08974',
     fontSize: 13,
     lineHeight: 18,
     textAlign: 'center',
-    fontFamily: 'Quicksand_300Bold',
+    fontFamily: 'Manrope_700Bold',
     marginTop: 4,
   },
   verdictText: {
@@ -460,7 +460,7 @@ const styles = StyleSheet.create({
     fontSize: 15,
     lineHeight: 20,
     textAlign: 'center',
-    fontFamily: 'Quicksand_300Bold',
+    fontFamily: 'Manrope_700Bold',
     marginTop: 4,
   },
   diceRow: {
@@ -485,7 +485,7 @@ const styles = StyleSheet.create({
   hiddenMark: {
     fontSize: 46,
     color: 'rgba(255,255,255,0.45)',
-    fontFamily: 'Quicksand_300Bold',
+    fontFamily: 'Manrope_700Bold',
   },
   diceImage: {
     width: 100,
@@ -495,7 +495,7 @@ const styles = StyleSheet.create({
   resultLabel: {
     color: '#E5C185',
     fontSize: 20,
-    fontFamily: 'Quicksand_300Bold',
+    fontFamily: 'Manrope_700Bold',
     textAlign: 'center',
   },
   pickerCard: {
@@ -509,13 +509,13 @@ const styles = StyleSheet.create({
   pickerTitle: {
     textAlign: 'center',
     color: 'white',
-    fontFamily: 'Quicksand_300Bold',
+    fontFamily: 'Manrope_700Bold',
     fontSize: 16,
   },
   pickerHint: {
     textAlign: 'center',
     color: 'rgba(255,255,255,0.65)',
-    fontFamily: 'Quicksand_300Light',
+    fontFamily: 'Manrope_500Medium',
     fontSize: 12,
     marginBottom: 4,
   },
@@ -544,7 +544,7 @@ const styles = StyleSheet.create({
   },
   pickerChipValue: {
     color: 'white',
-    fontFamily: 'Quicksand_300Bold',
+    fontFamily: 'Manrope_700Bold',
     fontSize: 14,
   },
   pickerChipValueSelected: {
@@ -564,7 +564,7 @@ const styles = StyleSheet.create({
   },
   secondaryButtonText: {
     fontSize: 16,
-    fontFamily: 'Quicksand_300Bold',
+    fontFamily: 'Manrope_700Bold',
     color: '#E5C185',
   },
 });

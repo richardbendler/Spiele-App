@@ -23,8 +23,8 @@
       "manual_approval": 0
     },
     {
-      "de": "Regel: Vor jedem neuen Prompt müssen alle einmal schnipsen. Wer es vergisst, nippt.",
-      "en": "Rule: Before every new prompt everyone snaps once. Forget it and you sip.",
+      "de": "Regel: Vor jeder neuen Karte müssen alle einmal schnipsen. Wer es vergisst, nippt.",
+      "en": "Rule: Before every new card everyone snaps once. Forget it and you sip.",
       "drunkLevel": 2,
       "deepness": 1,
       "drink": true,
@@ -260,8 +260,8 @@
       "drinking": false
     },
     {
-      "de": "Regel: Wortwitze sind ab jetzt Pflicht mindestens einmal pro Prompt. Wer keinen bringt, trinkt.",
-      "en": "Rule: At least one pun is required per prompt from now on. No pun, no fun — you drink.",
+      "de": "Regel: Wortwitze sind ab jetzt Pflicht mindestens einmal pro Karte. Wer keinen bringt, trinkt.",
+      "en": "Rule: At least one pun is required per card from now on. No pun, no fun — you drink.",
       "drunkLevel": 3,
       "deepness": 2,
       "drink": true,
@@ -573,8 +573,8 @@
       "manual_approval": 0
     },
     {
-      "de": "Regel: Bis auf Weiteres muss jeder neue Prompt mit 'Achtung' eingeleitet werden. Wer es vergisst, trinkt.",
-      "en": "Rule: From now on every new prompt must be introduced with 'Attention'. Forgetting means drinking.",
+      "de": "Regel: Bis auf Weiteres muss jede neue Karte mit 'Achtung' eingeleitet werden. Wer es vergisst, trinkt.",
+      "en": "Rule: From now on every new card must be introduced with 'Attention'. Forgetting means drinking.",
       "drunkLevel": 2,
       "deepness": 1,
       "drink": true,

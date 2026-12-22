@@ -618,7 +618,7 @@
     },
     {
       "de": "Kategorie: Slogans aus der Werbung - wer stockt oder wiederholt, trinkt einen Schluck.",
-      "en": "Category: Slogans aus der Werbung - whoever hesitates or repeats drinks a sip.",
+      "en": "Category: Advertising slogans - whoever hesitates or repeats drinks a sip.",
       "drunkLevel": 1,
       "deepness": 1,
       "drink": true,
@@ -717,7 +717,7 @@
     },
     {
       "de": "Kategorie: Dinge, die knistern - wer stockt oder wiederholt, trinkt einen Schluck.",
-      "en": "Category: Dinge, die knistern - whoever hesitates or repeats drinks a sip.",
+      "en": "Category: Things that crackle - whoever hesitates or repeats drinks a sip.",
       "drunkLevel": 6,
       "deepness": 3,
       "drink": true,
@@ -852,7 +852,7 @@
     },
     {
       "de": "Kategorie: Lieblingsgerichte aus der Kindheit - wer stockt oder wiederholt, trinkt einen Schluck.",
-      "en": "Category: Lieblingsgerichte aus der Kindheit - whoever hesitates or repeats drinks a sip.",
+      "en": "Category: Favourite childhood dishes - whoever hesitates or repeats drinks a sip.",
       "drunkLevel": 3,
       "deepness": 3,
       "drink": true,

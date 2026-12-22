@@ -3,16 +3,12 @@ import {
   View,
   Text,
   TouchableOpacity,
-  ImageBackground,
   Animated,
   Easing,
   StyleSheet,
-  Dimensions,
+  ScrollView,
 } from 'react-native';
-import { appStyles } from '../../styles';
 import InfoText from './sublements/InfoText';
-import InfoHint from './sublements/InfoHint';
-import TutorialOverlay from './sublements/TutorialOverlay';
 import { VariablesContext } from '../../VariablesContext';
 import { useTranslation } from '../i18n';
 
@@ -81,43 +77,47 @@ const buildWheelPools = (rawPrompts = []) => {
   return { wheelPools, poolColorMap };
 };
 
-const { width: SCREEN_WIDTH } = Dimensions.get('window');
-const WHEEL_MIN_SIZE = 280;
-const WHEEL_MAX_SIZE = 380;
-const WHEEL_HORIZONTAL_MARGIN = 48;
-const WHEEL_SIZE = Math.max(
-  WHEEL_MIN_SIZE,
-  Math.min(WHEEL_MAX_SIZE, SCREEN_WIDTH - WHEEL_HORIZONTAL_MARGIN)
-);
+// Vorspann, den das Kategorie-Etikett schon zeigt („Regel: …“, „Abstimmung: …“). „Nicht vorlesen“
+// bleibt stehen, weil es eine Anweisung an die Person mit dem Handy ist.
+const REDUNDANT_PREFIX = /^(Regel|Rule|Abstimmung|Vote|Kategorie|Category|Challenge|Chug|Mutprobe|Herausforderung|Mini-[Cc]ompetition|Battle|1v1|Schätzen|Estimate|Erklären|Explain|Quiz|Reimrunde|Rhyme round|Shot|Solo [Mm]ime|Team [Cc]harades|Fake News)\s*:\s*/;
+
+const stripRedundantPrefix = (text) => {
+  if (typeof text !== 'string') return '';
+  const stripped = text
+    .replace(REDUNDANT_PREFIX, '')
+    // Duellkarten bekommen „Duell: A vs. B — “ vorangestellt, danach steht oft noch ein Vorspann
+    .replace(/(—\s*)(Mini-[Cc]ompetition|1v1|Challenge|Battle|Herausforderung)\s*:\s*/, '$1');
+  return stripped.length > 0 ? stripped.charAt(0).toUpperCase() + stripped.slice(1) : text;
+};
+
+const mentionsDrinking = (text) => /trink|schluck|nipp|drink|sip/i.test(text || '');
 
 const buildDisplayText = (entry, language, startingPlayer) => {
   if (!entry) {
     return '';
   }
 
-  const baseText = language === 'en' && entry.content_en ? entry.content_en : entry.content;
+  const rawText = language === 'en' && entry.content_en ? entry.content_en : entry.content;
+  const baseText = stripRedundantPrefix(rawText);
+  const en = language === 'en';
+  const starter = startingPlayer ? (en ? `${startingPlayer} starts. ` : `${startingPlayer} fängt an. `) : '';
 
   switch (entry.pool?.id) {
     case 2:
     case 3:
       return `#! ${baseText}`;
     case 5: {
-      const topic = typeof baseText === 'string' ? baseText.replace(/\.+$/, '') : '';
-      if (language === 'en') {
-        const starter = startingPlayer ? `Starting: ${startingPlayer}. ` : '';
-        return starter + 'Go around naming ' + topic + '. Whoever hesitates, repeats, or draws a blank drinks.';
-      }
-      const starter = startingPlayer ? `Startet: ${startingPlayer}. ` : '';
-      return starter + 'Zaehlt der Reihe nach ' + topic + ' auf. Wer nicht weiter weiss, wiederholt oder stolpert, muss trinken.';
-    }
-    case 6: {
-      if (language === 'en') {
-        const starter = startingPlayer ? `Starting: ${startingPlayer}. ` : '';
+      // Die meisten Kategoriekarten enthalten die Trinkregel schon selbst
+      if (mentionsDrinking(baseText)) {
         return starter + baseText;
       }
-      const starter = startingPlayer ? `Startet: ${startingPlayer}. ` : '';
-      return starter + baseText;
+      const topic = baseText.replace(/\.+$/, '');
+      return starter + (en
+        ? `Go around naming ${topic}. Whoever hesitates, repeats or draws a blank drinks.`
+        : `Zählt reihum ${topic} auf. Wer zögert, etwas doppelt nennt oder nichts mehr weiß, trinkt.`);
     }
+    case 6:
+      return starter + baseText;
     default:
       return baseText;
   }
@@ -130,10 +130,7 @@ const PicoloGame = ({ route }) => {
     theOneSettings,
     theOnePrompts,
     approvedTheOnePrompts,
-    tutorialEnabled,
-    setTutorialEnabled,
   } = useContext(VariablesContext);
-  const [tutorialStep, setTutorialStep] = useState(0);
   const copy = useMemo(() => t('picoloGame'), [t]);
 
   const rawPrompts = useMemo(() => {
@@ -147,15 +144,15 @@ const PicoloGame = ({ route }) => {
     return Array.isArray(theOnePrompts) ? theOnePrompts : [];
   }, [route.params?.theOneData, theOnePrompts, approvedTheOnePrompts]);
   const { wheelPools, poolColorMap } = useMemo(() => buildWheelPools(rawPrompts), [rawPrompts]);
+  const [deckRound, setDeckRound] = useState(0);
   const questions = useMemo(
-    () => buildTheOneDeck(rawPrompts, theOneSettings, { players }),
-    [rawPrompts, theOneSettings, players]
+    () => buildTheOneDeck(rawPrompts, theOneSettings, { players, language }),
+    // deckRound: neuer Stapel, wenn der alte durchgespielt ist
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+    [rawPrompts, theOneSettings, players, deckRound]
   );
   const [currentIndex, setCurrentIndex] = useState(0);
-  const revealAnim = useRef(new Animated.Value(0)).current;
-  const [contentVisible, setContentVisible] = useState(false);
-  const [wheelSpinning, setWheelSpinning] = useState(true);
-  const handleSpinComplete = useCallback(() => setWheelSpinning(false), []);
+  const cardAnim = useRef(new Animated.Value(1)).current;
 
   useEffect(() => {
     setCurrentIndex(0);
@@ -171,28 +168,17 @@ const PicoloGame = ({ route }) => {
     }
   }, [currentQuestion]);
 
+  // Neue Karte: kurz von unten einblenden
   useEffect(() => {
-    if (!hasQuestions || !currentPoolKey) {
-      setWheelSpinning(false);
-      return;
-    }
-    setWheelSpinning(true);
-  }, [hasQuestions, currentPoolKey]);
-
-  useEffect(() => {
-    if (!hasQuestions || wheelSpinning) {
-      setContentVisible(false);
-      return;
-    }
-    setContentVisible(false);
-    revealAnim.setValue(0);
-    Animated.timing(revealAnim, {
+    if (!hasQuestions) return;
+    cardAnim.setValue(0);
+    Animated.timing(cardAnim, {
       toValue: 1,
-      duration: 600,
-      easing: Easing.out(Easing.ease),
+      duration: 320,
+      easing: Easing.out(Easing.cubic),
       useNativeDriver: true,
-    }).start(() => setContentVisible(true));
-  }, [hasQuestions, currentIndex, revealAnim, wheelSpinning]);
+    }).start();
+  }, [hasQuestions, currentIndex, cardAnim]);
 
   const categoryLabel =
     currentQuestion?.pool?.label?.[language] ?? currentQuestion?.pool?.label?.de ?? '';
@@ -244,10 +230,11 @@ const PicoloGame = ({ route }) => {
     if (!hasQuestions) {
       return;
     }
-    setCurrentIndex((prev) => {
-      const next = prev + 1;
-      return next >= questions.length ? 0 : next;
-    });
+    if (currentIndex + 1 >= questions.length) {
+      setDeckRound((r) => r + 1);
+      return;
+    }
+    setCurrentIndex(currentIndex + 1);
   };
 
   const requireDrinkingPlayers = Boolean(currentQuestion?.metadata?.drinkInvolved);
@@ -256,366 +243,111 @@ const PicoloGame = ({ route }) => {
     typeof copy?.nextButton === 'string'
       ? copy.nextButton
       : language === 'de'
-        ? 'Am Rad drehen'
-        : 'Spin the wheel';
+        ? 'Nächste Karte'
+        : 'Next card';
   const infoText = copy?.rules ?? t('theOne.info');
   const noPromptMessage = t('theOne.noEligiblePrompt');
+  const accent = backgroundColor;
+  const cardStyle = {
+    opacity: cardAnim,
+    transform: [
+      { translateY: cardAnim.interpolate({ inputRange: [0, 1], outputRange: [28, 0] }) },
+      { scale: cardAnim.interpolate({ inputRange: [0, 1], outputRange: [0.97, 1] }) },
+    ],
+  };
+
   return (
-    <ImageBackground source={require('../../assets/images/bar/table.png')} style={{ flex: 1 }}>
-      <View style={[appStyles.completeScreenGameContainer, { backgroundColor }]}>
-        <View style={appStyles.gameContainer}>
-          <View style={styles.screenStack}>
-            <View style={styles.wheelSection}>
-              <View style={styles.wheelArea}>
-                <CategoryWheel
-                  pools={wheelPools}
-                  poolColorMap={poolColorMap}
-                  currentPoolKey={currentPoolKey}
-                  language={language}
-                  onSpinComplete={handleSpinComplete}
-                />
+    <View style={styles.root}>
+      <View style={styles.stage}>
+        {hasQuestions ? (
+          <Animated.View style={[styles.card, { borderColor: accent }, cardStyle]}>
+            <View style={[styles.cardBand, { backgroundColor: accent }]} />
+            <View style={styles.cardHead}>
+              <View style={[styles.chip, { backgroundColor: accent }]}>
+                <Text style={styles.chipText} numberOfLines={1}>{displayCategoryLabel}</Text>
               </View>
             </View>
-            <View style={styles.cardSection}>
-              {hasQuestions ? (
-                <View style={styles.cardContent}>
-                  {!wheelSpinning && contentVisible ? (
-                    <Text style={styles.categoryHeading} numberOfLines={2} adjustsFontSizeToFit>
-                      {displayCategoryLabel}
-                    </Text>
-                  ) : null}
-                    {wheelSpinning ? null : contentVisible ? (
-                      <PromptRenderer
-                        prompt={currentQuestion}
-                        language={language}
-                        players={players}
-                        settings={theOneSettings}
-                        defaultText={cardText}
-                        requireDrinkingPlayers={requireDrinkingPlayers}
-                      />
-                    ) : null}
-                </View>
-              ) : (
-                <Text style={styles.revealHint}>{noPromptMessage}</Text>
-              )}
-            </View>
-          </View>
-          {hasQuestions ? (
-            <TouchableOpacity
-              onPress={showNextQuestion}
-              style={[appStyles.gameActionButton, { marginTop: 16 }]}
+            <ScrollView
+              style={styles.cardScroll}
+              contentContainerStyle={styles.cardBody}
+              showsVerticalScrollIndicator={false}
             >
-              <Text style={appStyles.gameActionButtonText}>{nextButtonLabel}</Text>
-            </TouchableOpacity>
-          ) : null}
-        </View>
-        {hasQuestions ? (
+              <PromptRenderer
+                key={currentIndex}
+                prompt={currentQuestion}
+                language={language}
+                players={players}
+                settings={theOneSettings}
+                defaultText={cardText}
+                requireDrinkingPlayers={requireDrinkingPlayers}
+              />
+            </ScrollView>
+          </Animated.View>
+        ) : (
+          <Text style={styles.revealHint}>{noPromptMessage}</Text>
+        )}
+      </View>
+
+      {hasQuestions ? (
+        <View style={styles.footer}>
+          <TouchableOpacity onPress={showNextQuestion} style={styles.nextButton} activeOpacity={0.88}>
+            <Text style={styles.nextLabel}>{nextButtonLabel}</Text>
+          </TouchableOpacity>
           <HandleFeedback texts={questions} textsIndex={currentIndex} table={'game_klassiker_questions'} />
-        ) : null}
+        </View>
+      ) : null}
 
-        <TouchableOpacity onPress={() => setTutorialEnabled(!tutorialEnabled)} style={[appStyles.infoButton, { top: 24, right: 16, alignSelf: 'flex-end', zIndex: 10 }]}>
-          <Text style={appStyles.infoButtonText}>{tutorialEnabled ? (language === 'de' ? 'Tutorial aus' : 'Tutorial off') : (language === 'de' ? 'Tutorial an' : 'Tutorial on')}</Text>
-        </TouchableOpacity>
-        <InfoText header={copy?.infoTitle ?? 'The One!'} rules={infoText} />
-        <InfoHint />
-        <TutorialOverlay
-          visible={tutorialEnabled}
-          steps={[
-            {
-              text:
-                language === 'de'
-                  ? 'Bestimmt eine Moderation: Diese Person behält das Handy, liest vor und tippt weiter.'
-                  : 'Choose a moderator: They keep the phone, read aloud, and tap next.',
-              placement: 'top',
-            },
-            {
-              text:
-                language === 'de'
-                  ? 'Tippt unten auf „Nächste Karte“, um die nächste Aufgabe zu zeigen.'
-                  : 'Tap Next card to reveal the next prompt.',
-              placement: 'bottom',
-            },
-          ]}
-          stepIndex={tutorialStep}
-          onNext={() => setTutorialStep((s) => Math.min(1, s + 1))}
-          onClose={() => setTutorialEnabled(false)}
-        />
-      </View>
-    </ImageBackground>
-  );
-};
-
-
-const CategoryWheel = ({ pools, poolColorMap, currentPoolKey, language, onSpinComplete }) => {
-  const rotation = useRef(new Animated.Value(0)).current;
-  const poolList = Array.isArray(pools) && pools.length > 0 ? pools : [];
-  const segmentAngle = poolList.length > 0 ? 360 / poolList.length : 360;
-  const effectiveColorMap = poolColorMap || {};
-
-  useEffect(() => {
-    if (!poolList.length) {
-      if (typeof onSpinComplete === 'function') {
-        onSpinComplete();
-      }
-      return;
-    }
-    const rawIndex = poolList.findIndex((entry) => entry?.key === currentPoolKey);
-    const index = rawIndex >= 0 ? rawIndex : 0;
-    const baseAngle = index * segmentAngle + segmentAngle / 2;
-    const extraSpins = 2 + ((index + poolList.length) % 3);
-    const nextRotation = -(baseAngle + extraSpins * 360);
-    Animated.timing(rotation, {
-      toValue: nextRotation,
-      duration: 900 + extraSpins * 200,
-      easing: Easing.out(Easing.cubic),
-      useNativeDriver: true,
-    }).start(() => {
-      if (typeof onSpinComplete === 'function') {
-        onSpinComplete();
-      }
-    });
-  }, [poolList, currentPoolKey, rotation, segmentAngle, onSpinComplete]);
-
-  if (poolList.length === 0) {
-    return (
-      <View style={styles.wheelFallback}>
-        <Text style={styles.wheelFallbackLabel}>{language === 'de' ? 'Wird geladen...' : 'Loading...'}</Text>
-      </View>
-    );
-  }
-
-  const animatedRotation = rotation.interpolate({
-    inputRange: [-7200, 7200],
-    outputRange: ['-7200deg', '7200deg'],
-  });
-
-    const segmentNodes = poolList.map((pool, index) => {
-      const color =
-        (pool?.key && effectiveColorMap[pool.key]) || pickPaletteColor(index);
-    const rotationDeg = index * segmentAngle;
-    return (
-      <View
-        key={`segment-${pool?.key || index}`}
-        style={[styles.wheelSegment, { transform: [{ rotate: `${rotationDeg}deg` }] }]}
-      >
-        <View style={[styles.wheelSlice, { borderTopColor: color }]} />
-      </View>
-    );
-  });
-
-    const labelNodes = poolList.map((pool, index) => {
-    const label =
-      pool?.label?.[language] || pool?.label?.de || pool?.label?.en || pool?.name || pool?.key || 'Pool';
-    const midAngleDeg = index * segmentAngle + segmentAngle / 2;
-    const adjustedAngle = midAngleDeg - 90;
-    const radians = (adjustedAngle * Math.PI) / 180;
-    const radius = WHEEL_SIZE * 0.34;
-    const offsetX = Math.cos(radians) * radius;
-    const offsetY = Math.sin(radians) * radius;
-    const labelFontSize = Math.max(9.5, Math.min(16, 19 - poolList.length * 0.25));
-
-    return (
-      <View key={`label-${pool?.key || index}`} style={styles.wheelLabelWrapper} pointerEvents="none">
-        <Animated.View
-          style={[
-            styles.wheelLabelLine,
-            {
-              transform: [
-                { translateX: offsetX },
-                { translateY: offsetY },
-                { rotate: `${adjustedAngle}deg` },
-              ],
-            },
-          ]}
-        >
-          <Text style={[styles.wheelLabel, { fontSize: labelFontSize }]} numberOfLines={2} adjustsFontSizeToFit>
-            {label}
-          </Text>
-        </Animated.View>
-      </View>
-    );
-  });
-
-  return (
-    <View style={styles.wheelWrapper}>
-        <Animated.View style={[styles.wheel, { transform: [{ rotate: animatedRotation }] }]}>
-        {segmentNodes}
-        <View style={styles.wheelCenter} />
-      </Animated.View>
-      <Animated.View
-        style={[styles.wheelLabelsLayer, { transform: [{ rotate: animatedRotation }] }]}
-        pointerEvents="none"
-      >
-        {labelNodes}
-      </Animated.View>
-      <View style={styles.wheelPointer}>
-        <View style={styles.wheelPointerTip} />
-      </View>
+      <InfoText header={copy?.infoTitle ?? 'Picology'} rules={infoText} />
     </View>
   );
 };
 
 const styles = StyleSheet.create({
-  screenStack: {
+  root: { flex: 1, backgroundColor: '#1C1714' },
+  stage: { flex: 1, paddingHorizontal: 18, paddingTop: 84, paddingBottom: 8, justifyContent: 'center' },
+  card: {
     flex: 1,
+    maxHeight: 620,
     width: '100%',
-    paddingHorizontal: 24,
-    paddingTop: 16,
-    alignItems: 'center',
-  },
-  wheelSection: {
-    width: '100%',
-    alignItems: 'center',
-    justifyContent: 'flex-start',
-    minHeight: WHEEL_SIZE + 48,
-  },
-  cardSection: {
-    flex: 1,
-    width: '100%',
-    alignItems: 'center',
-    justifyContent: 'center',
-    paddingTop: 8,
-  },
-  cardContent: {
-    width: '100%',
-    alignItems: 'center',
-    justifyContent: 'flex-start',
-  },
-  categoryHeading: {
-    fontSize: 28,
-    color: '#FFFFFF',
-    fontFamily: 'Quicksand_300Bold',
-    textAlign: 'center',
-    marginBottom: 12,
-    letterSpacing: 0.5,
-  },
-  wheelArea: {
-    width: '100%',
-    alignItems: 'center',
-    justifyContent: 'center',
-    height: WHEEL_SIZE + 30,
-    marginBottom: 8,
-    position: 'relative',
-  },
-  wheelWrapper: {
-    width: WHEEL_SIZE,
-    height: WHEEL_SIZE,
-    alignItems: 'center',
-    justifyContent: 'center',
-    position: 'absolute',
-    top: 0,
-  },
-  wheel: {
-    width: WHEEL_SIZE,
-    height: WHEEL_SIZE,
-    borderRadius: WHEEL_SIZE / 2,
+    maxWidth: 640,
+    alignSelf: 'center',
+    backgroundColor: '#26201B',
+    borderRadius: 28,
+    borderWidth: 1.5,
     overflow: 'hidden',
+  },
+  cardBand: { height: 6, width: '100%', opacity: 0.95 },
+  cardHead: {
+    flexDirection: 'row',
     alignItems: 'center',
-    justifyContent: 'center',
-    backgroundColor: 'rgba(0,0,0,0.15)',
+    justifyContent: 'space-between',
+    paddingHorizontal: 18,
+    paddingTop: 16,
+    gap: 12,
   },
-  wheelSegment: {
-    position: 'absolute',
-    width: WHEEL_SIZE,
-    height: WHEEL_SIZE,
-    alignItems: 'center',
-    justifyContent: 'flex-start',
-  },
-  wheelSlice: {
-    position: 'absolute',
-    width: 0,
-    height: 0,
-    borderTopWidth: WHEEL_SIZE / 2,
-    borderRightWidth: WHEEL_SIZE / 2,
-    borderLeftWidth: WHEEL_SIZE / 2,
-    borderRightColor: 'transparent',
-    borderLeftColor: 'transparent',
-    opacity: 0.9,
-  },
-  wheelLabelsLayer: {
-    position: 'absolute',
-    width: WHEEL_SIZE,
-    height: WHEEL_SIZE,
-    top: 0,
-    left: 0,
+  chip: { paddingHorizontal: 12, paddingVertical: 6, borderRadius: 999, flexShrink: 1 },
+  chipText: { color: '#FFFFFF', fontFamily: 'Manrope_800ExtraBold', fontSize: 13, letterSpacing: 0.4, textTransform: 'uppercase' },
+  counter: { color: '#6E6258', fontFamily: 'Manrope_600SemiBold', fontSize: 13 },
+  cardScroll: { flex: 1 },
+  cardBody: { flexGrow: 1, justifyContent: 'center', paddingHorizontal: 8, paddingVertical: 16 },
+  footer: { paddingHorizontal: 18, paddingBottom: 6, alignItems: 'center' },
+  nextButton: {
+    width: '100%',
+    maxWidth: 640,
+    height: 58,
+    borderRadius: 20,
+    backgroundColor: '#E08E3C',
     alignItems: 'center',
     justifyContent: 'center',
   },
-  wheelLabelWrapper: {
-    position: 'absolute',
-    width: WHEEL_SIZE,
-    height: WHEEL_SIZE,
-    alignItems: 'center',
-    justifyContent: 'center',
-  },
-  wheelLabelLine: {
-    alignItems: 'center',
-    justifyContent: 'center',
-  },
-  wheelLabel: {
-    width: WHEEL_SIZE * 0.44,
-    textAlign: 'center',
-    color: '#fff',
-    fontSize: 12,
-    fontFamily: 'Quicksand_300Bold',
-    includeFontPadding: false,
-    textShadowColor: 'rgba(0,0,0,0.35)',
-    textShadowOffset: { width: 0, height: 1 },
-    textShadowRadius: 2,
-  },
-  wheelCenter: {
-    width: WHEEL_SIZE * 0.28,
-    height: WHEEL_SIZE * 0.28,
-    borderRadius: (WHEEL_SIZE * 0.28) / 2,
-    backgroundColor: 'rgba(0,0,0,0.35)',
-    borderWidth: 2,
-    borderColor: 'rgba(255,255,255,0.35)',
-  },
-  wheelPointer: {
-    position: 'absolute',
-    top: -6,
-    width: 0,
-    height: 0,
-    borderLeftWidth: 14,
-    borderRightWidth: 14,
-    borderBottomWidth: 22,
-    borderLeftColor: 'transparent',
-    borderRightColor: 'transparent',
-    borderBottomColor: '#fff',
-    elevation: 4,
-    shadowColor: '#000',
-    shadowOpacity: 0.45,
-    shadowOffset: { width: 0, height: 2 },
-    shadowRadius: 4,
-  },
-  wheelPointerTip: {
-    position: 'absolute',
-    top: 8,
-    left: -8,
-    width: 16,
-    height: 16,
-    borderRadius: 8,
-    backgroundColor: '#fff',
-  },
-  wheelFallback: {
-    width: WHEEL_SIZE,
-    height: WHEEL_SIZE,
-    justifyContent: 'center',
-    alignItems: 'center',
-  },
-  wheelFallbackLabel: {
-    color: 'rgba(255,255,255,0.8)',
-    fontSize: 16,
-    fontFamily: 'Quicksand_300Bold',
-    textAlign: 'center',
-  },
+  nextLabel: { color: '#1C1714', fontFamily: 'Manrope_800ExtraBold', fontSize: 18 },
   revealHint: {
-    marginTop: 16,
-    color: 'rgba(255,255,255,0.7)',
-    fontSize: 14,
-    fontFamily: 'Quicksand_300Light',
+    color: '#A89A8C',
+    fontSize: 16,
+    fontFamily: 'Manrope_500Medium',
     textAlign: 'center',
-    lineHeight: 20,
+    lineHeight: 23,
+    paddingHorizontal: 24,
   },
 });
 

@@ -600,7 +600,7 @@ const styles = StyleSheet.create({
     padding: 12,
   },
   helperText: {
-    fontFamily: 'Quicksand_300Light',
+    fontFamily: 'Manrope_500Medium',
     color: 'rgba(255,255,255,0.85)',
     textAlign: 'center',
     fontSize: 16,
@@ -623,12 +623,12 @@ const styles = StyleSheet.create({
     backgroundColor: 'rgba(255,255,255,0.15)',
   },
   choiceLabel: {
-    fontFamily: 'Quicksand_300Bold',
+    fontFamily: 'Manrope_700Bold',
     fontSize: 16,
     color: '#fff',
   },
   helperHint: {
-    fontFamily: 'Quicksand_300Light',
+    fontFamily: 'Manrope_500Medium',
     color: '#fff',
   },
   sectionContainer: {
@@ -637,13 +637,13 @@ const styles = StyleSheet.create({
     alignItems: 'center',
   },
   sectionLabel: {
-    fontFamily: 'Quicksand_300Bold',
+    fontFamily: 'Manrope_700Bold',
     color: 'rgba(255,255,255,0.8)',
     fontSize: 16,
     marginBottom: 4,
   },
   sectionBody: {
-    fontFamily: 'Quicksand_300Light',
+    fontFamily: 'Manrope_500Medium',
     color: '#fff',
     fontSize: 18,
     textAlign: 'center',
@@ -658,12 +658,12 @@ const styles = StyleSheet.create({
     marginTop: 8,
   },
   revealLabel: {
-    fontFamily: 'Quicksand_300Bold',
+    fontFamily: 'Manrope_700Bold',
     color: '#fff',
     fontSize: 15,
   },
   timerValue: {
-    fontFamily: 'Quicksand_300Bold',
+    fontFamily: 'Manrope_700Bold',
     color: '#fff',
     fontSize: 42,
   },
@@ -674,24 +674,24 @@ const styles = StyleSheet.create({
     backgroundColor: 'rgba(255,255,255,0.12)',
   },
   counterLabel: {
-    fontFamily: 'Quicksand_300Bold',
+    fontFamily: 'Manrope_700Bold',
     color: '#fff',
     fontSize: 20,
   },
   counterValue: {
-    fontFamily: 'Quicksand_300Light',
+    fontFamily: 'Manrope_500Medium',
     color: '#fff',
     fontSize: 18,
   },
   highlightText: {
-    fontFamily: 'Quicksand_300Bold',
+    fontFamily: 'Manrope_700Bold',
     color: '#FFD700',
     fontSize: 18,
     textAlign: 'center',
     paddingHorizontal: 12,
   },
   virusTitle: {
-    fontFamily: 'Quicksand_300Bold',
+    fontFamily: 'Manrope_700Bold',
     fontSize: 28,
     color: '#FF6347',
   },

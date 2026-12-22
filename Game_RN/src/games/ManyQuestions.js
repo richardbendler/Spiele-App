@@ -165,7 +165,7 @@ const styles = StyleSheet.create({
     fontSize: 24,
     lineHeight: 32,
     color: 'white',
-    fontFamily: 'Quicksand_300Bold',
+    fontFamily: 'Manrope_700Bold',
     backgroundColor: 'transparent',
     textShadowColor: 'transparent',
     textShadowOffset: { width: 0, height: 0 },

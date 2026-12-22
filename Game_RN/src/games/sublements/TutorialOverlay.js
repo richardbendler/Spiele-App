@@ -40,7 +40,7 @@ const styles = StyleSheet.create({
   text: { color: 'white', fontSize: 14, lineHeight: 18, textAlign: 'center' },
   row: { flexDirection: 'row', justifyContent: 'flex-end', gap: 8, marginTop: 10 },
   btn: { backgroundColor: '#FFD166', borderRadius: 10, paddingVertical: 6, paddingHorizontal: 12 },
-  btnText: { color: '#231C18', fontFamily: 'Quicksand_300Bold' },
+  btnText: { color: '#231C18', fontFamily: 'Manrope_700Bold' },
   btnGhost: { backgroundColor: 'transparent', borderWidth: 1, borderColor: 'rgba(255,255,255,0.5)' },
   btnGhostText: { color: 'white', fontSize: 16, lineHeight: 16 },
   highlight: { position: 'absolute', borderWidth: 2, borderColor: '#FFD166', borderRadius: 8 },

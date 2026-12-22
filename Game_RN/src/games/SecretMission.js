@@ -181,12 +181,12 @@ const styles = StyleSheet.create({
     paddingVertical: 12,
     backgroundColor: 'transparent',
   },
-  cardTitle: { color: '#fff', fontFamily: 'Quicksand_700Bold', fontSize: 24, textAlign: 'center' },
-  hintText: { color: 'rgba(255,255,255,0.8)', fontFamily: 'Quicksand_300Light', fontSize: 14, marginTop: 10, textAlign: 'center' },
-  endText: { color: '#fff', fontFamily: 'Quicksand_700Bold', fontSize: 16, marginTop: 8, textAlign: 'center' },
+  cardTitle: { color: '#fff', fontFamily: 'Manrope_700Bold', fontSize: 24, textAlign: 'center' },
+  hintText: { color: 'rgba(255,255,255,0.8)', fontFamily: 'Manrope_500Medium', fontSize: 14, marginTop: 10, textAlign: 'center' },
+  endText: { color: '#fff', fontFamily: 'Manrope_700Bold', fontSize: 16, marginTop: 8, textAlign: 'center' },
   rewardText: {
     color: '#E5C185',
-    fontFamily: 'Quicksand_700Bold',
+    fontFamily: 'Manrope_700Bold',
     fontSize: 14,
     textAlign: 'center',
     marginBottom: 14,
@@ -198,7 +198,7 @@ const styles = StyleSheet.create({
     backgroundColor: 'rgba(229,193,133,0.12)',
     overflow: 'hidden',
   },
-  missionText: { color: '#F5E9D7', fontFamily: 'Quicksand_700Bold', fontSize: 20, lineHeight: 28, textAlign: 'center' },
+  missionText: { color: '#F5E9D7', fontFamily: 'Manrope_700Bold', fontSize: 20, lineHeight: 28, textAlign: 'center' },
   controls: { paddingVertical: 16 },
 });
 

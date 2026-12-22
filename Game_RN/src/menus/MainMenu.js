@@ -37,7 +37,7 @@ const TAGLINES = {
     spinTheBottle: 'Drehen, dann Wahrheit oder Pflicht',
     maexchen: 'Würfeln und bluffen',
     schoeneberg: 'Höher, niedriger oder gleich?',
-    secretMission: 'Jede Person bekommt einen geheimen Auftrag',
+    secretMission: 'Jede Person hat einen Geheimauftrag',
     sixBySix: '36 Karten, reihum aufdecken',
     partyBoard: 'Würfel-Brettspiel mit Challenges',
   },

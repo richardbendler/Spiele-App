@@ -6,8 +6,8 @@ const colorSchemeArray = [
   ['#48A9A6','#D4AC0D','#E56B6F'],
 ]
 
-const font1 = "Quicksand_300Light";
-const font1_bold = "Quicksand_300Bold";
+const font1 = "Manrope_500Medium";
+const font1_bold = "Manrope_700Bold";
 const font2= "Caveat_400Regular";
 //const fontx = "Raleway_200ExtraLight";
 
@@ -124,18 +124,15 @@ const buttonStyles = StyleSheet.create({
   },
 
   //InGame
-  gameActionButton: { //Wird in Menüs benutzt
-    backgroundColor: '#228B22', //green
-    borderRadius: 10,  // Abgerundete Ecken
-    padding: 10,  // Innenabstand
-    margin: 10,  // Außenabstand
-    borderWidth: 2,
-    borderColor: 'rgba(255,255,255,0.85)',
-    shadowColor: '#000',
-    shadowOpacity: 0.45,
-    shadowOffset: { width: 0, height: 3 },
-    shadowRadius: 6,
-    elevation: 5,
+  gameActionButton: { // Hauptknopf in den Spielen, Pubology-Bernstein
+    backgroundColor: '#E08E3C',
+    borderRadius: 20,
+    paddingVertical: 15,
+    paddingHorizontal: 28,
+    margin: 10,
+    minWidth: 220,
+    alignItems: 'center',
+    justifyContent: 'center',
   },
   
   //Game Info Button -> Zeigt Spielerklärungen an
@@ -248,14 +245,10 @@ const buttonTextStyles = StyleSheet.create({
 
   //InGame
   gameActionButtonText: {
-    fontFamily: font1,
+    fontFamily: 'Manrope_800ExtraBold',
     textAlign: 'center',
-    color: 'white',
-    fontSize: 25,  // oder eine andere passende Größe
-    textShadowColor: 'rgba(0, 0, 0, 0.7)',  // Textschatten
-    textShadowOffset: {width: 1, height: 1},
-    textShadowRadius: 2,
-    //fontFamily: 'MyHandwritingFont',
+    color: '#1C1714',
+    fontSize: 18,
   },
 
   //Buttons wie Info die nur ein i enthalten
@@ -325,11 +318,12 @@ const fontStyles = StyleSheet.create({
 
   //Spziell für Picolo und andere Spiele die sich nur um Text drehen
   onlyTextBasedGameText: {
-    fontFamily: font1,
-    fontSize: 30,
+    fontFamily: 'Manrope_700Bold',
+    fontSize: 26,
+    lineHeight: 35,
     textAlign: 'center',
     padding: 20,
-    color: 'white',
+    color: '#F3ECE4',
   },
 
   //Winnerpage

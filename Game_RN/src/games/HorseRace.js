@@ -327,7 +327,7 @@ const styles = StyleSheet.create({
   autoToggleText: {
     color: 'white',
     fontSize: 12,
-    fontFamily: 'Quicksand_300Bold',
+    fontFamily: 'Manrope_700Bold',
     textAlign: 'center',
   },
   deck: {

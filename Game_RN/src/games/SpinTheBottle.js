@@ -345,7 +345,7 @@ const styles = StyleSheet.create({
     top: 56,
     fontSize: 13,
     color: 'rgba(255,255,255,0.75)',
-    fontFamily: 'Quicksand_300Bold',
+    fontFamily: 'Manrope_700Bold',
   },
   hintText: {
     marginTop: 20,

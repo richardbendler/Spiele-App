@@ -40,10 +40,10 @@ const styles = StyleSheet.create({
     paddingBottom: 16,
     paddingHorizontal: 20,
   },
-  title: { color: '#F3ECE4', fontSize: 22, fontFamily: 'Quicksand_700Bold', marginBottom: 12 },
+  title: { color: '#F3ECE4', fontSize: 22, fontFamily: 'Manrope_700Bold', marginBottom: 12 },
   scroll: { flexGrow: 0 },
   scrollContent: { paddingBottom: 8 },
-  rules: { color: 'rgba(243,236,228,0.92)', fontSize: 15.5, lineHeight: 23, fontFamily: 'Quicksand_500Medium' },
+  rules: { color: 'rgba(243,236,228,0.92)', fontSize: 15.5, lineHeight: 23, fontFamily: 'Manrope_500Medium' },
   closeButton: {
     marginTop: 14,
     alignSelf: 'stretch',
@@ -52,7 +52,7 @@ const styles = StyleSheet.create({
     paddingVertical: 12,
     alignItems: 'center',
   },
-  closeLabel: { color: '#1C1714', fontSize: 15, fontFamily: 'Quicksand_700Bold' },
+  closeLabel: { color: '#1C1714', fontSize: 15, fontFamily: 'Manrope_700Bold' },
 });
 
 export default InfoText;

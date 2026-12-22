@@ -5,7 +5,7 @@
   "poolKey": "chug",
   "items": [
     {
-      "de": "Chug: Mutprobe — Trink deinen aktuellen Drink in drei großen Schlucken statt kleinen.",
+      "de": "Mutprobe: Mutprobe — Trink deinen aktuellen Drink in drei großen Schlucken statt kleinen.",
       "en": "Chug: dare edition — finish your current drink in three big gulps instead of small sips.",
       "drunkLevel": 5,
       "deepness": 2,
@@ -13,7 +13,7 @@
       "drinking": true
     },
     {
-      "de": "Chug: Hype-Call — Die Runde zählt laut runter von 5, du trinkst bis 0 einen Schluck.",
+      "de": "Mutprobe: Hype-Call — Die Runde zählt laut runter von 5, du trinkst bis 0 einen Schluck.",
       "en": "Chug: hype call — the group counts down from 5 out loud, you drink one sip until it hits 0.",
       "drunkLevel": 4,
       "deepness": 2,
@@ -21,7 +21,7 @@
       "drinking": true
     },
     {
-      "de": "Chug: Doppel oder Nichts — Würfle (oder rate eine Zahl 1-6): bei einer geraden Zahl trinkst du doppelt, bei ungerade nichts.",
+      "de": "Mutprobe: Doppel oder Nichts — Würfle (oder rate eine Zahl 1-6): bei einer geraden Zahl trinkst du doppelt, bei ungerade nichts.",
       "en": "Chug: double or nothing — roll or guess a number 1-6: even means double sips, odd means none.",
       "drunkLevel": 4,
       "deepness": 2,
@@ -29,7 +29,7 @@
       "drinking": true
     },
     {
-      "de": "Chug: Blitzduell — Fordere jemanden heraus: wer sein Getränk zuerst abstellt, hat verloren und trinkt nochmal einen Schluck.",
+      "de": "Mutprobe: Blitzduell — Fordere jemanden heraus: wer sein Getränk zuerst abstellt, hat verloren und trinkt nochmal einen Schluck.",
       "en": "Chug: quick duel — challenge someone: whoever sets their drink down first loses and drinks another sip.",
       "drunkLevel": 3,
       "deepness": 2,
@@ -37,7 +37,7 @@
       "drinking": true
     },
     {
-      "de": "Chug: Countdown — Trink im Rhythmus, den die Runde laut vorklatscht (mind. 3 Schlucke).",
+      "de": "Mutprobe: Countdown — Trink im Rhythmus, den die Runde laut vorklatscht (mind. 3 Schlucke).",
       "en": "Chug: countdown — drink to the rhythm the group claps out loud (at least 3 sips).",
       "drunkLevel": 4,
       "deepness": 2,
@@ -45,7 +45,7 @@
       "drinking": true
     },
     {
-      "de": "Chug: Halbzeit — Trink die Hälfte deines aktuellen Drinks in einem Zug.",
+      "de": "Mutprobe: Halbzeit — Trink die Hälfte deines aktuellen Drinks in einem Zug.",
       "en": "Chug: halftime — finish half your current drink in one go.",
       "drunkLevel": 5,
       "deepness": 2,
@@ -53,7 +53,7 @@
       "drinking": true
     },
     {
-      "de": "Chug: Countdown — Trink drei Schlucke, bevor die Runde bis fünf gezählt hat.",
+      "de": "Mutprobe: Countdown — Trink drei Schlucke, bevor die Runde bis fünf gezählt hat.",
       "en": "Chug: countdown — take three sips before the group counts to five.",
       "drunkLevel": 5,
       "deepness": 2,
@@ -61,7 +61,7 @@
       "drinking": true
     },
     {
-      "de": "Chug: Duo — Finde eine Partnerin oder einen Partner und trinkt gleichzeitig in großen Schlucken.",
+      "de": "Mutprobe: Duo — Finde eine Partnerin oder einen Partner und trinkt gleichzeitig in großen Schlucken.",
       "en": "Chug: duo — find a partner and both chug big sips at the same time.",
       "drunkLevel": 5,
       "deepness": 2,
@@ -69,7 +69,7 @@
       "drinking": true
     },
     {
-      "de": "Chug: Verlängerung — Trink weiter, bis dir jemand 'Stopp' zuruft.",
+      "de": "Mutprobe: Verlängerung — Trink weiter, bis dir jemand 'Stopp' zuruft.",
       "en": "Chug: overtime — keep drinking until someone shouts 'stop'.",
       "drunkLevel": 5,
       "deepness": 2,
@@ -77,7 +77,7 @@
       "drinking": true
     },
     {
-      "de": "Chug: Doppelrunde — Trink zwei kleine Schlucke direkt hintereinander, ohne abzusetzen.",
+      "de": "Mutprobe: Doppelrunde — Trink zwei kleine Schlucke direkt hintereinander, ohne abzusetzen.",
       "en": "Chug: double round — take two small sips back to back without putting the drink down.",
       "drunkLevel": 5,
       "deepness": 2,
@@ -85,7 +85,7 @@
       "drinking": true
     },
     {
-      "de": "Chug: Zeitdruck — Trink einen großen Schluck, bevor die Runde bis fünf gezählt hat.",
+      "de": "Mutprobe: Zeitdruck — Trink einen großen Schluck, bevor die Runde bis fünf gezählt hat.",
       "en": "Chug: time pressure — take a big sip before the group counts to five.",
       "drunkLevel": 5,
       "deepness": 2,
@@ -93,7 +93,7 @@
       "drinking": true
     },
     {
-      "de": "Chug: Partnerwahl — Wähle jemanden, der mit dir gleichzeitig einen großen Schluck nimmt.",
+      "de": "Mutprobe: Partnerwahl — Wähle jemanden, der mit dir gleichzeitig einen großen Schluck nimmt.",
       "en": "Chug: partner pick — choose someone to take a big sip with you at the same time.",
       "drunkLevel": 5,
       "deepness": 2,
@@ -101,7 +101,7 @@
       "drinking": true
     },
     {
-      "de": "Chug: Stille Runde — Trink einen großen Schluck, ohne dabei ein Geräusch zu machen.",
+      "de": "Mutprobe: Stille Runde — Trink einen großen Schluck, ohne dabei ein Geräusch zu machen.",
       "en": "Chug: silent round — take a big sip without making a sound.",
       "drunkLevel": 5,
       "deepness": 2,
@@ -109,7 +109,7 @@
       "drinking": true
     },
     {
-      "de": "Chug: Countdown — Trink weiter, bis die Runde bis zehn gezählt hat.",
+      "de": "Mutprobe: Countdown — Trink weiter, bis die Runde bis zehn gezählt hat.",
       "en": "Chug: countdown — keep drinking until the group counts to ten.",
       "drunkLevel": 5,
       "deepness": 2,
@@ -117,7 +117,7 @@
       "drinking": true
     },
     {
-      "de": "Chug: Blindtrinken — Trink einen großen Schluck mit geschlossenen Augen.",
+      "de": "Mutprobe: Blindtrinken — Trink einen großen Schluck mit geschlossenen Augen.",
       "en": "Chug: blind drinking — take a big sip with your eyes closed.",
       "drunkLevel": 5,
       "deepness": 2,
@@ -125,7 +125,7 @@
       "drinking": true
     },
     {
-      "de": "Chug: Ansage — Kündige laut an, wie viele Schlucke du nimmst, und halte dich daran.",
+      "de": "Mutprobe: Ansage — Kündige laut an, wie viele Schlucke du nimmst, und halte dich daran.",
       "en": "Chug: announcement — loudly announce how many sips you'll take, then follow through.",
       "drunkLevel": 5,
       "deepness": 2,
@@ -133,7 +133,7 @@
       "drinking": true
     },
     {
-      "de": "Chug: Wahlfreiheit — Lass die Runde entscheiden, wie viele Schlucke du nimmst.",
+      "de": "Mutprobe: Wahlfreiheit — Lass die Runde entscheiden, wie viele Schlucke du nimmst.",
       "en": "Chug: group's choice — let the group decide how many sips you take.",
       "drunkLevel": 5,
       "deepness": 2,
@@ -141,7 +141,7 @@
       "drinking": true
     },
     {
-      "de": "Chug: Finale — Trink den Rest deines aktuellen Drinks in einem Zug.",
+      "de": "Mutprobe: Finale — Trink den Rest deines aktuellen Drinks in einem Zug.",
       "en": "Chug: finale — finish the rest of your current drink in one go.",
       "drunkLevel": 5,
       "deepness": 2,

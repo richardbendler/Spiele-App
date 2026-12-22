@@ -411,7 +411,7 @@ const Schoeneberg = () => {
                     : 'You have 3 correct. You may pass now or continue. For each further correct card you can give 1 sip.'}
                 </Text>
                 <TouchableOpacity onPress={passTurn} style={styles.instructionButton}>
-                  <Text style={{ color: '#201a17', fontFamily: 'Quicksand_700Bold' }}>{labels.passTurn}</Text>
+                  <Text style={{ color: '#201a17', fontFamily: 'Manrope_700Bold' }}>{labels.passTurn}</Text>
                 </TouchableOpacity>
               </View>
             </View>
@@ -433,7 +433,7 @@ const Schoeneberg = () => {
                   }}
                 />
                 <TouchableOpacity onPress={() => setPending(null)} style={styles.instructionButton}>
-                  <Text style={{ color: '#201a17', fontFamily: 'Quicksand_700Bold' }}>
+                  <Text style={{ color: '#201a17', fontFamily: 'Manrope_700Bold' }}>
                     {language === 'de' ? 'Abbrechen' : 'Cancel'}
                   </Text>
                 </TouchableOpacity>
@@ -456,7 +456,7 @@ const Schoeneberg = () => {
                   <Text style={[styles.cardSuit]}>{wrongReveal.newCard.suit}</Text>
                 </View>
                 <TouchableOpacity onPress={confirmWrong} style={styles.modalClose}>
-                  <Text style={{ color: '#201a17', fontFamily: 'Quicksand_700Bold' }}>
+                  <Text style={{ color: '#201a17', fontFamily: 'Manrope_700Bold' }}>
                     {language === 'de' ? 'Weiter' : 'Continue'}
                   </Text>
                 </TouchableOpacity>
@@ -510,21 +510,21 @@ const styles = StyleSheet.create({
     marginTop: 8,
     marginBottom: 8,
   },
-  headerTitle: { color: '#fff', fontFamily: 'Quicksand_700Bold', fontSize: 18 },
+  headerTitle: { color: '#fff', fontFamily: 'Manrope_700Bold', fontSize: 18 },
   streakPill: {
     paddingHorizontal: 12,
     paddingVertical: 6,
     borderRadius: 14,
     backgroundColor: 'rgba(255,255,255,0.12)',
   },
-  streakText: { color: '#fff', fontFamily: 'Quicksand_300Bold', fontSize: 12 },
+  streakText: { color: '#fff', fontFamily: 'Manrope_700Bold', fontSize: 12 },
   passButton: {
     paddingHorizontal: 12,
     paddingVertical: 8,
     borderRadius: 12,
     backgroundColor: 'rgba(240,137,116,0.9)',
   },
-  passButtonText: { color: '#201a17', fontFamily: 'Quicksand_700Bold' },
+  passButtonText: { color: '#201a17', fontFamily: 'Manrope_700Bold' },
   rowsContainer: { paddingVertical: 8, paddingTop: 180, gap: 10 },
   row: { flexDirection: 'row', alignItems: 'center', justifyContent: 'center', gap: 10 },
   side: { width: 44, alignItems: 'center', justifyContent: 'center' },
@@ -547,8 +547,8 @@ const styles = StyleSheet.create({
     shadowOffset: { width: 0, height: 2 },
     elevation: 3,
   },
-  cardRank: { fontSize: 16, color: '#222', fontFamily: 'Quicksand_700Bold' },
-  cardSuit: { fontSize: 14, color: '#222', marginTop: 2, fontFamily: 'Quicksand_300Bold' },
+  cardRank: { fontSize: 16, color: '#222', fontFamily: 'Manrope_700Bold' },
+  cardSuit: { fontSize: 14, color: '#222', marginTop: 2, fontFamily: 'Manrope_700Bold' },
   guessBox: {
     backgroundColor: 'rgba(0,0,0,0.72)',
     borderRadius: 14,
@@ -566,7 +566,7 @@ const styles = StyleSheet.create({
     paddingVertical: 10,
     borderRadius: 14,
     overflow: 'hidden',
-    fontFamily: 'Quicksand_700Bold',
+    fontFamily: 'Manrope_700Bold',
   },
   // Modal styles for guess and wrong-reveal overlays (top gap only)
   modalOverlay: {
@@ -605,7 +605,7 @@ const styles = StyleSheet.create({
     alignItems: 'center',
     gap: 12,
   },
-  modalTitle: { color: '#fff', fontSize: 18, fontFamily: 'Quicksand_700Bold', textAlign: 'center' },
+  modalTitle: { color: '#fff', fontSize: 18, fontFamily: 'Manrope_700Bold', textAlign: 'center' },
   modalClose: {
     marginTop: 8,
     backgroundColor: 'rgba(240,137,116,0.97)',
@@ -624,8 +624,8 @@ const styles = StyleSheet.create({
     justifyContent: 'center',
     gap: 6,
   },
-  topHeaderTitle: { color: '#fff', fontFamily: 'Quicksand_700Bold', fontSize: 22 },
-  topHeaderStreak: { color: '#fff', fontFamily: 'Quicksand_300Bold', fontSize: 14 },
+  topHeaderTitle: { color: '#fff', fontFamily: 'Manrope_700Bold', fontSize: 22 },
+  topHeaderStreak: { color: '#fff', fontFamily: 'Manrope_700Bold', fontSize: 14 },
   instructionPanel: {
     marginTop: 6,
     paddingHorizontal: 10,
@@ -635,12 +635,12 @@ const styles = StyleSheet.create({
   },
   instructionTitle: {
     color: '#fff',
-    fontFamily: 'Quicksand_700Bold',
+    fontFamily: 'Manrope_700Bold',
     fontSize: 16,
     textAlign: 'center',
     marginBottom: 6,
   },
-  instructionText: { color: '#fff', fontFamily: 'Quicksand_300Bold', fontSize: 14, textAlign: 'center' },
+  instructionText: { color: '#fff', fontFamily: 'Manrope_700Bold', fontSize: 14, textAlign: 'center' },
   instructionButton: {
     marginTop: 8,
     alignSelf: 'center',

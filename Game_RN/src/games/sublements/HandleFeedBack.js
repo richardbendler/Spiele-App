@@ -5,7 +5,13 @@ import { VariablesContext } from '../../../VariablesContext';
 
 // Wird von praktisch jedem Spiel eingebunden - Sprache daher direkt aus dem Context lesen,
 // statt sie durchgereicht zu bekommen (sonst muesste jeder einzelne Aufrufer angepasst werden).
-const HandleFeedback = ({ texts, textsIndex, table }) => {
+// Ausgeblendet, solange das Feedback nicht an den Server geht (sonst bedankt sich die App für nichts).
+// API_RESTORE_STEP: FEEDBACK_ENABLED auf true setzen, wenn postFeedback wieder aktiv ist.
+const FEEDBACK_ENABLED = false;
+
+const HandleFeedback = (props) => (FEEDBACK_ENABLED ? <HandleFeedbackInner {...props} /> : null);
+
+const HandleFeedbackInner = ({ texts, textsIndex, table }) => {
   const { language } = useContext(VariablesContext);
   const isEn = language === 'en';
   //Für Feedback

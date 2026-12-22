@@ -78,7 +78,7 @@ const styles = StyleSheet.create({
     shadowOffset: { width: 0, height: 3 },
   },
   chevron: { color: '#E08E3C', fontSize: 24, lineHeight: 26, marginRight: 4, marginTop: -2 },
-  label: { color: '#F3ECE4', fontSize: 14, fontFamily: 'Quicksand_700Bold' },
+  label: { color: '#F3ECE4', fontSize: 14, fontFamily: 'Manrope_700Bold' },
 });
 
 export default GameChrome;

@@ -1,6 +1,9 @@
 import React, { useState, useContext, useCallback, useMemo, useEffect, useRef } from "react";
 import { View, Text, TextInput, TouchableOpacity, Alert, ScrollView, StyleSheet } from "react-native";
-import Slider from "@react-native-community/slider";
+import { MaterialCommunityIcons } from "@expo/vector-icons";
+import { initialWindowMetrics } from "react-native-safe-area-context";
+import { colors, fonts, radius } from "../theme";
+import { ScreenHeader, Card, SectionTitle, SliderBlock, PrimaryButton, GhostButton } from "../components/ui";
 import { VariablesContext } from "../../VariablesContext";
 import NameContainer from "./sublements/AddPlayerNameContainer";
 import { useTranslation } from "../i18n";
@@ -13,6 +16,7 @@ const mapScaleLabel = (scale, index) => {
 };
 
 const MAX_PLAYERS = 12;
+const SAFE = initialWindowMetrics?.insets ?? { top: 0, bottom: 0 };
 
 const PlayerInput = React.memo(function PlayerInput({ onAddPlayer, copy, atLimit }) {
   const [currentName, setCurrentName] = useState("");
@@ -26,13 +30,11 @@ const PlayerInput = React.memo(function PlayerInput({ onAddPlayer, copy, atLimit
   };
 
   return (
-    <View style={styles.playerInputSection}>
-      <Text style={styles.sectionLabel}>{copy.inputTitle}</Text>
-      <Text style={styles.sectionHint}>{atLimit ? copy.limitReached : copy.inputSubtitle}</Text>
+    <View>
       <View style={styles.inputRow}>
         <TextInput
           placeholder={copy.placeholder}
-          placeholderTextColor="rgba(255,255,255,0.6)"
+          placeholderTextColor={colors.faint}
           value={currentName}
           onChangeText={setCurrentName}
           style={styles.nameInput}
@@ -40,16 +42,19 @@ const PlayerInput = React.memo(function PlayerInput({ onAddPlayer, copy, atLimit
           onSubmitEditing={handler}
           blurOnSubmit={false}
           editable={!atLimit}
+          maxLength={20}
         />
         <TouchableOpacity
           onPress={handler}
-          style={[styles.addPlayerButton, atLimit && styles.addPlayerButtonDisabled]}
-          activeOpacity={0.9}
+          style={[styles.addButton, (atLimit || !currentName.trim()) && styles.addButtonDisabled]}
+          activeOpacity={0.85}
           disabled={atLimit}
+          accessibilityLabel={copy.addButton}
         >
-          <Text style={styles.addPlayerButtonText}>{copy.addButton}</Text>
+          <MaterialCommunityIcons name="plus" size={26} color={colors.onAccent} />
         </TouchableOpacity>
       </View>
+      {atLimit ? <Text style={styles.limit}>{copy.limitReached}</Text> : null}
     </View>
   );
 });
@@ -59,7 +64,7 @@ const AddPlayer = ({ navigation, route }) => {
   const nextGameRoute = route?.params?.nextGame ?? "PicoloGame";
   const forwardParams = route?.params?.forwardParams;
   const showScales = route?.params?.showScales !== false;
-  const { t } = useTranslation();
+  const { t, language } = useTranslation();
   const nextIdRef = useRef(0);
 
   useEffect(() => {
@@ -124,114 +129,75 @@ const AddPlayer = ({ navigation, route }) => {
     }
   };
 
+  const de = language === "de";
+  const famMax = Array.isArray(familiarityScale) ? familiarityScale.length - 1 : 0;
+
   return (
-    <View style={styles.background}>
+    <View style={styles.root}>
       <ScrollView
-        contentContainerStyle={styles.scrollContent}
+        contentContainerStyle={[styles.scroll, { paddingTop: SAFE.top + 16, paddingBottom: SAFE.bottom + 32 }]}
         showsVerticalScrollIndicator={false}
         keyboardShouldPersistTaps="handled"
       >
-        <Text style={styles.screenTitle}>{addPlayerText.screenTitle}</Text>
-        <Text style={styles.screenSubtitle}>{addPlayerText.listHint}</Text>
+        <ScreenHeader
+          onBack={() => navigation.goBack()}
+          backLabel={de ? "Zurück" : "Back"}
+          title={addPlayerText.screenTitle}
+          subtitle={addPlayerText.listHint}
+        />
 
-        <View style={styles.playerListCard}>
-          <View style={styles.cardHeader}>
-            <Text style={styles.cardTitle}>{addPlayerText.listHeader}</Text>
-            <Text style={styles.cardCounter}>{players.length} / {MAX_PLAYERS}</Text>
-          </View>
+        <Card>
+          <SectionTitle right={`${players.length} / ${MAX_PLAYERS}`}>{addPlayerText.listHeader}</SectionTitle>
           {players.length === 0 ? (
-            <View style={styles.emptyPlayerContainer}>
-              <Text style={styles.emptyPlayerText}>{addPlayerText.placeholder}</Text>
-            </View>
+            <Text style={styles.emptyText}>{addPlayerText.emptyList}</Text>
           ) : (
-            <View style={styles.playerGrid}>
+            <View style={styles.playerList}>
               {players.map((player) => (
-                <NameContainer
-                  key={player.id != null ? String(player.id) : player.name}
-                  playerObject={player}
-                />
+                <NameContainer key={player.id != null ? String(player.id) : player.name} playerObject={player} />
               ))}
             </View>
           )}
-          <View style={styles.cardDivider} />
           <PlayerInput onAddPlayer={handleAddPlayer} copy={playerInputCopy} atLimit={atPlayerLimit} />
-        </View>
-
-        {players.length > 0 ? (
-          <TouchableOpacity
-            style={styles.clearButton}
-            onPress={handleClearPlayers}
-            activeOpacity={0.85}
-          >
-            <Text style={styles.clearButtonText}>{addPlayerText.clearAll}</Text>
-          </TouchableOpacity>
-        ) : null}
+          {players.length > 0 ? (
+            <GhostButton label={addPlayerText.clearAll} icon="trash-can-outline" onPress={handleClearPlayers} style={styles.clear} />
+          ) : null}
+        </Card>
 
         {showScales ? (
-          <View style={styles.sliderCard}>
-            <Text style={styles.sliderTitle}>{addPlayerText.sliderCurrent}</Text>
-            <View style={styles.sliderRow}>
-              <Slider
-                style={styles.slider}
-                minimumValue={0}
-                maximumValue={sliderMaxIndex}
-                step={1}
-                value={currentDrunkenness}
-                onValueChange={updateSetting("currentDrunkenness", sliderMaxIndex)}
-                minimumTrackTintColor="#E5C185"
-                maximumTrackTintColor="rgba(255,255,255,0.2)"
-                thumbTintColor="#E5C185"
-              />
-              <Text style={styles.sliderValue}>
-                {addPlayerText.sliderCurrentLabel} {mapScaleLabel(drinkingScale, currentDrunkenness)}
-              </Text>
-            </View>
-
-            <Text style={styles.sliderTitle}>{addPlayerText.sliderDesired}</Text>
-            <View style={styles.sliderRow}>
-              <Slider
-                style={styles.slider}
-                minimumValue={0}
-                maximumValue={sliderMaxIndex}
-                step={1}
-                value={desiredDrunkenness}
-                onValueChange={updateSetting("desiredDrunkenness", sliderMaxIndex)}
-                minimumTrackTintColor="#E5C185"
-                maximumTrackTintColor="rgba(255,255,255,0.2)"
-                thumbTintColor="#E5C185"
-              />
-              <Text style={styles.sliderValue}>
-                {addPlayerText.sliderDesiredLabel} {mapScaleLabel(drinkingScale, desiredDrunkenness)}
-              </Text>
-            </View>
-
-            <Text style={styles.sliderTitle}>{addPlayerText.sliderFamiliarity}</Text>
-            <View style={styles.sliderRow}>
-              <Slider
-                style={styles.slider}
-                minimumValue={0}
-                maximumValue={Array.isArray(familiarityScale) ? familiarityScale.length - 1 : 0}
-                step={1}
-                value={familiarity}
-                onValueChange={updateSetting("familiarity", Array.isArray(familiarityScale) ? familiarityScale.length - 1 : 0)}
-                minimumTrackTintColor="#E5C185"
-                maximumTrackTintColor="rgba(255,255,255,0.2)"
-                thumbTintColor="#E5C185"
-              />
-              <Text style={styles.sliderValue}>
-                {addPlayerText.sliderFamiliarityLabel} {mapScaleLabel(familiarityScale, familiarity)}
-              </Text>
-            </View>
-          </View>
+          <Card>
+            <SliderBlock
+              title={addPlayerText.sliderCurrent}
+              value={currentDrunkenness}
+              max={sliderMaxIndex}
+              onChange={updateSetting("currentDrunkenness", sliderMaxIndex)}
+              valueLabel={mapScaleLabel(drinkingScale, currentDrunkenness)}
+            />
+            <SliderBlock
+              title={addPlayerText.sliderDesired}
+              value={desiredDrunkenness}
+              max={sliderMaxIndex}
+              onChange={updateSetting("desiredDrunkenness", sliderMaxIndex)}
+              valueLabel={mapScaleLabel(drinkingScale, desiredDrunkenness)}
+            />
+            <SliderBlock
+              last
+              title={addPlayerText.sliderFamiliarity}
+              value={familiarity}
+              max={famMax}
+              onChange={updateSetting("familiarity", famMax)}
+              valueLabel={mapScaleLabel(familiarityScale, familiarity)}
+            />
+          </Card>
         ) : null}
 
-        <TouchableOpacity
+        <PrimaryButton
+          label={addPlayerText.startButton}
+          icon="arrow-right"
           onPress={startGame}
-          style={[styles.startButton, !showScales && { marginTop: 16 }]}
-          activeOpacity={0.9}
-        >
-          <Text style={styles.startButtonText}>{addPlayerText.startButton}</Text>
-        </TouchableOpacity>
+          style={{ marginTop: 10 }}
+          disabled={players.length < 2}
+        />
+        {players.length < 2 ? <Text style={styles.needMore}>{addPlayerText.alertMessage}</Text> : null}
       </ScrollView>
     </View>
   );
@@ -240,179 +206,19 @@ const AddPlayer = ({ navigation, route }) => {
 export default AddPlayer;
 
 const styles = StyleSheet.create({
-  background: {
-    flex: 1,
-    backgroundColor: '#366350',
-  },
-  scrollContent: {
-    paddingHorizontal: 24,
-    paddingTop: 40,
-    paddingBottom: 80,
-    width: '100%',
-    maxWidth: 560,
-    alignSelf: 'center',
-  },
-  screenTitle: {
-    fontSize: 32,
-    fontFamily: "Quicksand_300Bold",
-    color: "white",
-    marginBottom: 6,
-    flexWrap: 'wrap',
-  },
-  screenSubtitle: {
-    fontSize: 14,
-    fontFamily: "Quicksand_300Light",
-    color: "rgba(255,255,255,0.72)",
-    marginBottom: 24,
-    flexWrap: 'wrap',
-  },
-  playerInputSection: {
-    paddingTop: 16,
-  },
-  sectionLabel: {
-    fontSize: 18,
-    color: "white",
-    fontFamily: "Quicksand_300Bold",
-  },
-  sectionHint: {
-    marginTop: 4,
-    fontSize: 13,
-    color: "rgba(255,255,255,0.6)",
-    fontFamily: "Quicksand_300Light",
-    lineHeight: 18,
-  },
-  inputRow: {
-    width: '100%',
-    marginTop: 18,
-    flexDirection: 'column',
-    alignItems: 'stretch',
-  },
+  root: { flex: 1, backgroundColor: colors.bg },
+  scroll: { paddingHorizontal: 20, width: "100%", maxWidth: 560, alignSelf: "center" },
+  emptyText: { color: colors.faint, fontFamily: fonts.medium, fontSize: 14.5, marginBottom: 14 },
+  playerList: { gap: 8, marginBottom: 14 },
+  inputRow: { flexDirection: "row", gap: 10, alignItems: "center" },
   nameInput: {
-    backgroundColor: "rgba(255,255,255,0.08)",
-    borderRadius: 14,
-    paddingHorizontal: 16,
-    paddingVertical: 12,
-    width: '100%',
-    color: "white",
-    fontFamily: "Quicksand_300Bold",
-    minHeight: 48,
-    fontSize: 16,
+    flex: 1, height: 50, borderRadius: radius.md, paddingHorizontal: 14,
+    backgroundColor: colors.cardAlt, color: colors.text, fontFamily: fonts.semibold, fontSize: 16,
+    borderWidth: 1, borderColor: colors.line,
   },
-  addPlayerButton: {
-    marginTop: 12,
-    paddingVertical: 14,
-    borderRadius: 14,
-    backgroundColor: "#E5C185",
-    alignItems: 'center',
-  },
-  addPlayerButtonDisabled: {
-    opacity: 0.4,
-  },
-  addPlayerButtonText: {
-    color: "#241D18",
-    fontSize: 15,
-    fontFamily: "Quicksand_300Bold",
-  },
-  playerListCard: {
-    backgroundColor: "rgba(12, 15, 21, 0.9)",
-    borderRadius: 22,
-    padding: 20,
-    marginBottom: 24,
-    borderWidth: 1,
-    borderColor: "rgba(255,255,255,0.08)",
-    width: '100%',
-  },
-  cardDivider: {
-    height: 1,
-    backgroundColor: "rgba(255,255,255,0.08)",
-    marginTop: 24,
-    marginBottom: 12,
-  },
-  clearButton: {
-    alignSelf: 'flex-end',
-    marginBottom: 20,
-    paddingVertical: 10,
-    paddingHorizontal: 16,
-    borderRadius: 14,
-    borderWidth: 1,
-    borderColor: 'rgba(229,193,133,0.6)',
-  },
-  clearButtonText: {
-    color: '#E5C185',
-    fontSize: 12,
-    fontFamily: 'Quicksand_300Bold',
-    letterSpacing: 0.5,
-  },
-  cardHeader: {
-    flexDirection: "row",
-    alignItems: "center",
-    justifyContent: "space-between",
-    marginBottom: 12,
-  },
-  cardTitle: {
-    fontSize: 18,
-    color: "white",
-    fontFamily: "Quicksand_300Bold",
-  },
-  cardCounter: {
-    fontSize: 14,
-    color: "rgba(255,255,255,0.6)",
-    fontFamily: "Quicksand_300Light",
-  },
-  emptyPlayerContainer: {
-    paddingVertical: 32,
-  },
-  emptyPlayerText: {
-    textAlign: "center",
-    fontSize: 14,
-    fontFamily: "Quicksand_300Light",
-    color: "rgba(255,255,255,0.4)",
-  },
-  playerGrid: {
-    flexDirection: 'row',
-    flexWrap: 'wrap',
-    justifyContent: 'space-between',
-  },
-  sliderCard: {
-    backgroundColor: "rgba(12, 15, 21, 0.9)",
-    borderRadius: 22,
-    paddingVertical: 18,
-    paddingHorizontal: 20,
-    borderWidth: 1,
-    borderColor: "rgba(255,255,255,0.08)",
-    width: '100%',
-  },
-  sliderTitle: {
-    fontSize: 15,
-    color: "white",
-    fontFamily: "Quicksand_300Bold",
-    marginTop: 6,
-  },
-  sliderRow: {
-    marginTop: 6,
-    marginBottom: 12,
-  },
-  slider: {
-    width: "100%",
-    height: 42,
-  },
-  sliderValue: {
-    textAlign: "right",
-    fontSize: 12,
-    color: "rgba(229,193,133,0.85)",
-    fontFamily: "Quicksand_300Bold",
-  },
-  startButton: {
-    marginTop: 30,
-    backgroundColor: "#E5C185",
-    borderRadius: 18,
-    paddingVertical: 16,
-    alignItems: "center",
-  },
-  startButtonText: {
-    color: "#231C18",
-    fontSize: 18,
-    fontFamily: "Quicksand_300Bold",
-    letterSpacing: 1,
-  },
+  addButton: { width: 50, height: 50, borderRadius: radius.md, backgroundColor: colors.accent, alignItems: "center", justifyContent: "center" },
+  addButtonDisabled: { opacity: 0.35 },
+  limit: { color: colors.muted, fontFamily: fonts.medium, fontSize: 13, marginTop: 8 },
+  clear: { alignSelf: "flex-start", marginTop: 8 },
+  needMore: { color: colors.faint, fontFamily: fonts.medium, fontSize: 13, textAlign: "center", marginTop: 10 },
 });

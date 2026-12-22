@@ -7,7 +7,7 @@ import { initialWindowMetrics } from "react-native-safe-area-context";
 
 // Abstand zu Notch/Dynamic Island und Home-Balken. Die App läuft nur im Hochformat, die Werte ändern sich also nicht
 const SAFE = initialWindowMetrics?.insets ?? { top: 0, bottom: 0 };
-const GAME_CARD_STYLE = { paddingTop: SAFE.top, paddingBottom: SAFE.bottom, backgroundColor: "#366350" };
+const GAME_CARD_STYLE = { paddingTop: SAFE.top, paddingBottom: SAFE.bottom, backgroundColor: "#1C1714" };
 
 //Import der Datenbankvorlagen
 // import { getGameData } from './src/general'; // API_RESTORE_STEP: uncomment to fetch texts from the server again
@@ -309,21 +309,11 @@ export default function App() {
   /////////// Daten aus lokalem Speicher holen  //////////
   ////////////////////////////////////////////////////////
 
-  const loadFromDisk = async (setter, item) => {
-    try {
-      const response = await AsyncStorage.getItem(item);
-      if (response) {
-        setter(JSON.parse(response));
-      }
-    } catch (error) {
-      console.error("Fehler beim Laden", error);
-    }
-  };
 
+  // Früher kamen die Texte vom Server und wurden hier zwischengespeichert. Heute sind sie in der
+  // App enthalten; alte Kopien würden neuere Texte verdecken, deshalb werden sie gelöscht.
   useEffect(() => {
-    loadFromDisk(setTheOnePrompts, "texts_Picolo");
-    loadFromDisk(setManyQuestions, "manyQuestions");
-    loadFromDisk(setWords, "words");
+    AsyncStorage.multiRemove(["texts_Picolo", "manyQuestions", "words"]).catch(() => {});
   }, []);
 
   // Laedt das geraeteseitige "schon gesehen"-Gedaechtnis einmalig beim App-Start. Bis das
@@ -396,7 +386,21 @@ export default function App() {
   const Stack = createStackNavigator();
   const [infoVisible, setInfoVisible] = useState(false);
   const [players, setPlayers] = useState([]);
-  const [language, setLanguage] = useState("de");
+  // Sprache: gespeicherte Wahl, sonst Gerätesprache (Deutsch für de, sonst Englisch)
+  const deviceLanguage = (Intl.DateTimeFormat().resolvedOptions().locale || "de").toLowerCase().startsWith("de") ? "de" : "en";
+  const [language, setLanguageState] = useState(deviceLanguage);
+  useEffect(() => {
+    AsyncStorage.getItem("app_language").then((saved) => {
+      if (saved === "de" || saved === "en") setLanguageState(saved);
+    }).catch(() => {});
+  }, []);
+  const setLanguage = React.useCallback((next) => {
+    setLanguageState((prev) => {
+      const value = typeof next === "function" ? next(prev) : next;
+      AsyncStorage.setItem("app_language", value).catch(() => {});
+      return value;
+    });
+  }, []);
   const [tutorialEnabled, setTutorialEnabled] = useState(false);
 
   const shuffledManyQuestions = useMemo(
@@ -475,8 +479,8 @@ export default function App() {
           >
             <Stack.Screen name="StartMenu" component={StartMenu} options={{ cardStyle: {} }} />
             <Stack.Screen name="MainMenu" component={MainMenu} options={{ cardStyle: {} }} />
-            <Stack.Screen name="AddPlayer" component={AddPlayer} />
-            <Stack.Screen name="PreGameSettings" component={PreGameSettings} />
+            <Stack.Screen name="AddPlayer" component={AddPlayer} options={{ cardStyle: {} }} />
+            <Stack.Screen name="PreGameSettings" component={PreGameSettings} options={{ cardStyle: {} }} />
             <Stack.Screen name="PicoloGame" component={G.PicoloGame} initialParams={{ theOneData: approvedTheOnePrompts }} />
             <Stack.Screen name="ManyQuestionsGame" component={G.ManyQuestionsGame} initialParams={{ manyQuestionsData: shuffledManyQuestions }} />
             <Stack.Screen name="WhoWouldLikelyGame" component={G.WhoWouldLikelyGame} />

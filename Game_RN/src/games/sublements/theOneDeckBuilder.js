@@ -241,17 +241,17 @@ export const buildTheOneDeck = (prompts, settings, options = {}) => {
   const poolUsage = new Map();
   const recentPools = [];
 
-  const getLowestUsage = () => {
-    if (poolUsage.size === 0) {
-      return 0;
-    }
+  // Kleinste Nutzung einer Kategorie, nur nach jeder gewählten Karte neu berechnet
+  let lowestUsageCache = 0;
+  const getLowestUsage = () => lowestUsageCache;
+  const refreshLowestUsage = () => {
     let min = Infinity;
     poolUsage.forEach((value) => {
       if (value < min) {
         min = value;
       }
     });
-    return min === Infinity ? 0 : min;
+    lowestUsageCache = min === Infinity ? 0 : min;
   };
 
   const isPoolRecent = (poolId) => {
@@ -267,6 +267,7 @@ export const buildTheOneDeck = (prompts, settings, options = {}) => {
     }
     const next = (poolUsage.get(poolId) ?? 0) + 1;
     poolUsage.set(poolId, next);
+    refreshLowestUsage();
     recentPools.unshift(poolId);
     if (recentPools.length > RECENT_POOL_WINDOW) {
       recentPools.pop();
@@ -383,7 +384,11 @@ export const buildTheOneDeck = (prompts, settings, options = {}) => {
   overflowPool.push(...orderedOverflow);
 
   const deck = [];
-  const total = overflowPool.length;
+  // Ein Abend hat selten mehr als 100 Karten. Ein kurzer Stapel ist schnell gebaut, und der
+  // Anstieg von der jetzigen zur gewünschten Stimmung passiert wirklich innerhalb des Abends.
+  // Ist der Stapel durch, baut das Spiel einen neuen.
+  const maxCards = typeof options.maxCards === 'number' ? options.maxCards : 120;
+  const total = Math.min(overflowPool.length, maxCards);
 
   for (let index = 0; index < total; index += 1) {
     const progress = total > 1 ? index / (total - 1) : 0;

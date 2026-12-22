@@ -42,8 +42,8 @@
       "manual_approval": 0
     },
     {
-      "de": "Tauscht für einen Prompt eure Plätze nur mit offener Hand.",
-      "en": "Tauscht für einen Prompt eure Plätze nur mit offener Hand.",
+      "de": "Tauscht bis zur nächsten Karte alle eure Plätze.",
+      "en": "Until the next card, everyone swap seats.",
       "drunkLevel": 3,
       "deepness": 2,
       "drink": true,
@@ -51,8 +51,8 @@
       "manual_approval": 0
     },
     {
-      "de": "Schreibt einen Insider-Witz als Hashtag auf euer Handy nur mit offener Hand.",
-      "en": "Schreibt einen Insider-Witz als Hashtag auf euer Handy nur mit offener Hand.",
+      "de": "Schreibt einen Insider-Witz als Hashtag auf ein Handy.",
+      "en": "Write an inside joke as a hashtag on a phone.",
       "drunkLevel": 3,
       "deepness": 4,
       "drink": false,
@@ -60,8 +60,8 @@
       "manual_approval": 0
     },
     {
-      "de": "Baut einen Turm aus Dingen auf dem Tisch nur mit offener Hand.",
-      "en": "Baut einen Turm aus Dingen auf dem Tisch nur mit offener Hand.",
+      "de": "Baut einen Turm aus Dingen, die auf dem Tisch liegen.",
+      "en": "Build a tower out of things on the table.",
       "drunkLevel": 3,
       "deepness": 1,
       "drink": true,
@@ -69,8 +69,8 @@
       "manual_approval": 0
     },
     {
-      "de": "Startet einen leisen Gruppengesang nur mit offener Hand.",
-      "en": "Startet einen leisen Gruppengesang nur mit offener Hand.",
+      "de": "Startet einen leisen Gruppengesang.",
+      "en": "Start a quiet group sing-along.",
       "drunkLevel": 3,
       "deepness": 3,
       "drink": false,
@@ -78,8 +78,8 @@
       "manual_approval": 0
     },
     {
-      "de": "Tanzt alle im Sitzen zu einem Beat nur mit offener Hand.",
-      "en": "Tanzt alle im Sitzen zu einem Beat nur mit offener Hand.",
+      "de": "Tanzt alle im Sitzen zu einem Beat.",
+      "en": "Everyone dance in your seats to a beat.",
       "drunkLevel": 3,
       "deepness": 4,
       "drink": true,
@@ -87,8 +87,8 @@
       "manual_approval": 0
     },
     {
-      "de": "Stellt einen Film in 8 Sekunden pantomimisch dar nur mit offener Hand.",
-      "en": "Stellt einen Film in 8 Sekunden pantomimisch dar nur mit offener Hand.",
+      "de": "Stellt einen Film in 8 Sekunden pantomimisch dar.",
+      "en": "Act out a film in 8 seconds without words.",
       "drunkLevel": 3,
       "deepness": 1,
       "drink": true,
@@ -96,8 +96,8 @@
       "manual_approval": 0
     },
     {
-      "de": "Zeigt alle eure absurdeste Benachrichtigung nur mit offener Hand.",
-      "en": "Zeigt alle eure absurdeste Benachrichtigung nur mit offener Hand.",
+      "de": "Zeigt allen eure absurdeste Benachrichtigung.",
+      "en": "Show everyone your most absurd notification.",
       "drunkLevel": 3,
       "deepness": 2,
       "drink": false,
@@ -105,8 +105,8 @@
       "manual_approval": 0
     },
     {
-      "de": "Findet einen spontanen Team-Refrain nur mit offener Hand.",
-      "en": "Findet einen spontanen Team-Refrain nur mit offener Hand.",
+      "de": "Denkt euch spontan einen gemeinsamen Refrain aus.",
+      "en": "Make up a group chorus on the spot.",
       "drunkLevel": 3,
       "deepness": 1,
       "drink": true,
@@ -114,8 +114,8 @@
       "manual_approval": 0
     },
     {
-      "de": "macht einen Vier-Takte-Beat mit dem Tisch nur mit offener Hand.",
-      "en": "macht einen Vier-Takte-Beat mit dem Tisch nur mit offener Hand.",
+      "de": "Macht gemeinsam einen Beat aus vier Takten auf dem Tisch.",
+      "en": "Drum a four-bar beat on the table together.",
       "drunkLevel": 5,
       "deepness": 4,
       "drink": true,
