@@ -10,6 +10,11 @@ import { useTranslation } from '../i18n';
 // Grobe BAC-Schätzung nach der Widmark-Formel: Promille = (Alkoholmasse / (Körperwasseranteil * Körpergewicht)) - (Abbau über Zeit).
 // Nur ein Richtwert für die App, kein medizinisch verlässlicher Messwert.
 const ALCOHOL_DENSITY = 0.789; // g/ml
+// Pflichthinweis überall dort, wo eine Promille-Schätzung auftaucht.
+const DISCLAIMER = (t) => t(
+  'Nur eine grobe Rechenschätzung, kein Messwert. Sie sagt nichts darüber aus, ob du fahren darfst. Wer getrunken hat, fährt nicht.',
+  'Only a rough calculation, not a measurement. It says nothing about whether you are fit to drive. If you have been drinking, do not drive.'
+);
 const METABOLISM_PER_HOUR = 0.012; // g/dL per hour (~0.12 promille/h)
 const BODY_WATER = 0.68; // Widmark-Faktor r (Anteil Körperwasser am Gewicht, geschlechtsneutraler Mittelwert)
 const DEFAULT_WEIGHT = 75;
@@ -65,9 +70,8 @@ const DrinkCounter = () => {
             setWeightInputText(String(w));
           }
         }
-        if (!nameRaw || !weightRaw) setProfileVisible(true);
       } catch {
-        setProfileVisible(true);
+        // Profil ist optional; ohne Angaben rechnen wir mit Standardwerten.
       }
     })();
   }, []);
@@ -175,6 +179,19 @@ const DrinkCounter = () => {
     return () => clearInterval(interval);
   }, []);
 
+  // Heute getrunken: Anzahl und Standardgläser (1 Standardglas = 10 g reiner Alkohol)
+  const todayStats = useMemo(() => {
+    const start = new Date(); start.setHours(0, 0, 0, 0);
+    let count = 0; let grams = 0;
+    (drinkLog || []).forEach((e) => {
+      const time = new Date(e.timestamp).getTime();
+      if (Number.isNaN(time) || time < start.getTime()) return;
+      count += 1;
+      grams += (Number(e.volumeMl) || 0) * ((Number(e.abv) || 0) / 100) * ALCOHOL_DENSITY;
+    });
+    return { count, standard: Math.round((grams / 10) * 10) / 10 };
+  }, [drinkLog, nowTick]);
+
   // BAC estimate (promille)
   const estimatedPromille = useMemo(() => {
     const weightGrams = bodyWeightKg * 1000;
@@ -272,34 +289,43 @@ const DrinkCounter = () => {
   return (
     <View style={[styles.background, { backgroundColor: '#1C1714' }]}>
       <View style={styles.overlay} />
-      <TouchableOpacity onPress={() => setProfileVisible(true)} style={styles.profileFab}>
-        <Text style={styles.profileFabLabel}>{t('Profil', 'Profile')}</Text>
-      </TouchableOpacity>
-      <TouchableOpacity onPress={() => setStatsVisible(true)} style={styles.statsFab}>
-        <Text style={styles.statsFabLabel}>{t('Statistiken', 'Statistics')}</Text>
-      </TouchableOpacity>
       <ScrollView contentContainerStyle={styles.scrollContent} showsVerticalScrollIndicator={false}>
         <View style={styles.headerRow}>
           <View>
             <Text style={styles.screenTitle}>{t('Getränkezähler', 'Drink Counter')}</Text>
             <Text style={styles.screenSubtitle}>{t('Behalte im Blick, was du heute getrunken hast.', 'Keep track of what you have had today.')}</Text>
+            <View style={styles.headerPills}>
+              <TouchableOpacity onPress={() => setStatsVisible(true)} style={styles.headerPill}>
+                <Text style={styles.headerPillLabel}>{t('Statistiken', 'Statistics')}</Text>
+              </TouchableOpacity>
+              <TouchableOpacity onPress={() => setProfileVisible(true)} style={styles.headerPill}>
+                <Text style={styles.headerPillLabel}>{t('Profil', 'Profile')}</Text>
+              </TouchableOpacity>
+            </View>
           </View>
         </View>
 
         <View style={styles.bacCard}>
           <View style={styles.bacHeaderRow}>
-            <Text style={styles.bacLabel}>{t('Geschätzter Alkoholpegel', 'Estimated BAC')}</Text>
+            <Text style={styles.bacLabel}>{t('Heute', 'Today')}</Text>
             <TouchableOpacity onPress={() => setDetailsOpen((p) => !p)}>
               <Text style={styles.bacToggle}>{detailsOpen ? t('Details ausblenden', 'Hide details') : t('Details anzeigen', 'Show details')}</Text>
             </TouchableOpacity>
           </View>
           <View style={styles.bacValueRow}>
-            <Text style={styles.bacValue}>{`${estimatedPromille.toFixed(2)} %`}</Text>
-            <Text style={styles.bacMeta}>{t('Basis: Körpergewicht', 'Based on weight')}: {bodyWeightKg} kg</Text>
+            <Text style={styles.bacValue}>
+              {todayStats.count} {todayStats.count === 1 ? t('Getränk', 'drink') : t('Getränke', 'drinks')}
+            </Text>
+            <Text style={styles.bacMeta}>
+              {t('≈', '≈')} {String(todayStats.standard).replace('.', language === 'en' ? '.' : ',')} {t('Standardgläser', 'standard drinks')}
+            </Text>
           </View>
           {detailsOpen && (
             <View style={styles.bacDetailsBox}>
-              <Text style={styles.bacDetailsLine}>{t('Name', 'Name')}: {userName || '—'}</Text>
+              <Text style={styles.bacDetailsLine}>
+                {t('Grobe Promille-Schätzung', 'Rough BAC estimate')}: {t('ca.', 'approx.')} {estimatedPromille.toFixed(1).replace('.', language === 'en' ? '.' : ',')} ‰ ({bodyWeightKg} kg)
+              </Text>
+              <Text style={styles.disclaimer}>{DISCLAIMER(t)}</Text>
               <Text style={styles.bacDetailsLine}>{t('Letzter Drink', 'Last drink')}: {(recentDrinks[0] && formatAgo(recentDrinks[0].timestamp)) || '—'}</Text>
               <Text style={styles.bacDetailsLine}>{t('Einträge gesamt', 'Total entries')}: {(drinkLog || []).length}</Text>
             </View>
@@ -350,8 +376,8 @@ const DrinkCounter = () => {
               const palette = ['#F5C26B','#D26B6B','#8BC6B9','#A37ACC','#F7A0AE','#6CD0C7','#F3CE8B','#88C9F9','#B6E0CE','#EAC77B'];
               const bg = drink.color || palette[index % palette.length];
               return (
-                <TouchableOpacity key={drink.id} onPress={() => logDrink(drink)} style={[styles.quickTile, windowWidth < 360 ? styles.quickTileTwo : styles.quickTileThree, { backgroundColor: bg }]} activeOpacity={0.88}>
-                  <Text style={styles.quickIcon}>🍹</Text>
+                <TouchableOpacity key={drink.id} onPress={() => logDrink(drink)} style={[styles.quickTile, windowWidth < 360 ? styles.quickTileTwo : styles.quickTileThree, { borderColor: bg }]} activeOpacity={0.88}>
+                  <Text style={styles.quickIcon}>{resolveIcon(drink)}</Text>
                   <Text style={styles.quickTitle}>{drink.name}</Text>
                   <Text style={styles.quickMeta}>{drink.abv}% | {drink.volumeMl} ml</Text>
                 </TouchableOpacity>
@@ -414,7 +440,7 @@ const DrinkCounter = () => {
       {/* Hints / Info */}
       <InfoText
         header={t('Getränkezähler!', 'Drink Counter!')}
-        rules={t('Tippe deine Lieblingsgetränke in der Schnellauswahl an, um sie zu protokollieren.\n\nVerwalte Standarddrinks, blende sie aus oder lege eigene an. Die Statistiken zeigen dir Verlauf, Wochenübersicht und Favoriten inklusive Promille-Trend.','Tap your favourite drinks in quick access to log them.\n\nManage default drinks, hide them or create your own. The stats show your timeline, weekly overview, favourites and the BAC trend.')}
+        rules={t('Tippe deine Lieblingsgetränke in der Schnellauswahl an, um sie zu protokollieren.\n\nVerwalte Standarddrinks, blende sie aus oder lege eigene an. Die Statistiken zeigen dir Verlauf, Wochenübersicht und Favoriten.\n\nDie Promille-Angabe in den Details ist nur eine grobe Rechenschätzung und kein Messwert. Sie sagt nichts darüber aus, ob du fahren darfst. Wer getrunken hat, fährt nicht.','Tap your favourite drinks in quick access to log them.\n\nManage default drinks, hide them or create your own. The stats show your timeline, weekly overview and favourites.\n\nThe BAC figure in the details is only a rough calculation, not a measurement. It says nothing about whether you are fit to drive. If you have been drinking, do not drive.')}
       />
       <InfoHint />
 
@@ -456,8 +482,8 @@ const DrinkCounter = () => {
                   <Text style={styles.summaryValue}>{calendarData.find(d=>formatDateKey(Date.now())===d.key)?.drinks || 0}</Text>
                 </View>
                 <View style={styles.summaryCard}>
-                  <Text style={styles.summaryLabel}>{t('Aktueller Pegel', 'Current BAC')}</Text>
-                  <Text style={styles.summaryValue}>{estimatedPromille.toFixed(2)}</Text>
+                  <Text style={styles.summaryLabel}>{t('Schätzung', 'Estimate')}</Text>
+                  <Text style={styles.summaryValue}>{t('ca.', '≈')} {estimatedPromille.toFixed(1).replace('.', language === 'en' ? '.' : ',')} ‰</Text>
                 </View>
                 <View style={styles.summaryCard}>
                   <Text style={styles.summaryLabel}>{t('Trend', 'Trend')}</Text>
@@ -465,7 +491,8 @@ const DrinkCounter = () => {
                 </View>
               </View>
 
-              <Text style={styles.modalSubtitle}>{t('Promille-Verlauf (24h)', 'BAC trend (24h)')}</Text>
+              <Text style={styles.modalSubtitle}>{t('Geschätzter Verlauf (24h)', 'Estimated trend (24h)')}</Text>
+              <Text style={styles.disclaimer}>{DISCLAIMER(t)}</Text>
               {promilleTimeline.length === 0 ? (
                 <Text style={styles.modalHint}>{t('Noch keine Daten', 'No data yet')}</Text>
               ) : (
@@ -512,16 +539,20 @@ const DrinkCounter = () => {
 
 const styles = StyleSheet.create({
   background: { flex: 1 },
-  overlay: { ...StyleSheet.absoluteFillObject, backgroundColor: 'rgba(10,14,22,0.6)' },
-  scrollContent: { paddingHorizontal: 24, paddingTop: 96, paddingBottom: 120 },
+  overlay: { ...StyleSheet.absoluteFillObject },
+  scrollContent: { paddingHorizontal: 24, paddingTop: 84, paddingBottom: 120 },
   headerRow: { flexDirection: 'row', justifyContent: 'flex-start', alignItems: 'flex-start', marginBottom: 16 },
   screenTitle: { fontSize: 30, color: 'white', fontFamily: 'Manrope_700Bold' },
   screenSubtitle: { fontSize: 13, color: 'rgba(255,255,255,0.65)', marginTop: 4, fontFamily: 'Manrope_500Medium' },
   statsFab: { position: 'absolute', top: 56, alignSelf: 'center', backgroundColor: 'rgba(255,255,255,0.12)', borderRadius: 18, paddingVertical: 10, paddingHorizontal: 18, borderWidth: 1, borderColor: 'rgba(255,255,255,0.2)', zIndex: 2 },
   statsFabLabel: { color: 'white', fontSize: 13, fontFamily: 'Manrope_700Bold', letterSpacing: 0.6 },
+  headerPills: { flexDirection: 'row', gap: 8, marginTop: 14 },
+  headerPill: { borderRadius: 999, paddingVertical: 8, paddingHorizontal: 14, borderWidth: 1, borderColor: '#3A312A', backgroundColor: '#26201B' },
+  headerPillLabel: { color: '#F3ECE4', fontSize: 13, fontFamily: 'Manrope_700Bold' },
+  disclaimer: { color: '#A89A8C', fontSize: 11, lineHeight: 15, marginTop: 8, fontFamily: 'Manrope_500Medium' },
   profileFab: { position: 'absolute', top: 24, left: 16, backgroundColor: 'rgba(255,255,255,0.12)', borderRadius: 18, paddingVertical: 8, paddingHorizontal: 14, borderWidth: 1, borderColor: 'rgba(255,255,255,0.2)', zIndex: 10 },
   profileFabLabel: { color: 'white', fontSize: 12, fontFamily: 'Manrope_700Bold', letterSpacing: 0.6 },
-  bacCard: { backgroundColor: 'rgba(22,27,39,0.85)', borderRadius: 24, padding: 18, marginBottom: 28, borderWidth: 1, borderColor: 'rgba(255,255,255,0.06)' },
+  bacCard: { backgroundColor: '#26201B', borderRadius: 24, padding: 18, marginBottom: 28, borderWidth: 1, borderColor: '#3A312A' },
   bacHeaderRow: { flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center' },
   bacLabel: { color: 'rgba(255,255,255,0.65)', fontSize: 13, fontFamily: 'Manrope_500Medium' },
   bacValueRow: { flexDirection: 'row', justifyContent: 'space-between', alignItems: 'flex-end', marginTop: 6 },
@@ -533,14 +564,14 @@ const styles = StyleSheet.create({
   quickGrid: { flexDirection: 'row', flexWrap: 'wrap', justifyContent: 'flex-start', marginBottom: 20 },
   quickGridThreeCols: { },
   quickGridTwoCols: { },
-  quickTile: { borderRadius: 14, padding: 8, minHeight: 90, position: 'relative', justifyContent: 'flex-end', marginBottom: 12 },
+  quickTile: { backgroundColor: '#26201B', borderWidth: 1.5, borderRadius: 14, padding: 8, minHeight: 90, position: 'relative', justifyContent: 'flex-end', marginBottom: 12 },
   quickTileThree: { width: '33.3333%' },
   quickTileTwo: { width: '50%' },
   quickIcon: { fontSize: 22, marginBottom: 6 },
-  quickTitle: { color: '#1B1B1F', fontSize: 13, fontFamily: 'Manrope_700Bold' },
-  quickMeta: { color: 'rgba(27,27,31,0.65)', fontSize: 10, marginTop: 1 },
+  quickTitle: { color: '#F3ECE4', fontSize: 13, fontFamily: 'Manrope_700Bold' },
+  quickMeta: { color: '#A89A8C', fontSize: 10, marginTop: 1 },
   emptyQuickText: { color: 'rgba(255,255,255,0.5)', fontFamily: 'Manrope_500Medium', fontSize: 13 },
-  manageCard: { backgroundColor: 'rgba(18,21,31,0.9)', borderRadius: 22, padding: 18, borderWidth: 1, borderColor: 'rgba(255,255,255,0.06)', marginBottom: 36 },
+  manageCard: { backgroundColor: '#26201B', borderRadius: 22, padding: 18, borderWidth: 1, borderColor: 'rgba(255,255,255,0.06)', marginBottom: 36 },
   manageRow: { flexDirection: 'row', alignItems: 'flex-start', marginBottom: 14 },
   manageInfo: { flex: 1, gap: 6 },
   manageName: { color: 'white', fontFamily: 'Manrope_700Bold', fontSize: 15 },
@@ -588,7 +619,7 @@ const styles = StyleSheet.create({
   inlineRemoveChipText: { color: '#FF6A6A', fontSize: 12, fontFamily: 'Manrope_700Bold' },
   // modal
   modalOverlay: { flex: 1, backgroundColor: 'rgba(0,0,0,0.7)', alignItems: 'center', justifyContent: 'center', padding: 24 },
-  modalCard: { width: '100%', backgroundColor: 'rgba(15,15,18,0.96)', borderRadius: 18, padding: 16, borderWidth: 1, borderColor: 'rgba(255,255,255,0.06)' },
+  modalCard: { width: '100%', backgroundColor: '#26201B', borderRadius: 18, padding: 16, borderWidth: 1, borderColor: 'rgba(255,255,255,0.06)' },
   modalTitle: { color: 'white', fontSize: 18, fontFamily: 'Manrope_700Bold', marginBottom: 10 },
   formRow: { marginBottom: 12 },
   formInput: { borderRadius: 12, borderWidth: 1, borderColor: 'rgba(255,255,255,0.12)', color: 'white', paddingHorizontal: 12, paddingVertical: 10 },
