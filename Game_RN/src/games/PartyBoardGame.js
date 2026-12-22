@@ -11,6 +11,7 @@ import { View, Text, TouchableOpacity, StyleSheet, ScrollView, ImageBackground }
 import { VariablesContext } from "../../VariablesContext";
 import { appStyles } from "../../styles";
 import InfoText from "./sublements/InfoText";
+import { stripRedundantPrefix } from "../utils/promptText";
 import InfoHint from './sublements/InfoHint';
 
 const formatTemplate = (template, values = {}) => {
@@ -69,7 +70,7 @@ const TYPE_META = {
   truthOrDare: { icon: "🎯", backgroundColor: "rgba(72, 52, 92, 0.85)", borderColor: "rgba(204, 153, 255, 0.45)" },
   theOne: { icon: "🃏", backgroundColor: "rgba(54, 66, 105, 0.85)", borderColor: "rgba(124, 167, 255, 0.45)" },
   lounge: { icon: "💺", backgroundColor: "rgba(45, 57, 76, 0.85)", borderColor: "rgba(180, 190, 205, 0.3)" },
-  default: { icon: "•", backgroundColor: "rgba(24, 30, 44, 0.85)", borderColor: "rgba(255, 255, 255, 0.08)" },
+  default: { icon: "•", backgroundColor: "#302822", borderColor: "rgba(255, 255, 255, 0.08)" },
 };
 
 const FLAVOR = {
@@ -272,7 +273,7 @@ const PartyBoardGame = ({ navigation }) => {
 
   const promptText = useCallback((entry, fallback) => {
     if (!entry) return fallback;
-    return (lang === "en" && entry.content_en ? entry.content_en : entry.content) || fallback;
+    return stripRedundantPrefix((lang === "en" && entry.content_en ? entry.content_en : entry.content) || "") || fallback;
   }, [lang]);
 
   const [positions, setPositions] = useState(() => players.map(() => 0));
@@ -928,10 +929,10 @@ function ModalCard({ children }) {
 const styles = StyleSheet.create({
   container: { paddingHorizontal: 24, paddingBottom: 80 },
   centeredContainer: { flex: 1, alignItems: "center", justifyContent: "center", paddingHorizontal: 32 },
-  emptyTitle: { fontSize: 32, fontWeight: "700", color: "#FFFFFF", marginBottom: 12 },
-  emptySubtitle: { fontSize: 16, color: "rgba(255,255,255,0.8)", textAlign: "center" },
-  header: { marginTop: 32, marginBottom: 12 },
-  subtitle: { color: "rgba(255,255,255,0.7)", fontSize: 14, marginTop: 8, lineHeight: 20 },
+  emptyTitle: { fontSize: 32, fontFamily: "Manrope_700Bold", color: "#FFFFFF", marginBottom: 12 },
+  emptySubtitle: { fontSize: 16, color: "rgba(255,255,255,0.8)", textAlign: "center", fontFamily: "Manrope_500Medium" },
+  header: { marginTop: 84, marginBottom: 12 },
+  subtitle: { color: "rgba(255,255,255,0.7)", fontSize: 14, marginTop: 8, lineHeight: 20, fontFamily: "Manrope_500Medium" },
   roundBadge: {
     alignSelf: "flex-start",
     backgroundColor: "rgba(224,142,60,0.2)",
@@ -940,7 +941,7 @@ const styles = StyleSheet.create({
     paddingVertical: 6,
     marginBottom: 16,
   },
-  roundText: { color: "#E08E3C", fontWeight: "600", fontSize: 14 },
+  roundText: { color: "#E08E3C", fontFamily: "Manrope_600SemiBold", fontSize: 14 },
   card: {
     backgroundColor: "rgba(18, 22, 32, 0.85)",
     borderRadius: 18,
@@ -949,18 +950,18 @@ const styles = StyleSheet.create({
     borderWidth: 1,
     borderColor: "rgba(255,255,255,0.08)",
   },
-  cardTitle: { fontSize: 18, fontWeight: "700", color: "#FFFFFF", marginBottom: 4 },
+  cardTitle: { fontSize: 18, fontFamily: "Manrope_700Bold", color: "#FFFFFF", marginBottom: 4 },
   boardCard: { paddingBottom: 20 },
-  boardHint: { color: "rgba(255,255,255,0.65)", fontSize: 13, marginTop: 4, lineHeight: 18 },
+  boardHint: { color: "rgba(255,255,255,0.65)", fontSize: 13, marginTop: 4, lineHeight: 18, fontFamily: "Manrope_500Medium" },
   boardGrid: { marginTop: 12 },
   boardRow: { flexDirection: "row", marginBottom: 6 },
   boardCell: { flex: 1, borderRadius: 12, borderWidth: 1, padding: 6, marginHorizontal: 3, minHeight: 64 },
   boardCellEmpty: { flex: 1, marginHorizontal: 3, minHeight: 64, opacity: 0, backgroundColor: "transparent" },
-  boardIndex: { color: "rgba(255,255,255,0.5)", fontSize: 10, fontWeight: "600" },
+  boardIndex: { color: "rgba(255,255,255,0.5)", fontSize: 10, fontFamily: "Manrope_600SemiBold" },
   boardSymbolWrap: { flex: 1, alignItems: "center", justifyContent: "center" },
-  boardSymbol: { fontSize: 20 },
+  boardSymbol: { fontSize: 20, fontFamily: "Manrope_500Medium" },
   boardOccupants: { flexDirection: "row", flexWrap: "wrap", marginTop: 4, justifyContent: "center" },
-  boardEmptySlot: { color: "rgba(255,255,255,0.4)", fontSize: 10, textAlign: "center" },
+  boardEmptySlot: { color: "rgba(255,255,255,0.4)", fontSize: 10, textAlign: "center", fontFamily: "Manrope_500Medium" },
   boardCellActive: {
     borderColor: "#F6D58C",
     borderWidth: 2,
@@ -981,7 +982,7 @@ const styles = StyleSheet.create({
     justifyContent: "center",
     margin: 2,
   },
-  tokenText: { color: "#F8E5C5", fontWeight: "700", fontSize: 10 },
+  tokenText: { color: "#F8E5C5", fontFamily: "Manrope_700Bold", fontSize: 10 },
   legendRow: { flexDirection: "row", alignItems: "flex-start", marginBottom: 12 },
   legendSwatch: {
     width: 32,
@@ -992,19 +993,19 @@ const styles = StyleSheet.create({
     alignItems: "center",
     justifyContent: "center",
   },
-  legendIcon: { fontSize: 15 },
+  legendIcon: { fontSize: 15, fontFamily: "Manrope_500Medium" },
   legendTextBlock: { flex: 1 },
-  legendTitle: { color: "#FFFFFF", fontSize: 14, fontWeight: "600" },
-  legendBody: { color: "rgba(255,255,255,0.7)", fontSize: 12, lineHeight: 18, marginTop: 2 },
+  legendTitle: { color: "#FFFFFF", fontSize: 14, fontFamily: "Manrope_600SemiBold" },
+  legendBody: { color: "rgba(255,255,255,0.7)", fontSize: 12, lineHeight: 18, marginTop: 2, fontFamily: "Manrope_500Medium" },
   scoreCard: {
-    backgroundColor: "rgba(12,16,26,0.9)",
+    backgroundColor: "#26201B",
     borderRadius: 18,
     borderWidth: 1,
     borderColor: "rgba(255,255,255,0.06)",
     padding: 18,
     marginBottom: 18,
   },
-  scoreTitle: { color: "#FFFFFF", fontSize: 18, fontWeight: "700", marginBottom: 12 },
+  scoreTitle: { color: "#FFFFFF", fontSize: 18, fontFamily: "Manrope_700Bold", marginBottom: 12 },
   scoreRow: {
     flexDirection: "row",
     justifyContent: "space-between",
@@ -1016,43 +1017,43 @@ const styles = StyleSheet.create({
   scoreRowActive: { backgroundColor: "rgba(224,142,60,0.12)", borderRadius: 12, borderBottomWidth: 0, paddingHorizontal: 12 },
   scoreNameColumn: { flex: 1 },
   scoreValueColumn: { alignItems: "flex-end" },
-  scoreName: { color: "#FFFFFF", fontSize: 15, fontWeight: "600" },
-  scorePosition: { color: "rgba(255,255,255,0.55)", fontSize: 12, marginTop: 2 },
-  scoreValue: { color: "rgba(224,142,60,0.85)", fontSize: 13 },
+  scoreName: { color: "#FFFFFF", fontSize: 15, fontFamily: "Manrope_600SemiBold" },
+  scorePosition: { color: "rgba(255,255,255,0.55)", fontSize: 12, marginTop: 2, fontFamily: "Manrope_500Medium" },
+  scoreValue: { color: "rgba(224,142,60,0.85)", fontSize: 13, fontFamily: "Manrope_500Medium" },
   logCard: {
-    backgroundColor: "rgba(12,16,26,0.9)",
+    backgroundColor: "#26201B",
     borderRadius: 18,
     borderWidth: 1,
     borderColor: "rgba(255,255,255,0.06)",
     padding: 18,
     marginBottom: 42,
   },
-  logEntry: { color: "rgba(255,255,255,0.75)", fontSize: 13, marginBottom: 6 },
-  logEmpty: { color: "rgba(255,255,255,0.45)", fontSize: 13 },
+  logEntry: { color: "rgba(255,255,255,0.75)", fontSize: 13, marginBottom: 6, fontFamily: "Manrope_500Medium" },
+  logEmpty: { color: "rgba(255,255,255,0.45)", fontSize: 13, fontFamily: "Manrope_500Medium" },
   overlayBackdrop: {
     position: "absolute",
     top: 0,
     left: 0,
     right: 0,
     bottom: 0,
-    backgroundColor: "rgba(8,12,20,0.85)",
+    backgroundColor: "rgba(20,16,14,0.88)",
     justifyContent: "center",
   },
   overlayScroll: { paddingHorizontal: 24, paddingVertical: 40, flexGrow: 1, justifyContent: "center" },
   overlayCard: {
     width: "100%",
-    backgroundColor: "rgba(24,30,44,0.97)",
+    backgroundColor: "#26201B",
     borderRadius: 26,
     padding: 24,
     borderWidth: 1,
     borderColor: "rgba(224,142,60,0.4)",
   },
-  overlayTitle: { color: "#FFFFFF", fontSize: 20, fontWeight: "800", marginBottom: 8 },
-  overlaySubtitle: { color: "#E08E3C", fontSize: 15, fontWeight: "600", marginBottom: 10 },
-  overlayBody: { color: "rgba(255,255,255,0.88)", fontSize: 15, lineHeight: 21, marginBottom: 4 },
-  overlayFootnote: { marginTop: 10, color: "rgba(224,142,60,0.85)", fontSize: 12 },
+  overlayTitle: { color: "#FFFFFF", fontSize: 20, fontFamily: "Manrope_800ExtraBold", marginBottom: 8 },
+  overlaySubtitle: { color: "#E08E3C", fontSize: 15, fontFamily: "Manrope_600SemiBold", marginBottom: 10 },
+  overlayBody: { color: "rgba(255,255,255,0.88)", fontSize: 15, lineHeight: 21, marginBottom: 4, fontFamily: "Manrope_500Medium" },
+  overlayFootnote: { marginTop: 10, color: "rgba(224,142,60,0.85)", fontSize: 12, fontFamily: "Manrope_500Medium" },
   overlayButton: { marginTop: 20, backgroundColor: "#E08E3C", borderRadius: 18, paddingVertical: 12, alignItems: "center" },
-  overlayButtonText: { color: "#1F1712", fontSize: 16, fontWeight: "700" },
+  overlayButtonText: { color: "#1F1712", fontSize: 16, fontFamily: "Manrope_700Bold" },
   playerButtonWrap: { flexDirection: "row", flexWrap: "wrap", gap: 10, marginTop: 16 },
   playerButton: {
     backgroundColor: "rgba(255,255,255,0.1)",
@@ -1062,7 +1063,7 @@ const styles = StyleSheet.create({
     paddingHorizontal: 16,
     paddingVertical: 10,
   },
-  playerButtonText: { color: "#F5E9D7", fontSize: 14, fontWeight: "700" },
+  playerButtonText: { color: "#F5E9D7", fontSize: 14, fontFamily: "Manrope_700Bold" },
 });
 
 export default PartyBoardGame;

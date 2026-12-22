@@ -11,6 +11,7 @@ import {
 import InfoText from './sublements/InfoText';
 import { VariablesContext } from '../../VariablesContext';
 import { useTranslation } from '../i18n';
+import { stripRedundantPrefix } from '../utils/promptText';
 
 import { buildTheOneDeck } from './sublements/theOneDeckBuilder';
 import HandleFeedback from './sublements/HandleFeedBack';
@@ -79,17 +80,6 @@ const buildWheelPools = (rawPrompts = []) => {
 
 // Vorspann, den das Kategorie-Etikett schon zeigt („Regel: …“, „Abstimmung: …“). „Nicht vorlesen“
 // bleibt stehen, weil es eine Anweisung an die Person mit dem Handy ist.
-const REDUNDANT_PREFIX = /^(Regel|Rule|Abstimmung|Vote|Kategorie|Category|Challenge|Chug|Mutprobe|Herausforderung|Mini-[Cc]ompetition|Battle|1v1|Schätzen|Estimate|Erklären|Explain|Quiz|Reimrunde|Rhyme round|Shot|Solo [Mm]ime|Team [Cc]harades|Fake News)\s*:\s*/;
-
-const stripRedundantPrefix = (text) => {
-  if (typeof text !== 'string') return '';
-  const stripped = text
-    .replace(REDUNDANT_PREFIX, '')
-    // Duellkarten bekommen „Duell: A vs. B — “ vorangestellt, danach steht oft noch ein Vorspann
-    .replace(/(—\s*)(Mini-[Cc]ompetition|1v1|Challenge|Battle|Herausforderung)\s*:\s*/, '$1');
-  return stripped.length > 0 ? stripped.charAt(0).toUpperCase() + stripped.slice(1) : text;
-};
-
 const mentionsDrinking = (text) => /trink|schluck|nipp|drink|sip/i.test(text || '');
 
 const buildDisplayText = (entry, language, startingPlayer) => {
