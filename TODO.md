@@ -39,7 +39,7 @@ Stand: 22.12.2026. Ganz oben stehen die offenen Schritte in der richtigen Reihen
 
 ## Antworten auf deine Fragen
 
-**Muss die App noch in den 14-Tage-Test?** Nein. The One liegt im alten Entwicklerkonto (angelegt vor dem 13.11.2023), dort gilt die Pflicht zu 12 Testern über 14 Tage nicht. Kein geschlossener Test, keine Testergruppe. Updates gehen in den internen Test und nach deinem OK in die Produktion.
+**Muss die App noch in den 14-Tage-Test?** Nein. The One ist im Konto „BendlerStudios“ schon in Produktion, der Test ist nur vor der ersten Produktionsfreigabe Pflicht. Kein geschlossener Test, keine Testergruppe. Updates gehen in den internen Test und nach deinem OK in die Produktion.
 
 **Kennungen:** Android `com.felsbend.Trinkspiel_RN` bleibt (Pubology öffnet The One darüber). Neues bekommt `de.bendlerstudios.…`.
 
