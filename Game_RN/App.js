@@ -497,38 +497,7 @@ export default function App() {
             <Stack.Screen name="SecretMission" component={G.SecretMission} />
           </Stack.Navigator>
         </NavigationContainer>
-        <LanguageToggle />
       </View>
     </VariablesContext.Provider>
   );
 }
-
-const LanguageToggle = () => {
-  const { language, setLanguage } = useContext(VariablesContext);
-  const toggleLanguage = () => setLanguage((prev) => (prev === "de" ? "en" : "de"));
-  return (
-    <TouchableOpacity style={languageStyles.toggle} onPress={toggleLanguage} activeOpacity={0.8}>
-      <Text style={languageStyles.toggleLabel}>{language === "de" ? "DE" : "EN"}</Text>
-    </TouchableOpacity>
-  );
-};
-
-const languageStyles = StyleSheet.create({
-  toggle: {
-    position: "absolute",
-    bottom: 24,
-    right: 24,
-    backgroundColor: "rgba(0,0,0,0.75)",
-    paddingHorizontal: 16,
-    paddingVertical: 10,
-    borderRadius: 24,
-    borderWidth: 1,
-    borderColor: "rgba(255,255,255,0.6)",
-  },
-  toggleLabel: {
-    color: "#fff",
-    fontWeight: "bold",
-    fontSize: 14,
-    letterSpacing: 1,
-  },
-});

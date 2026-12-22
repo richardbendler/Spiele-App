@@ -1,630 +1,255 @@
 import React, { useState, useContext, useMemo, useCallback } from 'react';
-import {
-  View,
-  Text,
-  StyleSheet,
-  TouchableOpacity,
-  ScrollView,
-  useWindowDimensions,
-  Linking,
-  Alert,
-} from 'react-native';
+import { View, Text, StyleSheet, TouchableOpacity, ScrollView, useWindowDimensions, Linking, Modal, Pressable } from 'react-native';
+import { MaterialCommunityIcons } from '@expo/vector-icons';
+import { initialWindowMetrics } from 'react-native-safe-area-context';
 import { STORE_URL, rateLabel } from '../utils/rating';
 import { VariablesContext } from '../../VariablesContext';
 import { useTranslation } from '../i18n';
+import { colors, fonts, radius } from '../theme';
 
-const CARD_BG = 'rgba(18,14,12,0.96)';
-// Stable keys used across app
-const translationKeyMap = {
-  'The One': 'theOne',
-  Skala: 'skala',
-  Kingscup: 'kingscup',
-  Schoeneberg: 'schoeneberg',
-  'Geheime Mission': 'secretMission',
-  MaexchenGame: 'maexchen',
-  SpinTheBottle: 'spinTheBottle',
-  Top10: 'top10',
-  ManyQuestionsGame: 'manyQuestions',
-  WerWuerde: 'whoWould',
-  IchHabNochNie: 'neverHaveIEver',
-  '6by6': 'sixBySix',
-  Activity: 'activity',
-  Getraenkezaehler: 'drinkCounter',
-  HorseRace: 'horseRace',
-  Kopfpoker: 'kopfpoker',
-  PartyBoardGame: 'partyBoard',
+const SAFE = initialWindowMetrics?.insets ?? { top: 0, bottom: 0 };
+
+// Reihenfolge der Spiele. key = interner Name, i18n = Schlüssel in mainMenu.games, route = Ziel
+const GAMES = [
+  { key: 'The One', i18n: 'theOne', icon: 'cards-outline', drink: 3, social: 3, route: 'AddPlayer', params: { nextGame: 'PicoloGame', showScales: true } },
+  { key: 'Kingscup', i18n: 'kingscup', icon: 'crown-outline', drink: 3, social: 1, route: 'Kingscup' },
+  { key: 'HorseRace', i18n: 'horseRace', icon: 'horse-variant', drink: 4, social: 1, route: 'HorseRace' },
+  { key: 'ManyQuestionsGame', i18n: 'manyQuestions', icon: 'comment-question-outline', drink: 1, social: 4, route: 'PreGameSettings', params: { nextGame: 'ManyQuestionsGame' } },
+  { key: 'WerWuerde', i18n: 'whoWould', icon: 'hand-pointing-right', drink: 3, social: 3, route: 'PreGameSettings', params: { nextGame: 'WhoWouldLikelyGame' } },
+  { key: 'IchHabNochNie', i18n: 'neverHaveIEver', icon: 'hand-back-left-outline', drink: 2, social: 3, route: 'PreGameSettings', params: { nextGame: 'NeverHaveIEverGame' } },
+  { key: 'SpinTheBottle', i18n: 'spinTheBottle', icon: 'bottle-wine-outline', drink: 3, social: 3, route: 'PreGameSettings', params: { nextGame: 'SpinTheBottle' } },
+  { key: 'MaexchenGame', i18n: 'maexchen', icon: 'dice-multiple-outline', drink: 3, social: 1, route: 'MaexchenGame' },
+  { key: 'Schoeneberg', i18n: 'schoeneberg', icon: 'swap-vertical', drink: 4, social: 1, route: 'Schoeneberg' },
+  { key: 'Geheime Mission', i18n: 'secretMission', icon: 'incognito', drink: 2, social: 3, route: 'SecretMission' },
+  { key: '6by6', i18n: 'sixBySix', icon: 'view-grid-outline', drink: 5, social: 1, route: 'SixBySixGame' },
+  { key: 'PartyBoardGame', i18n: 'partyBoard', icon: 'map-marker-path', drink: 2, social: 3, route: 'AddPlayer', params: { nextGame: 'PartyBoardGame', showScales: false } },
+];
+
+// Kurze Zeile unter dem Namen
+const TAGLINES = {
+  de: {
+    theOne: 'Aufgaben, Fragen und Regeln für alle',
+    kingscup: 'Der Kartenklassiker, ganz ohne Karten',
+    horseRace: 'Wettet Schlucke auf euer Pferd',
+    manyQuestions: 'Gib das Handy der passenden Person',
+    whoWould: 'Auf drei zeigen alle gleichzeitig',
+    neverHaveIEver: 'Wer es schon getan hat, trinkt',
+    spinTheBottle: 'Drehen, dann Wahrheit oder Pflicht',
+    maexchen: 'Würfeln und bluffen',
+    schoeneberg: 'Höher, niedriger oder gleich?',
+    secretMission: 'Jede Person bekommt einen geheimen Auftrag',
+    sixBySix: '36 Karten, reihum aufdecken',
+    partyBoard: 'Würfel-Brettspiel mit Challenges',
+  },
+  en: {
+    theOne: 'Tasks, questions and rules for everyone',
+    kingscup: 'The card classic, no cards needed',
+    horseRace: 'Bet sips on your horse',
+    manyQuestions: 'Pass the phone to whoever fits',
+    whoWould: 'On three, everyone points',
+    neverHaveIEver: 'If you have done it, you drink',
+    spinTheBottle: 'Spin, then truth or dare',
+    maexchen: 'Roll the dice and bluff',
+    schoeneberg: 'Higher, lower or equal?',
+    secretMission: 'Everyone gets a secret task',
+    sixBySix: '36 cards, flip them in turn',
+    partyBoard: 'Dice board game with challenges',
+  },
 };
 
-const navigationMap = {
-  'The One': 'AddPlayer',
-  Kingscup: 'Kingscup',
-  MaexchenGame: 'MaexchenGame',
-  SpinTheBottle: 'SpinTheBottle',
-  ManyQuestionsGame: 'ManyQuestionsGame',
-  WerWuerde: 'WhoWouldLikelyGame',
-  IchHabNochNie: 'NeverHaveIEverGame',
-  Schoeneberg: 'Schoeneberg',
-  'Geheime Mission': 'SecretMission',
-  '6by6': 'SixBySixGame',
-  Getraenkezaehler: 'DrinkCounter',
-  HorseRace: 'HorseRace',
-  PartyBoardGame: 'AddPlayer',
+// Einige Spiele haben ihren Text nicht in i18n oder unter anderem Schlüssel
+const OVERRIDES = {
+  de: {
+    manyQuestions: { title: '100 Fragen', description: 'Eine Person liest die Aussage leise und gibt das Handy verdeckt an die Person weiter, auf die sie am besten passt. Die kann weitergeben oder annehmen. Wer annimmt, liest vor und trinkt.' },
+    maexchen: { title: 'Mäxchen', description: 'Der Würfelbluff-Klassiker: verdeckt würfeln, eine Zahl ansagen, die höher ist als die letzte, und hoffen, dass niemand zweifelt. Das Handy ersetzt Würfel und Becher.' },
+    schoeneberg: { title: 'Schöneberg', description: 'Höher, niedriger oder gleich? Legt Karten an die Reihen an. Drei Treffer in Folge, dann ist die nächste Person dran. Ein Fehler leert die Reihe, und du trinkst so viele Schlucke, wie Karten drin lagen.' },
+    whoWould: { title: 'Wer würde am ehesten' },
+    neverHaveIEver: { title: 'Ich hab noch nie' },
+    secretMission: { title: 'Geheime Mission' },
+  },
+  en: {
+    manyQuestions: { title: '100 Questions', description: 'One person reads the statement silently and passes the phone face down to whoever it fits best. They can pass it on or accept. Whoever accepts reads it aloud and drinks.' },
+    maexchen: { title: 'Mäxchen', description: 'The classic dice bluff: roll in secret, announce a number higher than the last one and hope nobody doubts you. The phone replaces dice and cup.' },
+    schoeneberg: { title: 'Schöneberg', description: 'Higher, lower or equal? Add cards to the rows. Three right in a row and it is the next person\'s turn. One mistake clears the row, and you drink one sip per card in it.' },
+    whoWould: { title: 'Who Would Most Likely' },
+    neverHaveIEver: { title: 'Never Have I Ever' },
+    secretMission: { title: 'Secret Mission' },
+  },
 };
 
-const GAME_STYLE_MAP = {
-  'The One': { icon: '✨', accent: '#F5C26B' },
-  Skala: { icon: '📊', accent: '#7AC1B2' },
-  Kingscup: { icon: '👑', accent: '#B784D7' },
-  Schoeneberg: { icon: '🏙️', accent: '#F08974' },
-  MaexchenGame: { icon: '🎲', accent: '#F3AE82' },
-  SpinTheBottle: { icon: '🍾', accent: '#6FC3C3' },
-  Top10: { icon: '🔟', accent: '#EF8A9C' },
-  ManyQuestionsGame: { icon: '❓', accent: '#C2E76E' },
-  IchHabNochNie: { icon: '🙅', accent: '#EF8A9C' },
-  WerWuerde: { icon: '👉', accent: '#A5B4FF' },
-  '6by6': { icon: '🎯', accent: '#FFCF70' },
-  Activity: { icon: '🎭', accent: '#FF9F7A' },
-  Getraenkezaehler: { icon: '🥤', accent: '#E5C185' },
-  HorseRace: { icon: '🐎', accent: '#88D4A3' },
-  Kopfpoker: { icon: '🧠', accent: '#CFA1E6' },
-  PartyBoardGame: { icon: '⭐', accent: '#FFD166' },
-  'Geheime Mission': { icon: '🕵️', accent: '#7AC1B2' },
-};
-
-const DEFAULT_CARD_STYLE = { icon: '🎮', accent: '#E5C185' };
-
-const TitleNoWordBreak = ({ text, style }) => {
-  const words = String(text || '').split(' ');
-  return (
-    <Text style={style}>
-      {words.map((w, i) => (
-        <Text key={i}>
-          {w}
-          {i < words.length - 1 ? ' ' : ''}
-        </Text>
-      ))}
-    </Text>
-  );
-};
+const Dots = ({ value }) => (
+  <View style={styles.dots}>
+    {[0, 1, 2, 3, 4].map((i) => (
+      <View key={i} style={[styles.dot, i < value && styles.dotOn]} />
+    ))}
+  </View>
+);
 
 function MainMenu({ navigation }) {
   const { language } = useContext(VariablesContext);
   const { t } = useTranslation();
-  const { width: windowWidth } = useWindowDimensions();
+  const de = language === 'de';
+  const { width } = useWindowDimensions();
+  const columns = width >= 760 ? 2 : 1;
+  const [selected, setSelected] = useState(null);
 
-  const commonCopy = useMemo(() => t('common'), [t]);
-  const gamesCopy = useMemo(() => t('mainMenu.games'), [t]);
-  const newBadgeLabel = language === 'de' ? 'NEU' : 'NEW';
-
-  const gridLayout = useMemo(() => {
-    const horizontalPadding = 32;
-    const availableWidth = Math.max(windowWidth - horizontalPadding, 0);
-    const maxCardWidth = windowWidth >= 1024 ? 320 : 260;
-
-    let columns = 1;
-    if (windowWidth >= 1200) columns = 4;
-    else if (windowWidth >= 900) columns = 3;
-    else if (windowWidth >= 360) columns = 2; // revert: phones use 2 columns
-
-    const gap = columns > 1 ? 12 : 0;
-    let cardWidth =
-      columns === 1 ? Math.min(availableWidth, maxCardWidth) : (availableWidth - gap * (columns - 1)) / columns;
-    cardWidth = Math.min(cardWidth, maxCardWidth) || maxCardWidth;
-    return { columns, cardWidth, gap, availableWidth };
-  }, [windowWidth]);
-  const isSingleColumnLayout = gridLayout.columns === 1;
-
-  const cardGridDynamicStyle = {
-    marginHorizontal: gridLayout.columns > 1 ? -(gridLayout.gap / 2) : 0,
-    justifyContent:
-      isSingleColumnLayout || gridLayout.cardWidth * gridLayout.columns + gridLayout.gap * (gridLayout.columns - 1) < gridLayout.availableWidth
-        ? 'center'
-        : 'flex-start',
-  };
-
-  const cardDynamicStyle = {
-    width: gridLayout.cardWidth,
-    marginHorizontal: gridLayout.columns > 1 ? gridLayout.gap / 2 : 0,
-    alignSelf: isSingleColumnLayout ? 'center' : 'flex-start',
-  };
-
-  const footerDynamicStyle = isSingleColumnLayout ? styles.cardFooterRowFullWidth : null;
-  const startChipDynamicStyle = isSingleColumnLayout ? styles.startChipFullWidth : null;
-
-  // Show stars based on (x/5) in the param string
-  const renderParameterStars = (paramText, accentColor) => {
-    if (!paramText || typeof paramText !== 'string') return null;
-    const matches = Array.from(paramText.matchAll(/\((\d)\/5\)/g)).map((m) => Number(m[1]));
-    const labels = language === 'de' ? ['Trinklevel', 'Kennenlernen'] : ['Drink level', 'Getting to know'];
-    const rows = [];
-    const toStars = (n) => {
-      const full = Math.max(0, Math.min(5, Number(n) || 0));
-      return new Array(5).fill(0).map((_, i) => (
-        <Text key={i} style={i < full ? styles.star : styles.starDim}>★</Text>
-      ));
-    };
-    if (matches.length >= 2) {
-      rows.push(
-        <View key="row1" style={styles.paramRow}>
-          <Text style={styles.paramLabel}>{labels[0]}:</Text>
-          <View style={styles.paramStars}>{toStars(matches[0])}</View>
-        </View>,
-      );
-      rows.push(
-        <View key="row2" style={styles.paramRow}>
-          <Text style={styles.paramLabel}>{labels[1]}:</Text>
-          <View style={styles.paramStars}>{toStars(matches[1])}</View>
-        </View>,
-      );
-      return rows;
-    }
-    return <Text style={styles.gameMeta}>{paramText}</Text>;
-  };
-
-  // Localized titles/descriptions/parameters
-  const gameDescriptions = useMemo(() => {
-    const entries = {};
-    Object.entries(translationKeyMap).forEach(([legacyKey, translationKey]) => {
-      const copy = gamesCopy?.[translationKey] ?? {};
-      entries[legacyKey] = {
-        title: copy.title ?? legacyKey,
-        parameters: copy.parameters ?? '',
-        description: copy.description ?? '',
-      };
-    });
-
-    if (entries.ManyQuestionsGame) entries.ManyQuestionsGame.title = language === 'de' ? '100 Fragen' : '100 Questions';
-    if (entries.MaexchenGame) entries.MaexchenGame.title = 'Mäxchen';
-    if (entries.Schoeneberg) entries.Schoeneberg.title = 'Schöneberg';
-
-    // Fix titles for specific games per language
-    if (entries.WerWuerde) {
-      entries.WerWuerde.title = language === 'en' ? 'Who Would Most Likely' : 'Wer würde am ehesten';
-    }
-    if (entries.IchHabNochNie) {
-      // Ensure spacing in German and proper English title in en
-      entries.IchHabNochNie.title = language === 'en' ? 'Never Have I Ever' : 'Ich hab noch nie';
-    }
-    if (entries['Geheime Mission']) {
-      entries['Geheime Mission'].title = language === 'en' ? 'Secret Mission' : 'Geheime Mission';
-    }
-
-    // Defaults
-    Object.keys(entries).forEach((k) => {
-      if (!entries[k].description) entries[k].description = language === 'de' ? 'Mehr Infos folgen bald.' : 'More info coming soon.';
-    });
-
-    // Ensure Schöneberg + Mäxchen have parameters and useful desc
-    if (entries.Schoeneberg) {
-      entries.Schoeneberg.parameters = language === 'de'
-        ? 'Trinklevel: (2/5)\nKennenlernen: (3/5)'
-        : 'Drink level: (2/5)\nGetting to know: (3/5)';
-      entries.Schoeneberg.description = language === 'de'
-        ? 'Ausgefallene Bars, Cafés und Geschichten aus Berlins buntestem Kiez.'
-        : "Quirky bars, cafés and stories from Berlin's most colorful district.";
-    }
-    if (entries.MaexchenGame) {
-      entries.MaexchenGame.parameters = language === 'de'
-        ? 'Trinklevel: (2/5)\nKennenlernen: (2/5)'
-        : 'Drink level: (2/5)\nGetting to know: (2/5)';
-      entries.MaexchenGame.description = language === 'de'
-        ? 'Der klassische Würfelbluff. Lest die Regeln im Spiel und legt direkt los.'
-        : 'Classic dice-bluff game. Read the rules in-game and start right away.';
-    }
-
-    // Ensure 100 Fragen (ManyQuestionsGame) has parameters and description
-    if (entries.ManyQuestionsGame) {
-      entries.ManyQuestionsGame.parameters = language === 'de'
-        ? 'Trinklevel: (2/5)\nKennenlernen: (4/5)'
-        : 'Drink level: (2/5)\nGetting to know: (4/5)';
-      entries.ManyQuestionsGame.description = language === 'de'
-        ? '100 spannende Fragen: zeigt auf die passende Person oder diskutiert gemeinsam — perfekt zum Auflockern.'
-        : '100 engaging prompts: point to who fits best or discuss together — great for breaking the ice.';
-    }
-
-    // Ensure Ich hab noch nie has parameters and description
-    if (entries.IchHabNochNie) {
-      entries.IchHabNochNie.parameters = language === 'de'
-        ? 'Trinklevel: (2/5)\nKennenlernen: (3/5)'
-        : 'Drink level: (2/5)\nGetting to know: (3/5)';
-      entries.IchHabNochNie.description = language === 'de'
-        ? 'Zieh eine Aussage und wer es schon gemacht hat, trinkt. Kurze, lockere Runden für zwischendurch.'
-        : 'Draw a statement and everyone who has done it drinks. Quick, light rounds in between.';
-    }
-
-    // Normalize parameters for all remaining games
-    const makeParams = (d, k) => (
-      language === 'de'
-        ? `Trinklevel: (${d}/5)\nKennenlernen: (${k}/5)`
-        : `Drink level: (${d}/5)\nGetting to know: (${k}/5)`
-    );
-    const targetParams = {
-      'The One': [2, 3],
-      Kingscup: [3, 3],
-      SpinTheBottle: [2, 4],
-      HorseRace: [4, 2],
-      WerWuerde: [2, 4],
-      Schoeneberg: [2, 3],
-      'Geheime Mission': [1, 3],
-      '6by6': [5, 1],
-      PartyBoardGame: [3, 3],
-      Skala: [2, 4],
-      Activity: [1, 4],
-      Top10: [1, 4],
-      Kopfpoker: [2, 3],
-    };
-    Object.entries(targetParams).forEach(([k, [d, g]]) => {
-      if (entries[k]) entries[k].parameters = makeParams(d, g);
-    });
-
-    // Ensure WhoWould fallback exists (defensive)
-    entries.WerWuerde = entries.WerWuerde ?? { title: language === 'en' ? 'Who Would Most Likely' : 'Wer würde am ehesten' };
-    return entries;
-  }, [gamesCopy, language]);
-
-  const allGameCards = useMemo(() => {
-    return Object.keys(translationKeyMap).map((legacyKey) => {
-      const entry = gameDescriptions[legacyKey] ?? {};
-      const style = GAME_STYLE_MAP[legacyKey] ?? DEFAULT_CARD_STYLE;
-      const hasTarget = !!navigationMap[legacyKey];
+  const games = useMemo(() => {
+    const copy = t('mainMenu.games') || {};
+    const lang = de ? 'de' : 'en';
+    return GAMES.map((g) => {
+      const base = copy[g.i18n] || {};
+      const o = OVERRIDES[lang][g.i18n] || {};
       return {
-        key: legacyKey,
-        title: entry.title,
-        parameters: entry.parameters,
-        description: entry.description,
-        isNew: legacyKey === 'Getraenkezaehler',
-        isComingSoon: !hasTarget,
-        icon: style.icon,
-        accent: style.accent,
+        ...g,
+        title: o.title || base.title || g.key,
+        description: o.description || base.description || '',
+        tagline: TAGLINES[lang][g.i18n] || '',
       };
     });
-  }, [gameDescriptions]);
+  }, [t, de]);
 
-  const drinkCounterCard = useMemo(() => allGameCards.find((g) => g.key === 'Getraenkezaehler'), [allGameCards]);
+  const start = useCallback((g) => {
+    setSelected(null);
+    navigation.navigate(g.route, g.params);
+  }, [navigation]);
 
-  // Requested custom order
-  const sortedGameCards = useMemo(() => {
-    const filtered = allGameCards.filter((g) => g.key !== 'Getraenkezaehler');
-    const desiredOrder = [
-      'The One',
-      'Kingscup',
-      'HorseRace',
-      'ManyQuestionsGame',
-      'WerWuerde',
-      'IchHabNochNie',
-      'SpinTheBottle',
-      'MaexchenGame',
-      'Schoeneberg',
-      'Geheime Mission',
-      '6by6',
-      'PartyBoardGame',
-    ];
-    const inOrder = desiredOrder.map((k) => filtered.find((g) => g.key === k)).filter(Boolean);
-    const remaining = filtered.filter((g) => !desiredOrder.includes(g.key));
-    return [...inOrder, ...remaining];
-  }, [allGameCards]);
-
-  const [expandedKey, setExpandedKey] = useState(null);
-  const toggleExpand = useCallback((key) => setExpandedKey((p) => (p === key ? null : key)), []);
-
-  const startGame = useCallback(
-    (gameKey) => {
-      const routeName = navigationMap[gameKey];
-      if (!routeName) return;
-      if (gameKey === 'PartyBoardGame') {
-        navigation.navigate('AddPlayer', { nextGame: 'PartyBoardGame', showScales: false });
-        return;
-      }
-      if (routeName === 'AddPlayer') {
-        // Picolo: Spieler hinzufügen + Slider auf Vorschaltseite (AddPlayer)
-        navigation.navigate('AddPlayer', { nextGame: 'PicoloGame', showScales: true });
-        return;
-      }
-      // Für Kartenspiele: Vorschaltseite mit nur Slidern
-      if (['ManyQuestionsGame', 'WhoWouldLikelyGame', 'NeverHaveIEverGame', 'SpinTheBottle'].includes(routeName)) {
-        navigation.navigate('PreGameSettings', { nextGame: routeName });
-        return;
-      }
-      navigation.navigate(routeName);
-    },
-    [navigation],
-  );
-
-  const renderGameCard = (game) => {
-  const accentColor = game.accent || DEFAULT_CARD_STYLE.accent;
-  const cardContainerStyles = [styles.gameCard, cardDynamicStyle, styles.gameCardCompact];
-  const cardTopRowStyles = [styles.cardTopRow, styles.cardTopRowCompact];
-  const cardIconWrapperStyles = [styles.cardIconWrapper, styles.cardIconWrapperCompact, { backgroundColor: `${accentColor}26`, borderColor: `${accentColor}88` }];
-  const dimStyle = game.isComingSoon ? styles.gameCardDim : null;
   return (
-    <View key={game.key} style={[...cardContainerStyles, dimStyle]}>
-      <TouchableOpacity style={cardTopRowStyles} onPress={() => toggleExpand(game.key)} activeOpacity={0.9}>
-        <View style={cardIconWrapperStyles}>
-          <Text style={styles.cardIcon}>{game.icon}</Text>
+    <View style={styles.root}>
+      <ScrollView contentContainerStyle={[styles.scroll, { paddingTop: SAFE.top + 16, paddingBottom: SAFE.bottom + 32 }]} showsVerticalScrollIndicator={false}>
+        <View style={styles.topRow}>
+          <TouchableOpacity onPress={() => navigation.goBack()} style={styles.backButton} accessibilityLabel={de ? 'Zurück' : 'Back'} hitSlop={10}>
+            <MaterialCommunityIcons name="chevron-left" size={28} color={colors.text} />
+          </TouchableOpacity>
+          <Text style={styles.brand}>PUBOLOGY</Text>
         </View>
-        <View style={styles.cardHeaderContent}>
-          <View style={styles.cardTitleRow}>
-            <TitleNoWordBreak text={game.title} style={styles.gameTitleFull} />
-            {game.isNew ? (
-              <View style={[styles.newBadge, { backgroundColor: `${accentColor}26`, borderColor: `${accentColor}80` }]}>
-                <Text style={[styles.cardBadgeText, { color: accentColor }]}>{newBadgeLabel}</Text>
+        <Text style={styles.title}>{de ? 'Spiele' : 'Games'}</Text>
+        <Text style={styles.subtitle}>
+          {de ? 'Tippt auf ein Spiel, um zu sehen, wie es geht.' : 'Tap a game to see how it works.'}
+        </Text>
+
+        <TouchableOpacity style={styles.counter} onPress={() => navigation.navigate('DrinkCounter')} activeOpacity={0.85}>
+          <View style={[styles.iconTile, styles.iconTileAccent]}>
+            <MaterialCommunityIcons name="cup-outline" size={22} color={colors.onAccent} />
+          </View>
+          <View style={styles.rowText}>
+            <Text style={styles.rowTitle}>{de ? 'Getränkezähler' : 'Drink counter'}</Text>
+            <Text style={styles.rowTagline}>{de ? 'Eigene Getränke im Blick behalten' : 'Keep track of your own drinks'}</Text>
+          </View>
+          <MaterialCommunityIcons name="chevron-right" size={22} color={colors.faint} />
+        </TouchableOpacity>
+
+        <View style={[styles.grid, columns === 2 && styles.gridTwo]}>
+          {games.map((g) => (
+            <TouchableOpacity
+              key={g.key}
+              style={[styles.row, columns === 2 && styles.rowHalf]}
+              onPress={() => setSelected(g)}
+              activeOpacity={0.85}
+            >
+              <View style={styles.iconTile}>
+                <MaterialCommunityIcons name={g.icon} size={22} color={colors.accent} />
               </View>
-            ) : null}
-          </View>
-        </View>
-        <Text style={[styles.chevron]}>›</Text>
-      </TouchableOpacity>
-    </View>
-  );
-};
-
-  const headerTitle = language === 'de' ? 'Spielauswahl' : 'Game Lineup';
-  const headerSubtitle = language === 'de' ? 'Tippe auf eine Karte für Details.' : 'Tap a card to see details.';
-
-  const renderDrinkCounterShortcut = () => {
-    if (!drinkCounterCard) return null;
-    const accentColor = drinkCounterCard.accent;
-    const titleFallback = language === 'de' ? 'Getränkezähler' : 'Drink counter';
-    const helperText = language === 'de' ? 'Runde tracken' : 'Track the round';
-    const actionLabel = language === 'de' ? 'Öffnen' : 'Open';
-    return (
-      <TouchableOpacity
-        key="drink-counter-shortcut"
-        style={[styles.drinkCounterShortcut, { borderColor: `${accentColor}55`, backgroundColor: `${accentColor}14` }]}
-        onPress={() => startGame('Getraenkezaehler')}
-        activeOpacity={0.88}
-      >
-        <View style={[styles.drinkCounterIconWrapper, { backgroundColor: `${accentColor}26`, borderColor: `${accentColor}70` }]}>
-          <Text style={styles.cardIcon}>{drinkCounterCard.icon}</Text>
-        </View>
-        <View style={styles.drinkCounterCopy}>
-          <Text style={styles.drinkCounterTitle}>{drinkCounterCard.title || titleFallback}</Text>
-          <Text style={styles.drinkCounterSubtitle}>{helperText}</Text>
-        </View>
-        <View style={[styles.drinkCounterAction, { backgroundColor: `${accentColor}F0` }]}>
-          <Text style={styles.drinkCounterActionLabel}>{actionLabel}</Text>
-        </View>
-      </TouchableOpacity>
-    );
-  };
-
-  const expandedGame = expandedKey ? allGameCards.find((g) => g.key === expandedKey) : null;
-
-  return (
-    <View style={styles.background}>
-      <ScrollView contentContainerStyle={styles.scrollContainer} showsVerticalScrollIndicator={false}>
-        <View style={styles.header}>
-          <View style={styles.titleGroup}>
-            <Text style={styles.headerTitle}>{headerTitle}</Text>
-            <Text style={styles.headerSubtitle}>{headerSubtitle}</Text>
-          </View>
-          {renderDrinkCounterShortcut()}
+              <View style={styles.rowText}>
+                <Text style={styles.rowTitle} numberOfLines={1}>{g.title}</Text>
+                <Text style={styles.rowTagline} numberOfLines={1}>{g.tagline}</Text>
+              </View>
+              <MaterialCommunityIcons name="chevron-right" size={22} color={colors.faint} />
+            </TouchableOpacity>
+          ))}
         </View>
 
-        <View style={[styles.cardGrid, cardGridDynamicStyle]}>
-          {sortedGameCards.map((game) => renderGameCard(game))}
-        </View>
-
-        <TouchableOpacity onPress={() => Linking.openURL(STORE_URL)} style={styles.rateCta} activeOpacity={0.88}>
-          <Text style={styles.rateCtaStar}>★</Text>
-          <Text style={styles.rateCtaLabel}>
-            {rateLabel(language)}
-          </Text>
+        <TouchableOpacity onPress={() => Linking.openURL(STORE_URL)} style={styles.rate} activeOpacity={0.7}>
+          <MaterialCommunityIcons name="star-outline" size={16} color={colors.muted} />
+          <Text style={styles.rateLabel}>{rateLabel(language)}</Text>
         </TouchableOpacity>
       </ScrollView>
 
-      {expandedGame ? (
-        <View style={styles.expandedOverlay}>
-          <TouchableOpacity style={styles.expandedBackdrop} activeOpacity={1} onPress={() => setExpandedKey(null)} />
-          <View style={[styles.expandedCard, { borderColor: `${expandedGame.accent}40` }]}>
-            <View style={styles.cardTopRow}>
-              <View style={[styles.cardIconWrapper, { backgroundColor: `${expandedGame.accent}26`, borderColor: `${expandedGame.accent}88` }]}>
-                <Text style={styles.cardIcon}>{expandedGame.icon}</Text>
-              </View>
-              <View style={styles.cardHeaderContent}>
-                <View style={styles.cardTitleRow}>
-                  <TitleNoWordBreak text={expandedGame.title} style={[styles.gameTitleFull, styles.expandedTitle]} />
-                  {expandedGame.isNew ? (
-                    <View style={[styles.newBadge, { backgroundColor: `${expandedGame.accent}26`, borderColor: `${expandedGame.accent}80` }]}>
-                      <Text style={[styles.cardBadgeText, { color: expandedGame.accent }]}>{newBadgeLabel}</Text>
-                    </View>
-                  ) : null}
+      <Modal visible={!!selected} transparent statusBarTranslucent navigationBarTranslucent animationType="fade" onRequestClose={() => setSelected(null)}>
+        <Pressable style={styles.backdrop} onPress={() => setSelected(null)}>
+          {selected ? (
+            <Pressable style={[styles.sheet, { paddingBottom: SAFE.bottom + 20 }]} onPress={() => {}}>
+              <View style={styles.sheetHandle} />
+              <View style={styles.sheetHeader}>
+                <View style={[styles.iconTile, styles.iconTileLarge]}>
+                  <MaterialCommunityIcons name={selected.icon} size={28} color={colors.accent} />
+                </View>
+                <View style={styles.rowText}>
+                  <Text style={styles.sheetTitle}>{selected.title}</Text>
+                  <Text style={styles.rowTagline}>{selected.tagline}</Text>
                 </View>
               </View>
-            </View>
-            {!!expandedGame.parameters ? (
-              <View style={styles.paramStarsContainer}>{renderParameterStars(expandedGame.parameters, expandedGame.accent)}</View>
-            ) : null}
-            {!!expandedGame.description ? <Text style={styles.gameDescription}>{expandedGame.description}</Text> : null}
-
-            <View style={[styles.cardFooterRow, footerDynamicStyle]}>
-              {expandedGame.isComingSoon ? (
-                <View style={[styles.startChip, startChipDynamicStyle, styles.startChipDisabled]}>
-                  <Text style={[styles.startChipLabel, styles.startChipLabelDisabled]}>
-                    {language === 'de' ? 'Bald verfügbar' : 'Coming soon'}
-                  </Text>
+              <View style={styles.metaRow}>
+                <View style={styles.meta}>
+                  <Text style={styles.metaLabel}>{de ? 'Trinklevel' : 'Drinking'}</Text>
+                  <Dots value={selected.drink} />
                 </View>
-              ) : (
-                <TouchableOpacity
-                  style={[styles.startChip, startChipDynamicStyle, { backgroundColor: expandedGame.accent, borderColor: `${expandedGame.accent}AA` }]}
-                  onPress={() => {
-                    const isBeta = expandedGame.key === '6by6' || expandedGame.key === 'PartyBoardGame';
-                    const proceed = () => {
-                      startGame(expandedGame.key);
-                      setExpandedKey(null);
-                    };
-                    if (isBeta) {
-                      const title = language === 'de' ? 'Beta-Hinweis' : 'Beta Notice';
-                      const message =
-                        language === 'de'
-                          ? 'Dieses Spiel ist noch in Entwicklung (Beta). Inhalte und Regeln sind noch nicht final und ergeben vielleicht noch nicht überall perfekt Sinn. Es kann zu Änderungen oder kleineren Problemen kommen.'
-                          : 'This game is still in development (beta). Content and rules are not final and may not fully make sense yet. Expect changes or minor issues.';
-                      Alert.alert(title, message, [
-                        { text: language === 'de' ? 'Abbrechen' : 'Cancel', style: 'cancel' },
-                        { text: language === 'de' ? 'Fortfahren' : 'Continue', onPress: proceed },
-                      ]);
-                    } else {
-                      proceed();
-                    }
-                  }}
-                  activeOpacity={0.88}
-                >
-                  <Text style={styles.startChipLabel}>
-                    {(expandedGame.key === '6by6' || expandedGame.key === 'PartyBoardGame')
-                      ? (language === 'de' ? 'Beta starten' : 'Start Beta')
-                      : commonCopy.startGame}
-                  </Text>
-                </TouchableOpacity>
-              )}
-            </View>
-          </View>
-        </View>
-      ) : null}
+                <View style={styles.meta}>
+                  <Text style={styles.metaLabel}>{de ? 'Kennenlernen' : 'Getting to know'}</Text>
+                  <Dots value={selected.social} />
+                </View>
+              </View>
+              <Text style={styles.sheetText}>{selected.description}</Text>
+              <TouchableOpacity style={styles.startButton} onPress={() => start(selected)} activeOpacity={0.88}>
+                <Text style={styles.startLabel}>{t('common.startGame')}</Text>
+              </TouchableOpacity>
+            </Pressable>
+          ) : null}
+        </Pressable>
+      </Modal>
     </View>
   );
 }
 
 const styles = StyleSheet.create({
-  background: { flex: 1, backgroundColor: '#366350' },
-  overlay: { ...StyleSheet.absoluteFillObject },
-  scrollContainer: { paddingHorizontal: 16, paddingTop: 56, paddingBottom: 96 },
+  root: { flex: 1, backgroundColor: colors.bg },
+  scroll: { paddingHorizontal: 20, maxWidth: 1000, width: '100%', alignSelf: 'center' },
+  topRow: { flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', marginBottom: 8 },
+  backButton: { width: 40, height: 40, borderRadius: 20, alignItems: 'center', justifyContent: 'center', marginLeft: -8 },
+  brand: { color: colors.faint, fontFamily: fonts.extrabold, fontSize: 12, letterSpacing: 3 },
+  title: { color: colors.text, fontFamily: fonts.extrabold, fontSize: 36, letterSpacing: -0.5 },
+  subtitle: { color: colors.muted, fontFamily: fonts.medium, fontSize: 15, marginTop: 4, marginBottom: 20 },
 
-  header: {
-    flexDirection: 'row',
-    justifyContent: 'space-between',
-    alignItems: 'flex-start',
-    flexWrap: 'wrap',
-    marginBottom: 16,
-    rowGap: 16,
+  counter: {
+    flexDirection: 'row', alignItems: 'center', gap: 14,
+    backgroundColor: colors.accentSoft, borderRadius: radius.lg, padding: 14, marginBottom: 20,
+    borderWidth: 1, borderColor: 'rgba(224,142,60,0.35)',
   },
-  titleGroup: { flex: 1, paddingRight: 12 },
-  headerTitle: { color: '#F5E9D7', fontSize: 24, fontFamily: 'Quicksand_700Bold' },
-  headerSubtitle: { color: 'rgba(245,233,215,0.75)', fontSize: 12, marginTop: 4, lineHeight: 18, fontFamily: 'Quicksand_300Light' },
-
-  drinkCounterShortcut: {
-    flexShrink: 0,
-    flexDirection: 'row',
-    alignItems: 'center',
-    borderRadius: 18,
-    paddingVertical: 10,
-    paddingHorizontal: 14,
-    borderWidth: 1,
-    gap: 12,
+  grid: { gap: 10 },
+  gridTwo: { flexDirection: 'row', flexWrap: 'wrap', justifyContent: 'space-between', rowGap: 10, columnGap: 0 },
+  row: {
+    flexDirection: 'row', alignItems: 'center', gap: 14,
+    backgroundColor: colors.card, borderRadius: radius.lg, padding: 14,
+    borderWidth: 1, borderColor: colors.line,
   },
-  drinkCounterIconWrapper: {
-    width: 36,
-    height: 36,
-    borderRadius: 12,
-    borderWidth: 1,
-    alignItems: 'center',
-    justifyContent: 'center',
+  rowHalf: { width: '49.2%' },
+  iconTile: { width: 44, height: 44, borderRadius: 13, backgroundColor: colors.cardAlt, alignItems: 'center', justifyContent: 'center' },
+  iconTileAccent: { backgroundColor: colors.accent },
+  iconTileLarge: { width: 56, height: 56, borderRadius: 16 },
+  rowText: { flex: 1, minWidth: 0 },
+  rowTitle: { color: colors.text, fontFamily: fonts.bold, fontSize: 16.5 },
+  rowTagline: { color: colors.muted, fontFamily: fonts.medium, fontSize: 13.5, marginTop: 2 },
+
+  rate: { flexDirection: 'row', alignItems: 'center', justifyContent: 'center', gap: 6, marginTop: 24, paddingVertical: 8 },
+  rateLabel: { color: colors.muted, fontFamily: fonts.semibold, fontSize: 13.5 },
+
+  backdrop: { flex: 1, backgroundColor: 'rgba(0,0,0,0.6)', justifyContent: 'flex-end' },
+  sheet: {
+    backgroundColor: colors.card, borderTopLeftRadius: 28, borderTopRightRadius: 28,
+    paddingHorizontal: 22, paddingTop: 10, borderTopWidth: 1, borderColor: colors.line,
+    width: '100%', maxWidth: 640, alignSelf: 'center',
   },
-  drinkCounterCopy: { flex: 1, minWidth: 0 },
-  drinkCounterTitle: { color: '#F5E9D7', fontSize: 14, fontFamily: 'Quicksand_700Bold' },
-  drinkCounterSubtitle: { color: 'rgba(245,233,215,0.75)', fontSize: 11, marginTop: 2, fontFamily: 'Quicksand_300Light' },
-  drinkCounterAction: { borderRadius: 14, paddingVertical: 6, paddingHorizontal: 12, alignItems: 'center', justifyContent: 'center' },
-  drinkCounterActionLabel: { fontSize: 12, fontFamily: 'Quicksand_300Bold', color: '#231C18', letterSpacing: 0.4 },
-
-  cardGrid: { flexDirection: 'row', flexWrap: 'wrap', justifyContent: 'flex-start' },
-  gameCard: {
-    borderRadius: 16,
-    paddingHorizontal: 12,
-    paddingVertical: 12,
-    borderWidth: 1,
-    backgroundColor: CARD_BG,
-    shadowOpacity: 0.28,
-    shadowRadius: 10,
-    shadowOffset: { width: 0, height: 6 },
-    elevation: 6,
-    marginBottom: 14,
-    flexShrink: 0,
-    borderColor: 'rgba(229,193,133,0.28)'
-  },
-  gameCardCompact: { paddingVertical: 10, paddingHorizontal: 10 },
-  gameCardExpanded: { paddingVertical: 14, paddingHorizontal: 14 },
-
-  cardTopRow: { flexDirection: 'row', alignItems: 'center', paddingHorizontal: 4, paddingVertical: 4, marginBottom: 8 },
-  cardTopRowCompact: { paddingVertical: 2, marginBottom: 4 },
-  cardIconWrapper: { width: 36, height: 36, borderRadius: 12, alignItems: 'center', justifyContent: 'center', borderWidth: 1, marginRight: 10 },
-  cardIconWrapperCompact: { width: 32, height: 32, borderRadius: 10 },
-  cardHeaderContent: { flex: 1 },
-  cardTitleRow: { flexDirection: 'row', alignItems: 'center', gap: 8 },
-  newBadge: { borderRadius: 10, paddingVertical: 3, paddingHorizontal: 8, borderWidth: 1 },
-  cardIcon: { fontSize: 22 },
-  chevron: { color: 'rgba(255,255,255,0.9)', fontSize: 18, marginLeft: 12 },
-  cardBadgeText: { fontSize: 9, fontFamily: 'Quicksand_300Bold', letterSpacing: 0.8 },
-
-  gameTitleFull: {
-    color: '#FFFFFF',
-    fontSize: 14,
-    fontFamily: 'Quicksand_300Bold',
-    lineHeight: 18,
-    flex: 1,
-    minWidth: 0,
-    flexShrink: 1,
-    textBreakStrategy: 'simple',
-    includeFontPadding: false,
-  },
-
-  gameMeta: { color: 'rgba(255,255,255,0.75)', fontSize: 11, marginBottom: 4, fontFamily: 'Quicksand_300Light' },
-  gameDescription: { color: 'rgba(255,255,255,0.95)', lineHeight: 20, fontSize: 14, fontFamily: 'Quicksand_300Light', marginTop: 10 },
-
-  rateCta: {
-    alignSelf: 'center',
-    marginTop: 10,
-    marginBottom: 14,
-    paddingVertical: 10,
-    paddingHorizontal: 14,
-    borderRadius: 18,
-    borderWidth: 1,
-    borderColor: 'rgba(229,193,133,0.65)',
-    backgroundColor: 'rgba(24,19,15,0.48)',
-    flexDirection: 'row',
-    alignItems: 'center',
-    gap: 8,
-    shadowColor: '#000',
-    shadowOpacity: 0.22,
-    shadowRadius: 10,
-    shadowOffset: { width: 0, height: 5 },
-    elevation: 4,
-  },
-  rateCtaStar: { color: '#E5C185', fontSize: 14, marginTop: -1 },
-  rateCtaLabel: { color: 'rgba(255,255,255,0.95)', fontSize: 13.5, fontFamily: 'Quicksand_300Bold', textAlign: 'center' },
-  star: { color: '#FFD166', fontSize: 14 },
-  starDim: { color: 'rgba(255,255,255,0.35)', fontSize: 14 },
-  ratingText: { color: 'rgba(255,255,255,0.75)', fontSize: 12, marginLeft: 6, fontFamily: 'Quicksand_300Light' },
-
-  paramStarsContainer: { marginTop: 6, gap: 4 },
-  paramRow: { flexDirection: 'row', alignItems: 'center', gap: 6 },
-  paramLabel: { color: 'rgba(255,255,255,0.85)', fontSize: 13, fontFamily: 'Quicksand_300Bold' },
-  paramStars: { flexDirection: 'row', alignItems: 'center', gap: 2 },
-
-  cardFooterRow: { flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', marginTop: 10, gap: 6, alignSelf: 'stretch' },
-  cardFooterRowFullWidth: { justifyContent: 'flex-start' },
-  startChip: { borderRadius: 14, paddingVertical: 7, paddingHorizontal: 12, borderWidth: 1, alignItems: 'center', justifyContent: 'center', minWidth: 96 },
-  startChipFullWidth: { alignSelf: 'stretch', width: '100%' },
-  startChipLabel: { fontFamily: 'Quicksand_300Bold', fontSize: 12.5, letterSpacing: 0.4, color: '#231C18', textAlign: 'center' },
-  startChipDisabled: { backgroundColor: 'rgba(255,255,255,0.12)', borderColor: 'rgba(255,255,255,0.24)' },
-  startChipLabelDisabled: { color: 'rgba(255,255,255,0.55)' },
-
-  expandedOverlay: { ...StyleSheet.absoluteFillObject, zIndex: 999, justifyContent: 'center', alignItems: 'center' },
-  expandedBackdrop: { ...StyleSheet.absoluteFillObject, backgroundColor: 'rgba(0,0,0,0.6)' },
-  expandedCard: {
-    width: '90%',
-    maxWidth: 520,
-    borderRadius: 18,
-    paddingVertical: 16,
-    paddingHorizontal: 16,
-    backgroundColor: CARD_BG,
-    borderWidth: 1,
-    shadowColor: '#000',
-    shadowOpacity: 0.3,
-    shadowRadius: 14,
-    shadowOffset: { width: 0, height: 8 },
-    elevation: 10,
-  },
-  expandedTitle: { fontSize: 20, lineHeight: 24, fontFamily: 'Quicksand_700Bold' },
-    gameCardDim: { opacity: 0.55 },
+  sheetHandle: { alignSelf: 'center', width: 40, height: 4, borderRadius: 2, backgroundColor: colors.line, marginBottom: 18 },
+  sheetHeader: { flexDirection: 'row', alignItems: 'center', gap: 14 },
+  sheetTitle: { color: colors.text, fontFamily: fonts.extrabold, fontSize: 24 },
+  metaRow: { flexDirection: 'row', gap: 12, marginTop: 18 },
+  meta: { flex: 1, backgroundColor: colors.cardAlt, borderRadius: radius.md, paddingVertical: 10, paddingHorizontal: 12, gap: 6 },
+  metaLabel: { color: colors.muted, fontFamily: fonts.semibold, fontSize: 12.5 },
+  dots: { flexDirection: 'row', gap: 5 },
+  dot: { width: 9, height: 9, borderRadius: 5, backgroundColor: colors.line },
+  dotOn: { backgroundColor: colors.accent },
+  sheetText: { color: colors.text, fontFamily: fonts.medium, fontSize: 15.5, lineHeight: 23, marginTop: 16, opacity: 0.92 },
+  startButton: { marginTop: 22, height: 56, borderRadius: radius.lg, backgroundColor: colors.accent, alignItems: 'center', justifyContent: 'center' },
+  startLabel: { color: colors.onAccent, fontFamily: fonts.extrabold, fontSize: 17 },
 });
 
 export default MainMenu;

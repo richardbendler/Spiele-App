@@ -10,7 +10,7 @@ const InfoText = ({ header, rules }) => {
   const close = () => setInfoVisible(false);
 
   return (
-    <Modal animationType="fade" transparent visible={infoVisible} onRequestClose={close}>
+    <Modal animationType="fade" transparent statusBarTranslucent navigationBarTranslucent visible={infoVisible} onRequestClose={close}>
       <Pressable style={styles.backdrop} onPress={close}>
         <Pressable style={styles.card} onPress={() => {}}>
           <Text style={styles.title}>{String(header || '').replace(/!$/, '')}</Text>
