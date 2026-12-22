@@ -97,9 +97,6 @@ const ManyQuestionsGame = ({ route }) => {
       <View style={appStyles.completeScreenGameContainer}>
         <View style={appStyles.gameContainer}>
           
-          <TouchableOpacity onPress={() => setTutorialEnabled(!tutorialEnabled)} style={[appStyles.infoButton, { top: 24, right: 16, alignSelf: 'flex-end', zIndex: 10 }]}>
-            <Text style={appStyles.infoButtonText}>{tutorialEnabled ? (language === 'de' ? 'Tutorial aus' : 'Tutorial off') : (language === 'de' ? 'Tutorial an' : 'Tutorial on')}</Text>
-          </TouchableOpacity>
           <View style={styles.questionArea}>
             <Animated.View style={[styles.cardBox, { opacity: revealAnim, transform: [{ scale: revealAnim.interpolate({ inputRange: [0, 1], outputRange: [0.96, 1] }) }] }]}>
               {contentVisible ? (

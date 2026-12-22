@@ -44,19 +44,19 @@ import { withGameChrome } from "./src/components/GameChrome";
 // Alle Spiele bekommen oben links „Zurück“ und „Regeln“
 const G = {
   PicoloGame: withGameChrome(PicoloGame),
-  ManyQuestionsGame: withGameChrome(ManyQuestionsGame),
-  Kingscup: withGameChrome(Kingscup),
-  MaexchenGame: withGameChrome(MaexchenGame),
+  ManyQuestionsGame: withGameChrome(ManyQuestionsGame, { tips: true }),
+  Kingscup: withGameChrome(Kingscup, { tips: true }),
+  MaexchenGame: withGameChrome(MaexchenGame, { tips: true }),
   DrinkCounter: withGameChrome(DrinkCounter),
-  Activity: withGameChrome(Activity),
-  SpinTheBottle: withGameChrome(SpinTheBottle),
-  HorseRace: withGameChrome(HorseRace),
-  Schoeneberg: withGameChrome(Schoeneberg),
-  WhoWouldLikelyGame: withGameChrome(WhoWouldLikelyGame),
-  NeverHaveIEverGame: withGameChrome(NeverHaveIEverGame),
+  Activity: withGameChrome(Activity, { tips: true }),
+  SpinTheBottle: withGameChrome(SpinTheBottle, { tips: true }),
+  HorseRace: withGameChrome(HorseRace, { tips: true }),
+  Schoeneberg: withGameChrome(Schoeneberg, { tips: true }),
+  WhoWouldLikelyGame: withGameChrome(WhoWouldLikelyGame, { tips: true }),
+  NeverHaveIEverGame: withGameChrome(NeverHaveIEverGame, { tips: true }),
   PartyBoardGame: withGameChrome(PartyBoardGame),
-  SixBySixGame: withGameChrome(SixBySixGame),
-  SecretMission: withGameChrome(SecretMission),
+  SixBySixGame: withGameChrome(SixBySixGame, { tips: true }),
+  SecretMission: withGameChrome(SecretMission, { tips: true }),
 };
 
 //Import des Contextes -> Verwaltet globale Variablen

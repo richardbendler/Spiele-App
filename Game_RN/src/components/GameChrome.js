@@ -7,8 +7,8 @@ import { VariablesContext } from '../../VariablesContext';
 export const CHROME_TOP = 24;
 export const CHROME_HEIGHT = 44;
 
-function GameChrome({ navigation, showRules = true }) {
-  const { language, setInfoVisible } = useContext(VariablesContext);
+function GameChrome({ navigation, showRules = true, showTips = false }) {
+  const { language, setInfoVisible, tutorialEnabled, setTutorialEnabled } = useContext(VariablesContext);
   const de = language === 'de';
   return (
     <View style={styles.bar} pointerEvents="box-none">
@@ -35,6 +35,19 @@ function GameChrome({ navigation, showRules = true }) {
           <Text style={styles.label}>{de ? 'Regeln' : 'Rules'}</Text>
         </TouchableOpacity>
       ) : null}
+      {showTips ? (
+        <TouchableOpacity
+          style={[styles.pill, tutorialEnabled && styles.pillActive]}
+          onPress={() => setTutorialEnabled(!tutorialEnabled)}
+          accessibilityRole="switch"
+          accessibilityState={{ checked: !!tutorialEnabled }}
+          accessibilityLabel={de ? 'Tipps beim Spielen' : 'Tips while playing'}
+          hitSlop={{ top: 8, bottom: 8, left: 4, right: 8 }}
+          activeOpacity={0.85}
+        >
+          <Text style={[styles.label, tutorialEnabled && styles.labelActive]}>{de ? 'Tipps' : 'Tips'}</Text>
+        </TouchableOpacity>
+      ) : null}
     </View>
   );
 }
@@ -44,7 +57,7 @@ export function withGameChrome(Component, options = {}) {
     return (
       <View style={styles.fill}>
         <Component {...props} />
-        <GameChrome navigation={props.navigation} showRules={options.rules !== false} />
+        <GameChrome navigation={props.navigation} showRules={options.rules !== false} showTips={!!options.tips} />
       </View>
     );
   }
@@ -79,6 +92,8 @@ const styles = StyleSheet.create({
   },
   chevron: { color: '#E08E3C', fontSize: 24, lineHeight: 26, marginRight: 4, marginTop: -2 },
   label: { color: '#F3ECE4', fontSize: 14, fontFamily: 'Manrope_700Bold' },
+  pillActive: { backgroundColor: '#E08E3C', borderColor: '#E08E3C' },
+  labelActive: { color: '#1C1714' },
 });
 
 export default GameChrome;

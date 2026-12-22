@@ -320,9 +320,6 @@ const MaexchenGame = () => {
   return (
     <ImageBackground source={require('../../assets/images/bar/table.png')} style={{ flex: 1 }}>
       <ScrollView contentContainerStyle={styles.container} showsVerticalScrollIndicator={false}>
-        <TouchableOpacity onPress={() => setTutorialEnabled(!tutorialEnabled)} style={[appStyles.infoButton, { top: 24, right: 16, alignSelf: 'flex-end', zIndex: 10 }]}>
-          <Text style={appStyles.infoButtonText}>{tutorialEnabled ? (language === 'de' ? 'Tutorial aus' : 'Tutorial off') : (language === 'de' ? 'Tutorial an' : 'Tutorial on')}</Text>
-        </TouchableOpacity>
         <View style={styles.headerRow}>
           <Text style={appStyles.textHeader1}>{copy.title}</Text>
           <Text style={styles.subHeadline}>{copy.tagline}</Text>

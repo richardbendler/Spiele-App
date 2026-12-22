@@ -92,9 +92,6 @@ const WhoWouldLikelyGame = () => {
           </TouchableOpacity>
         </View>
 
-          <TouchableOpacity onPress={() => setTutorialEnabled(!tutorialEnabled)} style={[appStyles.infoButton, { top: 24, right: 16, alignSelf: 'flex-end', zIndex: 10 }]}>
-          <Text style={appStyles.infoButtonText}>{tutorialEnabled ? (language === 'de' ? 'Tutorial aus' : 'Tutorial off') : (language === 'de' ? 'Tutorial an' : 'Tutorial on')}</Text>
-        </TouchableOpacity>
 
         <InfoText header={copy.infoTitle} rules={copy.info} />
         <InfoHint />
