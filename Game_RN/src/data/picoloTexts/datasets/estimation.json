@@ -1,402 +1,169 @@
 {
   "_meta": {
-    "description": "Schätzen: Wer kommt einer Zahl am nächsten?"
+    "description": "Schätzen mit nachprüfbarer Antwort. Neu am 23.12.2026"
   },
   "poolKey": "estimation",
   "items": [
     {
-      "de": "Schätzen: Wie viele Apps habt ihr auf eurem Handy installiert? Wer am nächsten liegt, verteilt 2 Schlucke.",
-      "en": "Estimate: how many apps do you have installed on your phone? Closest guess hands out 2 sips.",
-      "drunkLevel": 4,
-      "payload": {
-        "type": "hiddenReveal",
-        "sections": [
-          {
-            "id": "question",
-            "text": {
-              "de": "Wie viele Apps nutzt eine Person durchschnittlich pro Tag?",
-              "en": "How many apps does the average person use per day?"
-            },
-            "hidden": false
-          },
-          {
-            "id": "answer",
-            "text": {
-              "de": "Antwort: etwa 9. Wer am nächsten dran ist, verteilt 3 Schlucke.",
-              "en": "Answer: around 9. Closest guess hands out 3 sips."
-            },
-            "hidden": true,
-            "revealLabel": {
-              "de": "Auflösung",
-              "en": "Reveal answer"
-            }
-          }
-        ]
-      },
-      "drinking": false,
-      "manual_approval": 0
-    },
-    {
-      "de": "Schätzen: Wenn ihr eine Stunde in die Zukunft reisen könntet, wie viele Personen in der Runde würden sofort mitkommen? Wer am nächsten liegt, verteilt 3 Schlucke.",
-      "en": "Estimate: if you could time-travel one hour into the future, how many people here would come along immediately? Closest guess hands out 3 sips.",
-      "drunkLevel": 4,
-      "payload": {
-        "type": "hiddenReveal",
-        "sections": [
-          {
-            "id": "question",
-            "text": {
-              "de": "Vor wie vielen Jahren kam das erste iPhone raus?",
-              "en": "How many years ago did the first iPhone launch?"
-            },
-            "hidden": false
-          },
-          {
-            "id": "answer",
-            "text": {
-              "de": "2007 – rechnet selbst! Näheste Antwort verteilt 2 Schlucke.",
-              "en": "2007—do the math! Closest guess hands out 2 sips."
-            },
-            "hidden": true
-          }
-        ]
-      },
-      "drinking": false,
-      "manual_approval": 0
-    },
-    {
-      "de": "Schätzen: Wie viele verschiedene Drinks hat diese Runde insgesamt schon probiert? Wer am nächsten liegt, verteilt 2 Schlucke.",
-      "en": "Estimate: how many different drinks has this group tried in total? Closest guess hands out 2 sips.",
-      "drunkLevel": 4,
-      "payload": {
-        "type": "hiddenReveal",
-        "sections": [
-          {
-            "id": "question",
-            "text": {
-              "de": "Wie viele Liter Wasser sollte man angeblich pro Tag trinken?",
-              "en": "How many liters of water are you supposedly meant to drink per day?"
-            },
-            "hidden": false
-          },
-          {
-            "id": "answer",
-            "text": {
-              "de": "Zwischen 2 und 3 Liter – wer näher liegt, verteilt 2 Schlucke.",
-              "en": "Between 2 and 3 liters—closest guess hands out 2 sips."
-            },
-            "hidden": true
-          }
-        ]
-      },
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Schätzen: Wie viele Stunden Streaming-Serien hat die Runde zusammen in dieser Woche geschaut? Wer am nächsten liegt, verteilt 4 Schlucke.",
-      "en": "Estimate: how many hours of streaming shows has the group watched combined this week? Closest guess hands out 4 sips.",
-      "drunkLevel": 5,
-      "payload": {
-        "type": "hiddenReveal",
-        "sections": [
-          {
-            "id": "question",
-            "text": {
-              "de": "Wie viele Minuten Videoinhalte streamt eine Person in Deutschland durchschnittlich pro Tag?",
-              "en": "How many minutes of video does the average person in Germany stream per day?"
-            },
-            "hidden": false
-          },
-          {
-            "id": "answer",
-            "text": {
-              "de": "Rund 70 Minuten. Nächstes Team verteilt 3 Schlucke.",
-              "en": "Roughly 70 minutes. Closest team hands out 3 sips."
-            },
-            "hidden": true,
-            "revealLabel": {
-              "de": "Auflösung",
-              "en": "Reveal"
-            }
-          }
-        ]
-      },
-      "drinking": false,
-      "manual_approval": 0
-    },
-    {
-      "de": "Schätzen: Wie viele Lieder stehen auf der aktuellen Party-Playlist? Wer am nächsten liegt, verteilt 3 Schlucke.",
-      "en": "Estimate: how many songs are on the current party playlist? Closest guess hands out 3 sips.",
-      "drunkLevel": 5,
-      "payload": {
-        "type": "hiddenReveal",
-        "sections": [
-          {
-            "id": "question",
-            "text": {
-              "de": "Wie viele Minuten dauert ein durchschnittlicher Popsong aus den Charts aktuell?",
-              "en": "How many minutes does an average current pop hit last?"
-            },
-            "hidden": false
-          },
-          {
-            "id": "answer",
-            "text": {
-              "de": "Etwa 3 Minuten 10 Sekunden. Wer näher dran ist, verteilt 2 Schlucke.",
-              "en": "Roughly 3 minutes 10 seconds. Closest guess hands out 2 sips."
-            },
-            "hidden": true
-          }
-        ]
-      },
-      "drinking": false,
-      "manual_approval": 0
-    },
-    {
-      "de": "Schätzen: Wie viele Push-Nachrichten pro Tag? Wer am nächsten liegt, verteilt 3 Schlucke.",
-      "en": "Estimate: how many push notifications per day? Closest guess hands out 3 sips.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Schätzen: Wie viele Lieder in eurer Top-Playlist? Wer am nächsten liegt, verteilt 4 Schlucke.",
-      "en": "Estimate: how many songs are in your top playlist? Closest guess hands out 4 sips.",
-      "drunkLevel": 3,
-      "deepness": 2,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Schätzen: Wie viele TikTok-Minuten heute? Wer am nächsten liegt, verteilt 5 Schlucke.",
-      "en": "Estimate: how many TikTok minutes today? Closest guess hands out 5 sips.",
-      "drunkLevel": 4,
-      "deepness": 3,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Schätzen: Wie viele Steps von gestern? Wer am nächsten liegt, verteilt 2 Schlucke.",
-      "en": "Estimate: how many steps yesterday? Closest guess hands out 2 sips.",
-      "drunkLevel": 5,
-      "deepness": 4,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Schätzen: Wie viele Tabs im Browser? Wer am nächsten liegt, verteilt 3 Schlucke.",
-      "en": "Estimate: how many tabs open in your browser? Closest guess hands out 3 sips.",
-      "drunkLevel": 6,
-      "deepness": 5,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Schätzen: Wie viele Fotos im letzten Monat? Wer am nächsten liegt, verteilt 4 Schlucke.",
-      "en": "Estimate: how many photos taken last month? Closest guess hands out 4 sips.",
-      "drunkLevel": 7,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Schätzen: Wie viele Sticker-Pakete in eurem Messenger? Wer am nächsten liegt, verteilt 5 Schlucke.",
-      "en": "Estimate: how many sticker packs in your messenger app? Closest guess hands out 5 sips.",
-      "drunkLevel": 8,
-      "deepness": 2,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Schätzen: Wie viele Meetings pro Woche? Wer am nächsten liegt, verteilt 2 Schlucke.",
-      "en": "Estimate: how many meetings per week? Closest guess hands out 2 sips.",
-      "drunkLevel": 2,
-      "deepness": 3,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Schätzen: Wie viele unbeantwortete Nachrichten? Wer am nächsten liegt, verteilt 3 Schlucke.",
-      "en": "Estimate: how many unanswered messages? Closest guess hands out 3 sips.",
-      "drunkLevel": 3,
-      "deepness": 4,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Schätzen: Wie viele Folgen in einer Staffel eurer Wahl? Wer am nächsten liegt, verteilt 4 Schlucke.",
-      "en": "Estimate: how many episodes in a season of your choice? Closest guess hands out 4 sips.",
-      "drunkLevel": 4,
-      "deepness": 5,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Schätzen: Wie viele Kalorien im letzten Snack? Wer am nächsten liegt, verteilt 5 Schlucke.",
-      "en": "Estimate: how many calories in your last snack? Closest guess hands out 5 sips.",
-      "drunkLevel": 5,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Schätzen: Wie viele Länder, die ihr besucht habt? Wer am nächsten liegt, verteilt 2 Schlucke.",
-      "en": "Estimate: how many countries have you visited? Closest guess hands out 2 sips.",
-      "drunkLevel": 6,
-      "deepness": 2,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Schätzen: Wie viele E-Mails heute? Wer am nächsten liegt, verteilt 3 Schlucke.",
-      "en": "Estimate: how many emails today? Closest guess hands out 3 sips.",
-      "drunkLevel": 7,
-      "deepness": 3,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Schätzen: Wie viele Sprachmemos dieses Jahres? Wer am nächsten liegt, verteilt 4 Schlucke.",
-      "en": "Estimate: how many voice memos this year? Closest guess hands out 4 sips.",
-      "drunkLevel": 8,
-      "deepness": 4,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Schätzen: Wie viele Podcast-Folgen gespeichert? Wer am nächsten liegt, verteilt 5 Schlucke.",
-      "en": "Estimate: how many saved podcast episodes? Closest guess hands out 5 sips.",
-      "drunkLevel": 2,
-      "deepness": 5,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Schätzen: Wie viele Batteriezyklen eures Phones? Wer am nächsten liegt, verteilt 2 Schlucke.",
-      "en": "Estimate: how many battery cycles on your phone? Closest guess hands out 2 sips.",
+      "de": "Schätzen: Wie viele Länder sind Mitglied der Vereinten Nationen? Alle tippen, wer am nächsten liegt, verteilt 3 Schlucke.",
+      "en": "Estimate: How many countries are members of the United Nations? Everyone guesses, the closest hands out 3 sips.",
       "drunkLevel": 3,
       "deepness": 1,
       "drink": true,
       "drinking": true,
-      "manual_approval": 0
+      "manual_approval": 0,
+      "payload": {
+        "type": "hiddenReveal",
+        "sections": [
+          {
+            "id": "question",
+            "text": {
+              "de": "Wie viele Länder sind Mitglied der Vereinten Nationen?",
+              "en": "How many countries are members of the United Nations?"
+            },
+            "hidden": false
+          },
+          {
+            "id": "answer",
+            "text": {
+              "de": "Antwort: 193. Wer am nächsten dran ist, verteilt 3 Schlucke.",
+              "en": "Answer: 193. Closest guess hands out 3 sips."
+            },
+            "hidden": true,
+            "revealLabel": {
+              "de": "Auflösung",
+              "en": "Reveal answer"
+            }
+          }
+        ]
+      }
     },
     {
-      "de": "Schätzen: Wie viele Streams in eurer Watchlist? Wer am nächsten liegt, verteilt 3 Schlucke.",
-      "en": "Estimate: how many shows in your watchlist? Closest guess hands out 3 sips.",
-      "drunkLevel": 4,
-      "deepness": 2,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Schätzen: Wie viele Abos, die ihr vergessen habt? Wer am nächsten liegt, verteilt 4 Schlucke.",
-      "en": "Estimate: how many subscriptions you forgot about? Closest guess hands out 4 sips.",
-      "drunkLevel": 5,
-      "deepness": 3,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Schätzen: Wie viele Sticker auf eurem Laptop? Wer am nächsten liegt, verteilt 5 Schlucke.",
-      "en": "Estimate: how many stickers on your laptop? Closest guess hands out 5 sips.",
-      "drunkLevel": 6,
-      "deepness": 4,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Schätzen: Wie viele Minuten, die ihr im Aufzug steht? Wer am nächsten liegt, verteilt 2 Schlucke.",
-      "en": "Estimate: how many minutes you spend standing in elevators? Closest guess hands out 2 sips.",
-      "drunkLevel": 7,
-      "deepness": 5,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Schätzen: Wie viele Kalendereinträge nächste Woche? Wer am nächsten liegt, verteilt 3 Schlucke.",
-      "en": "Estimate: how many calendar entries next week? Closest guess hands out 3 sips.",
-      "drunkLevel": 8,
+      "de": "Schätzen: Wie hoch ist der Mount Everest in Metern? Alle tippen, wer am nächsten liegt, verteilt 2 Schlucke.",
+      "en": "Estimate: How tall is Mount Everest in metres? Everyone guesses, the closest hands out 2 sips.",
+      "drunkLevel": 3,
       "deepness": 1,
       "drink": true,
       "drinking": true,
-      "manual_approval": 0
+      "manual_approval": 0,
+      "payload": {
+        "type": "hiddenReveal",
+        "sections": [
+          {
+            "id": "question",
+            "text": {
+              "de": "Wie hoch ist der Mount Everest in Metern?",
+              "en": "How tall is Mount Everest in metres?"
+            },
+            "hidden": false
+          },
+          {
+            "id": "answer",
+            "text": {
+              "de": "Antwort: 8.849 Meter. Wer am nächsten dran ist, verteilt 2 Schlucke.",
+              "en": "Answer: 8,849 metres. Closest guess hands out 2 sips."
+            },
+            "hidden": true,
+            "revealLabel": {
+              "de": "Auflösung",
+              "en": "Reveal answer"
+            }
+          }
+        ]
+      }
     },
     {
-      "de": "Schätzen: Wie viele Apps auf Seite eins? Wer am nächsten liegt, verteilt 4 Schlucke.",
-      "en": "Estimate: how many apps on your home screen? Closest guess hands out 4 sips.",
-      "drunkLevel": 2,
-      "deepness": 2,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Schätzen: Wie viele Ordner auf eurem Desktop? Wer am nächsten liegt, verteilt 5 Schlucke.",
-      "en": "Estimate: how many folders on your desktop? Closest guess hands out 5 sips.",
+      "de": "Schätzen: Wie viele Knochen hat ein erwachsener Mensch? Alle tippen, wer am nächsten liegt, verteilt 3 Schlucke.",
+      "en": "Estimate: How many bones does an adult human have? Everyone guesses, the closest hands out 3 sips.",
       "drunkLevel": 3,
-      "deepness": 3,
+      "deepness": 1,
       "drink": true,
       "drinking": true,
-      "manual_approval": 0
+      "manual_approval": 0,
+      "payload": {
+        "type": "hiddenReveal",
+        "sections": [
+          {
+            "id": "question",
+            "text": {
+              "de": "Wie viele Knochen hat ein erwachsener Mensch?",
+              "en": "How many bones does an adult human have?"
+            },
+            "hidden": false
+          },
+          {
+            "id": "answer",
+            "text": {
+              "de": "Antwort: 206. Wer am nächsten dran ist, verteilt 3 Schlucke.",
+              "en": "Answer: 206. Closest guess hands out 3 sips."
+            },
+            "hidden": true,
+            "revealLabel": {
+              "de": "Auflösung",
+              "en": "Reveal answer"
+            }
+          }
+        ]
+      }
     },
     {
-      "de": "Schätzen: Wie viele Drafts im Messenger? Wer am nächsten liegt, verteilt 2 Schlucke.",
-      "en": "Estimate: how many drafts in your messenger app? Closest guess hands out 2 sips.",
-      "drunkLevel": 4,
-      "deepness": 4,
+      "de": "Schätzen: Wie viele Tasten hat ein Klavier? Alle tippen, wer am nächsten liegt, verteilt 2 Schlucke.",
+      "en": "Estimate: How many keys does a piano have? Everyone guesses, the closest hands out 2 sips.",
+      "drunkLevel": 3,
+      "deepness": 1,
       "drink": true,
       "drinking": true,
-      "manual_approval": 0
+      "manual_approval": 0,
+      "payload": {
+        "type": "hiddenReveal",
+        "sections": [
+          {
+            "id": "question",
+            "text": {
+              "de": "Wie viele Tasten hat ein Klavier?",
+              "en": "How many keys does a piano have?"
+            },
+            "hidden": false
+          },
+          {
+            "id": "answer",
+            "text": {
+              "de": "Antwort: 88. Wer am nächsten dran ist, verteilt 2 Schlucke.",
+              "en": "Answer: 88. Closest guess hands out 2 sips."
+            },
+            "hidden": true,
+            "revealLabel": {
+              "de": "Auflösung",
+              "en": "Reveal answer"
+            }
+          }
+        ]
+      }
     },
     {
-      "de": "Schätzen: Wie viele Screenshots dieses Monats? Wer am nächsten liegt, verteilt 3 Schlucke.",
-      "en": "Estimate: how many screenshots this month? Closest guess hands out 3 sips.",
-      "drunkLevel": 5,
-      "deepness": 5,
+      "de": "Schätzen: Wie lang ist ein Marathon in Kilometern? Alle tippen, wer am nächsten liegt, verteilt 3 Schlucke.",
+      "en": "Estimate: How long is a marathon in kilometres? Everyone guesses, the closest hands out 3 sips.",
+      "drunkLevel": 3,
+      "deepness": 1,
       "drink": true,
       "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Schätzen: Wie viele ungelesene E-Mails hat eine durchschnittliche Person im Postfach? Wer am nächsten liegt, verteilt 2 Schlucke.",
-      "en": "Estimate: How many unread emails does the average person have in their inbox? Closest guess hands out 2 sips.",
-      "drunkLevel": 4,
+      "manual_approval": 0,
       "payload": {
         "type": "hiddenReveal",
         "sections": [
           {
             "id": "question",
             "text": {
-              "de": "Wie viele ungelesene E-Mails hat eine durchschnittliche Person im Postfach?",
-              "en": "How many unread emails does the average person have in their inbox?"
+              "de": "Wie lang ist ein Marathon in Kilometern?",
+              "en": "How long is a marathon in kilometres?"
             },
             "hidden": false
           },
           {
             "id": "answer",
             "text": {
-              "de": "Antwort: etwa 200. Wer am nächsten dran ist, verteilt 2 Schlucke.",
-              "en": "Answer: around 200. Closest guess hands out 2 sips."
+              "de": "Antwort: 42,195 Kilometer. Wer am nächsten dran ist, verteilt 3 Schlucke.",
+              "en": "Answer: 42.195 kilometres. Closest guess hands out 3 sips."
             },
             "hidden": true,
             "revealLabel": {
@@ -405,30 +172,32 @@
             }
           }
         ]
-      },
-      "drinking": false,
-      "manual_approval": 0
+      }
     },
     {
-      "de": "Schätzen: Wie oft schaut eine Person durchschnittlich am Tag aufs Handy? Wer am nächsten liegt, verteilt 3 Schlucke.",
-      "en": "Estimate: How many times does the average person check their phone per day? Closest guess hands out 3 sips.",
-      "drunkLevel": 4,
+      "de": "Schätzen: Wie viele Bundesländer hat Deutschland? Alle tippen, wer am nächsten liegt, verteilt 2 Schlucke.",
+      "en": "Estimate: How many federal states does Germany have? Everyone guesses, the closest hands out 2 sips.",
+      "drunkLevel": 3,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0,
       "payload": {
         "type": "hiddenReveal",
         "sections": [
           {
             "id": "question",
             "text": {
-              "de": "Wie oft schaut eine Person durchschnittlich am Tag aufs Handy?",
-              "en": "How many times does the average person check their phone per day?"
+              "de": "Wie viele Bundesländer hat Deutschland?",
+              "en": "How many federal states does Germany have?"
             },
             "hidden": false
           },
           {
             "id": "answer",
             "text": {
-              "de": "Antwort: etwa 90 Mal. Wer am nächsten dran ist, verteilt 3 Schlucke.",
-              "en": "Answer: about 90 times. Closest guess hands out 3 sips."
+              "de": "Antwort: 16. Wer am nächsten dran ist, verteilt 2 Schlucke.",
+              "en": "Answer: 16. Closest guess hands out 2 sips."
             },
             "hidden": true,
             "revealLabel": {
@@ -437,30 +206,32 @@
             }
           }
         ]
-      },
-      "drinking": false,
-      "manual_approval": 0
+      }
     },
     {
-      "de": "Schätzen: Wie viele Stunden verbringt man im Durchschnitt pro Woche mit Streaming? Wer am nächsten liegt, verteilt 2 Schlucke.",
-      "en": "Estimate: How many hours per week does the average person spend streaming shows? Closest guess hands out 2 sips.",
-      "drunkLevel": 4,
+      "de": "Schätzen: In welchem Jahr fiel die Berliner Mauer? Alle tippen, wer am nächsten liegt, verteilt 3 Schlucke.",
+      "en": "Estimate: In which year did the Berlin Wall fall? Everyone guesses, the closest hands out 3 sips.",
+      "drunkLevel": 3,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0,
       "payload": {
         "type": "hiddenReveal",
         "sections": [
           {
             "id": "question",
             "text": {
-              "de": "Wie viele Stunden verbringt man im Durchschnitt pro Woche mit Streaming?",
-              "en": "How many hours per week does the average person spend streaming shows?"
+              "de": "In welchem Jahr fiel die Berliner Mauer?",
+              "en": "In which year did the Berlin Wall fall?"
             },
             "hidden": false
           },
           {
             "id": "answer",
             "text": {
-              "de": "Antwort: etwa 10 Stunden. Wer am nächsten dran ist, verteilt 2 Schlucke.",
-              "en": "Answer: around 10 hours. Closest guess hands out 2 sips."
+              "de": "Antwort: 1989. Wer am nächsten dran ist, verteilt 3 Schlucke.",
+              "en": "Answer: 1989. Closest guess hands out 3 sips."
             },
             "hidden": true,
             "revealLabel": {
@@ -469,30 +240,32 @@
             }
           }
         ]
-      },
-      "drinking": false,
-      "manual_approval": 0
+      }
     },
     {
-      "de": "Schätzen: Wie viele Wörter spricht ein Mensch im Schnitt pro Tag? Wer am nächsten liegt, verteilt 3 Schlucke.",
-      "en": "Estimate: How many words does the average person speak per day? Closest guess hands out 3 sips.",
-      "drunkLevel": 4,
+      "de": "Schätzen: Wie viele Spieler stehen bei einem Fußballspiel insgesamt auf dem Platz, zu Beginn? Alle tippen, wer am nächsten liegt, verteilt 2 Schlucke.",
+      "en": "Estimate: How many players are on the pitch at the start of a football match, both teams together? Everyone guesses, the closest hands out 2 sips.",
+      "drunkLevel": 3,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0,
       "payload": {
         "type": "hiddenReveal",
         "sections": [
           {
             "id": "question",
             "text": {
-              "de": "Wie viele Wörter spricht ein Mensch im Schnitt pro Tag?",
-              "en": "How many words does the average person speak per day?"
+              "de": "Wie viele Spieler stehen bei einem Fußballspiel insgesamt auf dem Platz, zu Beginn?",
+              "en": "How many players are on the pitch at the start of a football match, both teams together?"
             },
             "hidden": false
           },
           {
             "id": "answer",
             "text": {
-              "de": "Antwort: etwa 16.000. Wer am nächsten dran ist, verteilt 3 Schlucke.",
-              "en": "Answer: about 16,000. Closest guess hands out 3 sips."
+              "de": "Antwort: 22. Wer am nächsten dran ist, verteilt 2 Schlucke.",
+              "en": "Answer: 22. Closest guess hands out 2 sips."
             },
             "hidden": true,
             "revealLabel": {
@@ -501,30 +274,32 @@
             }
           }
         ]
-      },
-      "drinking": false,
-      "manual_approval": 0
+      }
     },
     {
-      "de": "Schätzen: Wie viele Fotos hat eine Person im Schnitt auf dem Handy gespeichert? Wer am nächsten liegt, verteilt 2 Schlucke.",
-      "en": "Estimate: How many photos does the average person have stored on their phone? Closest guess hands out 2 sips.",
-      "drunkLevel": 4,
+      "de": "Schätzen: Wie viele Karten hat ein Skatblatt? Alle tippen, wer am nächsten liegt, verteilt 3 Schlucke.",
+      "en": "Estimate: How many cards are in a skat deck? Everyone guesses, the closest hands out 3 sips.",
+      "drunkLevel": 3,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0,
       "payload": {
         "type": "hiddenReveal",
         "sections": [
           {
             "id": "question",
             "text": {
-              "de": "Wie viele Fotos hat eine Person im Schnitt auf dem Handy gespeichert?",
-              "en": "How many photos does the average person have stored on their phone?"
+              "de": "Wie viele Karten hat ein Skatblatt?",
+              "en": "How many cards are in a skat deck?"
             },
             "hidden": false
           },
           {
             "id": "answer",
             "text": {
-              "de": "Antwort: über 2.000. Wer am nächsten dran ist, verteilt 2 Schlucke.",
-              "en": "Answer: over 2,000. Closest guess hands out 2 sips."
+              "de": "Antwort: 32. Wer am nächsten dran ist, verteilt 3 Schlucke.",
+              "en": "Answer: 32. Closest guess hands out 3 sips."
             },
             "hidden": true,
             "revealLabel": {
@@ -533,30 +308,32 @@
             }
           }
         ]
-      },
-      "drinking": false,
-      "manual_approval": 0
+      }
     },
     {
-      "de": "Schätzen: Wie viele Kalorien hat ein durchschnittliches Glas Wein? Wer am nächsten liegt, verteilt 3 Schlucke.",
-      "en": "Estimate: How many calories does an average glass of wine have? Closest guess hands out 3 sips.",
-      "drunkLevel": 4,
+      "de": "Schätzen: Wie viele Augen hat ein normaler Würfel insgesamt? Alle tippen, wer am nächsten liegt, verteilt 2 Schlucke.",
+      "en": "Estimate: How many pips are on a standard die in total? Everyone guesses, the closest hands out 2 sips.",
+      "drunkLevel": 3,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0,
       "payload": {
         "type": "hiddenReveal",
         "sections": [
           {
             "id": "question",
             "text": {
-              "de": "Wie viele Kalorien hat ein durchschnittliches Glas Wein?",
-              "en": "How many calories does an average glass of wine have?"
+              "de": "Wie viele Augen hat ein normaler Würfel insgesamt?",
+              "en": "How many pips are on a standard die in total?"
             },
             "hidden": false
           },
           {
             "id": "answer",
             "text": {
-              "de": "Antwort: etwa 125. Wer am nächsten dran ist, verteilt 3 Schlucke.",
-              "en": "Answer: about 125. Closest guess hands out 3 sips."
+              "de": "Antwort: 21. Wer am nächsten dran ist, verteilt 2 Schlucke.",
+              "en": "Answer: 21. Closest guess hands out 2 sips."
             },
             "hidden": true,
             "revealLabel": {
@@ -565,30 +342,32 @@
             }
           }
         ]
-      },
-      "drinking": false,
-      "manual_approval": 0
+      }
     },
     {
-      "de": "Schätzen: Wie viele Länder gibt es aktuell auf der Welt? Wer am nächsten liegt, verteilt 2 Schlucke.",
-      "en": "Estimate: How many countries currently exist in the world? Closest guess hands out 2 sips.",
-      "drunkLevel": 4,
+      "de": "Schätzen: Wie viele Minuten dauert ein Fußballspiel ohne Nachspielzeit? Alle tippen, wer am nächsten liegt, verteilt 3 Schlucke.",
+      "en": "Estimate: How many minutes does a football match last without stoppage time? Everyone guesses, the closest hands out 3 sips.",
+      "drunkLevel": 3,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0,
       "payload": {
         "type": "hiddenReveal",
         "sections": [
           {
             "id": "question",
             "text": {
-              "de": "Wie viele Länder gibt es aktuell auf der Welt?",
-              "en": "How many countries currently exist in the world?"
+              "de": "Wie viele Minuten dauert ein Fußballspiel ohne Nachspielzeit?",
+              "en": "How many minutes does a football match last without stoppage time?"
             },
             "hidden": false
           },
           {
             "id": "answer",
             "text": {
-              "de": "Antwort: 195. Wer am nächsten dran ist, verteilt 2 Schlucke.",
-              "en": "Answer: 195. Closest guess hands out 2 sips."
+              "de": "Antwort: 90. Wer am nächsten dran ist, verteilt 3 Schlucke.",
+              "en": "Answer: 90. Closest guess hands out 3 sips."
             },
             "hidden": true,
             "revealLabel": {
@@ -597,30 +376,32 @@
             }
           }
         ]
-      },
-      "drinking": false,
-      "manual_approval": 0
+      }
     },
     {
-      "de": "Schätzen: Wie oft lacht ein Erwachsener im Schnitt pro Tag? Wer am nächsten liegt, verteilt 3 Schlucke.",
-      "en": "Estimate: How many times does an adult laugh per day on average? Closest guess hands out 3 sips.",
-      "drunkLevel": 4,
+      "de": "Schätzen: Wie viele Meter ist der Berliner Fernsehturm hoch? Alle tippen, wer am nächsten liegt, verteilt 2 Schlucke.",
+      "en": "Estimate: How tall is the Berlin TV tower in metres? Everyone guesses, the closest hands out 2 sips.",
+      "drunkLevel": 3,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0,
       "payload": {
         "type": "hiddenReveal",
         "sections": [
           {
             "id": "question",
             "text": {
-              "de": "Wie oft lacht ein Erwachsener im Schnitt pro Tag?",
-              "en": "How many times does an adult laugh per day on average?"
+              "de": "Wie viele Meter ist der Berliner Fernsehturm hoch?",
+              "en": "How tall is the Berlin TV tower in metres?"
             },
             "hidden": false
           },
           {
             "id": "answer",
             "text": {
-              "de": "Antwort: etwa 15-20 Mal. Wer am nächsten dran ist, verteilt 3 Schlucke.",
-              "en": "Answer: about 15-20 times. Closest guess hands out 3 sips."
+              "de": "Antwort: 368 Meter. Wer am nächsten dran ist, verteilt 2 Schlucke.",
+              "en": "Answer: 368 metres. Closest guess hands out 2 sips."
             },
             "hidden": true,
             "revealLabel": {
@@ -629,30 +410,32 @@
             }
           }
         ]
-      },
-      "drinking": false,
-      "manual_approval": 0
+      }
     },
     {
-      "de": "Schätzen: Wie viele Schritte macht eine Person im Schnitt pro Tag? Wer am nächsten liegt, verteilt 2 Schlucke.",
-      "en": "Estimate: How many steps does the average person take per day? Closest guess hands out 2 sips.",
-      "drunkLevel": 4,
+      "de": "Schätzen: Wie viele Zähne hat ein erwachsener Mensch normalerweise? Alle tippen, wer am nächsten liegt, verteilt 3 Schlucke.",
+      "en": "Estimate: How many teeth does an adult usually have? Everyone guesses, the closest hands out 3 sips.",
+      "drunkLevel": 3,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0,
       "payload": {
         "type": "hiddenReveal",
         "sections": [
           {
             "id": "question",
             "text": {
-              "de": "Wie viele Schritte macht eine Person im Schnitt pro Tag?",
-              "en": "How many steps does the average person take per day?"
+              "de": "Wie viele Zähne hat ein erwachsener Mensch normalerweise?",
+              "en": "How many teeth does an adult usually have?"
             },
             "hidden": false
           },
           {
             "id": "answer",
             "text": {
-              "de": "Antwort: etwa 5.000-7.000. Wer am nächsten dran ist, verteilt 2 Schlucke.",
-              "en": "Answer: about 5,000-7,000. Closest guess hands out 2 sips."
+              "de": "Antwort: 32. Wer am nächsten dran ist, verteilt 3 Schlucke.",
+              "en": "Answer: 32. Closest guess hands out 3 sips."
             },
             "hidden": true,
             "revealLabel": {
@@ -661,30 +444,32 @@
             }
           }
         ]
-      },
-      "drinking": false,
-      "manual_approval": 0
+      }
     },
     {
-      "de": "Schätzen: Wie lange dauert es im Schnitt, einzuschlafen? Wer am nächsten liegt, verteilt 3 Schlucke.",
-      "en": "Estimate: How long does it take the average person to fall asleep? Closest guess hands out 3 sips.",
-      "drunkLevel": 4,
+      "de": "Schätzen: Wie viele Tage hat ein Schaltjahr? Alle tippen, wer am nächsten liegt, verteilt 2 Schlucke.",
+      "en": "Estimate: How many days are in a leap year? Everyone guesses, the closest hands out 2 sips.",
+      "drunkLevel": 3,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0,
       "payload": {
         "type": "hiddenReveal",
         "sections": [
           {
             "id": "question",
             "text": {
-              "de": "Wie lange dauert es im Schnitt, einzuschlafen?",
-              "en": "How long does it take the average person to fall asleep?"
+              "de": "Wie viele Tage hat ein Schaltjahr?",
+              "en": "How many days are in a leap year?"
             },
             "hidden": false
           },
           {
             "id": "answer",
             "text": {
-              "de": "Antwort: etwa 15-20 Minuten. Wer am nächsten dran ist, verteilt 3 Schlucke.",
-              "en": "Answer: about 15-20 minutes. Closest guess hands out 3 sips."
+              "de": "Antwort: 366. Wer am nächsten dran ist, verteilt 2 Schlucke.",
+              "en": "Answer: 366. Closest guess hands out 2 sips."
             },
             "hidden": true,
             "revealLabel": {
@@ -693,30 +478,32 @@
             }
           }
         ]
-      },
-      "drinking": false,
-      "manual_approval": 0
+      }
     },
     {
-      "de": "Schätzen: Wie viele Songs sind im Schnitt in einer privaten Playlist? Wer am nächsten liegt, verteilt 2 Schlucke.",
-      "en": "Estimate: How many songs are in the average private playlist? Closest guess hands out 2 sips.",
-      "drunkLevel": 4,
+      "de": "Schätzen: Wie viele Liter fasst eine Maß auf dem Oktoberfest? Alle tippen, wer am nächsten liegt, verteilt 3 Schlucke.",
+      "en": "Estimate: How many litres is a stein at Oktoberfest? Everyone guesses, the closest hands out 3 sips.",
+      "drunkLevel": 3,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0,
       "payload": {
         "type": "hiddenReveal",
         "sections": [
           {
             "id": "question",
             "text": {
-              "de": "Wie viele Songs sind im Schnitt in einer privaten Playlist?",
-              "en": "How many songs are in the average private playlist?"
+              "de": "Wie viele Liter fasst eine Maß auf dem Oktoberfest?",
+              "en": "How many litres is a stein at Oktoberfest?"
             },
             "hidden": false
           },
           {
             "id": "answer",
             "text": {
-              "de": "Antwort: etwa 60-80. Wer am nächsten dran ist, verteilt 2 Schlucke.",
-              "en": "Answer: about 60-80. Closest guess hands out 2 sips."
+              "de": "Antwort: 1 Liter. Wer am nächsten dran ist, verteilt 3 Schlucke.",
+              "en": "Answer: 1 litre. Closest guess hands out 3 sips."
             },
             "hidden": true,
             "revealLabel": {
@@ -725,30 +512,32 @@
             }
           }
         ]
-      },
-      "drinking": false,
-      "manual_approval": 0
+      }
     },
     {
-      "de": "Schätzen: Wie viel Prozent eines Tages verbringt man im Schnitt mit Warten? Wer am nächsten liegt, verteilt 3 Schlucke.",
-      "en": "Estimate: What percentage of a day does the average person spend waiting? Closest guess hands out 3 sips.",
-      "drunkLevel": 4,
+      "de": "Schätzen: Wie viele Felder hat ein Schachbrett? Alle tippen, wer am nächsten liegt, verteilt 2 Schlucke.",
+      "en": "Estimate: How many squares are on a chessboard? Everyone guesses, the closest hands out 2 sips.",
+      "drunkLevel": 3,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0,
       "payload": {
         "type": "hiddenReveal",
         "sections": [
           {
             "id": "question",
             "text": {
-              "de": "Wie viel Prozent eines Tages verbringt man im Schnitt mit Warten?",
-              "en": "What percentage of a day does the average person spend waiting?"
+              "de": "Wie viele Felder hat ein Schachbrett?",
+              "en": "How many squares are on a chessboard?"
             },
             "hidden": false
           },
           {
             "id": "answer",
             "text": {
-              "de": "Antwort: etwa 5-6%. Wer am nächsten dran ist, verteilt 3 Schlucke.",
-              "en": "Answer: about 5-6%. Closest guess hands out 3 sips."
+              "de": "Antwort: 64. Wer am nächsten dran ist, verteilt 2 Schlucke.",
+              "en": "Answer: 64. Closest guess hands out 2 sips."
             },
             "hidden": true,
             "revealLabel": {
@@ -757,30 +546,32 @@
             }
           }
         ]
-      },
-      "drinking": false,
-      "manual_approval": 0
+      }
     },
     {
-      "de": "Schätzen: Wie viele Textnachrichten verschickt eine Person im Schnitt pro Tag? Wer am nächsten liegt, verteilt 2 Schlucke.",
-      "en": "Estimate: How many text messages does the average person send per day? Closest guess hands out 2 sips.",
-      "drunkLevel": 4,
+      "de": "Schätzen: Wie viele Herzen hat ein Oktopus? Alle tippen, wer am nächsten liegt, verteilt 3 Schlucke.",
+      "en": "Estimate: How many hearts does an octopus have? Everyone guesses, the closest hands out 3 sips.",
+      "drunkLevel": 3,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0,
       "payload": {
         "type": "hiddenReveal",
         "sections": [
           {
             "id": "question",
             "text": {
-              "de": "Wie viele Textnachrichten verschickt eine Person im Schnitt pro Tag?",
-              "en": "How many text messages does the average person send per day?"
+              "de": "Wie viele Herzen hat ein Oktopus?",
+              "en": "How many hearts does an octopus have?"
             },
             "hidden": false
           },
           {
             "id": "answer",
             "text": {
-              "de": "Antwort: etwa 40. Wer am nächsten dran ist, verteilt 2 Schlucke.",
-              "en": "Answer: about 40. Closest guess hands out 2 sips."
+              "de": "Antwort: 3. Wer am nächsten dran ist, verteilt 3 Schlucke.",
+              "en": "Answer: 3. Closest guess hands out 3 sips."
             },
             "hidden": true,
             "revealLabel": {
@@ -789,30 +580,32 @@
             }
           }
         ]
-      },
-      "drinking": false,
-      "manual_approval": 0
+      }
     },
     {
-      "de": "Schätzen: Wie viele Tassen Kaffee trinkt eine Person im Schnitt pro Woche? Wer am nächsten liegt, verteilt 3 Schlucke.",
-      "en": "Estimate: How many cups of coffee does the average person drink per week? Closest guess hands out 3 sips.",
-      "drunkLevel": 4,
+      "de": "Schätzen: In welchem Jahr landeten Menschen zum ersten Mal auf dem Mond? Alle tippen, wer am nächsten liegt, verteilt 2 Schlucke.",
+      "en": "Estimate: In which year did humans first land on the Moon? Everyone guesses, the closest hands out 2 sips.",
+      "drunkLevel": 3,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0,
       "payload": {
         "type": "hiddenReveal",
         "sections": [
           {
             "id": "question",
             "text": {
-              "de": "Wie viele Tassen Kaffee trinkt eine Person im Schnitt pro Woche?",
-              "en": "How many cups of coffee does the average person drink per week?"
+              "de": "In welchem Jahr landeten Menschen zum ersten Mal auf dem Mond?",
+              "en": "In which year did humans first land on the Moon?"
             },
             "hidden": false
           },
           {
             "id": "answer",
             "text": {
-              "de": "Antwort: etwa 14. Wer am nächsten dran ist, verteilt 3 Schlucke.",
-              "en": "Answer: about 14. Closest guess hands out 3 sips."
+              "de": "Antwort: 1969. Wer am nächsten dran ist, verteilt 2 Schlucke.",
+              "en": "Answer: 1969. Closest guess hands out 2 sips."
             },
             "hidden": true,
             "revealLabel": {
@@ -821,30 +614,32 @@
             }
           }
         ]
-      },
-      "drinking": false,
-      "manual_approval": 0
+      }
     },
     {
-      "de": "Schätzen: Wie viele Apps öffnet man im Schnitt täglich, ohne sie wirklich zu brauchen? Wer am nächsten liegt, verteilt 2 Schlucke.",
-      "en": "Estimate: How many apps does the average person open daily without really needing to? Closest guess hands out 2 sips.",
-      "drunkLevel": 4,
+      "de": "Schätzen: Wie viele Planeten hat unser Sonnensystem? Alle tippen, wer am nächsten liegt, verteilt 3 Schlucke.",
+      "en": "Estimate: How many planets are in our solar system? Everyone guesses, the closest hands out 3 sips.",
+      "drunkLevel": 3,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0,
       "payload": {
         "type": "hiddenReveal",
         "sections": [
           {
             "id": "question",
             "text": {
-              "de": "Wie viele Apps öffnet man im Schnitt täglich, ohne sie wirklich zu brauchen?",
-              "en": "How many apps does the average person open daily without really needing to?"
+              "de": "Wie viele Planeten hat unser Sonnensystem?",
+              "en": "How many planets are in our solar system?"
             },
             "hidden": false
           },
           {
             "id": "answer",
             "text": {
-              "de": "Antwort: etwa 8. Wer am nächsten dran ist, verteilt 2 Schlucke.",
-              "en": "Answer: about 8. Closest guess hands out 2 sips."
+              "de": "Antwort: 8. Wer am nächsten dran ist, verteilt 3 Schlucke.",
+              "en": "Answer: 8. Closest guess hands out 3 sips."
             },
             "hidden": true,
             "revealLabel": {
@@ -853,30 +648,32 @@
             }
           }
         ]
-      },
-      "drinking": false,
-      "manual_approval": 0
+      }
     },
     {
-      "de": "Schätzen: Wie viele Minuten dauert eine durchschnittliche Dusche? Wer am nächsten liegt, verteilt 3 Schlucke.",
-      "en": "Estimate: How many minutes does an average shower take? Closest guess hands out 3 sips.",
-      "drunkLevel": 4,
+      "de": "Schätzen: Wie viele Sekunden hat eine Stunde? Alle tippen, wer am nächsten liegt, verteilt 2 Schlucke.",
+      "en": "Estimate: How many seconds are in an hour? Everyone guesses, the closest hands out 2 sips.",
+      "drunkLevel": 3,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0,
       "payload": {
         "type": "hiddenReveal",
         "sections": [
           {
             "id": "question",
             "text": {
-              "de": "Wie viele Minuten dauert eine durchschnittliche Dusche?",
-              "en": "How many minutes does an average shower take?"
+              "de": "Wie viele Sekunden hat eine Stunde?",
+              "en": "How many seconds are in an hour?"
             },
             "hidden": false
           },
           {
             "id": "answer",
             "text": {
-              "de": "Antwort: etwa 8 Minuten. Wer am nächsten dran ist, verteilt 3 Schlucke.",
-              "en": "Answer: about 8 minutes. Closest guess hands out 3 sips."
+              "de": "Antwort: 3.600. Wer am nächsten dran ist, verteilt 2 Schlucke.",
+              "en": "Answer: 3,600. Closest guess hands out 2 sips."
             },
             "hidden": true,
             "revealLabel": {
@@ -885,30 +682,32 @@
             }
           }
         ]
-      },
-      "drinking": false,
-      "manual_approval": 0
+      }
     },
     {
-      "de": "Schätzen: Wie viele Bücher liest eine Person im Schnitt pro Jahr? Wer am nächsten liegt, verteilt 2 Schlucke.",
-      "en": "Estimate: How many books does the average person read per year? Closest guess hands out 2 sips.",
-      "drunkLevel": 4,
+      "de": "Schätzen: Wie viele Streifen hat die Flagge der USA? Alle tippen, wer am nächsten liegt, verteilt 3 Schlucke.",
+      "en": "Estimate: How many stripes are on the US flag? Everyone guesses, the closest hands out 3 sips.",
+      "drunkLevel": 3,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0,
       "payload": {
         "type": "hiddenReveal",
         "sections": [
           {
             "id": "question",
             "text": {
-              "de": "Wie viele Bücher liest eine Person im Schnitt pro Jahr?",
-              "en": "How many books does the average person read per year?"
+              "de": "Wie viele Streifen hat die Flagge der USA?",
+              "en": "How many stripes are on the US flag?"
             },
             "hidden": false
           },
           {
             "id": "answer",
             "text": {
-              "de": "Antwort: etwa 12. Wer am nächsten dran ist, verteilt 2 Schlucke.",
-              "en": "Answer: about 12. Closest guess hands out 2 sips."
+              "de": "Antwort: 13. Wer am nächsten dran ist, verteilt 3 Schlucke.",
+              "en": "Answer: 13. Closest guess hands out 3 sips."
             },
             "hidden": true,
             "revealLabel": {
@@ -917,30 +716,32 @@
             }
           }
         ]
-      },
-      "drinking": false,
-      "manual_approval": 0
+      }
     },
     {
-      "de": "Schätzen: Wie viele Stunden schläft ein Erwachsener im Schnitt pro Nacht? Wer am nächsten liegt, verteilt 3 Schlucke.",
-      "en": "Estimate: How many hours does an adult sleep on average per night? Closest guess hands out 3 sips.",
-      "drunkLevel": 4,
+      "de": "Schätzen: Wie viele Länder grenzen an Deutschland? Alle tippen, wer am nächsten liegt, verteilt 2 Schlucke.",
+      "en": "Estimate: How many countries border Germany? Everyone guesses, the closest hands out 2 sips.",
+      "drunkLevel": 3,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0,
       "payload": {
         "type": "hiddenReveal",
         "sections": [
           {
             "id": "question",
             "text": {
-              "de": "Wie viele Stunden schläft ein Erwachsener im Schnitt pro Nacht?",
-              "en": "How many hours does an adult sleep on average per night?"
+              "de": "Wie viele Länder grenzen an Deutschland?",
+              "en": "How many countries border Germany?"
             },
             "hidden": false
           },
           {
             "id": "answer",
             "text": {
-              "de": "Antwort: etwa 7. Wer am nächsten dran ist, verteilt 3 Schlucke.",
-              "en": "Answer: about 7. Closest guess hands out 3 sips."
+              "de": "Antwort: 9. Wer am nächsten dran ist, verteilt 2 Schlucke.",
+              "en": "Answer: 9. Closest guess hands out 2 sips."
             },
             "hidden": true,
             "revealLabel": {
@@ -949,30 +750,32 @@
             }
           }
         ]
-      },
-      "drinking": false,
-      "manual_approval": 0
+      }
     },
     {
-      "de": "Schätzen: Wie viele verschiedene Passwörter benutzt eine Person im Schnitt? Wer am nächsten liegt, verteilt 2 Schlucke.",
-      "en": "Estimate: How many different passwords does the average person use? Closest guess hands out 2 sips.",
-      "drunkLevel": 4,
+      "de": "Schätzen: Wie viele Grad Celsius hat kochendes Wasser auf Meereshöhe? Alle tippen, wer am nächsten liegt, verteilt 3 Schlucke.",
+      "en": "Estimate: At how many degrees Celsius does water boil at sea level? Everyone guesses, the closest hands out 3 sips.",
+      "drunkLevel": 3,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0,
       "payload": {
         "type": "hiddenReveal",
         "sections": [
           {
             "id": "question",
             "text": {
-              "de": "Wie viele verschiedene Passwörter benutzt eine Person im Schnitt?",
-              "en": "How many different passwords does the average person use?"
+              "de": "Wie viele Grad Celsius hat kochendes Wasser auf Meereshöhe?",
+              "en": "At how many degrees Celsius does water boil at sea level?"
             },
             "hidden": false
           },
           {
             "id": "answer",
             "text": {
-              "de": "Antwort: etwa 5-6. Wer am nächsten dran ist, verteilt 2 Schlucke.",
-              "en": "Answer: about 5-6. Closest guess hands out 2 sips."
+              "de": "Antwort: 100. Wer am nächsten dran ist, verteilt 3 Schlucke.",
+              "en": "Answer: 100. Closest guess hands out 3 sips."
             },
             "hidden": true,
             "revealLabel": {
@@ -981,30 +784,32 @@
             }
           }
         ]
-      },
-      "drinking": false,
-      "manual_approval": 0
+      }
     },
     {
-      "de": "Schätzen: Wie viele Kilometer legt man im Schnitt pro Jahr mit dem Auto zurück? Wer am nächsten liegt, verteilt 3 Schlucke.",
-      "en": "Estimate: How many kilometers does the average person drive per year? Closest guess hands out 3 sips.",
-      "drunkLevel": 4,
+      "de": "Schätzen: Wie viele Spielfelder hat ein Monopoly-Brett? Alle tippen, wer am nächsten liegt, verteilt 2 Schlucke.",
+      "en": "Estimate: How many spaces are on a Monopoly board? Everyone guesses, the closest hands out 2 sips.",
+      "drunkLevel": 3,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0,
       "payload": {
         "type": "hiddenReveal",
         "sections": [
           {
             "id": "question",
             "text": {
-              "de": "Wie viele Kilometer legt man im Schnitt pro Jahr mit dem Auto zurück?",
-              "en": "How many kilometers does the average person drive per year?"
+              "de": "Wie viele Spielfelder hat ein Monopoly-Brett?",
+              "en": "How many spaces are on a Monopoly board?"
             },
             "hidden": false
           },
           {
             "id": "answer",
             "text": {
-              "de": "Antwort: etwa 13.000. Wer am nächsten dran ist, verteilt 3 Schlucke.",
-              "en": "Answer: about 13,000. Closest guess hands out 3 sips."
+              "de": "Antwort: 40. Wer am nächsten dran ist, verteilt 2 Schlucke.",
+              "en": "Answer: 40. Closest guess hands out 2 sips."
             },
             "hidden": true,
             "revealLabel": {
@@ -1013,30 +818,32 @@
             }
           }
         ]
-      },
-      "drinking": false,
-      "manual_approval": 0
+      }
     },
     {
-      "de": "Schätzen: Wie viele Emojis benutzt man im Schnitt pro Nachricht? Wer am nächsten liegt, verteilt 2 Schlucke.",
-      "en": "Estimate: How many emojis does the average person use per message? Closest guess hands out 2 sips.",
-      "drunkLevel": 4,
+      "de": "Schätzen: Wie viele Kilometer ist der Rhein lang, ungefähr? Alle tippen, wer am nächsten liegt, verteilt 3 Schlucke.",
+      "en": "Estimate: Roughly how long is the Rhine in kilometres? Everyone guesses, the closest hands out 3 sips.",
+      "drunkLevel": 3,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0,
       "payload": {
         "type": "hiddenReveal",
         "sections": [
           {
             "id": "question",
             "text": {
-              "de": "Wie viele Emojis benutzt man im Schnitt pro Nachricht?",
-              "en": "How many emojis does the average person use per message?"
+              "de": "Wie viele Kilometer ist der Rhein lang, ungefähr?",
+              "en": "Roughly how long is the Rhine in kilometres?"
             },
             "hidden": false
           },
           {
             "id": "answer",
             "text": {
-              "de": "Antwort: etwa 1-2. Wer am nächsten dran ist, verteilt 2 Schlucke.",
-              "en": "Answer: about 1-2. Closest guess hands out 2 sips."
+              "de": "Antwort: etwa 1.230 Kilometer. Wer am nächsten dran ist, verteilt 3 Schlucke.",
+              "en": "Answer: about 1,230 kilometres. Closest guess hands out 3 sips."
             },
             "hidden": true,
             "revealLabel": {
@@ -1045,30 +852,32 @@
             }
           }
         ]
-      },
-      "drinking": false,
-      "manual_approval": 0
+      }
     },
     {
-      "de": "Schätzen: Wie viele Stunden verbringt man im Schnitt pro Woche in sozialen Medien? Wer am nächsten liegt, verteilt 3 Schlucke.",
-      "en": "Estimate: How many hours per week does the average person spend on social media? Closest guess hands out 3 sips.",
-      "drunkLevel": 4,
+      "de": "Schätzen: Wie viele Tore fielen im WM-Halbfinale Brasilien gegen Deutschland 2014 insgesamt? Alle tippen, wer am nächsten liegt, verteilt 2 Schlucke.",
+      "en": "Estimate: How many goals were scored in total in the 2014 World Cup semi-final Brazil vs Germany? Everyone guesses, the closest hands out 2 sips.",
+      "drunkLevel": 3,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0,
       "payload": {
         "type": "hiddenReveal",
         "sections": [
           {
             "id": "question",
             "text": {
-              "de": "Wie viele Stunden verbringt man im Schnitt pro Woche in sozialen Medien?",
-              "en": "How many hours per week does the average person spend on social media?"
+              "de": "Wie viele Tore fielen im WM-Halbfinale Brasilien gegen Deutschland 2014 insgesamt?",
+              "en": "How many goals were scored in total in the 2014 World Cup semi-final Brazil vs Germany?"
             },
             "hidden": false
           },
           {
             "id": "answer",
             "text": {
-              "de": "Antwort: etwa 15. Wer am nächsten dran ist, verteilt 3 Schlucke.",
-              "en": "Answer: about 15. Closest guess hands out 3 sips."
+              "de": "Antwort: 8 (1:7). Wer am nächsten dran ist, verteilt 2 Schlucke.",
+              "en": "Answer: 8 (1-7). Closest guess hands out 2 sips."
             },
             "hidden": true,
             "revealLabel": {
@@ -1077,30 +886,32 @@
             }
           }
         ]
-      },
-      "drinking": false,
-      "manual_approval": 0
+      }
     },
     {
-      "de": "Schätzen: Wie viele Tage im Jahr regnet es im Schnitt in Deutschland? Wer am nächsten liegt, verteilt 2 Schlucke.",
-      "en": "Estimate: How many days per year does it rain on average in Germany? Closest guess hands out 2 sips.",
-      "drunkLevel": 4,
+      "de": "Schätzen: Wie viele Buchstaben hat das deutsche Alphabet ohne Umlaute und ß? Alle tippen, wer am nächsten liegt, verteilt 3 Schlucke.",
+      "en": "Estimate: How many letters are in the English alphabet? Everyone guesses, the closest hands out 3 sips.",
+      "drunkLevel": 3,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0,
       "payload": {
         "type": "hiddenReveal",
         "sections": [
           {
             "id": "question",
             "text": {
-              "de": "Wie viele Tage im Jahr regnet es im Schnitt in Deutschland?",
-              "en": "How many days per year does it rain on average in Germany?"
+              "de": "Wie viele Buchstaben hat das deutsche Alphabet ohne Umlaute und ß?",
+              "en": "How many letters are in the English alphabet?"
             },
             "hidden": false
           },
           {
             "id": "answer",
             "text": {
-              "de": "Antwort: etwa 180. Wer am nächsten dran ist, verteilt 2 Schlucke.",
-              "en": "Answer: about 180. Closest guess hands out 2 sips."
+              "de": "Antwort: 26. Wer am nächsten dran ist, verteilt 3 Schlucke.",
+              "en": "Answer: 26. Closest guess hands out 3 sips."
             },
             "hidden": true,
             "revealLabel": {
@@ -1109,30 +920,32 @@
             }
           }
         ]
-      },
-      "drinking": false,
-      "manual_approval": 0
+      }
     },
     {
-      "de": "Schätzen: Wie viele Freunde hat eine Person im Schnitt in ihrem engsten Kreis? Wer am nächsten liegt, verteilt 3 Schlucke.",
-      "en": "Estimate: How many friends does the average person have in their innermost circle? Closest guess hands out 3 sips.",
-      "drunkLevel": 4,
+      "de": "Schätzen: Wie viele Stockwerke hat der Burj Khalifa? Alle tippen, wer am nächsten liegt, verteilt 2 Schlucke.",
+      "en": "Estimate: How many floors does the Burj Khalifa have? Everyone guesses, the closest hands out 2 sips.",
+      "drunkLevel": 3,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0,
       "payload": {
         "type": "hiddenReveal",
         "sections": [
           {
             "id": "question",
             "text": {
-              "de": "Wie viele Freunde hat eine Person im Schnitt in ihrem engsten Kreis?",
-              "en": "How many friends does the average person have in their innermost circle?"
+              "de": "Wie viele Stockwerke hat der Burj Khalifa?",
+              "en": "How many floors does the Burj Khalifa have?"
             },
             "hidden": false
           },
           {
             "id": "answer",
             "text": {
-              "de": "Antwort: etwa 4-5. Wer am nächsten dran ist, verteilt 3 Schlucke.",
-              "en": "Answer: about 4-5. Closest guess hands out 3 sips."
+              "de": "Antwort: 163. Wer am nächsten dran ist, verteilt 2 Schlucke.",
+              "en": "Answer: 163. Closest guess hands out 2 sips."
             },
             "hidden": true,
             "revealLabel": {
@@ -1141,30 +954,32 @@
             }
           }
         ]
-      },
-      "drinking": false,
-      "manual_approval": 0
+      }
     },
     {
-      "de": "Schätzen: Wie viele Jahre verbringt ein Mensch im Schnitt mit Schlafen? Wer am nächsten liegt, verteilt 2 Schlucke.",
-      "en": "Estimate: How many years does the average person spend sleeping in their lifetime? Closest guess hands out 2 sips.",
-      "drunkLevel": 4,
+      "de": "Schätzen: Wie viele Jahre dauerte der Hundertjährige Krieg wirklich? Alle tippen, wer am nächsten liegt, verteilt 3 Schlucke.",
+      "en": "Estimate: How many years did the Hundred Years' War actually last? Everyone guesses, the closest hands out 3 sips.",
+      "drunkLevel": 3,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0,
       "payload": {
         "type": "hiddenReveal",
         "sections": [
           {
             "id": "question",
             "text": {
-              "de": "Wie viele Jahre verbringt ein Mensch im Schnitt mit Schlafen?",
-              "en": "How many years does the average person spend sleeping in their lifetime?"
+              "de": "Wie viele Jahre dauerte der Hundertjährige Krieg wirklich?",
+              "en": "How many years did the Hundred Years' War actually last?"
             },
             "hidden": false
           },
           {
             "id": "answer",
             "text": {
-              "de": "Antwort: etwa 26 Jahre. Wer am nächsten dran ist, verteilt 2 Schlucke.",
-              "en": "Answer: about 26 years. Closest guess hands out 2 sips."
+              "de": "Antwort: 116 Jahre. Wer am nächsten dran ist, verteilt 3 Schlucke.",
+              "en": "Answer: 116 years. Closest guess hands out 3 sips."
             },
             "hidden": true,
             "revealLabel": {
@@ -1173,30 +988,32 @@
             }
           }
         ]
-      },
-      "drinking": false,
-      "manual_approval": 0
+      }
     },
     {
-      "de": "Schätzen: Wie viele Minuten am Tag verbringt eine Person durchschnittlich mit Zähneputzen? Wer am nächsten liegt, verteilt 2 Schlucke.",
-      "en": "Estimate: How many minutes a day does the average person spend brushing their teeth? Closest guess hands out 2 sips.",
-      "drunkLevel": 4,
+      "de": "Schätzen: Wie viele Meter ist ein olympisches Schwimmbecken lang? Alle tippen, wer am nächsten liegt, verteilt 2 Schlucke.",
+      "en": "Estimate: How long is an Olympic swimming pool in metres? Everyone guesses, the closest hands out 2 sips.",
+      "drunkLevel": 3,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0,
       "payload": {
         "type": "hiddenReveal",
         "sections": [
           {
             "id": "question",
             "text": {
-              "de": "Wie viele Minuten am Tag verbringt eine Person durchschnittlich mit Zähneputzen?",
-              "en": "How many minutes a day does the average person spend brushing their teeth?"
+              "de": "Wie viele Meter ist ein olympisches Schwimmbecken lang?",
+              "en": "How long is an Olympic swimming pool in metres?"
             },
             "hidden": false
           },
           {
             "id": "answer",
             "text": {
-              "de": "Antwort: etwa 4-5 Minuten. Wer am nächsten dran ist, verteilt 2 Schlucke.",
-              "en": "Answer: about 4-5 minutes. Closest guess hands out 2 sips."
+              "de": "Antwort: 50. Wer am nächsten dran ist, verteilt 2 Schlucke.",
+              "en": "Answer: 50. Closest guess hands out 2 sips."
             },
             "hidden": true,
             "revealLabel": {
@@ -1205,905 +1022,7 @@
             }
           }
         ]
-      },
-      "drinking": false,
-      "manual_approval": 0
-    },
-    {
-      "de": "Schätzen: Wie viele Wörter kann ein Mensch pro Minute im Schnitt tippen? Wer am nächsten liegt, verteilt 3 Schlucke.",
-      "en": "Estimate: How many words per minute can the average person type? Closest guess hands out 3 sips.",
-      "drunkLevel": 4,
-      "payload": {
-        "type": "hiddenReveal",
-        "sections": [
-          {
-            "id": "question",
-            "text": {
-              "de": "Wie viele Wörter kann ein Mensch pro Minute im Schnitt tippen?",
-              "en": "How many words per minute can the average person type?"
-            },
-            "hidden": false
-          },
-          {
-            "id": "answer",
-            "text": {
-              "de": "Antwort: etwa 40. Wer am nächsten dran ist, verteilt 3 Schlucke.",
-              "en": "Answer: about 40. Closest guess hands out 3 sips."
-            },
-            "hidden": true,
-            "revealLabel": {
-              "de": "Auflösung",
-              "en": "Reveal answer"
-            }
-          }
-        ]
-      },
-      "drinking": false,
-      "manual_approval": 0
-    },
-    {
-      "de": "Schätzen: Wie viele Restaurants besucht eine Person im Schnitt pro Monat? Wer am nächsten liegt, verteilt 2 Schlucke.",
-      "en": "Estimate: How many restaurants does the average person visit per month? Closest guess hands out 2 sips.",
-      "drunkLevel": 4,
-      "payload": {
-        "type": "hiddenReveal",
-        "sections": [
-          {
-            "id": "question",
-            "text": {
-              "de": "Wie viele Restaurants besucht eine Person im Schnitt pro Monat?",
-              "en": "How many restaurants does the average person visit per month?"
-            },
-            "hidden": false
-          },
-          {
-            "id": "answer",
-            "text": {
-              "de": "Antwort: etwa 3-4. Wer am nächsten dran ist, verteilt 2 Schlucke.",
-              "en": "Answer: about 3-4. Closest guess hands out 2 sips."
-            },
-            "hidden": true,
-            "revealLabel": {
-              "de": "Auflösung",
-              "en": "Reveal answer"
-            }
-          }
-        ]
-      },
-      "drinking": false,
-      "manual_approval": 0
-    },
-    {
-      "de": "Schätzen: Wie viele Paar Schuhe besitzt eine Person im Schnitt? Wer am nächsten liegt, verteilt 3 Schlucke.",
-      "en": "Estimate: How many pairs of shoes does the average person own? Closest guess hands out 3 sips.",
-      "drunkLevel": 4,
-      "payload": {
-        "type": "hiddenReveal",
-        "sections": [
-          {
-            "id": "question",
-            "text": {
-              "de": "Wie viele Paar Schuhe besitzt eine Person im Schnitt?",
-              "en": "How many pairs of shoes does the average person own?"
-            },
-            "hidden": false
-          },
-          {
-            "id": "answer",
-            "text": {
-              "de": "Antwort: etwa 12. Wer am nächsten dran ist, verteilt 3 Schlucke.",
-              "en": "Answer: about 12. Closest guess hands out 3 sips."
-            },
-            "hidden": true,
-            "revealLabel": {
-              "de": "Auflösung",
-              "en": "Reveal answer"
-            }
-          }
-        ]
-      },
-      "drinking": false,
-      "manual_approval": 0
-    },
-    {
-      "de": "Schätzen: Wie viele Minuten dauert die durchschnittliche Autofahrt zur Arbeit? Wer am nächsten liegt, verteilt 2 Schlucke.",
-      "en": "Estimate: How many minutes is the average commute to work? Closest guess hands out 2 sips.",
-      "drunkLevel": 4,
-      "payload": {
-        "type": "hiddenReveal",
-        "sections": [
-          {
-            "id": "question",
-            "text": {
-              "de": "Wie viele Minuten dauert die durchschnittliche Autofahrt zur Arbeit?",
-              "en": "How many minutes is the average commute to work?"
-            },
-            "hidden": false
-          },
-          {
-            "id": "answer",
-            "text": {
-              "de": "Antwort: etwa 27 Minuten. Wer am nächsten dran ist, verteilt 2 Schlucke.",
-              "en": "Answer: about 27 minutes. Closest guess hands out 2 sips."
-            },
-            "hidden": true,
-            "revealLabel": {
-              "de": "Auflösung",
-              "en": "Reveal answer"
-            }
-          }
-        ]
-      },
-      "drinking": false,
-      "manual_approval": 0
-    },
-    {
-      "de": "Schätzen: Wie viele Filme schaut eine Person im Schnitt pro Monat? Wer am nächsten liegt, verteilt 3 Schlucke.",
-      "en": "Estimate: How many movies does the average person watch per month? Closest guess hands out 3 sips.",
-      "drunkLevel": 4,
-      "payload": {
-        "type": "hiddenReveal",
-        "sections": [
-          {
-            "id": "question",
-            "text": {
-              "de": "Wie viele Filme schaut eine Person im Schnitt pro Monat?",
-              "en": "How many movies does the average person watch per month?"
-            },
-            "hidden": false
-          },
-          {
-            "id": "answer",
-            "text": {
-              "de": "Antwort: etwa 3. Wer am nächsten dran ist, verteilt 3 Schlucke.",
-              "en": "Answer: about 3. Closest guess hands out 3 sips."
-            },
-            "hidden": true,
-            "revealLabel": {
-              "de": "Auflösung",
-              "en": "Reveal answer"
-            }
-          }
-        ]
-      },
-      "drinking": false,
-      "manual_approval": 0
-    },
-    {
-      "de": "Schätzen: Wie viele Tassen Tee trinkt eine Person im Schnitt pro Woche, wenn sie überhaupt Tee trinkt? Wer am nächsten liegt, verteilt 2 Schlucke.",
-      "en": "Estimate: How many cups of tea does a tea-drinker have per week on average? Closest guess hands out 2 sips.",
-      "drunkLevel": 4,
-      "payload": {
-        "type": "hiddenReveal",
-        "sections": [
-          {
-            "id": "question",
-            "text": {
-              "de": "Wie viele Tassen Tee trinkt eine Person im Schnitt pro Woche, wenn sie überhaupt Tee trinkt?",
-              "en": "How many cups of tea does a tea-drinker have per week on average?"
-            },
-            "hidden": false
-          },
-          {
-            "id": "answer",
-            "text": {
-              "de": "Antwort: etwa 10. Wer am nächsten dran ist, verteilt 2 Schlucke.",
-              "en": "Answer: about 10. Closest guess hands out 2 sips."
-            },
-            "hidden": true,
-            "revealLabel": {
-              "de": "Auflösung",
-              "en": "Reveal answer"
-            }
-          }
-        ]
-      },
-      "drinking": false,
-      "manual_approval": 0
-    },
-    {
-      "de": "Schätzen: Wie viele verschiedene Restaurants hat eine Person im Schnitt im letzten Jahr besucht? Wer am nächsten liegt, verteilt 3 Schlucke.",
-      "en": "Estimate: How many different restaurants has the average person visited in the last year? Closest guess hands out 3 sips.",
-      "drunkLevel": 4,
-      "payload": {
-        "type": "hiddenReveal",
-        "sections": [
-          {
-            "id": "question",
-            "text": {
-              "de": "Wie viele verschiedene Restaurants hat eine Person im Schnitt im letzten Jahr besucht?",
-              "en": "How many different restaurants has the average person visited in the last year?"
-            },
-            "hidden": false
-          },
-          {
-            "id": "answer",
-            "text": {
-              "de": "Antwort: etwa 20. Wer am nächsten dran ist, verteilt 3 Schlucke.",
-              "en": "Answer: about 20. Closest guess hands out 3 sips."
-            },
-            "hidden": true,
-            "revealLabel": {
-              "de": "Auflösung",
-              "en": "Reveal answer"
-            }
-          }
-        ]
-      },
-      "drinking": false,
-      "manual_approval": 0
-    },
-    {
-      "de": "Schätzen: Wie viele Minuten verbringt man im Schnitt täglich mit Kochen? Wer am nächsten liegt, verteilt 2 Schlucke.",
-      "en": "Estimate: How many minutes does the average person spend cooking per day? Closest guess hands out 2 sips.",
-      "drunkLevel": 4,
-      "payload": {
-        "type": "hiddenReveal",
-        "sections": [
-          {
-            "id": "question",
-            "text": {
-              "de": "Wie viele Minuten verbringt man im Schnitt täglich mit Kochen?",
-              "en": "How many minutes does the average person spend cooking per day?"
-            },
-            "hidden": false
-          },
-          {
-            "id": "answer",
-            "text": {
-              "de": "Antwort: etwa 37 Minuten. Wer am nächsten dran ist, verteilt 2 Schlucke.",
-              "en": "Answer: about 37 minutes. Closest guess hands out 2 sips."
-            },
-            "hidden": true,
-            "revealLabel": {
-              "de": "Auflösung",
-              "en": "Reveal answer"
-            }
-          }
-        ]
-      },
-      "drinking": false,
-      "manual_approval": 0
-    },
-    {
-      "de": "Schätzen: Wie viele Kontakte hat eine Person im Schnitt in ihrem Handy gespeichert? Wer am nächsten liegt, verteilt 3 Schlucke.",
-      "en": "Estimate: How many contacts does the average person have saved in their phone? Closest guess hands out 3 sips.",
-      "drunkLevel": 4,
-      "payload": {
-        "type": "hiddenReveal",
-        "sections": [
-          {
-            "id": "question",
-            "text": {
-              "de": "Wie viele Kontakte hat eine Person im Schnitt in ihrem Handy gespeichert?",
-              "en": "How many contacts does the average person have saved in their phone?"
-            },
-            "hidden": false
-          },
-          {
-            "id": "answer",
-            "text": {
-              "de": "Antwort: etwa 150-200. Wer am nächsten dran ist, verteilt 3 Schlucke.",
-              "en": "Answer: about 150-200. Closest guess hands out 3 sips."
-            },
-            "hidden": true,
-            "revealLabel": {
-              "de": "Auflösung",
-              "en": "Reveal answer"
-            }
-          }
-        ]
-      },
-      "drinking": false,
-      "manual_approval": 0
-    },
-    {
-      "de": "Schätzen: Wie viele Stunden pro Woche verbringt man im Schnitt mit Gaming, wenn man überhaupt spielt? Wer am nächsten liegt, verteilt 2 Schlucke.",
-      "en": "Estimate: How many hours per week does an average gamer spend playing? Closest guess hands out 2 sips.",
-      "drunkLevel": 4,
-      "payload": {
-        "type": "hiddenReveal",
-        "sections": [
-          {
-            "id": "question",
-            "text": {
-              "de": "Wie viele Stunden pro Woche verbringt man im Schnitt mit Gaming, wenn man überhaupt spielt?",
-              "en": "How many hours per week does an average gamer spend playing?"
-            },
-            "hidden": false
-          },
-          {
-            "id": "answer",
-            "text": {
-              "de": "Antwort: etwa 7. Wer am nächsten dran ist, verteilt 2 Schlucke.",
-              "en": "Answer: about 7. Closest guess hands out 2 sips."
-            },
-            "hidden": true,
-            "revealLabel": {
-              "de": "Auflösung",
-              "en": "Reveal answer"
-            }
-          }
-        ]
-      },
-      "drinking": false,
-      "manual_approval": 0
-    },
-    {
-      "de": "Schätzen: Wie viele Liter Wasser sollte ein Mensch im Schnitt pro Tag trinken? Wer am nächsten liegt, verteilt 3 Schlucke.",
-      "en": "Estimate: How many liters of water should the average person drink per day? Closest guess hands out 3 sips.",
-      "drunkLevel": 4,
-      "payload": {
-        "type": "hiddenReveal",
-        "sections": [
-          {
-            "id": "question",
-            "text": {
-              "de": "Wie viele Liter Wasser sollte ein Mensch im Schnitt pro Tag trinken?",
-              "en": "How many liters of water should the average person drink per day?"
-            },
-            "hidden": false
-          },
-          {
-            "id": "answer",
-            "text": {
-              "de": "Antwort: etwa 2-2,5 Liter. Wer am nächsten dran ist, verteilt 3 Schlucke.",
-              "en": "Answer: about 2-2.5 liters. Closest guess hands out 3 sips."
-            },
-            "hidden": true,
-            "revealLabel": {
-              "de": "Auflösung",
-              "en": "Reveal answer"
-            }
-          }
-        ]
-      },
-      "drinking": false,
-      "manual_approval": 0
-    },
-    {
-      "de": "Schätzen: Wie viele Minuten dauert ein durchschnittliches Telefonat? Wer am nächsten liegt, verteilt 2 Schlucke.",
-      "en": "Estimate: How many minutes does an average phone call last? Closest guess hands out 2 sips.",
-      "drunkLevel": 4,
-      "payload": {
-        "type": "hiddenReveal",
-        "sections": [
-          {
-            "id": "question",
-            "text": {
-              "de": "Wie viele Minuten dauert ein durchschnittliches Telefonat?",
-              "en": "How many minutes does an average phone call last?"
-            },
-            "hidden": false
-          },
-          {
-            "id": "answer",
-            "text": {
-              "de": "Antwort: etwa 3-4 Minuten. Wer am nächsten dran ist, verteilt 2 Schlucke.",
-              "en": "Answer: about 3-4 minutes. Closest guess hands out 2 sips."
-            },
-            "hidden": true,
-            "revealLabel": {
-              "de": "Auflösung",
-              "en": "Reveal answer"
-            }
-          }
-        ]
-      },
-      "drinking": false,
-      "manual_approval": 0
-    },
-    {
-      "de": "Schätzen: Wie viele Push-Nachrichten bekommt eine Person im Schnitt pro Tag? Wer am nächsten liegt, verteilt 3 Schlucke.",
-      "en": "Estimate: How many push notifications does the average person get per day? Closest guess hands out 3 sips.",
-      "drunkLevel": 4,
-      "payload": {
-        "type": "hiddenReveal",
-        "sections": [
-          {
-            "id": "question",
-            "text": {
-              "de": "Wie viele Push-Nachrichten bekommt eine Person im Schnitt pro Tag?",
-              "en": "How many push notifications does the average person get per day?"
-            },
-            "hidden": false
-          },
-          {
-            "id": "answer",
-            "text": {
-              "de": "Antwort: etwa 45. Wer am nächsten dran ist, verteilt 3 Schlucke.",
-              "en": "Answer: about 45. Closest guess hands out 3 sips."
-            },
-            "hidden": true,
-            "revealLabel": {
-              "de": "Auflösung",
-              "en": "Reveal answer"
-            }
-          }
-        ]
-      },
-      "drinking": false,
-      "manual_approval": 0
-    },
-    {
-      "de": "Schätzen: Wie viele Kilometer läuft ein Mensch im Schnitt pro Tag zu Fuß? Wer am nächsten liegt, verteilt 2 Schlucke.",
-      "en": "Estimate: How many kilometers does the average person walk per day? Closest guess hands out 2 sips.",
-      "drunkLevel": 4,
-      "payload": {
-        "type": "hiddenReveal",
-        "sections": [
-          {
-            "id": "question",
-            "text": {
-              "de": "Wie viele Kilometer läuft ein Mensch im Schnitt pro Tag zu Fuß?",
-              "en": "How many kilometers does the average person walk per day?"
-            },
-            "hidden": false
-          },
-          {
-            "id": "answer",
-            "text": {
-              "de": "Antwort: etwa 4-5 km. Wer am nächsten dran ist, verteilt 2 Schlucke.",
-              "en": "Answer: about 4-5 km. Closest guess hands out 2 sips."
-            },
-            "hidden": true,
-            "revealLabel": {
-              "de": "Auflösung",
-              "en": "Reveal answer"
-            }
-          }
-        ]
-      },
-      "drinking": false,
-      "manual_approval": 0
-    },
-    {
-      "de": "Schätzen: Wie viele Länder hat die Person durchschnittlich schon bereist? Wer am nächsten liegt, verteilt 2 Schlucke.",
-      "en": "Estimate: How many countries has the average person already visited? Closest guess hands out 2 sips.",
-      "drunkLevel": 4,
-      "payload": {
-        "type": "hiddenReveal",
-        "sections": [
-          {
-            "id": "question",
-            "text": {
-              "de": "Wie viele Länder hat die Person durchschnittlich schon bereist?",
-              "en": "How many countries has the average person already visited?"
-            },
-            "hidden": false
-          },
-          {
-            "id": "answer",
-            "text": {
-              "de": "Antwort: etwa 8. Wer am nächsten dran ist, verteilt 2 Schlucke.",
-              "en": "Answer: about 8. Closest guess hands out 2 sips."
-            },
-            "hidden": true,
-            "revealLabel": {
-              "de": "Auflösung",
-              "en": "Reveal answer"
-            }
-          }
-        ]
-      },
-      "drinking": false,
-      "manual_approval": 0
-    },
-    {
-      "de": "Schätzen: Wie viele SMS oder Nachrichten schreibt man im Schnitt pro Woche? Wer am nächsten liegt, verteilt 3 Schlucke.",
-      "en": "Estimate: How many texts does the average person send per week? Closest guess hands out 3 sips.",
-      "drunkLevel": 4,
-      "payload": {
-        "type": "hiddenReveal",
-        "sections": [
-          {
-            "id": "question",
-            "text": {
-              "de": "Wie viele SMS oder Nachrichten schreibt man im Schnitt pro Woche?",
-              "en": "How many texts does the average person send per week?"
-            },
-            "hidden": false
-          },
-          {
-            "id": "answer",
-            "text": {
-              "de": "Antwort: etwa 250. Wer am nächsten dran ist, verteilt 3 Schlucke.",
-              "en": "Answer: about 250. Closest guess hands out 3 sips."
-            },
-            "hidden": true,
-            "revealLabel": {
-              "de": "Auflösung",
-              "en": "Reveal answer"
-            }
-          }
-        ]
-      },
-      "drinking": false,
-      "manual_approval": 0
-    },
-    {
-      "de": "Schätzen: Wie viele Minuten dauert im Schnitt ein Vorstellungsgespräch? Wer am nächsten liegt, verteilt 2 Schlucke.",
-      "en": "Estimate: How many minutes does the average job interview last? Closest guess hands out 2 sips.",
-      "drunkLevel": 4,
-      "payload": {
-        "type": "hiddenReveal",
-        "sections": [
-          {
-            "id": "question",
-            "text": {
-              "de": "Wie viele Minuten dauert im Schnitt ein Vorstellungsgespräch?",
-              "en": "How many minutes does the average job interview last?"
-            },
-            "hidden": false
-          },
-          {
-            "id": "answer",
-            "text": {
-              "de": "Antwort: etwa 40 Minuten. Wer am nächsten dran ist, verteilt 2 Schlucke.",
-              "en": "Answer: about 40 minutes. Closest guess hands out 2 sips."
-            },
-            "hidden": true,
-            "revealLabel": {
-              "de": "Auflösung",
-              "en": "Reveal answer"
-            }
-          }
-        ]
-      },
-      "drinking": false,
-      "manual_approval": 0
-    },
-    {
-      "de": "Schätzen: Wie viele Bücher besitzt eine Person im Schnitt ungelesen? Wer am nächsten liegt, verteilt 3 Schlucke.",
-      "en": "Estimate: How many unread books does the average person own? Closest guess hands out 3 sips.",
-      "drunkLevel": 4,
-      "payload": {
-        "type": "hiddenReveal",
-        "sections": [
-          {
-            "id": "question",
-            "text": {
-              "de": "Wie viele Bücher besitzt eine Person im Schnitt ungelesen?",
-              "en": "How many unread books does the average person own?"
-            },
-            "hidden": false
-          },
-          {
-            "id": "answer",
-            "text": {
-              "de": "Antwort: etwa 6. Wer am nächsten dran ist, verteilt 3 Schlucke.",
-              "en": "Answer: about 6. Closest guess hands out 3 sips."
-            },
-            "hidden": true,
-            "revealLabel": {
-              "de": "Auflösung",
-              "en": "Reveal answer"
-            }
-          }
-        ]
-      },
-      "drinking": false,
-      "manual_approval": 0
-    },
-    {
-      "de": "Schätzen: Wie viele Minuten verbringt man im Schnitt täglich mit Social Media Scrollen? Wer am nächsten liegt, verteilt 2 Schlucke.",
-      "en": "Estimate: How many minutes does the average person spend scrolling social media daily? Closest guess hands out 2 sips.",
-      "drunkLevel": 4,
-      "payload": {
-        "type": "hiddenReveal",
-        "sections": [
-          {
-            "id": "question",
-            "text": {
-              "de": "Wie viele Minuten verbringt man im Schnitt täglich mit Social Media Scrollen?",
-              "en": "How many minutes does the average person spend scrolling social media daily?"
-            },
-            "hidden": false
-          },
-          {
-            "id": "answer",
-            "text": {
-              "de": "Antwort: etwa 95 Minuten. Wer am nächsten dran ist, verteilt 2 Schlucke.",
-              "en": "Answer: about 95 minutes. Closest guess hands out 2 sips."
-            },
-            "hidden": true,
-            "revealLabel": {
-              "de": "Auflösung",
-              "en": "Reveal answer"
-            }
-          }
-        ]
-      },
-      "drinking": false,
-      "manual_approval": 0
-    },
-    {
-      "de": "Schätzen: Wie viele Paar Socken besitzt eine Person im Schnitt? Wer am nächsten liegt, verteilt 3 Schlucke.",
-      "en": "Estimate: How many pairs of socks does the average person own? Closest guess hands out 3 sips.",
-      "drunkLevel": 4,
-      "payload": {
-        "type": "hiddenReveal",
-        "sections": [
-          {
-            "id": "question",
-            "text": {
-              "de": "Wie viele Paar Socken besitzt eine Person im Schnitt?",
-              "en": "How many pairs of socks does the average person own?"
-            },
-            "hidden": false
-          },
-          {
-            "id": "answer",
-            "text": {
-              "de": "Antwort: etwa 20. Wer am nächsten dran ist, verteilt 3 Schlucke.",
-              "en": "Answer: about 20. Closest guess hands out 3 sips."
-            },
-            "hidden": true,
-            "revealLabel": {
-              "de": "Auflösung",
-              "en": "Reveal answer"
-            }
-          }
-        ]
-      },
-      "drinking": false,
-      "manual_approval": 0
-    },
-    {
-      "de": "Schätzen: Wie viele Minuten dauert eine durchschnittliche Zahnarztsitzung? Wer am nächsten liegt, verteilt 2 Schlucke.",
-      "en": "Estimate: How many minutes does an average dentist appointment last? Closest guess hands out 2 sips.",
-      "drunkLevel": 4,
-      "payload": {
-        "type": "hiddenReveal",
-        "sections": [
-          {
-            "id": "question",
-            "text": {
-              "de": "Wie viele Minuten dauert eine durchschnittliche Zahnarztsitzung?",
-              "en": "How many minutes does an average dentist appointment last?"
-            },
-            "hidden": false
-          },
-          {
-            "id": "answer",
-            "text": {
-              "de": "Antwort: etwa 30 Minuten. Wer am nächsten dran ist, verteilt 2 Schlucke.",
-              "en": "Answer: about 30 minutes. Closest guess hands out 2 sips."
-            },
-            "hidden": true,
-            "revealLabel": {
-              "de": "Auflösung",
-              "en": "Reveal answer"
-            }
-          }
-        ]
-      },
-      "drinking": false,
-      "manual_approval": 0
-    },
-    {
-      "de": "Schätzen: Wie viele Stunden verbringt man im Leben durchschnittlich mit Warten? Wer am nächsten liegt, verteilt 3 Schlucke.",
-      "en": "Estimate: How many hours does the average person spend waiting over a lifetime? Closest guess hands out 3 sips.",
-      "drunkLevel": 4,
-      "payload": {
-        "type": "hiddenReveal",
-        "sections": [
-          {
-            "id": "question",
-            "text": {
-              "de": "Wie viele Stunden verbringt man im Leben durchschnittlich mit Warten?",
-              "en": "How many hours does the average person spend waiting over a lifetime?"
-            },
-            "hidden": false
-          },
-          {
-            "id": "answer",
-            "text": {
-              "de": "Antwort: über 3 Jahre. Wer am nächsten dran ist, verteilt 3 Schlucke.",
-              "en": "Answer: over 3 years. Closest guess hands out 3 sips."
-            },
-            "hidden": true,
-            "revealLabel": {
-              "de": "Auflösung",
-              "en": "Reveal answer"
-            }
-          }
-        ]
-      },
-      "drinking": false,
-      "manual_approval": 0
-    },
-    {
-      "de": "Schätzen: Wie viele Kilometer legt man im Schnitt beim täglichen Gehen zurück? Wer am nächsten liegt, verteilt 2 Schlucke.",
-      "en": "Estimate: How many kilometers does the average person walk daily? Closest guess hands out 2 sips.",
-      "drunkLevel": 4,
-      "payload": {
-        "type": "hiddenReveal",
-        "sections": [
-          {
-            "id": "question",
-            "text": {
-              "de": "Wie viele Kilometer legt man im Schnitt beim täglichen Gehen zurück?",
-              "en": "How many kilometers does the average person walk daily?"
-            },
-            "hidden": false
-          },
-          {
-            "id": "answer",
-            "text": {
-              "de": "Antwort: etwa 4 km. Wer am nächsten dran ist, verteilt 2 Schlucke.",
-              "en": "Answer: about 4 km. Closest guess hands out 2 sips."
-            },
-            "hidden": true,
-            "revealLabel": {
-              "de": "Auflösung",
-              "en": "Reveal answer"
-            }
-          }
-        ]
-      },
-      "drinking": false,
-      "manual_approval": 0
-    },
-    {
-      "de": "Schätzen: Wie viele Minuten dauert im Schnitt ein Zähneputzen (ehrlich geschätzt)? Wer am nächsten liegt, verteilt 3 Schlucke.",
-      "en": "Estimate: How many minutes does the average person actually spend brushing their teeth (be honest)? Closest guess hands out 3 sips.",
-      "drunkLevel": 4,
-      "payload": {
-        "type": "hiddenReveal",
-        "sections": [
-          {
-            "id": "question",
-            "text": {
-              "de": "Wie viele Minuten dauert im Schnitt ein Zähneputzen (ehrlich geschätzt)?",
-              "en": "How many minutes does the average person actually spend brushing their teeth (be honest)?"
-            },
-            "hidden": false
-          },
-          {
-            "id": "answer",
-            "text": {
-              "de": "Antwort: etwa 45 Sekunden. Wer am nächsten dran ist, verteilt 3 Schlucke.",
-              "en": "Answer: about 45 seconds. Closest guess hands out 3 sips."
-            },
-            "hidden": true,
-            "revealLabel": {
-              "de": "Auflösung",
-              "en": "Reveal answer"
-            }
-          }
-        ]
-      },
-      "drinking": false,
-      "manual_approval": 0
-    },
-    {
-      "de": "Schätzen: Wie viele Freunde hat man im Schnitt auf Social Media, mit denen man nie spricht? Wer am nächsten liegt, verteilt 2 Schlucke.",
-      "en": "Estimate: How many social-media friends does the average person have that they never talk to? Closest guess hands out 2 sips.",
-      "drunkLevel": 4,
-      "payload": {
-        "type": "hiddenReveal",
-        "sections": [
-          {
-            "id": "question",
-            "text": {
-              "de": "Wie viele Freunde hat man im Schnitt auf Social Media, mit denen man nie spricht?",
-              "en": "How many social-media friends does the average person have that they never talk to?"
-            },
-            "hidden": false
-          },
-          {
-            "id": "answer",
-            "text": {
-              "de": "Antwort: etwa 70%. Wer am nächsten dran ist, verteilt 2 Schlucke.",
-              "en": "Answer: about 70%. Closest guess hands out 2 sips."
-            },
-            "hidden": true,
-            "revealLabel": {
-              "de": "Auflösung",
-              "en": "Reveal answer"
-            }
-          }
-        ]
-      },
-      "drinking": false,
-      "manual_approval": 0
-    },
-    {
-      "de": "Schätzen: Wie viele Stunden schläft man im Schnitt am Wochenende länger als unter der Woche? Wer am nächsten liegt, verteilt 3 Schlucke.",
-      "en": "Estimate: How many extra hours does the average person sleep on weekends versus weekdays? Closest guess hands out 3 sips.",
-      "drunkLevel": 4,
-      "payload": {
-        "type": "hiddenReveal",
-        "sections": [
-          {
-            "id": "question",
-            "text": {
-              "de": "Wie viele Stunden schläft man im Schnitt am Wochenende länger als unter der Woche?",
-              "en": "How many extra hours does the average person sleep on weekends versus weekdays?"
-            },
-            "hidden": false
-          },
-          {
-            "id": "answer",
-            "text": {
-              "de": "Antwort: etwa 1,5 Stunden. Wer am nächsten dran ist, verteilt 3 Schlucke.",
-              "en": "Answer: about 1.5 hours. Closest guess hands out 3 sips."
-            },
-            "hidden": true,
-            "revealLabel": {
-              "de": "Auflösung",
-              "en": "Reveal answer"
-            }
-          }
-        ]
-      },
-      "drinking": false,
-      "manual_approval": 0
-    },
-    {
-      "de": "Schätzen: Wie viele Gläser Wasser trinkt eine Person im Schnitt pro Tag? Wer am nächsten liegt, verteilt 2 Schlucke.",
-      "en": "Estimate: How many glasses of water does the average person drink per day? Closest guess hands out 2 sips.",
-      "drunkLevel": 4,
-      "payload": {
-        "type": "hiddenReveal",
-        "sections": [
-          {
-            "id": "question",
-            "text": {
-              "de": "Wie viele Gläser Wasser trinkt eine Person im Schnitt pro Tag?",
-              "en": "How many glasses of water does the average person drink per day?"
-            },
-            "hidden": false
-          },
-          {
-            "id": "answer",
-            "text": {
-              "de": "Antwort: etwa 5. Wer am nächsten dran ist, verteilt 2 Schlucke.",
-              "en": "Answer: about 5. Closest guess hands out 2 sips."
-            },
-            "hidden": true,
-            "revealLabel": {
-              "de": "Auflösung",
-              "en": "Reveal answer"
-            }
-          }
-        ]
-      },
-      "drinking": false,
-      "manual_approval": 0
-    },
-    {
-      "de": "Schätzen: Wie viele Minuten dauert eine durchschnittliche Dusche wirklich? Wer am nächsten liegt, verteilt 3 Schlucke.",
-      "en": "Estimate: How many minutes does an average shower really take? Closest guess hands out 3 sips.",
-      "drunkLevel": 4,
-      "payload": {
-        "type": "hiddenReveal",
-        "sections": [
-          {
-            "id": "question",
-            "text": {
-              "de": "Wie viele Minuten dauert eine durchschnittliche Dusche wirklich?",
-              "en": "How many minutes does an average shower really take?"
-            },
-            "hidden": false
-          },
-          {
-            "id": "answer",
-            "text": {
-              "de": "Antwort: etwa 8 Minuten. Wer am nächsten dran ist, verteilt 3 Schlucke.",
-              "en": "Answer: about 8 minutes. Closest guess hands out 3 sips."
-            },
-            "hidden": true,
-            "revealLabel": {
-              "de": "Auflösung",
-              "en": "Reveal answer"
-            }
-          }
-        ]
-      },
-      "drinking": false,
-      "manual_approval": 0
+      }
     }
   ]
 }

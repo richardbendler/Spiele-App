@@ -1,12 +1,12 @@
 {
   "_meta": {
-    "description": "Regel: Hausregeln und neue Mechaniken für die Runde."
+    "description": "Regeln mit klarer Dauer. Neu am 23.12.2026"
   },
   "poolKey": "rule",
   "items": [
     {
-      "de": "Regel: Wer seinen Drink abstellt, muss \"Cheers\" sagen – sonst trinken.",
-      "en": "Rule: If you put your drink down you have to say 'cheers' or you drink.",
+      "de": "Regel: Bis zur nächsten Regel: Wer trinkt, muss vorher „Zum Wohl“ sagen. Wer es vergisst, trinkt noch einen.",
+      "en": "Rule: Until the next rule: say \"cheers\" before you drink. Forget it and you drink again.",
       "drunkLevel": 2,
       "deepness": 1,
       "drink": true,
@@ -14,8 +14,8 @@
       "manual_approval": 0
     },
     {
-      "de": "Regel: Bis auf Weiteres darf niemand das Wort \"Prost\" sagen. Wer es tut, trinkt.",
-      "en": "Rule: From now on nobody may say the word 'Prost'. Whoever does drinks.",
+      "de": "Regel: Bis zur nächsten Regel: Niemand darf mit dem Finger auf etwas zeigen. Wer es tut, trinkt einen Schluck.",
+      "en": "Rule: Until the next rule: no pointing with your finger. Anyone who does takes a sip.",
       "drunkLevel": 2,
       "deepness": 1,
       "drink": true,
@@ -23,8 +23,8 @@
       "manual_approval": 0
     },
     {
-      "de": "Regel: Vor jeder neuen Karte müssen alle einmal schnipsen. Wer es vergisst, nippt.",
-      "en": "Rule: Before every new card everyone snaps once. Forget it and you sip.",
+      "de": "Regel: Bis zur nächsten Regel: Vornamen sind verboten. Wer einen sagt, trinkt.",
+      "en": "Rule: Until the next rule: first names are banned. Say one and you drink.",
       "drunkLevel": 2,
       "deepness": 1,
       "drink": true,
@@ -32,8 +32,8 @@
       "manual_approval": 0
     },
     {
-      "de": "Regel: Die Person links vom Host ist ab jetzt Echo und wiederholt jeden ersten Satzteil – vergisst sie es, trinkt sie.",
-      "en": "Rule: The player to the host's left is now the echo and repeats every opening phrase — forget it and you drink.",
+      "de": "Regel: Bis zur nächsten Regel: Getrunken wird nur mit der linken Hand. Wer die rechte nimmt, trinkt noch einen Schluck.",
+      "en": "Rule: Until the next rule: drink with your left hand only. Use your right and take another sip.",
       "drunkLevel": 2,
       "deepness": 1,
       "drink": true,
@@ -41,8 +41,17 @@
       "manual_approval": 0
     },
     {
-      "de": "Regel: Alle sprechen bis zur nächsten Karte im Moderatorenton. Wer rausfällt, trinkt.",
-      "en": "Rule: Speak in announcer voice until the next card. Drop out and you drink.",
+      "de": "Regel: Bis zur nächsten Regel: Die Wörter „ja“ und „nein“ sind verboten.",
+      "en": "Rule: Until the next rule: the words \"yes\" and \"no\" are banned.",
+      "drunkLevel": 3,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Regel: Bis zur nächsten Regel: Wer aufs Handy schaut, trinkt einen Schluck. Nachrichten lesen ist auch aufs Handy schauen.",
+      "en": "Rule: Until the next rule: look at your phone and you take a sip. Reading messages counts.",
       "drunkLevel": 2,
       "deepness": 1,
       "drink": true,
@@ -50,1270 +59,261 @@
       "manual_approval": 0
     },
     {
-      "de": "Regel: Wer \"ich\" sagt, trinkt zwei Schlucke.",
-      "en": "Rule: Anyone who says 'I' drinks two sips.",
+      "de": "Regel: Bis zur nächsten Regel: Wer flucht, trinkt.",
+      "en": "Rule: Until the next rule: swear and you drink.",
+      "drunkLevel": 2,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Regel: Bis zur nächsten Regel: Jede Person spricht die Person links von sich mit „Eure Hoheit“ an.",
+      "en": "Rule: Until the next rule: address the person on your left as \"Your Majesty\".",
+      "drunkLevel": 2,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Regel: Bis zur nächsten Regel: Bevor du etwas sagst, musst du die Hand heben. Wer es vergisst, trinkt.",
+      "en": "Rule: Until the next rule: raise your hand before speaking. Forget and you drink.",
+      "drunkLevel": 2,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Regel: Bis zur nächsten Regel: Wer lacht, trinkt. Ja, das wird schwer.",
+      "en": "Rule: Until the next rule: laugh and you drink. Yes, it'll be hard.",
+      "drunkLevel": 3,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Regel: Bis zur nächsten Regel: Die Person, die diese Karte vorliest, ist Quizmaster. Wer eine Frage von ihr beantwortet, trinkt.",
+      "en": "Rule: Until the next rule: whoever reads this card is the question master. Answer one of their questions and you drink.",
+      "drunkLevel": 3,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Regel: Bis zur nächsten Regel: Wer auf die Toilette geht, muss vorher eine kleine Rede halten.",
+      "en": "Rule: Until the next rule: anyone going to the toilet must give a short speech first.",
+      "drunkLevel": 2,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Regel: Bis zur nächsten Regel: Wer trinkt, sagt danach „Ahh“. Wer es vergisst, trinkt noch einmal.",
+      "en": "Rule: Until the next rule: say \"ahh\" after every sip. Forget and drink again.",
+      "drunkLevel": 2,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Regel: Bis zur nächsten Regel: Jede Zahl muss auf Englisch gesagt werden.",
+      "en": "Rule: Until the next rule: every number must be said in German.",
+      "drunkLevel": 2,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Regel: Bis zur nächsten Regel: Wer ein Wort mit „-ung“ am Ende sagt, trinkt einen Schluck.",
+      "en": "Rule: Until the next rule: say a word ending in \"-ing\" and take a sip.",
+      "drunkLevel": 3,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Regel: Bis zur nächsten Regel: Die Person, die diese Karte vorliest, ist Daumenmeisterin oder Daumenmeister. Legt sie den Daumen auf den Tisch, machen alle mit. Wer zuletzt reagiert, trinkt.",
+      "en": "Rule: Until the next rule: whoever reads this is thumb master. When they put a thumb on the table, everyone follows. Last one drinks.",
+      "drunkLevel": 2,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Regel: Bis zur nächsten Regel: Wer „Bier“ sagt, trinkt. Bestellen ist erlaubt, wenn man es umschreibt.",
+      "en": "Rule: Until the next rule: say \"beer\" and you drink. Ordering is fine if you describe it.",
+      "drunkLevel": 2,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Regel: Bis zur nächsten Regel: Alle Sätze beginnen mit „Mit Verlaub“.",
+      "en": "Rule: Until the next rule: every sentence starts with \"With all due respect\".",
+      "drunkLevel": 3,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Regel: Bis zur nächsten Regel: Wer eine Frage stellt, trinkt einen Schluck.",
+      "en": "Rule: Until the next rule: ask a question and take a sip.",
+      "drunkLevel": 3,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Regel: Bis zur nächsten Regel: Wer sein Glas abstellt, muss es auf einen Bierdeckel stellen. Sonst ein Schluck.",
+      "en": "Rule: Until the next rule: put your glass down on a coaster only. Otherwise, a sip.",
+      "drunkLevel": 2,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Regel: Bis zur nächsten Regel: Die Person, die diese Karte vorliest, darf sich einen Spitznamen geben. Wer ihn nicht benutzt, trinkt.",
+      "en": "Rule: Until the next rule: whoever reads this picks a nickname for themselves. Anyone who doesn't use it drinks.",
+      "drunkLevel": 2,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Regel: Bis zur nächsten Regel: Wer sich an die Nase fasst, trinkt.",
+      "en": "Rule: Until the next rule: touch your nose and you drink.",
+      "drunkLevel": 2,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Regel: Bis zur nächsten Regel: Alle reden in der dritten Person über sich selbst.",
+      "en": "Rule: Until the next rule: everyone talks about themselves in the third person.",
+      "drunkLevel": 3,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Regel: Bis zur nächsten Regel: Wer „ich“ sagt, trinkt.",
+      "en": "Rule: Until the next rule: say \"I\" and you drink.",
       "drunkLevel": 4,
-      "deepness": 3,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Regel: Berührt jemand seine Haare, muss er oder sie trinken.",
-      "en": "Rule: If you touch your hair you drink.",
-      "drunkLevel": 4,
-      "deepness": 3,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Regel: Vor dem Trinken muss ein neuer Toast erfunden werden.",
-      "en": "Rule: Invent a new toast before every drink.",
-      "drunkLevel": 4,
-      "deepness": 3,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Regel: Die Sitzenbleiber*innen trinken jedes Mal, wenn jemand aufsteht.",
-      "en": "Rule: Anyone who stays seated drinks whenever someone stands up.",
-      "drunkLevel": 4,
-      "deepness": 3,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Regel: Wer lacht, zeigt auf jemanden – beide trinken.",
-      "en": "Rule: If you laugh, point at someone — both drink.",
-      "drunkLevel": 4,
-      "deepness": 3,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Regel: Wähle ein Tabuwort für Namen. Wer es benutzt, trinkt.",
-      "en": "Rule: Pick a taboo word for names. Use it and you drink.",
-      "drunkLevel": 6,
-      "deepness": 5,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Regel: Jede*r bekommt einen neuen Namen. Alte Namen kosten drei Schlucke.",
-      "en": "Rule: Everyone gets a new name. Using the old one costs three sips.",
-      "drunkLevel": 6,
-      "deepness": 5,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Regel: Vor jedem Schluck musst du jemandem ein Kompliment machen.",
-      "en": "Rule: Before every sip you must compliment someone.",
-      "drunkLevel": 6,
-      "deepness": 5,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Regel: Wer Fragen beantwortet, darf nur singen oder tanzen – sonst trinken.",
-      "en": "Rule: When you answer questions you may only sing or dance — otherwise you drink.",
-      "drunkLevel": 6,
-      "deepness": 5,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Regel: Setzt einen imaginären Hut auf. Wer ihn fallen lässt (aka vergisst), trinkt.",
-      "en": "Rule: Wear an imaginary hat. Drop it (aka forget) and you drink.",
-      "drunkLevel": 6,
-      "deepness": 5,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Regel: Vor jedem Drink flüstert ihr jemandem etwas Nettes ins Ohr.",
-      "en": "Rule: Before each drink whisper something nice into someone's ear.",
-      "drunkLevel": 8,
-      "deepness": 7,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Regel: Niemand darf \"nein\" sagen. Passiert es doch, trinkt die Person doppelt.",
-      "en": "Rule: Nobody may say 'no'. If it happens, they drink twice.",
-      "drunkLevel": 8,
-      "deepness": 7,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Regel: Wer sich selbst berührt, während er oder sie lacht, trinkt.",
-      "en": "Rule: Touching yourself while laughing makes you drink.",
-      "drunkLevel": 8,
-      "deepness": 7,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Regel: Vor jedem Drink musst du jemanden anstarren und \"Dein Move\" sagen.",
-      "en": "Rule: Before every drink stare someone down and say 'your move'.",
-      "drunkLevel": 10,
-      "deepness": 9,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Regel: Niemand darf seine Beine schließen. Wer es doch tut, trinkt.",
-      "en": "Rule: Nobody may close their legs. Do it and drink.",
-      "drunkLevel": 10,
-      "deepness": 9,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Regel: Jede*r spricht die nächste Runde nur noch flüsternd.",
-      "en": "Rule: Everyone whispers for the next round.",
-      "drunkLevel": 10,
-      "deepness": 9,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Regel: Wer jemanden länger als drei Sekunden anschaut, muss ihm oder ihr etwas Pikantes zuflüstern oder trinken.",
-      "en": "Rule: Stare at someone longer than three seconds? Whisper something spicy to them or drink.",
-      "drunkLevel": 10,
-      "deepness": 9,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Regel: Alle Sätze enden mit \"heute Nacht.\" – wer es vergisst, trinkt.",
-      "en": "Rule: Every sentence ends with '… tonight.' Forget it and you drink.",
-      "drunkLevel": 10,
-      "deepness": 9,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Regel: Ab jetzt muss jede Bestellung an der Bar mit einer Verbeugung enden. Wer es vergisst, trinkt.",
-      "en": "Rule: From now on every drink order ends with a bow. Forget it and you drink.",
-      "drunkLevel": 2,
       "deepness": 1,
       "drink": true,
-      "drinking": true
+      "drinking": true,
+      "manual_approval": 0
     },
     {
-      "de": "Regel: Niemand darf mit dem Zeigefinger auf etwas zeigen. Zuwiderhandlung kostet einen Schluck.",
-      "en": "Rule: Nobody may point with their index finger. Breaking it costs a sip.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true
-    },
-    {
-      "de": "Regel: Jede Person muss vor dem Trinken kurz mit dem Glas anstoßen, auch wenn niemand sonst trinkt.",
-      "en": "Rule: Everyone must clink their glass before drinking, even solo.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true
-    },
-    {
-      "de": "Regel: Wer seinen Namen sagt, muss danach einen Schluck trinken. Gilt bis zur nächsten Runde.",
-      "en": "Rule: Say your own name and you drink a sip afterward. Applies until the next round.",
+      "de": "Regel: Bis zur nächsten Regel: Bevor jemand trinkt, müssen alle anstoßen. Wer allein trinkt, trinkt doppelt.",
+      "en": "Rule: Until the next rule: everyone clinks before anyone drinks. Drink alone and it's double.",
       "drunkLevel": 3,
-      "deepness": 2,
+      "deepness": 1,
       "drink": true,
-      "drinking": true
+      "drinking": true,
+      "manual_approval": 0
     },
     {
-      "de": "Regel: Ab sofort muss jede Frage mit einer Gegenfrage beantwortet werden. Wer es vergisst, trinkt.",
-      "en": "Rule: From now on every question must be answered with a question. Forget it and you drink.",
+      "de": "Regel: Bis zur nächsten Regel: Die Person rechts von dir trinkt immer mit, wenn du trinkst.",
+      "en": "Rule: Until the next rule: the person on your right drinks whenever you do.",
       "drunkLevel": 3,
-      "deepness": 2,
+      "deepness": 1,
       "drink": true,
-      "drinking": true
+      "drinking": true,
+      "manual_approval": 0
     },
     {
-      "de": "Regel: Die Person, die zuletzt aufs Handy geschaut hat, ist ab jetzt Zeitwächter*in und ruft die Uhrzeit alle 5 Minuten aus.",
-      "en": "Rule: Whoever last checked their phone is now the timekeeper and calls out the time every 5 minutes.",
+      "de": "Regel: Bis zur nächsten Regel: Wer eine Geschichte erzählt, muss sie mit „Und die Moral von der Geschicht'“ beenden.",
+      "en": "Rule: Until the next rule: every story must end with \"and the moral of the story is\".",
       "drunkLevel": 2,
-      "deepness": 2,
-      "drink": false,
-      "drinking": false
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
     },
     {
-      "de": "Regel: Wortwitze sind ab jetzt Pflicht mindestens einmal pro Karte. Wer keinen bringt, trinkt.",
-      "en": "Rule: At least one pun is required per card from now on. No pun, no fun — you drink.",
+      "de": "Regel: Bis zur nächsten Regel: Wer gähnt, trinkt einen Schluck.",
+      "en": "Rule: Until the next rule: yawn and take a sip.",
+      "drunkLevel": 2,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Regel: Bis zur nächsten Regel: Handys liegen umgedreht auf dem Tisch. Wer seins zuerst anfasst, trinkt drei Schlucke.",
+      "en": "Rule: Until the next rule: phones face down on the table. First to touch theirs takes three sips.",
       "drunkLevel": 3,
-      "deepness": 2,
-      "drink": true,
-      "drinking": true
-    },
-    {
-      "de": "Regel: Wer gähnt, muss der Runde erklären, warum das Spiel gerade so spannend ist.",
-      "en": "Rule: Whoever yawns has to explain to the group why the game is so exciting right now.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": false,
-      "drinking": false
-    },
-    {
-      "de": "Regel: Alle müssen ab jetzt mit der schwächeren Hand trinken, bis jemand danebengießt.",
-      "en": "Rule: Everyone drinks with their non-dominant hand until someone spills.",
-      "drunkLevel": 4,
-      "deepness": 2,
-      "drink": true,
-      "drinking": true
-    },
-    {
-      "de": "Regel: Wer als Erstes nach der Uhrzeit fragt, gibt zwei Schlucke ab.",
-      "en": "Rule: First person to ask what time it is hands out two sips.",
-      "drunkLevel": 2,
       "deepness": 1,
       "drink": true,
-      "drinking": true
+      "drinking": true,
+      "manual_approval": 0
     },
     {
-      "de": "Regel: Bis zum nächsten Toast muss jede Aussage mit \"angeblich\" eingeleitet werden.",
-      "en": "Rule: Until the next toast, every statement must start with 'allegedly'.",
+      "de": "Regel: Bis zur nächsten Regel: Wer ein englisches Wort benutzt, trinkt. „Okay“ zählt.",
+      "en": "Rule: Until the next rule: use a German word and you drink. \"Kindergarten\" counts.",
       "drunkLevel": 3,
-      "deepness": 2,
-      "drink": false,
-      "drinking": false
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
     },
     {
-      "de": "Regel: Wer die Person rechts von sich beim Namen nennt, muss ihr einen Schluck geben.",
-      "en": "Rule: Say the name of the person to your right and you owe them a sip.",
+      "de": "Regel: Bis zur nächsten Regel: Wer etwas erzählt, muss dabei aufstehen.",
+      "en": "Rule: Until the next rule: stand up whenever you tell a story.",
+      "drunkLevel": 2,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Regel: Bis zur nächsten Regel: Komplimente sind Pflicht. Wer trinkt, macht vorher jemandem ein Kompliment.",
+      "en": "Rule: Until the next rule: compliments are mandatory. Give someone one before you drink.",
+      "drunkLevel": 2,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Regel: Bis zur nächsten Regel: Wer über die Arbeit redet, trinkt.",
+      "en": "Rule: Until the next rule: talk about work and you drink.",
+      "drunkLevel": 2,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Regel: Bis zur nächsten Regel: Ex-Partner sind kein Thema. Wer trotzdem davon anfängt, trinkt zwei Schlucke.",
+      "en": "Rule: Until the next rule: exes are off-limits. Bring one up and take two sips.",
       "drunkLevel": 3,
-      "deepness": 2,
+      "deepness": 1,
       "drink": true,
-      "drinking": true
+      "drinking": true,
+      "manual_approval": 0
     },
     {
-      "de": "Regel: Ab jetzt gilt: aufstehen nur rückwärts gehend. Wer vergisst, trinkt.",
-      "en": "Rule: From now on, stand up only while walking backward. Forget it and you drink.",
+      "de": "Regel: Bis zur nächsten Regel: Wer zu spät reagiert, wenn jemand „Prost“ ruft, trinkt doppelt.",
+      "en": "Rule: Until the next rule: when someone shouts \"cheers\", the slowest to raise a glass drinks double.",
       "drunkLevel": 3,
-      "deepness": 2,
-      "drink": true,
-      "drinking": true
-    },
-    {
-      "de": "Regel: Wer als Nächstes lacht, muss der Runde erklären, worüber genau.",
-      "en": "Rule: Next person to laugh must explain to the group exactly what was funny.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": false,
-      "drinking": false
-    },
-    {
-      "de": "Regel: Bis zur nächsten Karte darf niemand die Worte \"ich weiß nicht\" sagen. Zuwiderhandlung: ein Schluck.",
-      "en": "Rule: Until the next card, nobody may say 'I don't know'. Break it and drink a sip.",
-      "drunkLevel": 3,
-      "deepness": 2,
-      "drink": true,
-      "drinking": true
-    },
-    {
-      "de": "Regel: Jede getrunkene Runde muss mit einem selbst erfundenen Trinkspruch eingeläutet werden.",
-      "en": "Rule: Every round of drinks must be kicked off with a self-invented toast.",
-      "drunkLevel": 3,
-      "deepness": 2,
-      "drink": true,
-      "drinking": true
-    },
-    {
-      "de": "Regel: Wer sein Glas mit beiden Händen hält, gilt als \"König/Königin\" und darf einmalig einen Schluck verteilen.",
-      "en": "Rule: Holding your glass with both hands makes you 'royalty' for a moment — hand out one sip.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true
-    },
-    {
-      "de": "Regel: Ab jetzt muss jeder Themenwechsel angekündigt werden (\"Themenwechsel!\"). Wer es vergisst, trinkt.",
-      "en": "Rule: Every topic change must be announced out loud ('topic change!'). Forget it and drink.",
-      "drunkLevel": 3,
-      "deepness": 2,
-      "drink": true,
-      "drinking": true
-    },
-    {
-      "de": "Regel: Wer während des Spiels niest, bekommt von der Runde spontan einen Trinkspruch gewidmet.",
-      "en": "Rule: If you sneeze during the game, the group improvises a toast dedicated to you.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": false,
-      "drinking": false
-    },
-    {
-      "de": "Regel: Bis zum Ende der Runde muss jede Zustimmung mit einem Daumen hoch UND einem Nicken erfolgen.",
-      "en": "Rule: Until the round ends, every 'yes' needs a thumbs-up AND a nod.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": false,
-      "drinking": false
-    },
-    {
-      "de": "Regel: Die lauteste Person der letzten Minute muss jetzt fünf Sekunden flüstern.",
-      "en": "Rule: The loudest person of the last minute must now whisper for five seconds.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": false,
-      "drinking": false
-    },
-    {
-      "de": "Regel: Wer sein Getränk vergisst nachzufüllen, wird von der Gruppe daran erinnert – mit Gesang.",
-      "en": "Rule: Forget to refill your drink and the group reminds you — by singing about it.",
-      "drunkLevel": 3,
-      "deepness": 2,
-      "drink": false,
-      "drinking": false
-    },
-    {
-      "de": "Regel: Ab jetzt endet jeder Satz mit dem Namen einer Person aus der Runde. Wer es vergisst, trinkt.",
-      "en": "Rule: From now on every sentence ends with the name of someone in the group. Forget it and drink.",
-      "drunkLevel": 3,
-      "deepness": 2,
-      "drink": true,
-      "drinking": true
-    },
-    {
-      "de": "Regel: Wer als Erstes das Wort \"eigentlich\" benutzt, verteilt zwei Schlucke.",
-      "en": "Rule: First person to say 'actually' hands out two sips.",
-      "drunkLevel": 3,
-      "deepness": 2,
-      "drink": true,
-      "drinking": true
-    },
-    {
-      "de": "Regel: Bis zur nächsten Runde muss jede Person, die spricht, kurz aufstehen.",
-      "en": "Rule: Until the next round, anyone who speaks must briefly stand up.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": false,
-      "drinking": false
-    },
-    {
-      "de": "Regel: Wer als Erstes das Handy zückt, muss der Runde laut vorlesen, was er/sie gerade tippen wollte.",
-      "en": "Rule: First person to grab their phone must read out loud what they were about to type.",
-      "drunkLevel": 3,
-      "deepness": 2,
-      "drink": false,
-      "drinking": false
-    },
-    {
-      "de": "Regel: Ab jetzt muss jedes 'Ja' mit einem 'obviously' auf Englisch untermalt werden.",
-      "en": "Rule: From now on every 'yes' must be followed by an emphatic 'obviously'.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": false,
-      "drinking": false
-    },
-    {
-      "de": "Regel: Wer zweimal hintereinander dasselbe Wort benutzt, muss einen Schluck trinken.",
-      "en": "Rule: Use the same word twice in a row and you drink a sip.",
-      "drunkLevel": 3,
-      "deepness": 2,
-      "drink": true,
-      "drinking": true
-    },
-    {
-      "de": "Regel: Die Person mit dem vollsten Glas muss jetzt als Erste einen Toast ausrufen.",
-      "en": "Rule: The person with the fullest glass must call the next toast.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true
-    },
-    {
-      "de": "Regel: Bis zur nächsten Karte spricht jede Person leicht singend. Wer normal redet, trinkt.",
-      "en": "Rule: Until the next card, everyone speaks in a slight sing-song voice. Talk normally and you drink.",
-      "drunkLevel": 3,
-      "deepness": 2,
-      "drink": true,
-      "drinking": true
-    },
-    {
-      "de": "Regel: Wer als Erstes über etwas Alltägliches meckert, muss es der Runde positiv umformulieren.",
-      "en": "Rule: First person to complain about something mundane must rephrase it positively for the group.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": false,
-      "drinking": false
-    },
-    {
-      "de": "Regel: Ab jetzt muss jede Ablehnung mit einer Verbeugung erfolgen. Wer es vergisst, trinkt.",
-      "en": "Rule: From now on every 'no' requires a small bow. Forget it and you drink.",
-      "drunkLevel": 3,
-      "deepness": 2,
-      "drink": true,
-      "drinking": true
-    },
-    {
-      "de": "Regel: Wer als Nächstes ein Getränk umstößt (auch nur beinahe), bekommt einen Ehrentitel für den Abend.",
-      "en": "Rule: Next person to knock over a drink (even almost) earns an honorary title for the night.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": false,
-      "drinking": false
-    },
-    {
-      "de": "Regel: Bis zur nächsten Runde muss jede Zahl, die genannt wird, laut mitgezählt werden.",
-      "en": "Rule: Until the next round, every number mentioned must be counted out loud by everyone.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": false,
-      "drinking": false
-    },
-    {
-      "de": "Regel: Wer als Erstes fragt \"was machen wir jetzt?\", muss die nächste Runde moderieren.",
-      "en": "Rule: First person to ask 'what do we do now?' hosts the next round.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": false,
-      "drinking": false
-    },
-    {
-      "de": "Regel: Wer sein Handy anfasst, ohne eine Nachricht zu beantworten, trinkt.",
-      "en": "Rule: Whoever touches their phone without answering a message drinks.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Regel: Bis auf Weiteres muss jeder Trinkspruch mit dem eigenen Namen enden. Wer es vergisst, trinkt.",
-      "en": "Rule: From now on, every toast must end with your own name. Forgetting means drinking.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Regel: Wer die Beine übereinanderschlägt, muss sie wieder gerade stellen oder trinken.",
-      "en": "Rule: Whoever crosses their legs must uncross them or drink.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Regel: Bis auf Weiteres darf niemand 'Ja' sagen — nur 'Jep' oder 'Genau'. Fehler kostet einen Schluck.",
-      "en": "Rule: From now on nobody may say 'yes' — only alternatives. Slip-ups cost a sip.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Regel: Wer gähnt, muss allen einmal zuprosten.",
-      "en": "Rule: Whoever yawns must toast the whole group once.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Regel: Bis auf Weiteres muss jeder vor dem Trinken einmal mit dem Glas auf den Tisch klopfen. Wer es vergisst, trinkt doppelt.",
-      "en": "Rule: From now on everyone must tap their glass on the table before drinking. Forgetting means drinking double.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Regel: Wer die Person rechts von sich beim Namen nennt, muss ihr zuprosten.",
-      "en": "Rule: Whoever says the name of the person to their right must toast them.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Regel: Bis auf Weiteres ist Zeigefinger-Zeigen verboten. Wer es tut, trinkt.",
-      "en": "Rule: From now on pointing with your index finger is banned. Doing it means drinking.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Regel: Wer die eigene Trinkgeschwindigkeit ändert (schneller oder langsamer als sonst), muss es laut ankündigen oder trinken.",
-      "en": "Rule: Whoever changes their drinking pace must announce it out loud or drink.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Regel: Bis auf Weiteres muss jede neue Karte mit 'Achtung' eingeleitet werden. Wer es vergisst, trinkt.",
-      "en": "Rule: From now on every new card must be introduced with 'Attention'. Forgetting means drinking.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Regel: Wer die Arme verschränkt, muss sie lösen oder trinken.",
-      "en": "Rule: Whoever crosses their arms must uncross them or drink.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Regel: Bis auf Weiteres darf niemand 'ich' sagen — nur den eigenen Namen benutzen. Fehler kostet einen Schluck.",
-      "en": "Rule: From now on nobody may say 'I' — only their own name. Slip-ups cost a sip.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Regel: Wer als Erstes lacht, wenn jemand niest, muss trinken.",
-      "en": "Rule: Whoever laughs first when someone sneezes must drink.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Regel: Bis auf Weiteres muss jeder Schluck mit geschlossenen Augen genommen werden. Wer es vergisst, trinkt doppelt.",
-      "en": "Rule: From now on every sip must be taken with eyes closed. Forgetting means drinking double.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Regel: Wer sein Getränk mit der falschen Hand hält (nicht der gewohnten), trinkt einen Bonus-Schluck.",
-      "en": "Rule: Whoever holds their drink with the 'wrong' hand takes a bonus sip.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Regel: Bis auf Weiteres muss jeder, der spricht, vorher kurz aufstehen. Wer es vergisst, trinkt.",
-      "en": "Rule: From now on everyone who speaks must briefly stand up first. Forgetting means drinking.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Regel: Wer eine Frage mit 'Warum' beantwortet, statt sie zu beantworten, trinkt.",
-      "en": "Rule: Whoever answers a question with another question ('why?') drinks.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Regel: Bis auf Weiteres muss jeder vor dem Trinken 'Auf uns' sagen. Wer es vergisst, trinkt doppelt.",
-      "en": "Rule: From now on everyone must say 'to us' before drinking. Forgetting means drinking double.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Regel: Wer die Person gegenüber direkt anschaut, während sie trinkt, muss mittrinken.",
-      "en": "Rule: Whoever makes direct eye contact with someone while they drink must drink along.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Regel: Bis auf Weiteres ist Lachen mit offenem Mund ohne Ton verboten. Wer es tut, trinkt.",
-      "en": "Rule: From now on silent open-mouth laughing is banned. Doing it means drinking.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Regel: Wer als Erstes das Wort 'lustig' benutzt, muss einen Schluck verteilen.",
-      "en": "Rule: Whoever says the word 'funny' first hands out a sip.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Regel: Bis auf Weiteres muss jeder, der aufsteht, kurz um die eigene Achse drehen. Wer es vergisst, trinkt.",
-      "en": "Rule: From now on everyone who stands up must spin around once. Forgetting means drinking.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Regel: Wer sein Glas mit beiden Händen hält, muss der Runde erklären warum, oder trinkt zwei Schlucke.",
-      "en": "Rule: Whoever holds their glass with both hands must explain why, or drink two sips.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Regel: Bis auf Weiteres darf niemand direkt antworten — erst nach drei Sekunden Pause. Wer es vergisst, trinkt.",
-      "en": "Rule: From now on nobody may answer immediately — wait three seconds first. Forgetting means drinking.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Regel: Wer die eigenen Haare berührt, muss allen zuprosten.",
-      "en": "Rule: Whoever touches their own hair must toast the whole group.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Regel: Bis auf Weiteres muss jeder Spitzname statt echter Name benutzt werden. Wer den echten Namen sagt, trinkt.",
-      "en": "Rule: From now on only nicknames may be used, no real names. Saying a real name means drinking.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Regel: Wer als Erstes über einen Witz lacht, den er selbst gemacht hat, trinkt.",
-      "en": "Rule: Whoever laughs first at their own joke drinks.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Regel: Bis auf Weiteres muss jeder vor dem Sprechen einmal klatschen. Wer es vergisst, trinkt.",
-      "en": "Rule: From now on everyone must clap once before speaking. Forgetting means drinking.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Regel: Wer die Augenbrauen hochzieht, muss trinken.",
-      "en": "Rule: Whoever raises their eyebrows must drink.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Regel: Bis auf Weiteres muss jeder vor dem Antworten dreimal blinzeln. Wer es vergisst, trinkt.",
-      "en": "Rule: From now on everyone must blink three times before answering. Forgetting means drinking.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Regel: Wer die Hand hebt, um etwas zu sagen, statt einfach zu reden, trinkt.",
-      "en": "Rule: Whoever raises their hand to speak instead of just talking drinks.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Regel: Bis auf Weiteres muss jeder, der lacht, kurz applaudieren. Wer es vergisst, trinkt.",
-      "en": "Rule: From now on everyone who laughs must briefly applaud. Forgetting means drinking.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Regel: Wer 'eigentlich' sagt, muss trinken.",
-      "en": "Rule: Whoever says 'actually' must drink.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Regel: Bis auf Weiteres muss jeder Satz mit einem Tiername enden. Wer es vergisst, trinkt.",
-      "en": "Rule: From now on every sentence must end with an animal name. Forgetting means drinking.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Regel: Wer die Beine wackeln lässt, muss trinken.",
-      "en": "Rule: Whoever jiggles their leg must drink.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Regel: Bis auf Weiteres darf niemand 'okay' sagen — nur 'verstanden'. Fehler kostet einen Schluck.",
-      "en": "Rule: From now on nobody may say 'okay' — only 'understood'. Slip-ups cost a sip.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Regel: Wer seine Trinkposition ändert (steht statt sitzt oder umgekehrt), muss es ansagen oder trinken.",
-      "en": "Rule: Whoever changes their drinking position (standing vs sitting) must announce it or drink.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Regel: Bis auf Weiteres muss jeder vor dem Sprechen den Namen der Person rechts von sich nennen. Wer es vergisst, trinkt.",
-      "en": "Rule: From now on everyone must say the name of the person to their right before speaking. Forgetting means drinking.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Regel: Wer sich am Kopf kratzt, muss trinken.",
-      "en": "Rule: Whoever scratches their head must drink.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Regel: Bis auf Weiteres muss jeder, der zustimmt, laut 'Bestätigt' sagen. Wer es vergisst, trinkt.",
-      "en": "Rule: From now on everyone who agrees must say 'confirmed' out loud. Forgetting means drinking.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Regel: Wer die Füße übereinanderschlägt, muss trinken.",
-      "en": "Rule: Whoever crosses their feet must drink.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Regel: Bis auf Weiteres darf niemand direkt 'nein' sagen — nur 'eher nicht'. Fehler kostet einen Schluck.",
-      "en": "Rule: From now on nobody may say 'no' directly — only 'rather not'. Slip-ups cost a sip.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Regel: Wer als Erstes das Wort 'eigentlich' oder 'krass' benutzt, verteilt einen Schluck.",
-      "en": "Rule: Whoever says the word 'actually' or 'wild' first hands out a sip.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Regel: Bis auf Weiteres muss jeder, der aufsteht, kurz in die Hände klatschen. Wer es vergisst, trinkt.",
-      "en": "Rule: From now on everyone who stands up must clap once. Forgetting means drinking.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Regel: Wer die Stirn runzelt, muss trinken.",
-      "en": "Rule: Whoever furrows their brow must drink.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Regel: Bis auf Weiteres muss jeder Satz mit dem eigenen Vornamen beginnen. Wer es vergisst, trinkt.",
-      "en": "Rule: From now on every sentence must start with your own first name. Forgetting means drinking.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Regel: Wer die Nase berührt, muss trinken.",
-      "en": "Rule: Whoever touches their nose must drink.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Regel: Bis auf Weiteres muss jeder, der widerspricht, zuerst 'Moment' sagen. Wer es vergisst, trinkt.",
-      "en": "Rule: From now on, disagreeing requires saying 'wait' first. Forgetting means drinking.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Regel: Wer laut gähnt, muss der Runde einen Grund dafür nennen oder trinken.",
-      "en": "Rule: Whoever yawns loudly must give the group a reason or drink.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Regel: Bis auf Weiteres darf niemand 'vielleicht' sagen — nur 'eventuell'. Fehler kostet einen Schluck.",
-      "en": "Rule: From now on nobody may say 'maybe' — only 'possibly'. Slip-ups cost a sip.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Regel: Wer die Schuhe auszieht, muss trinken.",
-      "en": "Rule: Whoever takes off their shoes must drink.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Regel: Bis auf Weiteres muss jeder, der eine Frage stellt, sie zweimal wiederholen. Wer es vergisst, trinkt.",
-      "en": "Rule: From now on every question must be repeated twice. Forgetting means drinking.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Regel: Wer als Erstes das Wort 'okay' benutzt, verteilt einen Schluck.",
-      "en": "Rule: Whoever says 'okay' first hands out a sip.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Regel: Bis auf Weiteres darf niemand mit gekreuzten Beinen sitzen. Wer es tut, trinkt.",
-      "en": "Rule: From now on nobody may sit with crossed legs. Doing it means drinking.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Regel: Wer sein Glas mit der linken Hand hebt, trinkt einen Bonus-Schluck.",
-      "en": "Rule: Whoever raises their glass with their left hand takes a bonus sip.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Regel: Bis auf Weiteres muss jeder Satz mit 'also' beginnen. Wer es vergisst, trinkt.",
-      "en": "Rule: From now on every sentence must start with 'so'. Forgetting means drinking.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Regel: Wer die Ellbogen auf den Tisch stützt, muss trinken.",
-      "en": "Rule: Whoever rests their elbows on the table must drink.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Regel: Bis auf Weiteres darf niemand direkt zustimmen — erst nach einem kurzen Zögern. Wer es vergisst, trinkt.",
-      "en": "Rule: From now on nobody may agree immediately — only after a short pause. Forgetting means drinking.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Regel: Wer als Erstes 'stimmt' sagt, verteilt einen Schluck.",
-      "en": "Rule: Whoever says 'right' first hands out a sip.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Regel: Bis auf Weiteres muss jeder, der lacht, die Hand vor den Mund halten. Wer es vergisst, trinkt.",
-      "en": "Rule: From now on everyone who laughs must cover their mouth. Forgetting means drinking.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Regel: Wer die Haare zurückstreicht, muss trinken.",
-      "en": "Rule: Whoever brushes their hair back must drink.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Regel: Bis auf Weiteres darf niemand 'gut' sagen — nur 'stark'. Fehler kostet einen Schluck.",
-      "en": "Rule: From now on nobody may say 'good' — only 'strong'. Slip-ups cost a sip.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Regel: Wer als Erstes seufzt, muss der Runde erklären warum.",
-      "en": "Rule: Whoever sighs first must explain why to the group.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Regel: Bis auf Weiteres muss jeder, der trinkt, kurz die Augen schließen. Wer es vergisst, trinkt doppelt.",
-      "en": "Rule: From now on everyone who drinks must briefly close their eyes. Forgetting means drinking double.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Regel: Wer das Handy anschaut, muss es der Runde zeigen oder trinken.",
-      "en": "Rule: Whoever checks their phone must show the screen to the group or drink.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Regel: Bis auf Weiteres darf niemand 'natürlich' sagen — nur 'logisch'. Fehler kostet einen Schluck.",
-      "en": "Rule: From now on nobody may say 'of course' — only 'obviously'. Slip-ups cost a sip.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Regel: Wer als Erstes mit dem Fuß wippt, muss trinken.",
-      "en": "Rule: Whoever taps their foot first must drink.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Regel: Bis auf Weiteres muss jeder, der widerspricht, dabei aufstehen. Wer es vergisst, trinkt.",
-      "en": "Rule: From now on disagreeing requires standing up. Forgetting means drinking.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Regel: Wer als Erstes 'krass' sagt, verteilt zwei Schlucke.",
-      "en": "Rule: Whoever says 'wild' first hands out two sips.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Regel: Bis auf Weiteres darf niemand die Arme verschränken. Wer es tut, trinkt.",
-      "en": "Rule: From now on nobody may cross their arms. Doing it means drinking.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Regel: Wer sein Glas zweimal hintereinander nachfüllt, muss der Runde zuprosten.",
-      "en": "Rule: Whoever refills their glass twice in a row must toast the group.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Regel: Bis auf Weiteres muss jeder, der spricht, die Person rechts ansehen. Wer es vergisst, trinkt.",
-      "en": "Rule: From now on whoever speaks must look at the person to their right. Forgetting means drinking.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Regel: Wer als Erstes mit den Fingern schnippt, muss trinken.",
-      "en": "Rule: Whoever snaps their fingers first must drink.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Regel: Bis auf Weiteres darf niemand 'echt' sagen — nur 'wirklich'. Fehler kostet einen Schluck.",
-      "en": "Rule: From now on nobody may say 'really' — only 'truly'. Slip-ups cost a sip.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Regel: Wer als Letzte*r auf eine Frage antwortet, muss trinken.",
-      "en": "Rule: Whoever answers a question last must drink.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Regel: Bis auf Weiteres muss jeder, der nickt, es dreimal tun. Wer es vergisst, trinkt.",
-      "en": "Rule: From now on nodding must be done three times. Forgetting means drinking.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Regel: Wer als Erstes 'ehrlich' sagt, muss der Runde ein Geheimnis andeuten oder trinken.",
-      "en": "Rule: Whoever says 'honestly' first must hint at a secret to the group or drink.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Regel: Bis auf Weiteres muss jeder, der widerspricht, es singend tun. Wer es vergisst, trinkt.",
-      "en": "Rule: From now on disagreements must be sung. Forgetting means drinking.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Regel: Wer als Erstes 'random' sagt, verteilt einen Schluck.",
-      "en": "Rule: Whoever says 'random' first hands out a sip.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Regel: Bis auf Weiteres darf niemand die Beine ausstrecken. Wer es tut, trinkt.",
-      "en": "Rule: From now on nobody may stretch out their legs. Doing it means drinking.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Regel: Wer sein Getränk mit Strohhalm trinkt, ohne einen zu haben, trinkt einen Bonus-Schluck.",
-      "en": "Rule: Whoever mimes drinking through a straw they don't have takes a bonus sip.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Regel: Bis auf Weiteres muss jeder Vorschlag mit 'ich schlage vor' eingeleitet werden. Wer es vergisst, trinkt.",
-      "en": "Rule: From now on every suggestion must start with 'I propose'. Forgetting means drinking.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Regel: Wer als Erstes die Augen verdreht, muss trinken.",
-      "en": "Rule: Whoever rolls their eyes first must drink.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Regel: Bis auf Weiteres darf niemand mit dem Kopf nicken, nur mit der Hand winken. Wer es vergisst, trinkt.",
-      "en": "Rule: From now on nodding is banned — only hand waves allowed. Forgetting means drinking.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Regel: Wer als Erstes 'bitte' vergisst zu sagen, trinkt.",
-      "en": "Rule: Whoever forgets to say 'please' first must drink.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Regel: Bis auf Weiteres muss jeder, der eine Meinung äußert, sie mit einer Zahl bewerten. Wer es vergisst, trinkt.",
-      "en": "Rule: From now on every opinion must come with a numeric rating. Forgetting means drinking.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Regel: Wer als Erstes mit dem Stift auf den Tisch klopft, muss trinken.",
-      "en": "Rule: Whoever taps a pen on the table first must drink.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Regel: Bis auf Weiteres darf niemand 'klar' sagen — nur 'zweifellos'. Fehler kostet einen Schluck.",
-      "en": "Rule: From now on nobody may say 'sure' — only 'undoubtedly'. Slip-ups cost a sip.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Regel: Wer als Letzte*r bei einem Trinkspruch anstößt, trinkt einen Bonus-Schluck.",
-      "en": "Rule: Whoever is last to clink glasses during a toast takes a bonus sip.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Regel: Bis auf Weiteres muss jeder, der eine Geschichte erzählt, sie mit Handbewegungen untermalen. Wer es vergisst, trinkt.",
-      "en": "Rule: From now on every story must be told with hand gestures. Forgetting means drinking.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Regel: Wer als Erstes den Kopf in die Hände stützt, muss trinken.",
-      "en": "Rule: Whoever rests their head on their hands first must drink.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Regel: Bis auf Weiteres darf niemand direkt widersprechen — erst zustimmen, dann widersprechen. Wer es vergisst, trinkt.",
-      "en": "Rule: From now on you must agree before disagreeing. Forgetting means drinking.",
-      "drunkLevel": 2,
       "deepness": 1,
       "drink": true,
       "drinking": true,
