@@ -301,7 +301,7 @@
       "manual_approval": 0
     },
     {
-      "de": "Ich hab noch nie einen Fremden für jemanden gehalten, den ich kenne, und ihm zugewinkt.",
+      "de": "Ich hab noch nie einer fremden Person zugewinkt, weil ich sie für jemand Bekanntes gehalten habe.",
       "en": "Never have I ever waved at a stranger thinking they were someone I knew.",
       "drunkLevel": 2,
       "deepness": 1,
@@ -709,7 +709,7 @@
       "manual_approval": 0
     },
     {
-      "de": "Ich hab noch nie das Profil eines Ex angeschaut, um zu sehen, mit wem er oder sie jetzt zusammen ist.",
+      "de": "Ich hab noch nie das Profil einer Ex-Beziehung angeschaut, um zu sehen, mit wem die Person jetzt zusammen ist.",
       "en": "Never have I ever checked an ex's profile to see who they're with now.",
       "drunkLevel": 3,
       "deepness": 3,
@@ -853,7 +853,7 @@
       "manual_approval": 0
     },
     {
-      "de": "Ich hab noch nie jemanden nach Hause gebracht und dann nicht mehr gewusst, wie er oder sie heißt.",
+      "de": "Ich hab noch nie jemanden mit nach Hause genommen und dann den Namen nicht mehr gewusst.",
       "en": "Never have I ever brought someone home and then blanked on their name.",
       "drunkLevel": 5,
       "deepness": 6,
@@ -949,7 +949,7 @@
       "manual_approval": 0
     },
     {
-      "de": "Ich hab noch nie heimlich bei jemandem übernachtet, ohne es meinen Mitbewohnern zu sagen.",
+      "de": "Ich hab noch nie heimlich bei jemandem übernachtet, ohne meiner WG Bescheid zu sagen.",
       "en": "Never have I ever stayed over somewhere without telling my flatmates.",
       "drunkLevel": 5,
       "deepness": 6,

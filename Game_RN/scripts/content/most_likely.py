@@ -5,10 +5,10 @@ import json, os
 
 ITEMS = [
     # Alltag, Arbeit, Erwachsensein
-    ("seine Steuererklärung am letzten Tag um 23:58 abschicken", "file their tax return at 11:58 pm on the last day", 2, 1),
+    ("die Steuererklärung am letzten Tag um 23:58 abschicken", "file their tax return at 11:58 pm on the last day", 2, 1),
     ("aus Versehen bei der Arbeit „Hab dich lieb“ unter eine Mail schreiben", "accidentally sign off a work email with \"love you\"", 2, 1),
-    ("in einem Meeting nicken, obwohl er oder sie seit zehn Minuten nicht zugehört hat", "nod along in a meeting after not listening for ten minutes", 2, 1),
-    ("seinen Job kündigen, um eine Bar aufzumachen", "quit their job to open a bar", 3, 1),
+    ("in einem Meeting nicken, obwohl seit zehn Minuten nicht mehr zugehört wurde", "nod along in a meeting after not listening for ten minutes", 2, 1),
+    ("den Job kündigen, um eine Bar aufzumachen", "quit their job to open a bar", 3, 1),
     ("mit 40 noch in einer WG wohnen und es lieben", "still live in a shared flat at 40 and love it", 2, 1),
     ("einen Sauerteig-Starter haben, der einen Namen hat", "own a sourdough starter that has a name", 2, 1),
     ("eine Excel-Tabelle für den Gruppenurlaub anlegen, ungefragt", "make a spreadsheet for the group holiday, unprompted", 2, 1),
@@ -28,7 +28,7 @@ ITEMS = [
     ("zu einem Vorstellungsgespräch zu spät kommen und trotzdem genommen werden", "show up late to a job interview and still get the job", 2, 1),
     ("jemanden um Rat fragen und dann genau das Gegenteil machen", "ask for advice and then do the exact opposite", 2, 2),
     ("die Wohnung nur aufräumen, wenn Besuch kommt", "only tidy their place when guests are coming", 2, 1),
-    ("mit dem Vermieter befreundet sein", "end up friends with their landlord", 2, 1),
+    ("mit der Hausverwaltung befreundet sein", "end up friends with their landlord", 2, 1),
     ("einen Streit mit einem Lieferdienst gewinnen", "win an argument with a delivery service", 2, 1),
     ("auf Kleinanzeigen mehr verhandeln als nötig, aus Prinzip", "haggle on a classifieds app far more than needed, on principle", 2, 1),
     ("eine Rentenversicherung abschließen und sich darüber freuen", "sign up for a pension plan and be genuinely excited", 2, 1),
@@ -44,7 +44,7 @@ ITEMS = [
     ("in einer Karaoke-Bar „Bohemian Rhapsody“ alleine durchziehen", "do the whole of Bohemian Rhapsody solo at karaoke", 3, 1),
     ("beim Pub-Quiz eine Frage mit völliger Überzeugung falsch beantworten", "answer a pub quiz question wrong with total confidence", 2, 1),
     ("eine fremde Geburtstagsfeier in der Bar mitfeiern", "end up celebrating a stranger's birthday at the bar", 3, 1),
-    ("den Türsteher in ein Gespräch über sein Leben verwickeln", "get the bouncer talking about their life story", 3, 1),
+    ("die Leute an der Tür in ein Gespräch über ihr Leben verwickeln", "get the bouncer talking about their life story", 3, 1),
     ("die Runde zu einem Ortswechsel überreden, der sich als Fehler herausstellt", "talk the group into moving to a place that turns out to be a mistake", 3, 1),
     ("die eigene Jacke in einer Bar vergessen und nie wieder abholen", "leave their jacket at a bar and never pick it up", 3, 1),
     ("um Mitternacht anfangen, über Philosophie zu reden", "start talking philosophy at midnight", 3, 2),
@@ -81,7 +81,7 @@ ITEMS = [
     ("sich nach drei Wochen schon die gemeinsame Wohnung anschauen", "go flat-hunting together after three weeks of dating", 3, 3),
 
     # Charakter, Eigenheiten
-    ("eine Diskussion mit einem Fakt gewinnen, den er oder sie gerade erfunden hat", "win an argument with a fact they just made up", 3, 1),
+    ("eine Diskussion mit einem gerade erfundenen Fakt gewinnen", "win an argument with a fact they just made up", 3, 1),
     ("Wikipedia-Artikel bis 3 Uhr nachts lesen, über Dinge, die niemanden interessieren", "read Wikipedia until 3 am about things nobody cares about", 2, 1),
     ("im Kino laut lachen, wenn sonst niemand lacht", "laugh out loud in the cinema when nobody else does", 2, 1),
     ("eine Serie dreimal schauen, statt eine neue anzufangen", "rewatch a series three times instead of starting a new one", 2, 1),
@@ -136,10 +136,10 @@ ITEMS = [
     ("einen Lebensplan haben, der niemandem hier bekannt ist", "have a life plan that nobody here knows about", 2, 4),
     ("nach zehn Jahren noch wissen, wer heute Abend was getrunken hat", "remember in ten years who drank what tonight", 2, 2),
     ("insgeheim die beste Stimme in der Runde haben", "secretly have the best singing voice in the group", 2, 2),
-    ("bei einem Film so tun, als hätte er oder sie ihn gesehen", "pretend to have seen a film they haven't", 2, 2),
+    ("so tun, als kenne man einen Film, den man nie gesehen hat", "pretend to have seen a film they haven't", 2, 2),
     ("sich an die Namen aller Exes von allen hier erinnern", "remember the names of everyone's exes here", 3, 4),
     ("im Streit recht haben und es trotzdem auf sich beruhen lassen", "be right in an argument and still let it go", 2, 3),
-    ("eine Freundschaft beenden, weil jemand unfreundlich zum Kellner war", "end a friendship because someone was rude to a waiter", 2, 3),
+    ("eine Freundschaft beenden, weil jemand unfreundlich zum Personal war", "end a friendship because someone was rude to a waiter", 2, 3),
 
     # Absurd, aber vorstellbar
     ("einen Streit mit einem Sprachassistenten anfangen", "start an argument with a voice assistant", 2, 1),
@@ -147,12 +147,12 @@ ITEMS = [
     ("eine Spinne aus der Wohnung tragen und ihr einen Namen geben", "carry a spider outside and name it", 2, 1),
     ("eine Tupperdose zehn Jahre lang zurückfordern", "keep asking for a lunchbox back for ten years", 2, 1),
     ("mit einer Taube ein Gespräch anfangen", "strike up a conversation with a pigeon", 2, 1),
-    ("aus Höflichkeit ein Gericht essen, das er oder sie hasst, und dafür noch mal Nachschlag bekommen", "eat a dish they hate to be polite and get served seconds", 2, 1),
+    ("aus Höflichkeit ein verhasstes Gericht essen und dafür noch mal Nachschlag bekommen", "eat a dish they hate to be polite and get served seconds", 2, 1),
     ("im Supermarkt die Schlange nach der kürzesten Wartezeit berechnen", "calculate which supermarket queue is fastest", 2, 1),
     ("beim Wandern einen Stein mitnehmen und ihn jahrelang aufbewahren", "take a stone home from a hike and keep it for years", 2, 1),
     ("eine Wetter-App nach drei Tagen Regen löschen, aus Protest", "delete a weather app in protest after three rainy days", 2, 1),
     ("eine Bewerbung für die Raumfahrt abschicken, nur um zu sehen, was passiert", "apply to be an astronaut just to see what happens", 2, 1),
-    ("die Bedienungsanleitung komplett lesen, bevor er oder sie etwas aufbaut", "read the full manual before assembling anything", 2, 1),
+    ("die Bedienungsanleitung komplett lesen, bevor überhaupt etwas aufgebaut wird", "read the full manual before assembling anything", 2, 1),
     ("ein Gruppenfoto organisieren und selbst nicht drauf sein", "organise the group photo and not be in it", 2, 1),
     ("bei einem Escape Room nach zehn Minuten nach Tipps fragen", "ask for hints ten minutes into an escape room", 2, 1),
     ("bei einem Picknick an alles gedacht haben, sogar an Salz", "bring everything to a picnic, even salt", 2, 1),

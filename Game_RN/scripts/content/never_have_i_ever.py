@@ -42,7 +42,7 @@ ITEMS = [
     ("Ich hab noch nie ein Rezept improvisiert, das besser war als das Original.", "Never have I ever improvised a recipe that beat the original.", 2, 1),
     ("Ich hab noch nie einen ganzen Tag im Schlafanzug verbracht und es für produktiv gehalten.", "Never have I ever spent a whole day in pyjamas and called it productive.", 2, 1),
     ("Ich hab noch nie aus Versehen die Kamera beim Videocall angelassen.", "Never have I ever accidentally left my camera on in a video call.", 2, 1),
-    ("Ich hab noch nie einen Fremden für jemanden gehalten, den ich kenne, und ihm zugewinkt.", "Never have I ever waved at a stranger thinking they were someone I knew.", 2, 1),
+    ("Ich hab noch nie einer fremden Person zugewinkt, weil ich sie für jemand Bekanntes gehalten habe.", "Never have I ever waved at a stranger thinking they were someone I knew.", 2, 1),
     ("Ich hab noch nie eine Nachricht an die falsche Person geschickt.", "Never have I ever sent a message to the wrong person.", 2, 1),
     ("Ich hab noch nie in einer fremden Stadt ein Lokal nur nach dem Namen ausgesucht.", "Never have I ever picked a restaurant abroad just for its name.", 2, 1),
 
@@ -101,7 +101,7 @@ ITEMS = [
     # Beziehungen, Dating, Freundschaft
     ("Ich hab noch nie jemanden geghostet.", "Never have I ever ghosted someone.", 3, 3),
     ("Ich hab noch nie ein Date mit einem vorgetäuschten Anruf beendet.", "Never have I ever ended a date early with a fake phone call.", 3, 3),
-    ("Ich hab noch nie das Profil eines Ex angeschaut, um zu sehen, mit wem er oder sie jetzt zusammen ist.", "Never have I ever checked an ex's profile to see who they're with now.", 3, 3),
+    ("Ich hab noch nie das Profil einer Ex-Beziehung angeschaut, um zu sehen, mit wem die Person jetzt zusammen ist.", "Never have I ever checked an ex's profile to see who they're with now.", 3, 3),
     ("Ich hab noch nie auf einer Dating-App jemanden gematcht, den ich aus dem echten Leben kenne.", "Never have I ever matched with someone I know in real life on a dating app.", 3, 3),
     ("Ich hab noch nie aus Versehen ein uraltes Foto von jemandem geliked.", "Never have I ever accidentally liked someone's ancient photo.", 3, 3),
     ("Ich hab noch nie jemanden geküsst, den ich am selben Abend kennengelernt habe.", "Never have I ever kissed someone I met that same night.", 4, 4),
@@ -119,7 +119,7 @@ ITEMS = [
     ("Ich hab noch nie heimlich die Nachrichten von jemand anderem gelesen.", "Never have I ever secretly read someone else's messages.", 4, 5),
     ("Ich war noch nie in jemanden aus dieser Runde verknallt.", "Never have I ever had a crush on someone in this group.", 5, 6),
     ("Ich hab noch nie bei einem Date viel zu lange über meinen Ex geredet.", "Never have I ever talked about my ex way too long on a date.", 3, 3),
-    ("Ich hab noch nie jemanden nach Hause gebracht und dann nicht mehr gewusst, wie er oder sie heißt.", "Never have I ever brought someone home and then blanked on their name.", 5, 6),
+    ("Ich hab noch nie jemanden mit nach Hause genommen und dann den Namen nicht mehr gewusst.", "Never have I ever brought someone home and then blanked on their name.", 5, 6),
     ("Ich hab noch nie mit jemandem geflirtet, nur um ein Getränk ausgegeben zu bekommen.", "Never have I ever flirted with someone just to get a free drink.", 4, 4),
     ("Ich hab noch nie nach Mitternacht einem Ex geschrieben.", "Never have I ever texted an ex after midnight.", 4, 5),
     ("Ich hab noch nie eine Beziehung geheim gehalten.", "Never have I ever kept a relationship secret.", 4, 5),
@@ -131,7 +131,7 @@ ITEMS = [
     ("Ich hab noch nie eine eindeutige Nachricht an die falsche Person geschickt.", "Never have I ever sent a flirty message to the wrong person.", 6, 7),
     ("Ich hab noch nie in einer Beziehung behauptet, mein Handy sei leer, um nicht antworten zu müssen.", "Never have I ever claimed my phone was dead to avoid replying to a partner.", 4, 5),
     ("Ich hab noch nie jemanden geküsst, der vergeben war.", "Never have I ever kissed someone who was taken.", 6, 7),
-    ("Ich hab noch nie heimlich bei jemandem übernachtet, ohne es meinen Mitbewohnern zu sagen.", "Never have I ever stayed over somewhere without telling my flatmates.", 5, 6),
+    ("Ich hab noch nie heimlich bei jemandem übernachtet, ohne meiner WG Bescheid zu sagen.", "Never have I ever stayed over somewhere without telling my flatmates.", 5, 6),
 
     # Ehrlich, persönlich
     ("Ich hab noch nie so getan, als hätte ich ein Buch gelesen, um mitreden zu können.", "Never have I ever pretended to have read a book to join a conversation.", 2, 2),

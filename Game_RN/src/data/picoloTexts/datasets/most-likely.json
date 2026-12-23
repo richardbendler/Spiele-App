@@ -5,7 +5,7 @@
   "poolKey": "most-likely",
   "items": [
     {
-      "de": "Wer würde am ehesten seine Steuererklärung am letzten Tag um 23:58 abschicken? Wer die meisten Stimmen hat, trinkt 2 Schlucke.",
+      "de": "Wer würde am ehesten die Steuererklärung am letzten Tag um 23:58 abschicken? Wer die meisten Stimmen hat, trinkt 2 Schlucke.",
       "en": "Who is most likely to file their tax return at 11:58 pm on the last day? Whoever gets the most votes drinks 2 sips.",
       "drunkLevel": 2,
       "deepness": 1,
@@ -23,7 +23,7 @@
       "manual_approval": 0
     },
     {
-      "de": "Wer würde am ehesten in einem Meeting nicken, obwohl er oder sie seit zehn Minuten nicht zugehört hat? Wer die meisten Stimmen hat, trinkt 2 Schlucke.",
+      "de": "Wer würde am ehesten in einem Meeting nicken, obwohl seit zehn Minuten nicht mehr zugehört wurde? Wer die meisten Stimmen hat, trinkt 2 Schlucke.",
       "en": "Who is most likely to nod along in a meeting after not listening for ten minutes? Whoever gets the most votes drinks 2 sips.",
       "drunkLevel": 2,
       "deepness": 1,
@@ -32,7 +32,7 @@
       "manual_approval": 0
     },
     {
-      "de": "Wer würde am ehesten seinen Job kündigen, um eine Bar aufzumachen? Wer die meisten Stimmen hat, trinkt 2 Schlucke.",
+      "de": "Wer würde am ehesten den Job kündigen, um eine Bar aufzumachen? Wer die meisten Stimmen hat, trinkt 2 Schlucke.",
       "en": "Who is most likely to quit their job to open a bar? Whoever gets the most votes drinks 2 sips.",
       "drunkLevel": 3,
       "deepness": 1,
@@ -212,7 +212,7 @@
       "manual_approval": 0
     },
     {
-      "de": "Wer würde am ehesten mit dem Vermieter befreundet sein? Wer die meisten Stimmen hat, trinkt 2 Schlucke.",
+      "de": "Wer würde am ehesten mit der Hausverwaltung befreundet sein? Wer die meisten Stimmen hat, trinkt 2 Schlucke.",
       "en": "Who is most likely to end up friends with their landlord? Whoever gets the most votes drinks 2 sips.",
       "drunkLevel": 2,
       "deepness": 1,
@@ -338,7 +338,7 @@
       "manual_approval": 0
     },
     {
-      "de": "Wer würde am ehesten den Türsteher in ein Gespräch über sein Leben verwickeln? Wer die meisten Stimmen hat, trinkt 2 Schlucke.",
+      "de": "Wer würde am ehesten die Leute an der Tür in ein Gespräch über ihr Leben verwickeln? Wer die meisten Stimmen hat, trinkt 2 Schlucke.",
       "en": "Who is most likely to get the bouncer talking about their life story? Whoever gets the most votes drinks 2 sips.",
       "drunkLevel": 3,
       "deepness": 1,
@@ -635,7 +635,7 @@
       "manual_approval": 0
     },
     {
-      "de": "Wer würde am ehesten eine Diskussion mit einem Fakt gewinnen, den er oder sie gerade erfunden hat? Wer die meisten Stimmen hat, trinkt 2 Schlucke.",
+      "de": "Wer würde am ehesten eine Diskussion mit einem gerade erfundenen Fakt gewinnen? Wer die meisten Stimmen hat, trinkt 2 Schlucke.",
       "en": "Who is most likely to win an argument with a fact they just made up? Whoever gets the most votes drinks 2 sips.",
       "drunkLevel": 3,
       "deepness": 1,
@@ -1094,7 +1094,7 @@
       "manual_approval": 0
     },
     {
-      "de": "Wer würde am ehesten bei einem Film so tun, als hätte er oder sie ihn gesehen? Wer die meisten Stimmen hat, trinkt 2 Schlucke.",
+      "de": "Wer würde am ehesten so tun, als kenne man einen Film, den man nie gesehen hat? Wer die meisten Stimmen hat, trinkt 2 Schlucke.",
       "en": "Who is most likely to pretend to have seen a film they haven't? Whoever gets the most votes drinks 2 sips.",
       "drunkLevel": 2,
       "deepness": 2,
@@ -1121,7 +1121,7 @@
       "manual_approval": 0
     },
     {
-      "de": "Wer würde am ehesten eine Freundschaft beenden, weil jemand unfreundlich zum Kellner war? Wer die meisten Stimmen hat, trinkt 2 Schlucke.",
+      "de": "Wer würde am ehesten eine Freundschaft beenden, weil jemand unfreundlich zum Personal war? Wer die meisten Stimmen hat, trinkt 2 Schlucke.",
       "en": "Who is most likely to end a friendship because someone was rude to a waiter? Whoever gets the most votes drinks 2 sips.",
       "drunkLevel": 2,
       "deepness": 3,
@@ -1175,7 +1175,7 @@
       "manual_approval": 0
     },
     {
-      "de": "Wer würde am ehesten aus Höflichkeit ein Gericht essen, das er oder sie hasst, und dafür noch mal Nachschlag bekommen? Wer die meisten Stimmen hat, trinkt 2 Schlucke.",
+      "de": "Wer würde am ehesten aus Höflichkeit ein verhasstes Gericht essen und dafür noch mal Nachschlag bekommen? Wer die meisten Stimmen hat, trinkt 2 Schlucke.",
       "en": "Who is most likely to eat a dish they hate to be polite and get served seconds? Whoever gets the most votes drinks 2 sips.",
       "drunkLevel": 2,
       "deepness": 1,
@@ -1220,7 +1220,7 @@
       "manual_approval": 0
     },
     {
-      "de": "Wer würde am ehesten die Bedienungsanleitung komplett lesen, bevor er oder sie etwas aufbaut? Wer die meisten Stimmen hat, trinkt 2 Schlucke.",
+      "de": "Wer würde am ehesten die Bedienungsanleitung komplett lesen, bevor überhaupt etwas aufgebaut wird? Wer die meisten Stimmen hat, trinkt 2 Schlucke.",
       "en": "Who is most likely to read the full manual before assembling anything? Whoever gets the most votes drinks 2 sips.",
       "drunkLevel": 2,
       "deepness": 1,

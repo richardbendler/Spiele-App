@@ -410,8 +410,8 @@
       "manual_approval": 0
     },
     {
-      "de": "Reimrunde: Reime auf „Kellner“. Reihum nennt jede Person einen. Wer stockt oder wiederholt, trinkt zwei Schlucke.",
-      "en": "Rhyme round: rhymes for \"waiter\". Go round, everyone names one. Whoever hesitates or repeats takes two sips.",
+      "de": "Reimrunde: Reime auf „Trinkgeld“. Reihum nennt jede Person einen. Wer stockt oder wiederholt, trinkt zwei Schlucke.",
+      "en": "Rhyme round: rhymes for \"tip\". Go round, everyone names one. Whoever hesitates or repeats takes two sips.",
       "drunkLevel": 4,
       "deepness": 1,
       "drink": true,

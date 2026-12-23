@@ -14,7 +14,7 @@ RHYMES = [
     ("Kneipe", "pub", 2), ("Tasche", "bag", 2), ("Flasche", "bottle", 2), ("Woche", "week", 2), ("Straße", "street", 2),
     ("Rose", "rose", 2), ("Wagen", "car", 2), ("Zettel", "note", 2), ("Morgen", "morning", 2), ("Teller", "plate", 2),
     ("Gabel", "fork", 2), ("Leiter", "ladder", 2), ("Kater", "hangover", 2), ("Tanzen", "dancing", 2), ("Lachen", "laughing", 2),
-    ("Kellner", "waiter", 3), ("Abenteuer", "adventure", 3), ("Geburtstag", "birthday", 3), ("Wochenende", "weekend", 3),
+    ("Trinkgeld", "tip", 3), ("Abenteuer", "adventure", 3), ("Geburtstag", "birthday", 3), ("Wochenende", "weekend", 3),
     ("Bahnhof", "station", 3), ("Zitrone", "lemon", 3), ("Gitarre", "guitar", 3), ("Telefon", "phone", 3), ("Hochzeit", "wedding", 3),
     ("Feierabend", "end of the workday", 3), ("Mitternacht", "midnight", 3), ("Weltreise", "world trip", 3), ("Sommerregen", "summer rain", 3),
 ]
