@@ -279,7 +279,7 @@ const styles = StyleSheet.create({
     alignItems: 'center',
     justifyContent: 'center',
   },
-  cardBackMark: { color: 'rgba(47,145,88,0.7)', fontSize: 14, marginBottom: 10 },
+  cardBackMark: { color: 'rgba(92,194,138,0.9)', fontSize: 14, marginBottom: 10 },
   coordinateWrap: {
     marginBottom: 5,
     paddingHorizontal: 4,

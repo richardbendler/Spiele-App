@@ -1028,7 +1028,7 @@ const styles = StyleSheet.create({
   scoreValueColumn: { alignItems: "flex-end" },
   scoreName: { color: "#FFFFFF", fontSize: 15, fontFamily: "Barlow_600SemiBold" },
   scorePosition: { color: "rgba(255,255,255,0.55)", fontSize: 12, marginTop: 2, fontFamily: "Barlow_500Medium" },
-  scoreValue: { color: "rgba(47,145,88,0.85)", fontSize: 13, fontFamily: "Barlow_500Medium" },
+  scoreValue: { color: "rgba(92,194,138,0.9)", fontSize: 13, fontFamily: "Barlow_500Medium" },
   logCard: {
     backgroundColor: "#201F1C",
     borderRadius: 4,
@@ -1064,7 +1064,7 @@ const styles = StyleSheet.create({
   overlayTitle: { color: "#FFFFFF", fontSize: 20, fontFamily: "BarlowCondensed_800ExtraBold", marginBottom: 8 },
   overlaySubtitle: { color: "#5CC28A", fontSize: 15, fontFamily: "Barlow_600SemiBold", marginBottom: 10 },
   overlayBody: { color: "rgba(255,255,255,0.88)", fontSize: 15, lineHeight: 21, marginBottom: 4, fontFamily: "Barlow_500Medium" },
-  overlayFootnote: { marginTop: 10, color: "rgba(47,145,88,0.85)", fontSize: 12, fontFamily: "Barlow_500Medium" },
+  overlayFootnote: { marginTop: 10, color: "rgba(92,194,138,0.9)", fontSize: 12, fontFamily: "Barlow_500Medium" },
   overlayButton: { marginTop: 20, backgroundColor: "#2F9158", borderRadius: 4, paddingVertical: 12, alignItems: "center" },
   overlayButtonText: { color: "#1F1712", fontSize: 16, fontFamily: "Barlow_700Bold" },
   playerButtonWrap: { flexDirection: "row", flexWrap: "wrap", gap: 10, marginTop: 16 },
