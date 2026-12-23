@@ -233,7 +233,7 @@ const styles = StyleSheet.create({
   overlay: { flex: 1 },
   scrollContent: { paddingHorizontal: 16, paddingTop: 110, paddingBottom: 100, gap: 16 },
   header: { alignItems: 'center', gap: 4 },
-  title: { fontSize: 26, color: 'white', fontFamily: 'Barlow_700Bold' },
+  title: { fontSize: 34, color: 'white', fontFamily: 'BarlowCondensed_800ExtraBold', textTransform: 'uppercase' },
   miniRule: {
     fontSize: 13,
     color: '#2F9158',

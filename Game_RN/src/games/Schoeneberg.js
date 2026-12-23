@@ -499,7 +499,7 @@ const styles = StyleSheet.create({
     marginTop: 8,
     marginBottom: 8,
   },
-  headerTitle: { color: '#fff', fontFamily: 'Barlow_700Bold', fontSize: 18 },
+  headerTitle: { color: '#fff', fontFamily: 'BarlowCondensed_700Bold', fontSize: 21, letterSpacing: 1, textTransform: 'uppercase' },
   streakPill: {
     paddingHorizontal: 12,
     paddingVertical: 6,
@@ -594,7 +594,7 @@ const styles = StyleSheet.create({
     alignItems: 'center',
     gap: 12,
   },
-  modalTitle: { color: '#F3EEE3', fontSize: 18, fontFamily: 'Barlow_700Bold', textAlign: 'center' },
+  modalTitle: { color: '#F3EEE3', fontSize: 24, fontFamily: 'BarlowCondensed_800ExtraBold', textAlign: 'center', textTransform: 'uppercase' },
   modalClose: {
     marginTop: 8,
     alignSelf: 'stretch',

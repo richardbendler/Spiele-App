@@ -40,7 +40,7 @@ const styles = StyleSheet.create({
     paddingBottom: 16,
     paddingHorizontal: 20,
   },
-  title: { color: '#F3EEE3', fontSize: 22, fontFamily: 'Barlow_700Bold', marginBottom: 12 },
+  title: { color: '#F3EEE3', fontSize: 30, fontFamily: 'BarlowCondensed_800ExtraBold', marginBottom: 12, textTransform: 'uppercase' },
   scroll: { flexGrow: 0 },
   scrollContent: { paddingBottom: 8 },
   rules: { color: 'rgba(243,238,227,0.92)', fontSize: 15.5, lineHeight: 23, fontFamily: 'Barlow_500Medium' },

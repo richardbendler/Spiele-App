@@ -334,7 +334,7 @@ const styles = StyleSheet.create({
   winnerWrap: { flex: 1, alignItems: 'center', justifyContent: 'center', paddingHorizontal: 28 },
   winnerCard: { width: 120, height: 168, borderRadius: 4, backgroundColor: '#FFFFFF', alignItems: 'center', justifyContent: 'center', marginBottom: 24 },
   winnerSuit: { fontSize: 72 },
-  winnerTitle: { color: '#F3EEE3', fontFamily: 'BarlowCondensed_800ExtraBold', fontSize: 30, textAlign: 'center' },
+  winnerTitle: { color: '#F3EEE3', fontFamily: 'BarlowCondensed_800ExtraBold', fontSize: 36, textAlign: 'center', textTransform: 'uppercase' },
   winnerText: { color: '#ABA497', fontFamily: 'Barlow_500Medium', fontSize: 16, lineHeight: 23, textAlign: 'center', marginTop: 10 },
 });
 
