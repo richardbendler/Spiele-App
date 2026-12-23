@@ -615,7 +615,7 @@ const styles = StyleSheet.create({
     justifyContent: 'center',
     gap: 6,
   },
-  topHeaderTitle: { color: '#fff', fontFamily: 'Barlow_700Bold', fontSize: 22 },
+  topHeaderTitle: { color: '#F3EEE3', fontFamily: 'BarlowCondensed_800ExtraBold', fontSize: 34, textTransform: 'uppercase', letterSpacing: 0.5 },
   topHeaderStreak: { color: '#ABA497', fontFamily: 'Barlow_600SemiBold', fontSize: 13 },
   instructionPanel: {
     marginTop: 6,
