@@ -54,7 +54,7 @@ RULES = [
     ("Bis zur nächsten Regel: Wer etwas erzählt, muss dabei aufstehen.", "Until the next rule: stand up whenever you tell a story.", 2),
     ("Bis zur nächsten Regel: Komplimente sind Pflicht. Wer trinkt, macht vorher jemandem ein Kompliment.", "Until the next rule: compliments are mandatory. Give someone one before you drink.", 2),
     ("Bis zur nächsten Regel: Wer über die Arbeit redet, trinkt.", "Until the next rule: talk about work and you drink.", 2),
-    ("Bis zur nächsten Regel: Ex-Partner sind kein Thema. Wer trotzdem davon anfängt, trinkt zwei Schlucke.", "Until the next rule: exes are off-limits. Bring one up and take two sips.", 3),
+    ("Bis zur nächsten Regel: Exes sind kein Thema. Wer trotzdem davon anfängt, trinkt zwei Schlucke.", "Until the next rule: exes are off-limits. Bring one up and take two sips.", 3),
     ("Bis zur nächsten Regel: Wer zu spät reagiert, wenn jemand „Prost“ ruft, trinkt doppelt.", "Until the next rule: when someone shouts \"cheers\", the slowest to raise a glass drinks double.", 3),
 ]
 

@@ -32,7 +32,7 @@ const translations = {
       sliderFamiliarityLabel: 'Vibe:',
       startButton: 'Los geht’s',
       clearAll: 'Alle entfernen',
-      alertTitle: 'Zu wenig Spieler',
+      alertTitle: 'Zu wenige Leute',
       alertMessage: 'Für dieses Spiel braucht ihr mindestens zwei Personen.',
       limitReached: 'Mehr als 12 Personen gehen nicht.',
     },

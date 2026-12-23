@@ -191,7 +191,7 @@ POOLS = {
             ("ein Konzert oder Festival", "a concert or festival"), ("eine Verletzung", "an injury"),
             ("dein erstes Auto oder Fahrrad", "your first car or bike"),
             ("etwas, das du mal gewonnen hast", "something you once won"),
-            ("deine Nachbarn", "your neighbours"),
+            ("Leute aus deiner Nachbarschaft", "your neighbours"),
         ]
     ],
     "pantomime-solo": [

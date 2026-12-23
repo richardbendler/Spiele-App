@@ -5,7 +5,7 @@
   "poolKey": "neighbor-action",
   "items": [
     {
-      "de": "Nachbarn: Auf die Mitte",
+      "de": "Nebenan: Auf die Mitte",
       "en": "Neighbours: To the middle",
       "drunkLevel": 2,
       "deepness": 1,
@@ -23,7 +23,7 @@
       }
     },
     {
-      "de": "Nachbarn: Ehrlich gemeint?",
+      "de": "Nebenan: Ehrlich gemeint?",
       "en": "Neighbours: Honestly?",
       "drunkLevel": 2,
       "deepness": 1,
@@ -41,7 +41,7 @@
       }
     },
     {
-      "de": "Nachbarn: Platztausch",
+      "de": "Nebenan: Platztausch",
       "en": "Neighbours: Swap seats",
       "drunkLevel": 2,
       "deepness": 1,
@@ -59,7 +59,7 @@
       }
     },
     {
-      "de": "Nachbarn: Frühstück",
+      "de": "Nebenan: Frühstück",
       "en": "Neighbours: Breakfast",
       "drunkLevel": 2,
       "deepness": 1,
@@ -77,7 +77,7 @@
       }
     },
     {
-      "de": "Nachbarn: Schnick, Schnack, Schnuck",
+      "de": "Nebenan: Schnick, Schnack, Schnuck",
       "en": "Neighbours: Rock, paper, scissors",
       "drunkLevel": 2,
       "deepness": 1,
@@ -95,7 +95,7 @@
       }
     },
     {
-      "de": "Nachbarn: Ehrliche Frage",
+      "de": "Nebenan: Ehrliche Frage",
       "en": "Neighbours: Honest question",
       "drunkLevel": 2,
       "deepness": 1,
@@ -113,7 +113,7 @@
       }
     },
     {
-      "de": "Nachbarn: Zu dritt",
+      "de": "Nebenan: Zu dritt",
       "en": "Neighbours: The three of you",
       "drunkLevel": 2,
       "deepness": 1,
@@ -131,7 +131,7 @@
       }
     },
     {
-      "de": "Nachbarn: Mittrinken",
+      "de": "Nebenan: Mittrinken",
       "en": "Neighbours: Drink along",
       "drunkLevel": 2,
       "deepness": 1,
@@ -149,7 +149,7 @@
       }
     },
     {
-      "de": "Nachbarn: Lieblingsband",
+      "de": "Nebenan: Lieblingsband",
       "en": "Neighbours: Favourite band",
       "drunkLevel": 2,
       "deepness": 1,
@@ -167,7 +167,7 @@
       }
     },
     {
-      "de": "Nachbarn: Woher kennt ihr euch?",
+      "de": "Nebenan: Woher kennt ihr euch?",
       "en": "Neighbours: How do you know each other?",
       "drunkLevel": 2,
       "deepness": 1,
@@ -185,7 +185,7 @@
       }
     },
     {
-      "de": "Nachbarn: Daumenringen",
+      "de": "Nebenan: Daumenringen",
       "en": "Neighbours: Thumb war",
       "drunkLevel": 2,
       "deepness": 1,
@@ -197,13 +197,13 @@
           "mode": "neighbor"
         },
         "template": {
-          "de": "Daumenringen: {{left}} gegen {{right}}, {{anchor}} ist Schiedsrichter. Wer verliert, trinkt einen Schluck.",
+          "de": "Daumenringen: {{left}} gegen {{right}}, {{anchor}} entscheidet bei Streit. Wer verliert, trinkt einen Schluck.",
           "en": "Thumb war: {{left}} vs. {{right}}, {{anchor}} referees. The loser drinks one sip."
         }
       }
     },
     {
-      "de": "Nachbarn: Länder geschätzt",
+      "de": "Nebenan: Länder geschätzt",
       "en": "Neighbours: Countries guessed",
       "drunkLevel": 2,
       "deepness": 1,

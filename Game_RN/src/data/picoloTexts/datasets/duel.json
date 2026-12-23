@@ -167,8 +167,8 @@
       "manual_approval": 0
     },
     {
-      "de": "1v1: Improvisiert eine Szene: Kundschaft und Kellnerin oder Kellner, der etwas schiefgeht. Die Runde stimmt ab, wer besser war. Wer verliert, trinkt.",
-      "en": "1v1: Improvise a scene: customer and waiter, and something goes wrong. The group votes; the weaker performer drinks.",
+      "de": "1v1: Improvisiert eine Szene an der Theke, bei der etwas schiefgeht. Die Runde stimmt ab, wer besser war. Wer verliert, trinkt.",
+      "en": "1v1: Improvise a scene at the bar counter where something goes wrong. The group votes; the weaker performer drinks.",
       "drunkLevel": 3,
       "deepness": 1,
       "drink": true,

@@ -131,7 +131,7 @@
       "manual_approval": 0
     },
     {
-      "de": "Wer würde am ehesten die eigene Lieblingsbar wechseln, weil der Barkeeper gewechselt hat? Wer die meisten Stimmen hat, trinkt 2 Schlucke.",
+      "de": "Wer würde am ehesten die eigene Lieblingsbar wechseln, weil das Barpersonal gewechselt hat? Wer die meisten Stimmen hat, trinkt 2 Schlucke.",
       "en": "Who is most likely to switch their favourite bar because the bartender left? Whoever gets the most votes drinks 2 sips.",
       "drunkLevel": 2,
       "deepness": 1,
@@ -266,7 +266,7 @@
       "manual_approval": 0
     },
     {
-      "de": "Wer würde am ehesten die Nachbarn mit Namen kennen, und zwar alle? Wer die meisten Stimmen hat, trinkt 2 Schlucke.",
+      "de": "Wer würde am ehesten die ganze Nachbarschaft mit Namen kennen? Wer die meisten Stimmen hat, trinkt 2 Schlucke.",
       "en": "Who is most likely to know every single neighbour by name? Whoever gets the most votes drinks 2 sips.",
       "drunkLevel": 2,
       "deepness": 1,
@@ -284,7 +284,7 @@
       "manual_approval": 0
     },
     {
-      "de": "Wer würde am ehesten beim Barkeeper schon mit Vornamen bekannt sein? Wer die meisten Stimmen hat, trinkt 2 Schlucke.",
+      "de": "Wer würde am ehesten hinter der Theke schon mit Vornamen bekannt sein? Wer die meisten Stimmen hat, trinkt 2 Schlucke.",
       "en": "Who is most likely to be on first-name terms with the bartender? Whoever gets the most votes drinks 2 sips.",
       "drunkLevel": 3,
       "deepness": 1,
@@ -419,7 +419,7 @@
       "manual_approval": 0
     },
     {
-      "de": "Wer würde am ehesten den Taxifahrer am Ende besser kennen als die eigenen Kollegen? Wer die meisten Stimmen hat, trinkt 2 Schlucke.",
+      "de": "Wer würde am ehesten nach einer Taxifahrt mehr über die Person am Steuer wissen als über das eigene Team? Wer die meisten Stimmen hat, trinkt 2 Schlucke.",
       "en": "Who is most likely to know the taxi driver better than their colleagues by the end of the ride? Whoever gets the most votes drinks 2 sips.",
       "drunkLevel": 3,
       "deepness": 1,
@@ -527,7 +527,7 @@
       "manual_approval": 0
     },
     {
-      "de": "Wer würde am ehesten für jemanden aus dem Freundeskreis den Partner fürs Leben finden? Wer die meisten Stimmen hat, trinkt 2 Schlucke.",
+      "de": "Wer würde am ehesten für jemanden aus dem Freundeskreis die große Liebe finden? Wer die meisten Stimmen hat, trinkt 2 Schlucke.",
       "en": "Who is most likely to find someone in the friend group their life partner? Whoever gets the most votes drinks 2 sips.",
       "drunkLevel": 2,
       "deepness": 2,
@@ -554,7 +554,7 @@
       "manual_approval": 0
     },
     {
-      "de": "Wer würde am ehesten den Geburtstag aller Freunde im Kopf haben, ohne Kalender? Wer die meisten Stimmen hat, trinkt 2 Schlucke.",
+      "de": "Wer würde am ehesten die Geburtstage des ganzen Freundeskreises im Kopf haben, ohne Kalender? Wer die meisten Stimmen hat, trinkt 2 Schlucke.",
       "en": "Who is most likely to remember everyone's birthday without a calendar? Whoever gets the most votes drinks 2 sips.",
       "drunkLevel": 2,
       "deepness": 1,
@@ -815,7 +815,7 @@
       "manual_approval": 0
     },
     {
-      "de": "Wer würde am ehesten einem fremden Hund länger Hallo sagen als dem Besitzer? Wer die meisten Stimmen hat, trinkt 2 Schlucke.",
+      "de": "Wer würde am ehesten einem fremden Hund länger Hallo sagen als dem Menschen am anderen Ende der Leine? Wer die meisten Stimmen hat, trinkt 2 Schlucke.",
       "en": "Who is most likely to spend longer greeting a stranger's dog than its owner? Whoever gets the most votes drinks 2 sips.",
       "drunkLevel": 2,
       "deepness": 1,
@@ -1103,7 +1103,7 @@
       "manual_approval": 0
     },
     {
-      "de": "Wer würde am ehesten sich an die Namen aller Ex-Partner von allen hier erinnern? Wer die meisten Stimmen hat, trinkt 2 Schlucke.",
+      "de": "Wer würde am ehesten sich an die Namen aller Exes von allen hier erinnern? Wer die meisten Stimmen hat, trinkt 2 Schlucke.",
       "en": "Who is most likely to remember the names of everyone's exes here? Whoever gets the most votes drinks 2 sips.",
       "drunkLevel": 3,
       "deepness": 4,
@@ -1139,7 +1139,7 @@
       "manual_approval": 0
     },
     {
-      "de": "Wer würde am ehesten den Hund der Nachbarn besser erziehen als die Nachbarn selbst? Wer die meisten Stimmen hat, trinkt 2 Schlucke.",
+      "de": "Wer würde am ehesten den Hund von nebenan besser erziehen als die Leute, denen er gehört? Wer die meisten Stimmen hat, trinkt 2 Schlucke.",
       "en": "Who is most likely to train the neighbours' dog better than they do? Whoever gets the most votes drinks 2 sips.",
       "drunkLevel": 2,
       "deepness": 1,

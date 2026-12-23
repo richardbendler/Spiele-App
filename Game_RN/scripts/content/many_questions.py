@@ -13,7 +13,7 @@ ITEMS = [
     ("A", "Wer kann am schlechtesten ein Geheimnis für sich behalten?", "Who's worst at keeping a secret?"),
     ("A", "Wer ist heimlich der größte Romantiker der Runde?", "Who's secretly the biggest romantic in the group?"),
     ("A", "Wer gewinnt jede Diskussion, auch wenn er oder sie unrecht hat?", "Who wins every argument, even when they're wrong?"),
-    ("A", "Wer ist am wahrscheinlichsten mit allen Barkeepern der Stadt per Du?", "Who's most likely on first-name terms with every bartender in town?"),
+    ("A", "Wer ist am wahrscheinlichsten mit dem Personal aller Bars der Stadt per Du?", "Who's most likely on first-name terms with every bartender in town?"),
     ("A", "Wer sieht immer aus, als wäre er oder sie gerade aus dem Urlaub gekommen?", "Who always looks like they just got back from holiday?"),
     ("A", "Wer ist der heimliche Organisator dieser Freundschaft?", "Who's the secret organiser of this friendship?"),
     ("A", "Wer lacht am lautesten über die eigenen Witze?", "Who laughs loudest at their own jokes?"),

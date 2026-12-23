@@ -59,7 +59,7 @@ TRUTH = {
         ("Was ist der größte Streit, den du je um etwas völlig Unwichtiges hattest?", "What's the biggest fight you've had over something trivial?"),
         ("Welches Geheimnis aus deiner Kindheit kennen deine Eltern bis heute nicht?", "Which childhood secret do your parents still not know?"),
         ("Wofür hast du dich zuletzt so richtig fremdgeschämt?", "What did you last feel second-hand embarrassment for?"),
-        ("Was ist die unangenehmste Situation mit einem Nachbarn, die du erlebt hast?", "What's the most awkward situation you've had with a neighbour?"),
+        ("Was ist die unangenehmste Situation in deiner Nachbarschaft, die du erlebt hast?", "What's the most awkward situation you've had with a neighbour?"),
         ("Welches Profilbild von dir findest du heimlich am besten?", "Which of your profile pictures do you secretly like best?"),
         ("Wer hier schreibt die besten Nachrichten?", "Who here writes the best messages?"),
         ("Was würdest du machen, wenn du einen Tag unsichtbar wärst?", "What would you do if you were invisible for a day?"),

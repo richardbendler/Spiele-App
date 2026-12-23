@@ -25,7 +25,7 @@ CHUG = [
     ("Mutprobe: Trink zwei Schlucke, bevor die Runde bis fünf gezählt hat.", "Dare: take two sips before the group counts to five.", 4),
     ("Mutprobe: Such dir eine Person aus. Ihr trinkt gleichzeitig einen großen Schluck und schaut euch dabei in die Augen.", "Dare: pick someone. You both take a big sip at the same time, holding eye contact.", 4),
     ("Mutprobe: Die Runde bestimmt, ob du zwei oder vier Schlucke trinkst. Sie haben fünf Sekunden zum Abstimmen.", "Dare: the group decides whether you take two or four sips. They have five seconds to vote.", 4),
-    ("Mutprobe: Trink einen großen Schluck, ohne dabei ein Geräusch zu machen. Hört es jemand, kommt einer dazu.", "Dare: take a big sip without making a sound. If anyone hears it, take another.", 4),
+    ("Mutprobe: Trink einen großen Schluck, ohne dabei ein Geräusch zu machen. Hört es jemand, trinkst du noch einen.", "Dare: take a big sip without making a sound. If anyone hears it, take another.", 4),
     ("Mutprobe: Kündige an, wie viele Schlucke du trinkst, zwischen eins und drei. Die Runde verdoppelt, wenn du eins sagst.", "Dare: announce how many sips you'll take, one to three. Say one and the group doubles it.", 4),
     ("Mutprobe: Trink im Takt, den die Runde vorklatscht, drei Schlucke.", "Dare: take three sips to a beat the group claps.", 4),
     ("Mutprobe: Rate eine Zahl von 1 bis 6, die Person rechts von dir denkt sich eine. Daneben? Drei Schlucke. Getroffen? Sie trinkt drei.", "Dare: guess a number from 1 to 6 the person on your right is thinking of. Miss: three sips. Hit: they drink three.", 4),

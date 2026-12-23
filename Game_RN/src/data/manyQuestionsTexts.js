@@ -8,7 +8,7 @@ export const manyQuestionsSampleTexts = [
   {"question_id": 30005, "question_type": "A", "content": "Wer kann am schlechtesten ein Geheimnis für sich behalten?", "content_en": "Who's worst at keeping a secret?"},
   {"question_id": 30006, "question_type": "A", "content": "Wer ist heimlich der größte Romantiker der Runde?", "content_en": "Who's secretly the biggest romantic in the group?"},
   {"question_id": 30007, "question_type": "A", "content": "Wer gewinnt jede Diskussion, auch wenn er oder sie unrecht hat?", "content_en": "Who wins every argument, even when they're wrong?"},
-  {"question_id": 30008, "question_type": "A", "content": "Wer ist am wahrscheinlichsten mit allen Barkeepern der Stadt per Du?", "content_en": "Who's most likely on first-name terms with every bartender in town?"},
+  {"question_id": 30008, "question_type": "A", "content": "Wer ist am wahrscheinlichsten mit dem Personal aller Bars der Stadt per Du?", "content_en": "Who's most likely on first-name terms with every bartender in town?"},
   {"question_id": 30009, "question_type": "A", "content": "Wer sieht immer aus, als wäre er oder sie gerade aus dem Urlaub gekommen?", "content_en": "Who always looks like they just got back from holiday?"},
   {"question_id": 30010, "question_type": "A", "content": "Wer ist der heimliche Organisator dieser Freundschaft?", "content_en": "Who's the secret organiser of this friendship?"},
   {"question_id": 30011, "question_type": "A", "content": "Wer lacht am lautesten über die eigenen Witze?", "content_en": "Who laughs loudest at their own jokes?"},

@@ -44,7 +44,7 @@ VOTES = [
     ("Karaoke: Ballade oder Partyhit", "karaoke: ballad or party anthem"),
     ("Dusche morgens oder abends", "shower in the morning or at night"),
     ("Erster Kuss beim ersten Date: ja oder nein", "first kiss on the first date: yes or no"),
-    ("Ex-Partner im Freundeskreis: geht oder geht nicht", "an ex in the friend group: fine or not fine"),
+    ("Exes im Freundeskreis: geht oder geht nicht", "an ex in the friend group: fine or not fine"),
     ("Handy beim Essen auf dem Tisch: okay oder nicht okay", "phone on the table at dinner: okay or not"),
     ("Socken im Bett: ja oder nein", "socks in bed: yes or no"),
     ("Ananas auf Pizza: ja oder nein", "pineapple on pizza: yes or no"),
@@ -122,7 +122,7 @@ CATS = [
     ("Bundeskanzlerinnen und Bundeskanzler", "German chancellors", 3), ("Chemische Elemente", "chemical elements", 3), ("Sternbilder", "constellations", 3),
     ("Tiere, die mit S anfangen", "animals starting with S", 3), ("Romane mit einer Stadt im Titel", "novels with a city in the title", 3),
     ("Wörter, die auf „-ung“ enden", "words ending in \"-tion\"", 3), ("Dinge, die man in einem Museum nicht darf", "things you're not allowed to do in a museum", 3),
-    ("Fußballweltmeister", "World Cup winning countries", 3), ("Formel-1-Fahrer", "Formula 1 drivers", 3), ("Programmiersprachen", "programming languages", 3),
+    ("Fußballweltmeister", "World Cup winning countries", 3), ("Formel-1-Fahrer*innen", "Formula 1 drivers", 3), ("Programmiersprachen", "programming languages", 3),
     ("Fremdwörter aus dem Französischen", "French loanwords", 3), ("Wörter mit nur einem Vokal", "words with only one vowel", 3),
     ("Biere aus Belgien", "Belgian beers", 3), ("Cocktails mit Rum", "rum cocktails", 3), ("Stadtteile dieser Stadt", "neighbourhoods of this city", 3),
 ]

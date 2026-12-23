@@ -50,7 +50,7 @@ NEIGHBOR = [
     ("Mittrinken", "Drink along", "Bis zur übernächsten Karte trinkt {{anchor}} immer mit, wenn {{left}} trinkt.", "Until the card after next, {{anchor}} drinks whenever {{left}} drinks."),
     ("Lieblingsband", "Favourite band", "{{right}} rät die Lieblingsband von {{anchor}}. Liegt {{right}} daneben, trinkt {{right}} einen Schluck.", "{{right}} guesses {{anchor}}'s favourite band. If wrong, {{right}} drinks one sip."),
     ("Woher kennt ihr euch?", "How do you know each other?", "{{anchor}} erzählt in einem Satz, wie {{anchor}} und {{left}} sich kennengelernt haben. Widerspricht {{left}}, trinkt {{anchor}} einen Schluck.", "{{anchor}} tells in one sentence how {{anchor}} and {{left}} met. If {{left}} disagrees, {{anchor}} drinks one sip."),
-    ("Daumenringen", "Thumb war", "Daumenringen: {{left}} gegen {{right}}, {{anchor}} ist Schiedsrichter. Wer verliert, trinkt einen Schluck.", "Thumb war: {{left}} vs. {{right}}, {{anchor}} referees. The loser drinks one sip."),
+    ("Daumenringen", "Thumb war", "Daumenringen: {{left}} gegen {{right}}, {{anchor}} entscheidet bei Streit. Wer verliert, trinkt einen Schluck.", "Thumb war: {{left}} vs. {{right}}, {{anchor}} referees. The loser drinks one sip."),
     ("Länder geschätzt", "Countries guessed", "{{left}} und {{right}} schätzen, in wie vielen Ländern {{anchor}} schon war. Wer weiter danebenliegt, trinkt einen Schluck.", "{{left}} and {{right}} guess how many countries {{anchor}} has been to. Whoever is further off drinks one sip."),
 ]
 
@@ -149,7 +149,7 @@ write("targeted-drink", [
     for td, te, d, e in TARGETED
 ])
 write("neighbor-action", [
-    item(f"Nachbarn: {td}", f"Neighbours: {te}", {"type": "targetedAction", "target": {"mode": "neighbor"}, "template": {"de": d, "en": e}})
+    item(f"Nebenan: {td}", f"Neighbours: {te}", {"type": "targetedAction", "target": {"mode": "neighbor"}, "template": {"de": d, "en": e}})
     for td, te, d, e in NEIGHBOR
 ])
 write("truth-dare-combo", [

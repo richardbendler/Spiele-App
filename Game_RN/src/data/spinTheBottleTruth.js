@@ -56,7 +56,7 @@ export const spinTheBottleTruthTexts = [
   {"question_id": 20050, "content": "Was ist der größte Streit, den du je um etwas völlig Unwichtiges hattest?", "content_en": "What's the biggest fight you've had over something trivial?", "intensity": 2},
   {"question_id": 20051, "content": "Welches Geheimnis aus deiner Kindheit kennen deine Eltern bis heute nicht?", "content_en": "Which childhood secret do your parents still not know?", "intensity": 2},
   {"question_id": 20052, "content": "Wofür hast du dich zuletzt so richtig fremdgeschämt?", "content_en": "What did you last feel second-hand embarrassment for?", "intensity": 2},
-  {"question_id": 20053, "content": "Was ist die unangenehmste Situation mit einem Nachbarn, die du erlebt hast?", "content_en": "What's the most awkward situation you've had with a neighbour?", "intensity": 2},
+  {"question_id": 20053, "content": "Was ist die unangenehmste Situation in deiner Nachbarschaft, die du erlebt hast?", "content_en": "What's the most awkward situation you've had with a neighbour?", "intensity": 2},
   {"question_id": 20054, "content": "Welches Profilbild von dir findest du heimlich am besten?", "content_en": "Which of your profile pictures do you secretly like best?", "intensity": 2},
   {"question_id": 20055, "content": "Wer hier schreibt die besten Nachrichten?", "content_en": "Who here writes the best messages?", "intensity": 2},
   {"question_id": 20056, "content": "Was würdest du machen, wenn du einen Tag unsichtbar wärst?", "content_en": "What would you do if you were invisible for a day?", "intensity": 2},

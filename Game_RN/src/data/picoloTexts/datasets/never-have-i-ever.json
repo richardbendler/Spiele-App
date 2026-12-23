@@ -173,7 +173,7 @@
       "manual_approval": 0
     },
     {
-      "de": "Ich hab noch nie meinen Nachbarn ein Paket abgenommen und es tagelang vergessen.",
+      "de": "Ich hab noch nie ein Paket für die Nachbarschaft angenommen und es tagelang vergessen.",
       "en": "Never have I ever taken in a parcel for a neighbour and forgotten it for days.",
       "drunkLevel": 2,
       "deepness": 1,
@@ -373,7 +373,7 @@
       "manual_approval": 0
     },
     {
-      "de": "Ich hab noch nie mit dem Barkeeper über mein Liebesleben geredet.",
+      "de": "Ich hab noch nie mit jemandem hinter der Theke über mein Liebesleben geredet.",
       "en": "Never have I ever talked to a bartender about my love life.",
       "drunkLevel": 3,
       "deepness": 2,
@@ -397,7 +397,7 @@
       "manual_approval": 0
     },
     {
-      "de": "Ich hab noch nie auf dem Heimweg eine wildfremde Person zu meinem besten Freund erklärt.",
+      "de": "Ich hab noch nie auf dem Heimweg eine wildfremde Person zu meiner neuen besten Bekanntschaft erklärt.",
       "en": "Never have I ever declared a total stranger my best friend on the way home.",
       "drunkLevel": 4,
       "deepness": 1,
@@ -773,7 +773,7 @@
       "manual_approval": 0
     },
     {
-      "de": "Ich hab noch nie den Partner einer Freundin oder eines Freundes nicht leiden können und es verschwiegen.",
+      "de": "Ich hab noch nie die neue Liebe von jemandem aus meinem Freundeskreis nicht leiden können und es verschwiegen.",
       "en": "Never have I ever disliked a friend's partner and kept quiet about it.",
       "drunkLevel": 3,
       "deepness": 4,
