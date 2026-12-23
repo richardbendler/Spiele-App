@@ -26,27 +26,6 @@
       }
     },
     {
-      "de": "Counter: Air-Kicks",
-      "en": "Counter: air kicks",
-      "drunkLevel": 1,
-      "deepness": 1,
-      "drink": false,
-      "drinking": false,
-      "payload": {
-        "type": "timer",
-        "durationSeconds": 10,
-        "mode": "counter",
-        "text": {
-          "de": "Wie viele Luft-Kicks schafft eine Person, bevor der Timer abläuft?",
-          "en": "How many air kicks can one person land before the timer runs out?"
-        },
-        "counterHint": {
-          "de": "Jeder Kick zählt.",
-          "en": "Every kick counts."
-        }
-      }
-    },
-    {
       "de": "Counter: Compliments",
       "en": "Counter: compliments",
       "drunkLevel": 2,
@@ -278,48 +257,6 @@
       }
     },
     {
-      "de": "Counter: Sit-ups",
-      "en": "Counter: sit-ups",
-      "drunkLevel": 1,
-      "deepness": 1,
-      "drink": false,
-      "drinking": false,
-      "payload": {
-        "type": "timer",
-        "durationSeconds": 20,
-        "mode": "counter",
-        "text": {
-          "de": "Wie viele Sit-ups schafft eine Person, bevor der Timer abläuft?",
-          "en": "How many sit-ups can one person do before the timer runs out?"
-        },
-        "counterHint": {
-          "de": "Jeder Sit-up zählt.",
-          "en": "Every sit-up counts."
-        }
-      }
-    },
-    {
-      "de": "Counter: Zungenbrecher-Fails",
-      "en": "Counter: tongue-twister fails",
-      "drunkLevel": 1,
-      "deepness": 1,
-      "drink": false,
-      "drinking": false,
-      "payload": {
-        "type": "timer",
-        "durationSeconds": 20,
-        "mode": "counter",
-        "text": {
-          "de": "Wie oft verhaspelt sich eine Person bei einem Zungenbrecher, bevor der Timer abläuft?",
-          "en": "How many times does one person trip over a tongue twister before the timer runs out?"
-        },
-        "counterHint": {
-          "de": "Jeder Ausrutscher zählt.",
-          "en": "Every slip-up counts."
-        }
-      }
-    },
-    {
       "de": "Counter: Wortassoziationen",
       "en": "Counter: word associations",
       "drunkLevel": 1,
@@ -337,48 +274,6 @@
         "counterHint": {
           "de": "Jede Assoziation zählt.",
           "en": "Every association counts."
-        }
-      }
-    },
-    {
-      "de": "Counter: Luftschläge",
-      "en": "Counter: shadow-boxing hits",
-      "drunkLevel": 1,
-      "deepness": 1,
-      "drink": false,
-      "drinking": false,
-      "payload": {
-        "type": "timer",
-        "durationSeconds": 15,
-        "mode": "counter",
-        "text": {
-          "de": "Wie viele Luftschläge schafft eine Person, bevor der Timer abläuft?",
-          "en": "How many shadow-boxing hits can one person land before the timer runs out?"
-        },
-        "counterHint": {
-          "de": "Jeder Schlag zählt.",
-          "en": "Every hit counts."
-        }
-      }
-    },
-    {
-      "de": "Counter: Kicherer",
-      "en": "Counter: giggles",
-      "drunkLevel": 1,
-      "deepness": 1,
-      "drink": false,
-      "drinking": false,
-      "payload": {
-        "type": "timer",
-        "durationSeconds": 15,
-        "mode": "counter",
-        "text": {
-          "de": "Wie oft muss die Runde kichern, bevor der Timer abläuft?",
-          "en": "How many times does the group giggle before the timer runs out?"
-        },
-        "counterHint": {
-          "de": "Jedes Kichern zählt.",
-          "en": "Every giggle counts."
         }
       }
     },

@@ -77,62 +77,8 @@
       "manual_approval": 0
     },
     {
-      "de": "Challenge: Macht das überzeugendste Tiergeräusch. Schwächstes Geräusch trinkt 3 Schlucke.",
-      "en": "Challenge: make the most convincing animal sound. Weakest attempt drinks 3 sips.",
-      "drunkLevel": 3,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Challenge: Sagt schnell einen Zungenbrecher dreimal auf. Wer patzt, trinkt 3 Schlucke.",
-      "en": "Challenge: say a tongue twister three times fast. Whoever slips drinks 3 sips.",
-      "drunkLevel": 3,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Challenge: Balanciert auf einem Bein mit geschlossenen Augen. Wer zuerst wackelt, trinkt 3 Schlucke.",
-      "en": "Challenge: balance on one leg with eyes closed. First to wobble drinks 3 sips.",
-      "drunkLevel": 3,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
       "de": "Challenge: Zählt rückwärts von 30. Wer sich verzählt, trinkt 3 Schlucke.",
       "en": "Challenge: count backward from 30. Whoever miscounts drinks 3 sips.",
-      "drunkLevel": 3,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Challenge: Macht das schlechteste Tiergeräusch. Schwächstes Geräusch trinkt 3 Schlucke.",
-      "en": "Challenge: make the worst animal sound. Weakest one drinks 3 sips.",
-      "drunkLevel": 3,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Challenge: Balanciert ein Buch auf dem Kopf, während ihr geht. Wer es fallen lässt, trinkt 3 Schlucke.",
-      "en": "Challenge: balance a book on your head while walking. Whoever drops it drinks 3 sips.",
-      "drunkLevel": 3,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Challenge: Haltet die Luft an. Wer zuerst aufgibt, trinkt 3 Schlucke.",
-      "en": "Challenge: hold your breath. First to give up drinks 3 sips.",
       "drunkLevel": 3,
       "deepness": 1,
       "drink": true,

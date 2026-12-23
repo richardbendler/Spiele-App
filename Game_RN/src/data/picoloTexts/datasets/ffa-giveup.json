@@ -29,14 +29,6 @@
       "manual_approval": 0
     },
     {
-      "de": "Alle setzen sich ohne Stühle im Kreis auf die Knie anderer. Bricht der Kreis, trinken die Auslöser 2 Schlucke.",
-      "en": "Everyone forms a human chair circle. If the circle collapses, the people who triggered it drink 2 sips.",
-      "drunkLevel": 5,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
       "de": "Finger-Sprint: Alle trommeln mit zwei Fingern auf dem Tisch. Erste Person, die stoppt, trinkt 2 Schlucke.",
       "en": "Finger sprint: everyone drums two fingers on the table. First person to stop drinks 2 sips.",
       "drunkLevel": 3,
@@ -63,14 +55,6 @@
     {
       "de": "Blinzel-Contest: Alle starren sich an, ohne zu blinzeln. Wer zuerst blinzelt, trinkt 3 Schlucke.",
       "en": "Staring contest: everyone stares without blinking. First to blink drinks 3 sips.",
-      "drunkLevel": 4,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Atem-Contest: Alle halten die Luft an. Wer zuerst aufgibt, trinkt 3 Schlucke.",
-      "en": "Breath-holding contest: everyone holds their breath. First to give up drinks 3 sips.",
       "drunkLevel": 4,
       "drink": true,
       "drinking": true,
@@ -125,24 +109,8 @@
       "manual_approval": 0
     },
     {
-      "de": "Wackel-Contest: Alle wackeln mit den Ohren (oder versuchen es). Wer zuerst aufgibt, trinkt 3 Schlucke.",
-      "en": "Wiggle contest: everyone wiggles their ears (or tries to). First to give up drinks 3 sips.",
-      "drunkLevel": 4,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
       "de": "Still-Contest: Alle bleiben so lange wie möglich stumm. Wer zuerst spricht, trinkt 3 Schlucke.",
       "en": "Silence contest: everyone stays silent as long as possible. First to speak drinks 3 sips.",
-      "drunkLevel": 4,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Starr-Contest: Alle starren sich gegenseitig an. Wer zuerst blinzelt, trinkt 3 Schlucke.",
-      "en": "Staring contest: everyone stares at each other. First to blink drinks 3 sips.",
       "drunkLevel": 4,
       "drink": true,
       "drinking": true,

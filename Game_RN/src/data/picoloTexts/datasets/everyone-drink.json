@@ -61,14 +61,6 @@
       "drinking": true
     },
     {
-      "de": "Alle, die schon mal ein Fach im Kühlschrank vergessen haben, trinken 2 Schlucke.",
-      "en": "Everyone who has forgotten about something in the fridge drinks 2 sips.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true
-    },
-    {
       "de": "Alle mit mehr als drei ungelesenen Nachrichten trinken 1 Schluck.",
       "en": "Everyone with more than three unread messages drinks 1 sip.",
       "drunkLevel": 2,
@@ -104,14 +96,6 @@
       "de": "Alle, die schon mal live vor der Kamera eingefroren sind, trinken 2 Schlucke.",
       "en": "Everyone who has frozen up on camera before drinks 2 sips.",
       "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true
-    },
-    {
-      "de": "Alle mit mehr als 5 Apps auf der zweiten Homescreen-Seite trinken 1 Schluck.",
-      "en": "Everyone with more than 5 apps on their second home screen drinks 1 sip.",
-      "drunkLevel": 1,
       "deepness": 1,
       "drink": true,
       "drinking": true
@@ -197,14 +181,6 @@
       "drinking": true
     },
     {
-      "de": "Alle, die schon mal jemanden mit dem falschen Namen angesprochen haben, trinken 2 Schlucke.",
-      "en": "Everyone who has called someone by the wrong name drinks 2 sips.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true
-    },
-    {
       "de": "Alle, die heute schon Musik laut aufgedreht haben, trinken 1 Schluck.",
       "en": "Everyone who has turned up music loud today drinks 1 sip.",
       "drunkLevel": 1,
@@ -256,14 +232,6 @@
       "de": "Alle mit einer ungenutzten Mitgliedschaft (Fitnessstudio o.Ä.) trinken 2 Schlucke.",
       "en": "Everyone with an unused membership (gym or similar) drinks 2 sips.",
       "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true
-    },
-    {
-      "de": "Alle, die heute schon Musik gehört haben, trinken 1 Schluck.",
-      "en": "Everyone who has listened to music today drinks 1 sip.",
-      "drunkLevel": 1,
       "deepness": 1,
       "drink": true,
       "drinking": true
@@ -333,14 +301,6 @@
       "drinking": true
     },
     {
-      "de": "Alle, die heute schon gelächelt haben, ohne einen Grund zu kennen, trinken 1 Schluck.",
-      "en": "Everyone who has smiled today without knowing why drinks 1 sip.",
-      "drunkLevel": 1,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true
-    },
-    {
       "de": "Alle, die schon mal ein Paket verloren haben, trinken 2 Schlucke.",
       "en": "Everyone who has lost a package before drinks 2 sips.",
       "drunkLevel": 2,
@@ -349,25 +309,9 @@
       "drinking": true
     },
     {
-      "de": "Alle mit mehr als zwei Erinnerungen im Handy für heute trinken 1 Schluck.",
-      "en": "Everyone with more than two reminders set for today drinks 1 sip.",
-      "drunkLevel": 1,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true
-    },
-    {
       "de": "Alle, die schon mal einen Film im Kino verpasst haben, weil sie zu spät kamen, trinken 2 Schlucke.",
       "en": "Everyone who has missed the start of a movie because they were late drinks 2 sips.",
       "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true
-    },
-    {
-      "de": "Alle, die heute schon draußen in der Sonne waren, trinken 1 Schluck.",
-      "en": "Everyone who has been outside in the sun today drinks 1 sip.",
-      "drunkLevel": 1,
       "deepness": 1,
       "drink": true,
       "drinking": true

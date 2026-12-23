@@ -293,42 +293,6 @@
       }
     },
     {
-      "de": "Lachsteuer",
-      "en": "Laugh tax",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "payload": {
-        "type": "targetedAction",
-        "target": {
-          "mode": "single"
-        },
-        "template": {
-          "de": "{{target}} hat zuletzt am lautesten gelacht und trinkt einen Schluck.",
-          "en": "{{target}} laughed loudest most recently and drinks one sip."
-        }
-      }
-    },
-    {
-      "de": "Zuspätkommer-Steuer",
-      "en": "Latecomer tax",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "payload": {
-        "type": "targetedAction",
-        "target": {
-          "mode": "single"
-        },
-        "template": {
-          "de": "{{target}} kam heute als Letztes an und trinkt 2 Schlucke.",
-          "en": "{{target}} arrived last today and drinks 2 sips."
-        }
-      }
-    },
-    {
       "de": "Wetten-Steuer",
       "en": "Betting tax",
       "drunkLevel": 2,
@@ -541,42 +505,6 @@
         "template": {
           "de": "{{target}} hat sich zuletzt an etwas Kleines erinnert und darf einen Schluck verteilen.",
           "en": "{{target}} remembered a small detail recently and gets to hand out one sip."
-        }
-      }
-    },
-    {
-      "de": "Handysteuer",
-      "en": "Phone tax v2",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "payload": {
-        "type": "targetedAction",
-        "target": {
-          "mode": "single"
-        },
-        "template": {
-          "de": "{{target}} hat als Letztes aufs Handy geschaut und trinkt 2 Schlucke.",
-          "en": "{{target}} looked at their phone most recently and drinks 2 sips."
-        }
-      }
-    },
-    {
-      "de": "Vorschlagssteuer",
-      "en": "Suggestion tax v2",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "payload": {
-        "type": "targetedAction",
-        "target": {
-          "mode": "single"
-        },
-        "template": {
-          "de": "{{target}} hat den letzten Vorschlag für die Runde gemacht und trinkt einen Schluck.",
-          "en": "{{target}} made the group's last suggestion and drinks one sip."
         }
       }
     },

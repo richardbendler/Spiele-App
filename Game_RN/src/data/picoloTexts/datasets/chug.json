@@ -5,146 +5,82 @@
   "poolKey": "chug",
   "items": [
     {
-      "de": "Mutprobe: Mutprobe — Trink deinen aktuellen Drink in drei großen Schlucken statt kleinen.",
-      "en": "Chug: dare edition — finish your current drink in three big gulps instead of small sips.",
-      "drunkLevel": 5,
-      "deepness": 2,
-      "drink": true,
-      "drinking": true
-    },
-    {
-      "de": "Mutprobe: Hype-Call — Die Runde zählt laut runter von 5, du trinkst bis 0 einen Schluck.",
-      "en": "Chug: hype call — the group counts down from 5 out loud, you drink one sip until it hits 0.",
+      "de": "Mutprobe: Trink zwei Schlucke, bevor die Runde bis fünf gezählt hat.",
+      "en": "Dare: take two sips before the group counts to five.",
       "drunkLevel": 4,
-      "deepness": 2,
+      "deepness": 1,
       "drink": true,
       "drinking": true
     },
     {
-      "de": "Mutprobe: Doppel oder Nichts — Würfle (oder rate eine Zahl 1-6): bei einer geraden Zahl trinkst du doppelt, bei ungerade nichts.",
-      "en": "Chug: double or nothing — roll or guess a number 1-6: even means double sips, odd means none.",
+      "de": "Mutprobe: Such dir eine Person aus. Ihr trinkt gleichzeitig einen großen Schluck und schaut euch dabei in die Augen.",
+      "en": "Dare: pick someone. You both take a big sip at the same time, holding eye contact.",
       "drunkLevel": 4,
-      "deepness": 2,
+      "deepness": 1,
       "drink": true,
       "drinking": true
     },
     {
-      "de": "Mutprobe: Blitzduell — Fordere jemanden heraus: wer sein Getränk zuerst abstellt, hat verloren und trinkt nochmal einen Schluck.",
-      "en": "Chug: quick duel — challenge someone: whoever sets their drink down first loses and drinks another sip.",
+      "de": "Mutprobe: Die Runde bestimmt, ob du zwei oder vier Schlucke trinkst. Sie haben fünf Sekunden zum Abstimmen.",
+      "en": "Dare: the group decides whether you take two or four sips. They have five seconds to vote.",
+      "drunkLevel": 4,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true
+    },
+    {
+      "de": "Mutprobe: Trink einen großen Schluck, ohne dabei ein Geräusch zu machen. Hört es jemand, kommt einer dazu.",
+      "en": "Dare: take a big sip without making a sound. If anyone hears it, take another.",
+      "drunkLevel": 4,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true
+    },
+    {
+      "de": "Mutprobe: Kündige an, wie viele Schlucke du trinkst, zwischen eins und drei. Die Runde verdoppelt, wenn du eins sagst.",
+      "en": "Dare: announce how many sips you'll take, one to three. Say one and the group doubles it.",
+      "drunkLevel": 4,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true
+    },
+    {
+      "de": "Mutprobe: Trink im Takt, den die Runde vorklatscht, drei Schlucke.",
+      "en": "Dare: take three sips to a beat the group claps.",
+      "drunkLevel": 4,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true
+    },
+    {
+      "de": "Mutprobe: Rate eine Zahl von 1 bis 6, die Person rechts von dir denkt sich eine. Daneben? Drei Schlucke. Getroffen? Sie trinkt drei.",
+      "en": "Dare: guess a number from 1 to 6 the person on your right is thinking of. Miss: three sips. Hit: they drink three.",
+      "drunkLevel": 4,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true
+    },
+    {
+      "de": "Mutprobe: Trink einen Schluck mit geschlossenen Augen, nachdem die Runde dein Glas einmal verschoben hat.",
+      "en": "Dare: drink a sip with your eyes closed after the group moves your glass once.",
       "drunkLevel": 3,
-      "deepness": 2,
+      "deepness": 1,
       "drink": true,
       "drinking": true
     },
     {
-      "de": "Mutprobe: Countdown — Trink im Rhythmus, den die Runde laut vorklatscht (mind. 3 Schlucke).",
-      "en": "Chug: countdown — drink to the rhythm the group claps out loud (at least 3 sips).",
+      "de": "Mutprobe: Alle, die gerade ein volleres Glas haben als du, trinken mit dir zwei Schlucke.",
+      "en": "Dare: everyone whose glass is fuller than yours drinks two sips with you.",
       "drunkLevel": 4,
-      "deepness": 2,
+      "deepness": 1,
       "drink": true,
       "drinking": true
     },
     {
-      "de": "Mutprobe: Halbzeit — Trink die Hälfte deines aktuellen Drinks in einem Zug.",
-      "en": "Chug: halftime — finish half your current drink in one go.",
-      "drunkLevel": 5,
-      "deepness": 2,
-      "drink": true,
-      "drinking": true
-    },
-    {
-      "de": "Mutprobe: Countdown — Trink drei Schlucke, bevor die Runde bis fünf gezählt hat.",
-      "en": "Chug: countdown — take three sips before the group counts to five.",
-      "drunkLevel": 5,
-      "deepness": 2,
-      "drink": true,
-      "drinking": true
-    },
-    {
-      "de": "Mutprobe: Duo — Finde eine Partnerin oder einen Partner und trinkt gleichzeitig in großen Schlucken.",
-      "en": "Chug: duo — find a partner and both chug big sips at the same time.",
-      "drunkLevel": 5,
-      "deepness": 2,
-      "drink": true,
-      "drinking": true
-    },
-    {
-      "de": "Mutprobe: Verlängerung — Trink weiter, bis dir jemand 'Stopp' zuruft.",
-      "en": "Chug: overtime — keep drinking until someone shouts 'stop'.",
-      "drunkLevel": 5,
-      "deepness": 2,
-      "drink": true,
-      "drinking": true
-    },
-    {
-      "de": "Mutprobe: Doppelrunde — Trink zwei kleine Schlucke direkt hintereinander, ohne abzusetzen.",
-      "en": "Chug: double round — take two small sips back to back without putting the drink down.",
-      "drunkLevel": 5,
-      "deepness": 2,
-      "drink": true,
-      "drinking": true
-    },
-    {
-      "de": "Mutprobe: Zeitdruck — Trink einen großen Schluck, bevor die Runde bis fünf gezählt hat.",
-      "en": "Chug: time pressure — take a big sip before the group counts to five.",
-      "drunkLevel": 5,
-      "deepness": 2,
-      "drink": true,
-      "drinking": true
-    },
-    {
-      "de": "Mutprobe: Partnerwahl — Wähle jemanden, der mit dir gleichzeitig einen großen Schluck nimmt.",
-      "en": "Chug: partner pick — choose someone to take a big sip with you at the same time.",
-      "drunkLevel": 5,
-      "deepness": 2,
-      "drink": true,
-      "drinking": true
-    },
-    {
-      "de": "Mutprobe: Stille Runde — Trink einen großen Schluck, ohne dabei ein Geräusch zu machen.",
-      "en": "Chug: silent round — take a big sip without making a sound.",
-      "drunkLevel": 5,
-      "deepness": 2,
-      "drink": true,
-      "drinking": true
-    },
-    {
-      "de": "Mutprobe: Countdown — Trink weiter, bis die Runde bis zehn gezählt hat.",
-      "en": "Chug: countdown — keep drinking until the group counts to ten.",
-      "drunkLevel": 5,
-      "deepness": 2,
-      "drink": true,
-      "drinking": true
-    },
-    {
-      "de": "Mutprobe: Blindtrinken — Trink einen großen Schluck mit geschlossenen Augen.",
-      "en": "Chug: blind drinking — take a big sip with your eyes closed.",
-      "drunkLevel": 5,
-      "deepness": 2,
-      "drink": true,
-      "drinking": true
-    },
-    {
-      "de": "Mutprobe: Ansage — Kündige laut an, wie viele Schlucke du nimmst, und halte dich daran.",
-      "en": "Chug: announcement — loudly announce how many sips you'll take, then follow through.",
-      "drunkLevel": 5,
-      "deepness": 2,
-      "drink": true,
-      "drinking": true
-    },
-    {
-      "de": "Mutprobe: Wahlfreiheit — Lass die Runde entscheiden, wie viele Schlucke du nimmst.",
-      "en": "Chug: group's choice — let the group decide how many sips you take.",
-      "drunkLevel": 5,
-      "deepness": 2,
-      "drink": true,
-      "drinking": true
-    },
-    {
-      "de": "Mutprobe: Finale — Trink den Rest deines aktuellen Drinks in einem Zug.",
-      "en": "Chug: finale — finish the rest of your current drink in one go.",
-      "drunkLevel": 5,
-      "deepness": 2,
+      "de": "Mutprobe: Trink zwei Schlucke und bestell danach für dich ein Wasser. Ja, das ist auch eine Mutprobe.",
+      "en": "Dare: take two sips, then order yourself a water. Yes, that's a dare too.",
+      "drunkLevel": 3,
+      "deepness": 1,
       "drink": true,
       "drinking": true
     }

@@ -20,21 +20,6 @@
       }
     },
     {
-      "de": "Teamduell: Geräusche-Raten",
-      "en": "Team duel: sound guessing",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "payload": {
-        "type": "teamChallenge",
-        "challengeText": {
-          "de": "{{teamA}} macht abwechselnd Geräusche, {{teamB}} rät, was gemeint ist. Verlierer-Team trinkt 2 Schlucke.",
-          "en": "{{teamA}} makes sounds in turn, {{teamB}} guesses what they mean. Losing team drinks 2 sips."
-        }
-      }
-    },
-    {
       "de": "Teamduell: Speed-Quiz",
       "en": "Team duel: speed quiz",
       "drunkLevel": 2,

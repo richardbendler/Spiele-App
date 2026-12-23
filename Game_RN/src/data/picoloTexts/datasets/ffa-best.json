@@ -21,14 +21,6 @@
       "manual_approval": 0
     },
     {
-      "de": "Freestyle-Tanz zu einem zufälligen Song: Wer die wildeste TikTok-Choreo raushaut, verteilt 3 Schlucke.",
-      "en": "Freestyle dance to a random song—whoever drops the wildest TikTok routine hands out 3 sips.",
-      "drunkLevel": 4,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
       "de": "Wer in 20 Sekunden den besten neuen Team-Namen inklusive Logo pantomimisch darstellt, verteilt 3 Schlucke.",
       "en": "Whoever invents and pantomimes the best new team name plus logo in 20 seconds hands out 3 sips.",
       "drunkLevel": 5,
@@ -47,22 +39,6 @@
     {
       "de": "Wer erfindet die beste Ausrede für ein imaginäres Zuspätkommen? Beste Person verteilt 3 Schlucke.",
       "en": "Who invents the best excuse for an imaginary late arrival? Winner hands out 3 sips.",
-      "drunkLevel": 4,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Wer stellt die überzeugendste Filmtrailer-Stimme vor? Beste Person verteilt 3 Schlucke.",
-      "en": "Who does the most convincing movie-trailer voice? Winner hands out 3 sips.",
-      "drunkLevel": 4,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Wer erfindet den besten Fantasienamen für sich selbst? Beste Person verteilt 3 Schlucke.",
-      "en": "Who invents the best fantasy name for themselves? Winner hands out 3 sips.",
       "drunkLevel": 4,
       "drink": true,
       "drinking": true,
@@ -135,14 +111,6 @@
     {
       "de": "Wer macht das überzeugendste Wetter-Update? Beste Person verteilt 3 Schlucke.",
       "en": "Who does the most convincing weather update? Winner hands out 3 sips.",
-      "drunkLevel": 4,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Wer erfindet den besten Verschwörungsnamen für eine Katze? Beste Person verteilt 3 Schlucke.",
-      "en": "Who invents the best conspiracy name for a cat? Winner hands out 3 sips.",
       "drunkLevel": 4,
       "drink": true,
       "drinking": true,

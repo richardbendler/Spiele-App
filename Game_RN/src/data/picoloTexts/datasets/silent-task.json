@@ -61,14 +61,6 @@
       "drinking": false
     },
     {
-      "de": "Nicht vorlesen: Wiederhole bis zur nächsten Karte den letzten Satz jeder Person leise nach.",
-      "en": "Don't read aloud: quietly repeat the last sentence everyone says until the next card.",
-      "drunkLevel": 3,
-      "deepness": 2,
-      "drink": false,
-      "drinking": false
-    },
-    {
       "de": "Nicht vorlesen: Halte bis zur nächsten Karte ein Bein leicht angehoben, wann immer du sprichst.",
       "en": "Don't read aloud: keep one leg slightly raised whenever you speak until the next card.",
       "drunkLevel": 3,
@@ -109,26 +101,10 @@
       "drinking": false
     },
     {
-      "de": "Nicht vorlesen: Halte bis zur nächsten Karte immer eine Hand am Herzen.",
-      "en": "Don't read aloud: keep one hand on your heart until the next card.",
-      "drunkLevel": 2,
-      "deepness": 2,
-      "drink": false,
-      "drinking": false
-    },
-    {
       "de": "Nicht vorlesen: Nicke bis zur nächsten Karte zu allem, was gesagt wird.",
       "en": "Don't read aloud: nod to everything said until the next card.",
       "drunkLevel": 2,
       "deepness": 2,
-      "drink": false,
-      "drinking": false
-    },
-    {
-      "de": "Nicht vorlesen: Halte bis zur nächsten Karte Blickkontakt mit der Person dir gegenüber.",
-      "en": "Don't read aloud: hold eye contact with the person across from you until the next card.",
-      "drunkLevel": 3,
-      "deepness": 3,
       "drink": false,
       "drinking": false
     },
@@ -168,14 +144,6 @@
       "de": "Nicht vorlesen: Halte bis zur nächsten Karte die Füße nebeneinander, egal wie du sitzt.",
       "en": "Don't read aloud: keep your feet together no matter how you sit, until the next card.",
       "drunkLevel": 2,
-      "deepness": 2,
-      "drink": false,
-      "drinking": false
-    },
-    {
-      "de": "Nicht vorlesen: Wiederhole bis zur nächsten Karte das letzte Wort jedes Satzes leise.",
-      "en": "Don't read aloud: quietly repeat the last word of every sentence until the next card.",
-      "drunkLevel": 3,
       "deepness": 2,
       "drink": false,
       "drinking": false

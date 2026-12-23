@@ -93,22 +93,6 @@
       "drinking": true
     },
     {
-      "de": "Herausforderung: Stiller Blick — Fordere jemanden zu einem Blickduell heraus. Wer zuerst blinzelt, trinkt.",
-      "en": "Challenge: silent stare — challenge someone to a staring contest. First to blink drinks.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true
-    },
-    {
-      "de": "Herausforderung: Balance-Akt — Fordere jemanden heraus, ein Glas auf dem Kopf zu balancieren. Wer es zuerst fallen lässt, trinkt.",
-      "en": "Challenge: balance act — challenge someone to balance a glass on their head. Whoever drops it first drinks.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true
-    },
-    {
       "de": "Herausforderung: Rhythmus-Duell — Fordere jemanden heraus, abwechselnd einen Rhythmus fortzuführen. Wer den Takt verliert, trinkt.",
       "en": "Challenge: rhythm duel — challenge someone to keep a beat going in turn. Whoever loses the rhythm drinks.",
       "drunkLevel": 2,
@@ -151,14 +135,6 @@
     {
       "de": "Herausforderung: Emoji-Übersetzung — Fordere jemanden heraus, einen Satz nur mit Emojis zu erklären. Rät die Runde falsch, trinkt der Erklärende.",
       "en": "Challenge: emoji translation — challenge someone to explain a sentence using only emojis. Wrong group guess means the explainer drinks.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true
-    },
-    {
-      "de": "Herausforderung: Balance-Battle — Fordere jemanden heraus, ein Buch auf dem Kopf zu balancieren, während ihr beide geht. Wer es fallen lässt, trinkt.",
-      "en": "Challenge: balance battle — challenge someone to balance a book on their head while walking. Whoever drops it drinks.",
       "drunkLevel": 2,
       "deepness": 1,
       "drink": true,
@@ -213,14 +189,6 @@
       "drinking": true
     },
     {
-      "de": "Herausforderung: Reimschlacht — Fordere jemanden heraus, abwechselnd auf ein Wort zu reimen, bis jemand aufgibt. Verlierer trinkt.",
-      "en": "Challenge: rhyme battle — challenge someone to alternate rhyming on a word until someone gives up. Loser drinks.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true
-    },
-    {
       "de": "Herausforderung: Blindtest — Fordere jemanden heraus, mit geschlossenen Augen einen Gegenstand zu ertasten und zu erraten. Falsch geraten heißt trinken.",
       "en": "Challenge: blind test — challenge someone to feel and guess an object with eyes closed. Wrong guess drinks.",
       "drunkLevel": 2,
@@ -231,14 +199,6 @@
     {
       "de": "Herausforderung: Impro-Werbespot — Fordere jemanden heraus, einen 10-Sekunden-Werbespot für einen zufälligen Gegenstand zu improvisieren. Die Runde bewertet, schlechterer Auftritt trinkt.",
       "en": "Challenge: improv commercial — challenge someone to improvise a 10-second ad for a random object. Group rates, weaker performance drinks.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true
-    },
-    {
-      "de": "Herausforderung: Blicktausch — Fordere jemanden heraus, sich 15 Sekunden anzustarren, ohne zu lächeln. Wer zuerst lächelt, trinkt.",
-      "en": "Challenge: staring exchange — challenge someone to stare for 15 seconds without smiling. Whoever smiles first drinks.",
       "drunkLevel": 2,
       "deepness": 1,
       "drink": true,

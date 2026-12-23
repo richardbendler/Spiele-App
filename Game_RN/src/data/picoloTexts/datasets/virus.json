@@ -281,29 +281,6 @@
       }
     },
     {
-      "de": "Virus: Reimzwang",
-      "en": "Virus: rhyme compulsion",
-      "drunkLevel": 3,
-      "deepness": 2,
-      "drink": true,
-      "drinking": true,
-      "payload": {
-        "type": "virus",
-        "title": {
-          "de": "Virus: Reimzwang",
-          "en": "Virus: rhyme compulsion"
-        },
-        "rule": {
-          "de": "Bis zur nächsten Karte: jeder Satz muss auf den vorherigen reimen.",
-          "en": "Until the next card: every sentence must rhyme with the previous one."
-        },
-        "penalty": {
-          "de": "Wer es vergisst, trinkt.",
-          "en": "Forget it and drink."
-        }
-      }
-    },
-    {
       "de": "Virus: Zeigefinger-Verbot",
       "en": "Virus: no pointing",
       "drunkLevel": 2,
