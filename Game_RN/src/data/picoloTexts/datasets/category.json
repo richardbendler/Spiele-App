@@ -1,489 +1,426 @@
 {
   "_meta": {
-    "description": "Kategorie: Reihum Begriffe nennen bis jemand hängenbleibt."
+    "description": "Kategorie reihum. Neu am 23.12.2026"
   },
   "poolKey": "category",
   "items": [
     {
-      "de": "Kategorie: Obstsorten — wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: Fruit varieties — whoever hesitates or repeats drinks one sip.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Pastaformen — wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: Pasta shapes — whoever hesitates or repeats drinks one sip.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Haustiere — wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: Pets — whoever hesitates or repeats drinks one sip.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Kaffeespezialitäten — wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: Coffee specialties — whoever hesitates or repeats drinks one sip.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Eissorten — wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: Ice cream flavors — whoever hesitates or repeats drinks one sip.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Feiertage — wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: Holidays — whoever hesitates or repeats drinks one sip.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Frühstücksgerichte — wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: Breakfast dishes — whoever hesitates or repeats drinks one sip.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Serien aus der Kindheit — wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: Childhood TV shows — whoever hesitates or repeats drinks one sip.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Emojis, die du zu oft benutzt — wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: Emojis you overuse — whoever hesitates or repeats drinks one sip.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Brettspiele — wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: Board games — whoever hesitates or repeats drinks one sip.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Songs mit Städtenamen — wer stockt oder etwas wiederholt, nimmt zwei Schlucke.",
-      "en": "Category: Songs with city names — whoever hesitates or repeats takes two sips.",
-      "drunkLevel": 4,
-      "deepness": 2,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Cocktails mit Rum — wer stockt oder etwas wiederholt, nimmt zwei Schlucke.",
-      "en": "Category: Rum cocktails — whoever hesitates or repeats takes two sips.",
-      "drunkLevel": 4,
-      "deepness": 2,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Marken aus deiner Kindheit — wer stockt oder etwas wiederholt, nimmt zwei Schlucke.",
-      "en": "Category: Brands from your childhood — whoever hesitates or repeats takes two sips.",
-      "drunkLevel": 4,
-      "deepness": 2,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Dinge, die glitzern — wer stockt oder etwas wiederholt, nimmt zwei Schlucke.",
-      "en": "Category: Sparkly things — whoever hesitates or repeats takes two sips.",
-      "drunkLevel": 4,
-      "deepness": 2,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Podcasts, die du weiterempfiehlst — wer stockt oder etwas wiederholt, nimmt zwei Schlucke.",
-      "en": "Category: Podcasts you would recommend — whoever hesitates or repeats takes two sips.",
-      "drunkLevel": 4,
-      "deepness": 2,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Essenswitze — wer stockt oder etwas wiederholt, nimmt zwei Schlucke.",
-      "en": "Category: Food jokes — whoever hesitates or repeats takes two sips.",
-      "drunkLevel": 4,
-      "deepness": 2,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Outdoor-Hobbys — wer stockt oder etwas wiederholt, nimmt zwei Schlucke.",
-      "en": "Category: Outdoor hobbies — whoever hesitates or repeats takes two sips.",
-      "drunkLevel": 4,
-      "deepness": 2,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Modetrends der 2000er — wer stockt oder etwas wiederholt, nimmt zwei Schlucke.",
-      "en": "Category: 2000s fashion trends — whoever hesitates or repeats takes two sips.",
-      "drunkLevel": 4,
-      "deepness": 2,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Deutschsprachige Rapper*innen — wer stockt oder etwas wiederholt, nimmt zwei Schlucke.",
-      "en": "Category: German-speaking rappers — whoever hesitates or repeats takes two sips.",
-      "drunkLevel": 4,
-      "deepness": 2,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Comedy-Formate — wer stockt oder etwas wiederholt, nimmt zwei Schlucke.",
-      "en": "Category: Comedy formats — whoever hesitates or repeats takes two sips.",
-      "drunkLevel": 4,
-      "deepness": 2,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Filme mit Plot Twist — wer stockt oder etwas wiederholt, muss drei Schlucke nehmen.",
-      "en": "Category: Movies with plot twists — whoever hesitates or repeats has to take three sips.",
-      "drunkLevel": 6,
-      "deepness": 5,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Mythen und Legenden — wer stockt oder etwas wiederholt, muss drei Schlucke nehmen.",
-      "en": "Category: Myths and legends — whoever hesitates or repeats has to take three sips.",
-      "drunkLevel": 6,
-      "deepness": 5,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Bar-Spiele — wer stockt oder etwas wiederholt, muss drei Schlucke nehmen.",
-      "en": "Category: Bar games — whoever hesitates or repeats has to take three sips.",
-      "drunkLevel": 6,
-      "deepness": 5,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Produktivitäts-Apps — wer stockt oder etwas wiederholt, muss drei Schlucke nehmen.",
-      "en": "Category: Productivity apps — whoever hesitates or repeats has to take three sips.",
-      "drunkLevel": 6,
-      "deepness": 5,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Acts, die du live gesehen hast — wer stockt oder etwas wiederholt, muss drei Schlucke nehmen.",
-      "en": "Category: Acts you have seen live — whoever hesitates or repeats has to take three sips.",
-      "drunkLevel": 6,
-      "deepness": 5,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Food-Truck-Spezialitäten — wer stockt oder etwas wiederholt, muss drei Schlucke nehmen.",
-      "en": "Category: Food truck specialties — whoever hesitates or repeats has to take three sips.",
-      "drunkLevel": 6,
-      "deepness": 5,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Memes, die nie sterben — wer stockt oder etwas wiederholt, muss drei Schlucke nehmen.",
-      "en": "Category: Memes that never die — whoever hesitates or repeats has to take three sips.",
-      "drunkLevel": 6,
-      "deepness": 5,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Wörter mit nur einer Silbe — wer stockt oder etwas wiederholt, muss drei Schlucke nehmen.",
-      "en": "Category: One-syllable words — whoever hesitates or repeats has to take three sips.",
-      "drunkLevel": 6,
-      "deepness": 5,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: TikTok-Trends, die dich nerven — wer stockt oder etwas wiederholt, muss drei Schlucke nehmen.",
-      "en": "Category: TikTok trends that annoy you — whoever hesitates or repeats has to take three sips.",
-      "drunkLevel": 6,
-      "deepness": 5,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Improvisierte Trinkspiele — wer stockt oder etwas wiederholt, muss drei Schlucke nehmen.",
-      "en": "Category: Improvised drinking games — whoever hesitates or repeats has to take three sips.",
-      "drunkLevel": 6,
-      "deepness": 5,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Songs, die bei Dates verboten sind — wer stockt oder etwas wiederholt, verteilt vier Schlucke nach Wahl.",
-      "en": "Category: Songs that are banned on dates — whoever hesitates or repeats hands out four sips to anyone.",
-      "drunkLevel": 8,
-      "deepness": 7,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Guilty-Pleasure-Karaoke — wer stockt oder etwas wiederholt, verteilt vier Schlucke nach Wahl.",
-      "en": "Category: Guilty pleasure karaoke songs — whoever hesitates or repeats hands out four sips to anyone.",
-      "drunkLevel": 8,
-      "deepness": 7,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Haushaltsgeräte, die niemand braucht — wer stockt oder etwas wiederholt, verteilt vier Schlucke nach Wahl.",
-      "en": "Category: Household gadgets nobody needs — whoever hesitates or repeats hands out four sips to anyone.",
-      "drunkLevel": 8,
-      "deepness": 7,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Filme mit legendären Kuss-Szenen — wer stockt oder etwas wiederholt, verteilt vier Schlucke nach Wahl.",
-      "en": "Category: Movies with legendary kissing scenes — whoever hesitates or repeats hands out four sips to anyone.",
-      "drunkLevel": 8,
-      "deepness": 7,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Drinks mit mindestens drei Zutaten — wer stockt oder etwas wiederholt, verteilt vier Schlucke nach Wahl.",
-      "en": "Category: Drinks with at least three ingredients — whoever hesitates or repeats hands out four sips to anyone.",
-      "drunkLevel": 8,
-      "deepness": 7,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Nicknames für dubiose Chats — wer stockt oder etwas wiederholt, verteilt vier Schlucke nach Wahl.",
-      "en": "Category: Nicknames for sketchy chats — whoever hesitates or repeats hands out four sips to anyone.",
-      "drunkLevel": 8,
-      "deepness": 7,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Wahrheit-oder-Pflicht-Klassiker — wer stockt oder etwas wiederholt, verteilt vier Schlucke nach Wahl.",
-      "en": "Category: Truth-or-dare classics — whoever hesitates or repeats hands out four sips to anyone.",
-      "drunkLevel": 8,
-      "deepness": 7,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Festival-Fails — wer stockt oder etwas wiederholt, verteilt vier Schlucke nach Wahl.",
-      "en": "Category: Festival fails — whoever hesitates or repeats hands out four sips to anyone.",
-      "drunkLevel": 8,
-      "deepness": 7,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Peinliche Schulprojekte — wer stockt oder etwas wiederholt, verteilt vier Schlucke nach Wahl.",
-      "en": "Category: Embarrassing school projects — whoever hesitates or repeats hands out four sips to anyone.",
-      "drunkLevel": 8,
-      "deepness": 7,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Dating-App-Openers — wer stockt oder etwas wiederholt, verteilt vier Schlucke nach Wahl.",
-      "en": "Category: Dating app openers — whoever hesitates or repeats hands out four sips to anyone.",
-      "drunkLevel": 8,
-      "deepness": 7,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Orte für spontane Küsse — wer stockt oder etwas wiederholt, bestimmt, wer fünf Schlucke nehmen muss.",
-      "en": "Category: Places for spontaneous kisses — whoever hesitates or repeats decides who has to take five sips.",
-      "drunkLevel": 10,
-      "deepness": 8,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Synonyme für sexy — wer stockt oder etwas wiederholt, bestimmt, wer fünf Schlucke nehmen muss.",
-      "en": "Category: Synonyms for sexy — whoever hesitates or repeats decides who has to take five sips.",
-      "drunkLevel": 10,
-      "deepness": 8,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Sätze, die du nur betrunken sagst — wer stockt oder etwas wiederholt, bestimmt, wer fünf Schlucke nehmen muss.",
-      "en": "Category: Sentences you only say when drunk — whoever hesitates or repeats decides who has to take five sips.",
-      "drunkLevel": 10,
-      "deepness": 8,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Fantasien mit Promis — wer stockt oder etwas wiederholt, bestimmt, wer fünf Schlucke nehmen muss.",
-      "en": "Category: Fantasies involving celebrities — whoever hesitates or repeats decides who has to take five sips.",
-      "drunkLevel": 10,
-      "deepness": 8,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Vorlieben, die man nicht beim ersten Date droppt — wer stockt oder etwas wiederholt, bestimmt, wer fünf Schlucke nehmen muss.",
-      "en": "Category: Preferences you should not drop on a first date — whoever hesitates or repeats decides who has to take five sips.",
-      "drunkLevel": 10,
-      "deepness": 8,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Berührungen, die Gänsehaut machen — wer stockt oder etwas wiederholt, bestimmt, wer fünf Schlucke nehmen muss.",
-      "en": "Category: Touches that give you goosebumps — whoever hesitates or repeats decides who has to take five sips.",
-      "drunkLevel": 10,
-      "deepness": 8,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Songs für Striptease — wer stockt oder etwas wiederholt, bestimmt, wer fünf Schlucke nehmen muss.",
-      "en": "Category: Songs for striptease — whoever hesitates or repeats decides who has to take five sips.",
-      "drunkLevel": 10,
-      "deepness": 8,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Wörter, die wie ein Fetisch klingen — wer stockt oder etwas wiederholt, bestimmt, wer fünf Schlucke nehmen muss.",
-      "en": "Category: Words that sound like a fetish — whoever hesitates or repeats decides who has to take five sips.",
-      "drunkLevel": 10,
-      "deepness": 8,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Rollenspiele — wer stockt oder etwas wiederholt, bestimmt, wer fünf Schlucke nehmen muss.",
-      "en": "Category: Role-play ideas — whoever hesitates or repeats decides who has to take five sips.",
-      "drunkLevel": 10,
-      "deepness": 8,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Flirtmoves, die verboten gehören — wer stockt oder etwas wiederholt, bestimmt, wer fünf Schlucke nehmen muss.",
-      "en": "Category: Flirt moves that should be banned — whoever hesitates or repeats decides who has to take five sips.",
-      "drunkLevel": 10,
-      "deepness": 8,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Open-World-Spiele - wer stockt oder wiederholt, trinkt einen Schluck.",
-      "en": "Category: Open-World-Spiele - whoever hesitates or repeats drinks a sip.",
-      "drunkLevel": 1,
-      "deepness": 1,
-      "drink": true,
-      "drinking": false,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Aromen von Chips - wer stockt oder wiederholt, trinkt einen Schluck.",
-      "en": "Category: Aromen von Chips - whoever hesitates or repeats drinks a sip.",
-      "drunkLevel": 2,
-      "deepness": 2,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Getränke ohne Koffein - wer stockt oder wiederholt, trinkt einen Schluck.",
-      "en": "Category: Getränke ohne Koffein - whoever hesitates or repeats drinks a sip.",
+      "de": "Kategorie: Biersorten. Reihum nennt jede Person etwas. Wer stockt oder etwas wiederholt, trinkt einen Schluck.",
+      "en": "Category: types of beer. Go round, everyone names one. Whoever hesitates or repeats takes a sip.",
       "drunkLevel": 3,
-      "deepness": 3,
+      "deepness": 1,
       "drink": true,
       "drinking": true,
       "manual_approval": 0
     },
     {
-      "de": "Kategorie: Comedy-Serien - wer stockt oder wiederholt, trinkt einen Schluck.",
-      "en": "Category: Comedy-Serien - whoever hesitates or repeats drinks a sip.",
+      "de": "Kategorie: Cocktails. Reihum nennt jede Person etwas. Wer stockt oder etwas wiederholt, trinkt einen Schluck.",
+      "en": "Category: cocktails. Go round, everyone names one. Whoever hesitates or repeats takes a sip.",
+      "drunkLevel": 3,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Kategorie: Dinge, die man in einer Kneipe findet. Reihum nennt jede Person etwas. Wer stockt oder etwas wiederholt, trinkt einen Schluck.",
+      "en": "Category: things you find in a pub. Go round, everyone names one. Whoever hesitates or repeats takes a sip.",
+      "drunkLevel": 3,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Kategorie: Brettspiele. Reihum nennt jede Person etwas. Wer stockt oder etwas wiederholt, trinkt einen Schluck.",
+      "en": "Category: board games. Go round, everyone names one. Whoever hesitates or repeats takes a sip.",
+      "drunkLevel": 3,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Kategorie: Kartenspiele. Reihum nennt jede Person etwas. Wer stockt oder etwas wiederholt, trinkt einen Schluck.",
+      "en": "Category: card games. Go round, everyone names one. Whoever hesitates or repeats takes a sip.",
+      "drunkLevel": 3,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Kategorie: Hauptstädte in Europa. Reihum nennt jede Person etwas. Wer stockt oder etwas wiederholt, trinkt einen Schluck.",
+      "en": "Category: European capitals. Go round, everyone names one. Whoever hesitates or repeats takes a sip.",
+      "drunkLevel": 3,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Kategorie: Automarken. Reihum nennt jede Person etwas. Wer stockt oder etwas wiederholt, trinkt einen Schluck.",
+      "en": "Category: car brands. Go round, everyone names one. Whoever hesitates or repeats takes a sip.",
+      "drunkLevel": 3,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Kategorie: Pizzabeläge. Reihum nennt jede Person etwas. Wer stockt oder etwas wiederholt, trinkt einen Schluck.",
+      "en": "Category: pizza toppings. Go round, everyone names one. Whoever hesitates or repeats takes a sip.",
+      "drunkLevel": 3,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Kategorie: Käsesorten. Reihum nennt jede Person etwas. Wer stockt oder etwas wiederholt, trinkt einen Schluck.",
+      "en": "Category: types of cheese. Go round, everyone names one. Whoever hesitates or repeats takes a sip.",
+      "drunkLevel": 3,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Kategorie: Gewürze. Reihum nennt jede Person etwas. Wer stockt oder etwas wiederholt, trinkt einen Schluck.",
+      "en": "Category: spices. Go round, everyone names one. Whoever hesitates or repeats takes a sip.",
+      "drunkLevel": 3,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Kategorie: Obstsorten. Reihum nennt jede Person etwas. Wer stockt oder etwas wiederholt, trinkt einen Schluck.",
+      "en": "Category: fruits. Go round, everyone names one. Whoever hesitates or repeats takes a sip.",
+      "drunkLevel": 3,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Kategorie: Gemüsesorten. Reihum nennt jede Person etwas. Wer stockt oder etwas wiederholt, trinkt einen Schluck.",
+      "en": "Category: vegetables. Go round, everyone names one. Whoever hesitates or repeats takes a sip.",
+      "drunkLevel": 3,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Kategorie: Dinge im Kühlschrank. Reihum nennt jede Person etwas. Wer stockt oder etwas wiederholt, trinkt einen Schluck.",
+      "en": "Category: things in a fridge. Go round, everyone names one. Whoever hesitates or repeats takes a sip.",
+      "drunkLevel": 3,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Kategorie: Sportarten mit Ball. Reihum nennt jede Person etwas. Wer stockt oder etwas wiederholt, trinkt einen Schluck.",
+      "en": "Category: sports with a ball. Go round, everyone names one. Whoever hesitates or repeats takes a sip.",
+      "drunkLevel": 3,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Kategorie: Fußballvereine. Reihum nennt jede Person etwas. Wer stockt oder etwas wiederholt, trinkt einen Schluck.",
+      "en": "Category: football clubs. Go round, everyone names one. Whoever hesitates or repeats takes a sip.",
+      "drunkLevel": 3,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Kategorie: Bands. Reihum nennt jede Person etwas. Wer stockt oder etwas wiederholt, trinkt einen Schluck.",
+      "en": "Category: bands. Go round, everyone names one. Whoever hesitates or repeats takes a sip.",
+      "drunkLevel": 3,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Kategorie: Disney-Filme. Reihum nennt jede Person etwas. Wer stockt oder etwas wiederholt, trinkt einen Schluck.",
+      "en": "Category: Disney films. Go round, everyone names one. Whoever hesitates or repeats takes a sip.",
+      "drunkLevel": 3,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Kategorie: Sitcoms. Reihum nennt jede Person etwas. Wer stockt oder etwas wiederholt, trinkt einen Schluck.",
+      "en": "Category: sitcoms. Go round, everyone names one. Whoever hesitates or repeats takes a sip.",
+      "drunkLevel": 3,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Kategorie: Superhelden. Reihum nennt jede Person etwas. Wer stockt oder etwas wiederholt, trinkt einen Schluck.",
+      "en": "Category: superheroes. Go round, everyone names one. Whoever hesitates or repeats takes a sip.",
+      "drunkLevel": 3,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Kategorie: Bundesländer. Reihum nennt jede Person etwas. Wer stockt oder etwas wiederholt, trinkt einen Schluck.",
+      "en": "Category: German federal states. Go round, everyone names one. Whoever hesitates or repeats takes a sip.",
+      "drunkLevel": 3,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Kategorie: Inseln. Reihum nennt jede Person etwas. Wer stockt oder etwas wiederholt, trinkt einen Schluck.",
+      "en": "Category: islands. Go round, everyone names one. Whoever hesitates or repeats takes a sip.",
+      "drunkLevel": 3,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Kategorie: Länder in Afrika. Reihum nennt jede Person etwas. Wer stockt oder etwas wiederholt, trinkt einen Schluck.",
+      "en": "Category: African countries. Go round, everyone names one. Whoever hesitates or repeats takes a sip.",
+      "drunkLevel": 3,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Kategorie: Länder in Südamerika. Reihum nennt jede Person etwas. Wer stockt oder etwas wiederholt, trinkt einen Schluck.",
+      "en": "Category: South American countries. Go round, everyone names one. Whoever hesitates or repeats takes a sip.",
+      "drunkLevel": 3,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Kategorie: Musikinstrumente. Reihum nennt jede Person etwas. Wer stockt oder etwas wiederholt, trinkt einen Schluck.",
+      "en": "Category: musical instruments. Go round, everyone names one. Whoever hesitates or repeats takes a sip.",
+      "drunkLevel": 3,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Kategorie: Tiere im Zoo. Reihum nennt jede Person etwas. Wer stockt oder etwas wiederholt, trinkt einen Schluck.",
+      "en": "Category: zoo animals. Go round, everyone names one. Whoever hesitates or repeats takes a sip.",
+      "drunkLevel": 3,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Kategorie: Hunderassen. Reihum nennt jede Person etwas. Wer stockt oder etwas wiederholt, trinkt einen Schluck.",
+      "en": "Category: dog breeds. Go round, everyone names one. Whoever hesitates or repeats takes a sip.",
+      "drunkLevel": 3,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Kategorie: Dinge am Strand. Reihum nennt jede Person etwas. Wer stockt oder etwas wiederholt, trinkt einen Schluck.",
+      "en": "Category: things at the beach. Go round, everyone names one. Whoever hesitates or repeats takes a sip.",
+      "drunkLevel": 3,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Kategorie: Dinge im Badezimmer. Reihum nennt jede Person etwas. Wer stockt oder etwas wiederholt, trinkt einen Schluck.",
+      "en": "Category: things in a bathroom. Go round, everyone names one. Whoever hesitates or repeats takes a sip.",
+      "drunkLevel": 3,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Kategorie: Werkzeuge. Reihum nennt jede Person etwas. Wer stockt oder etwas wiederholt, trinkt einen Schluck.",
+      "en": "Category: tools. Go round, everyone names one. Whoever hesitates or repeats takes a sip.",
+      "drunkLevel": 3,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Kategorie: Süßigkeiten. Reihum nennt jede Person etwas. Wer stockt oder etwas wiederholt, trinkt einen Schluck.",
+      "en": "Category: sweets. Go round, everyone names one. Whoever hesitates or repeats takes a sip.",
+      "drunkLevel": 3,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Kategorie: Frühstücksdinge. Reihum nennt jede Person etwas. Wer stockt oder etwas wiederholt, trinkt einen Schluck.",
+      "en": "Category: breakfast foods. Go round, everyone names one. Whoever hesitates or repeats takes a sip.",
+      "drunkLevel": 3,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Kategorie: Schuhmarken. Reihum nennt jede Person etwas. Wer stockt oder etwas wiederholt, trinkt einen Schluck.",
+      "en": "Category: shoe brands. Go round, everyone names one. Whoever hesitates or repeats takes a sip.",
+      "drunkLevel": 3,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Kategorie: Social-Media-Apps. Reihum nennt jede Person etwas. Wer stockt oder etwas wiederholt, trinkt einen Schluck.",
+      "en": "Category: social media apps. Go round, everyone names one. Whoever hesitates or repeats takes a sip.",
+      "drunkLevel": 3,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Kategorie: Farben. Reihum nennt jede Person etwas. Wer stockt oder etwas wiederholt, trinkt einen Schluck.",
+      "en": "Category: colours. Go round, everyone names one. Whoever hesitates or repeats takes a sip.",
+      "drunkLevel": 3,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Kategorie: Berufe. Reihum nennt jede Person etwas. Wer stockt oder etwas wiederholt, trinkt einen Schluck.",
+      "en": "Category: jobs. Go round, everyone names one. Whoever hesitates or repeats takes a sip.",
+      "drunkLevel": 3,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Kategorie: Kleidungsstücke. Reihum nennt jede Person etwas. Wer stockt oder etwas wiederholt, trinkt einen Schluck.",
+      "en": "Category: items of clothing. Go round, everyone names one. Whoever hesitates or repeats takes a sip.",
+      "drunkLevel": 3,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Kategorie: Sportarten im Winter. Reihum nennt jede Person etwas. Wer stockt oder etwas wiederholt, trinkt einen Schluck.",
+      "en": "Category: winter sports. Go round, everyone names one. Whoever hesitates or repeats takes a sip.",
+      "drunkLevel": 3,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Kategorie: Olympische Disziplinen. Reihum nennt jede Person etwas. Wer stockt oder etwas wiederholt, trinkt einen Schluck.",
+      "en": "Category: Olympic events. Go round, everyone names one. Whoever hesitates or repeats takes a sip.",
+      "drunkLevel": 3,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Kategorie: Märchen. Reihum nennt jede Person etwas. Wer stockt oder etwas wiederholt, trinkt einen Schluck.",
+      "en": "Category: fairy tales. Go round, everyone names one. Whoever hesitates or repeats takes a sip.",
+      "drunkLevel": 3,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Kategorie: Kinderspiele. Reihum nennt jede Person etwas. Wer stockt oder etwas wiederholt, trinkt einen Schluck.",
+      "en": "Category: children's games. Go round, everyone names one. Whoever hesitates or repeats takes a sip.",
+      "drunkLevel": 3,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Kategorie: Haushaltsgeräte. Reihum nennt jede Person etwas. Wer stockt oder etwas wiederholt, trinkt einen Schluck.",
+      "en": "Category: household appliances. Go round, everyone names one. Whoever hesitates or repeats takes a sip.",
+      "drunkLevel": 3,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Kategorie: Fahrzeuge. Reihum nennt jede Person etwas. Wer stockt oder etwas wiederholt, trinkt einen Schluck.",
+      "en": "Category: vehicles. Go round, everyone names one. Whoever hesitates or repeats takes a sip.",
+      "drunkLevel": 3,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Kategorie: Wörter, die mit „Bier“ anfangen. Reihum nennt jede Person etwas. Wer stockt oder etwas wiederholt, trinkt einen Schluck.",
+      "en": "Category: words that start with \"beer\". Go round, everyone names one. Whoever hesitates or repeats takes a sip.",
+      "drunkLevel": 3,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Kategorie: Dinge, die man auf einer Hochzeit sieht. Reihum nennt jede Person etwas. Wer stockt oder etwas wiederholt, trinkt einen Schluck.",
+      "en": "Category: things you see at a wedding. Go round, everyone names one. Whoever hesitates or repeats takes a sip.",
+      "drunkLevel": 3,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Kategorie: Gründe, zu spät zu kommen. Reihum nennt jede Person etwas. Wer stockt oder etwas wiederholt, trinkt einen Schluck.",
+      "en": "Category: reasons for being late. Go round, everyone names one. Whoever hesitates or repeats takes a sip.",
+      "drunkLevel": 3,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Kategorie: Dinge, die man am Flughafen hört. Reihum nennt jede Person etwas. Wer stockt oder etwas wiederholt, trinkt einen Schluck.",
+      "en": "Category: things you hear at an airport. Go round, everyone names one. Whoever hesitates or repeats takes a sip.",
+      "drunkLevel": 3,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Kategorie: Rapperinnen und Rapper aus Deutschland. Reihum nennt jede Person etwas. Wer stockt oder etwas wiederholt, trinkt zwei Schlucke.",
+      "en": "Category: German rappers. Go round, everyone names one. Whoever hesitates or repeats takes two sips.",
       "drunkLevel": 4,
       "deepness": 1,
       "drink": true,
@@ -491,2610 +428,504 @@
       "manual_approval": 0
     },
     {
-      "de": "Kategorie: Monate mit Feiertagen - wer stockt oder wiederholt, trinkt einen Schluck.",
-      "en": "Category: Monate mit Feiertagen - whoever hesitates or repeats drinks a sip.",
+      "de": "Kategorie: Schauspielerinnen und Schauspieler mit Oscar. Reihum nennt jede Person etwas. Wer stockt oder etwas wiederholt, trinkt zwei Schlucke.",
+      "en": "Category: Oscar-winning actors. Go round, everyone names one. Whoever hesitates or repeats takes two sips.",
+      "drunkLevel": 4,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Kategorie: Filme mit Zahlen im Titel. Reihum nennt jede Person etwas. Wer stockt oder etwas wiederholt, trinkt zwei Schlucke.",
+      "en": "Category: films with numbers in the title. Go round, everyone names one. Whoever hesitates or repeats takes two sips.",
+      "drunkLevel": 4,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Kategorie: Lieder mit Farben im Titel. Reihum nennt jede Person etwas. Wer stockt oder etwas wiederholt, trinkt zwei Schlucke.",
+      "en": "Category: songs with colours in the title. Go round, everyone names one. Whoever hesitates or repeats takes two sips.",
+      "drunkLevel": 4,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Kategorie: Lieder mit einem Namen im Titel. Reihum nennt jede Person etwas. Wer stockt oder etwas wiederholt, trinkt zwei Schlucke.",
+      "en": "Category: songs with a name in the title. Go round, everyone names one. Whoever hesitates or repeats takes two sips.",
+      "drunkLevel": 4,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Kategorie: Weltwunder und berühmte Bauwerke. Reihum nennt jede Person etwas. Wer stockt oder etwas wiederholt, trinkt zwei Schlucke.",
+      "en": "Category: wonders of the world and famous buildings. Go round, everyone names one. Whoever hesitates or repeats takes two sips.",
+      "drunkLevel": 4,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Kategorie: Dinge, die man nach drei Bier für eine gute Idee hält. Reihum nennt jede Person etwas. Wer stockt oder etwas wiederholt, trinkt zwei Schlucke.",
+      "en": "Category: things that seem like a good idea after three beers. Go round, everyone names one. Whoever hesitates or repeats takes two sips.",
+      "drunkLevel": 4,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Kategorie: Ausreden, um früher zu gehen. Reihum nennt jede Person etwas. Wer stockt oder etwas wiederholt, trinkt zwei Schlucke.",
+      "en": "Category: excuses to leave early. Go round, everyone names one. Whoever hesitates or repeats takes two sips.",
+      "drunkLevel": 4,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Kategorie: Dinge, die man im Urlaub vergisst einzupacken. Reihum nennt jede Person etwas. Wer stockt oder etwas wiederholt, trinkt zwei Schlucke.",
+      "en": "Category: things you forget to pack on holiday. Go round, everyone names one. Whoever hesitates or repeats takes two sips.",
+      "drunkLevel": 4,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Kategorie: Sätze, die Eltern immer sagen. Reihum nennt jede Person etwas. Wer stockt oder etwas wiederholt, trinkt zwei Schlucke.",
+      "en": "Category: things parents always say. Go round, everyone names one. Whoever hesitates or repeats takes two sips.",
+      "drunkLevel": 4,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Kategorie: Dinge, die man im Büro hört. Reihum nennt jede Person etwas. Wer stockt oder etwas wiederholt, trinkt zwei Schlucke.",
+      "en": "Category: things you hear in an office. Go round, everyone names one. Whoever hesitates or repeats takes two sips.",
+      "drunkLevel": 4,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Kategorie: Gerichte aus Italien. Reihum nennt jede Person etwas. Wer stockt oder etwas wiederholt, trinkt zwei Schlucke.",
+      "en": "Category: Italian dishes. Go round, everyone names one. Whoever hesitates or repeats takes two sips.",
+      "drunkLevel": 4,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Kategorie: Gerichte aus Asien. Reihum nennt jede Person etwas. Wer stockt oder etwas wiederholt, trinkt zwei Schlucke.",
+      "en": "Category: Asian dishes. Go round, everyone names one. Whoever hesitates or repeats takes two sips.",
+      "drunkLevel": 4,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Kategorie: Weinsorten und Rebsorten. Reihum nennt jede Person etwas. Wer stockt oder etwas wiederholt, trinkt zwei Schlucke.",
+      "en": "Category: wine and grape varieties. Go round, everyone names one. Whoever hesitates or repeats takes two sips.",
+      "drunkLevel": 4,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Kategorie: Spirituosen. Reihum nennt jede Person etwas. Wer stockt oder etwas wiederholt, trinkt zwei Schlucke.",
+      "en": "Category: spirits. Go round, everyone names one. Whoever hesitates or repeats takes two sips.",
+      "drunkLevel": 4,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Kategorie: Biermarken. Reihum nennt jede Person etwas. Wer stockt oder etwas wiederholt, trinkt zwei Schlucke.",
+      "en": "Category: beer brands. Go round, everyone names one. Whoever hesitates or repeats takes two sips.",
+      "drunkLevel": 4,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Kategorie: Dinge, die man auf Kleinanzeigen kaufen kann. Reihum nennt jede Person etwas. Wer stockt oder etwas wiederholt, trinkt zwei Schlucke.",
+      "en": "Category: things you can buy on classifieds apps. Go round, everyone names one. Whoever hesitates or repeats takes two sips.",
+      "drunkLevel": 4,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Kategorie: Netflix-Serien. Reihum nennt jede Person etwas. Wer stockt oder etwas wiederholt, trinkt zwei Schlucke.",
+      "en": "Category: streaming series. Go round, everyone names one. Whoever hesitates or repeats takes two sips.",
+      "drunkLevel": 4,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Kategorie: Videospiele. Reihum nennt jede Person etwas. Wer stockt oder etwas wiederholt, trinkt zwei Schlucke.",
+      "en": "Category: video games. Go round, everyone names one. Whoever hesitates or repeats takes two sips.",
+      "drunkLevel": 4,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Kategorie: Romane, die verfilmt wurden. Reihum nennt jede Person etwas. Wer stockt oder etwas wiederholt, trinkt zwei Schlucke.",
+      "en": "Category: novels that became films. Go round, everyone names one. Whoever hesitates or repeats takes two sips.",
+      "drunkLevel": 4,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Kategorie: Deutsche Städte über 100.000 Einwohner. Reihum nennt jede Person etwas. Wer stockt oder etwas wiederholt, trinkt zwei Schlucke.",
+      "en": "Category: German cities with over 100,000 people. Go round, everyone names one. Whoever hesitates or repeats takes two sips.",
+      "drunkLevel": 4,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Kategorie: Flüsse. Reihum nennt jede Person etwas. Wer stockt oder etwas wiederholt, trinkt zwei Schlucke.",
+      "en": "Category: rivers. Go round, everyone names one. Whoever hesitates or repeats takes two sips.",
+      "drunkLevel": 4,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Kategorie: Berge. Reihum nennt jede Person etwas. Wer stockt oder etwas wiederholt, trinkt zwei Schlucke.",
+      "en": "Category: mountains. Go round, everyone names one. Whoever hesitates or repeats takes two sips.",
+      "drunkLevel": 4,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Kategorie: Dinge, die in einer Handtasche sein könnten. Reihum nennt jede Person etwas. Wer stockt oder etwas wiederholt, trinkt zwei Schlucke.",
+      "en": "Category: things that might be in a handbag. Go round, everyone names one. Whoever hesitates or repeats takes two sips.",
+      "drunkLevel": 4,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Kategorie: Wörter mit drei gleichen Buchstaben. Reihum nennt jede Person etwas. Wer stockt oder etwas wiederholt, trinkt zwei Schlucke.",
+      "en": "Category: words with three of the same letter. Go round, everyone names one. Whoever hesitates or repeats takes two sips.",
+      "drunkLevel": 4,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Kategorie: Dinge, die man um drei Uhr nachts isst. Reihum nennt jede Person etwas. Wer stockt oder etwas wiederholt, trinkt zwei Schlucke.",
+      "en": "Category: things you eat at 3 am. Go round, everyone names one. Whoever hesitates or repeats takes two sips.",
+      "drunkLevel": 4,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Kategorie: Gründe, eine Beziehung zu beenden. Reihum nennt jede Person etwas. Wer stockt oder etwas wiederholt, trinkt zwei Schlucke.",
+      "en": "Category: reasons to end a relationship. Go round, everyone names one. Whoever hesitates or repeats takes two sips.",
+      "drunkLevel": 4,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Kategorie: Dinge, die man auf einem ersten Date nicht sagen sollte. Reihum nennt jede Person etwas. Wer stockt oder etwas wiederholt, trinkt zwei Schlucke.",
+      "en": "Category: things you shouldn't say on a first date. Go round, everyone names one. Whoever hesitates or repeats takes two sips.",
+      "drunkLevel": 4,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Kategorie: Berühmte Duos. Reihum nennt jede Person etwas. Wer stockt oder etwas wiederholt, trinkt zwei Schlucke.",
+      "en": "Category: famous duos. Go round, everyone names one. Whoever hesitates or repeats takes two sips.",
+      "drunkLevel": 4,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Kategorie: Figuren aus Harry Potter. Reihum nennt jede Person etwas. Wer stockt oder etwas wiederholt, trinkt zwei Schlucke.",
+      "en": "Category: Harry Potter characters. Go round, everyone names one. Whoever hesitates or repeats takes two sips.",
+      "drunkLevel": 4,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Kategorie: Bösewichte aus Filmen. Reihum nennt jede Person etwas. Wer stockt oder etwas wiederholt, trinkt zwei Schlucke.",
+      "en": "Category: film villains. Go round, everyone names one. Whoever hesitates or repeats takes two sips.",
+      "drunkLevel": 4,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Kategorie: Tanzstile. Reihum nennt jede Person etwas. Wer stockt oder etwas wiederholt, trinkt zwei Schlucke.",
+      "en": "Category: dance styles. Go round, everyone names one. Whoever hesitates or repeats takes two sips.",
+      "drunkLevel": 4,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Kategorie: Dinge, die man im Baumarkt kaufen kann. Reihum nennt jede Person etwas. Wer stockt oder etwas wiederholt, trinkt zwei Schlucke.",
+      "en": "Category: things you can buy at a hardware store. Go round, everyone names one. Whoever hesitates or repeats takes two sips.",
+      "drunkLevel": 4,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Kategorie: Wörter, die sich auf „Bar“ reimen. Reihum nennt jede Person etwas. Wer stockt oder etwas wiederholt, trinkt zwei Schlucke.",
+      "en": "Category: words that rhyme with \"bar\". Go round, everyone names one. Whoever hesitates or repeats takes two sips.",
+      "drunkLevel": 4,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Kategorie: Dinge, die man in der Bahn erlebt. Reihum nennt jede Person etwas. Wer stockt oder etwas wiederholt, trinkt zwei Schlucke.",
+      "en": "Category: things that happen on trains. Go round, everyone names one. Whoever hesitates or repeats takes two sips.",
+      "drunkLevel": 4,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Kategorie: Biergartengerichte. Reihum nennt jede Person etwas. Wer stockt oder etwas wiederholt, trinkt zwei Schlucke.",
+      "en": "Category: beer garden dishes. Go round, everyone names one. Whoever hesitates or repeats takes two sips.",
+      "drunkLevel": 4,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Kategorie: Dinge, die man bereut, sobald man sie getan hat. Reihum nennt jede Person etwas. Wer stockt oder etwas wiederholt, trinkt zwei Schlucke.",
+      "en": "Category: things you regret as soon as you've done them. Go round, everyone names one. Whoever hesitates or repeats takes two sips.",
+      "drunkLevel": 4,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Kategorie: Länder, die mit A anfangen. Reihum nennt jede Person etwas. Wer stockt oder etwas wiederholt, trinkt zwei Schlucke.",
+      "en": "Category: countries starting with A. Go round, everyone names one. Whoever hesitates or repeats takes two sips.",
       "drunkLevel": 5,
-      "deepness": 2,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Dinge aus Metall - wer stockt oder wiederholt, trinkt einen Schluck.",
-      "en": "Category: Dinge aus Metall - whoever hesitates or repeats drinks a sip.",
-      "drunkLevel": 6,
-      "deepness": 3,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Gedruckte Magazine - wer stockt oder wiederholt, trinkt einen Schluck.",
-      "en": "Category: Gedruckte Magazine - whoever hesitates or repeats drinks a sip.",
-      "drunkLevel": 1,
       "deepness": 1,
       "drink": true,
       "drinking": true,
       "manual_approval": 0
     },
     {
-      "de": "Kategorie: Berufe auf dem Flughafen - wer stockt oder wiederholt, trinkt einen Schluck.",
-      "en": "Category: Berufe auf dem Flughafen - whoever hesitates or repeats drinks a sip.",
-      "drunkLevel": 2,
-      "deepness": 2,
-      "drink": true,
-      "drinking": false,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Dinge im Bad - wer stockt oder wiederholt, trinkt einen Schluck.",
-      "en": "Category: Dinge im Bad - whoever hesitates or repeats drinks a sip.",
-      "drunkLevel": 3,
-      "deepness": 3,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Arten von Nudelsauce - wer stockt oder wiederholt, trinkt einen Schluck.",
-      "en": "Category: Arten von Nudelsauce - whoever hesitates or repeats drinks a sip.",
-      "drunkLevel": 4,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Museen - wer stockt oder wiederholt, trinkt einen Schluck.",
-      "en": "Category: Museen - whoever hesitates or repeats drinks a sip.",
+      "de": "Kategorie: Wörter mit „ei“ in der Mitte. Reihum nennt jede Person etwas. Wer stockt oder etwas wiederholt, trinkt zwei Schlucke.",
+      "en": "Category: words with \"ei\" in the middle. Go round, everyone names one. Whoever hesitates or repeats takes two sips.",
       "drunkLevel": 5,
-      "deepness": 2,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Sozialen Netzwerke früher - wer stockt oder wiederholt, trinkt einen Schluck.",
-      "en": "Category: Sozialen Netzwerke früher - whoever hesitates or repeats drinks a sip.",
-      "drunkLevel": 6,
-      "deepness": 3,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Lieblingspausen-Snacks - wer stockt oder wiederholt, trinkt einen Schluck.",
-      "en": "Category: Lieblingspausen-Snacks - whoever hesitates or repeats drinks a sip.",
-      "drunkLevel": 1,
       "deepness": 1,
       "drink": true,
       "drinking": true,
       "manual_approval": 0
     },
     {
-      "de": "Kategorie: Sachen mit Batterien - wer stockt oder wiederholt, trinkt einen Schluck.",
-      "en": "Category: Sachen mit Batterien - whoever hesitates or repeats drinks a sip.",
-      "drunkLevel": 2,
-      "deepness": 2,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Bundesländer - wer stockt oder wiederholt, trinkt einen Schluck.",
-      "en": "Category: Bundesländer - whoever hesitates or repeats drinks a sip.",
-      "drunkLevel": 3,
-      "deepness": 3,
-      "drink": true,
-      "drinking": false,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Tiere im Wasser - wer stockt oder wiederholt, trinkt einen Schluck.",
-      "en": "Category: Tiere im Wasser - whoever hesitates or repeats drinks a sip.",
-      "drunkLevel": 4,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Marken mit Blau im Logo - wer stockt oder wiederholt, trinkt einen Schluck.",
-      "en": "Category: Marken mit Blau im Logo - whoever hesitates or repeats drinks a sip.",
+      "de": "Kategorie: Lieder von ABBA. Reihum nennt jede Person etwas. Wer stockt oder etwas wiederholt, trinkt zwei Schlucke.",
+      "en": "Category: ABBA songs. Go round, everyone names one. Whoever hesitates or repeats takes two sips.",
       "drunkLevel": 5,
-      "deepness": 2,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Sänger mit einem Buchstaben im Namen - wer stockt oder wiederholt, trinkt einen Schluck.",
-      "en": "Category: Sänger mit einem Buchstaben im Namen - whoever hesitates or repeats drinks a sip.",
-      "drunkLevel": 6,
-      "deepness": 3,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Slogans aus der Werbung - wer stockt oder wiederholt, trinkt einen Schluck.",
-      "en": "Category: Advertising slogans - whoever hesitates or repeats drinks a sip.",
-      "drunkLevel": 1,
       "deepness": 1,
       "drink": true,
       "drinking": true,
       "manual_approval": 0
     },
     {
-      "de": "Kategorie: Spiele auf dem Pausenhof - wer stockt oder wiederholt, trinkt einen Schluck.",
-      "en": "Category: Spiele auf dem Pausenhof - whoever hesitates or repeats drinks a sip.",
-      "drunkLevel": 2,
-      "deepness": 2,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: TikTok-Trends - wer stockt oder wiederholt, trinkt einen Schluck.",
-      "en": "Category: TikTok-Trends - whoever hesitates or repeats drinks a sip.",
-      "drunkLevel": 3,
-      "deepness": 3,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Frühstückscerealien - wer stockt oder wiederholt, trinkt einen Schluck.",
-      "en": "Category: Frühstückscerealien - whoever hesitates or repeats drinks a sip.",
-      "drunkLevel": 4,
-      "deepness": 1,
-      "drink": true,
-      "drinking": false,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Szenen in Horrorfilmen - wer stockt oder wiederholt, trinkt einen Schluck.",
-      "en": "Category: Szenen in Horrorfilmen - whoever hesitates or repeats drinks a sip.",
+      "de": "Kategorie: Lieder der Beatles. Reihum nennt jede Person etwas. Wer stockt oder etwas wiederholt, trinkt zwei Schlucke.",
+      "en": "Category: Beatles songs. Go round, everyone names one. Whoever hesitates or repeats takes two sips.",
       "drunkLevel": 5,
-      "deepness": 2,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Baumarten - wer stockt oder wiederholt, trinkt einen Schluck.",
-      "en": "Category: Baumarten - whoever hesitates or repeats drinks a sip.",
-      "drunkLevel": 6,
-      "deepness": 3,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Zutaten für Sandwiches - wer stockt oder wiederholt, trinkt einen Schluck.",
-      "en": "Category: Zutaten für Sandwiches - whoever hesitates or repeats drinks a sip.",
-      "drunkLevel": 1,
       "deepness": 1,
       "drink": true,
       "drinking": true,
       "manual_approval": 0
     },
     {
-      "de": "Kategorie: Apps mit Benachrichtigungen - wer stockt oder wiederholt, trinkt einen Schluck.",
-      "en": "Category: Apps mit Benachrichtigungen - whoever hesitates or repeats drinks a sip.",
-      "drunkLevel": 2,
-      "deepness": 2,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Sportarten ohne Ball - wer stockt oder wiederholt, trinkt einen Schluck.",
-      "en": "Category: Sportarten ohne Ball - whoever hesitates or repeats drinks a sip.",
-      "drunkLevel": 3,
-      "deepness": 3,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Zungenbrecher - wer stockt oder wiederholt, trinkt einen Schluck.",
-      "en": "Category: Zungenbrecher - whoever hesitates or repeats drinks a sip.",
-      "drunkLevel": 4,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Hashtags - wer stockt oder wiederholt, trinkt einen Schluck.",
-      "en": "Category: Hashtags - whoever hesitates or repeats drinks a sip.",
+      "de": "Kategorie: Filme von Quentin Tarantino. Reihum nennt jede Person etwas. Wer stockt oder etwas wiederholt, trinkt zwei Schlucke.",
+      "en": "Category: Quentin Tarantino films. Go round, everyone names one. Whoever hesitates or repeats takes two sips.",
       "drunkLevel": 5,
-      "deepness": 2,
-      "drink": true,
-      "drinking": false,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Dinge, die knistern - wer stockt oder wiederholt, trinkt einen Schluck.",
-      "en": "Category: Things that crackle - whoever hesitates or repeats drinks a sip.",
-      "drunkLevel": 6,
-      "deepness": 3,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Toilettenartikel - wer stockt oder wiederholt, trinkt einen Schluck.",
-      "en": "Category: Toilettenartikel - whoever hesitates or repeats drinks a sip.",
-      "drunkLevel": 1,
       "deepness": 1,
       "drink": true,
       "drinking": true,
       "manual_approval": 0
     },
     {
-      "de": "Kategorie: Zeremonien - wer stockt oder wiederholt, trinkt einen Schluck.",
-      "en": "Category: Zeremonien - whoever hesitates or repeats drinks a sip.",
-      "drunkLevel": 2,
-      "deepness": 2,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Verkehrsmittel mit Reifen - wer stockt oder wiederholt, trinkt einen Schluck.",
-      "en": "Category: Verkehrsmittel mit Reifen - whoever hesitates or repeats drinks a sip.",
-      "drunkLevel": 3,
-      "deepness": 3,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Instrumente mit Saiten - wer stockt oder wiederholt, trinkt einen Schluck.",
-      "en": "Category: Instrumente mit Saiten - whoever hesitates or repeats drinks a sip.",
-      "drunkLevel": 4,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Zierpflanzen - wer stockt oder wiederholt, trinkt einen Schluck.",
-      "en": "Category: Zierpflanzen - whoever hesitates or repeats drinks a sip.",
+      "de": "Kategorie: Bundeskanzlerinnen und Bundeskanzler. Reihum nennt jede Person etwas. Wer stockt oder etwas wiederholt, trinkt zwei Schlucke.",
+      "en": "Category: German chancellors. Go round, everyone names one. Whoever hesitates or repeats takes two sips.",
       "drunkLevel": 5,
-      "deepness": 2,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Elemente im Wohnzimmer - wer stockt oder wiederholt, trinkt einen Schluck.",
-      "en": "Category: Elemente im Wohnzimmer - whoever hesitates or repeats drinks a sip.",
-      "drunkLevel": 6,
-      "deepness": 3,
-      "drink": true,
-      "drinking": false,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Sachen auf Festivals - wer stockt oder wiederholt, trinkt einen Schluck.",
-      "en": "Category: Sachen auf Festivals - whoever hesitates or repeats drinks a sip.",
-      "drunkLevel": 1,
       "deepness": 1,
       "drink": true,
       "drinking": true,
       "manual_approval": 0
     },
     {
-      "de": "Kategorie: Tascheninhalte - wer stockt oder wiederholt, trinkt einen Schluck.",
-      "en": "Category: Tascheninhalte - whoever hesitates or repeats drinks a sip.",
-      "drunkLevel": 2,
-      "deepness": 2,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Arten von Licht - wer stockt oder wiederholt, trinkt einen Schluck.",
-      "en": "Category: Arten von Licht - whoever hesitates or repeats drinks a sip.",
-      "drunkLevel": 3,
-      "deepness": 3,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Konzert-Locations - wer stockt oder wiederholt, trinkt einen Schluck.",
-      "en": "Category: Konzert-Locations - whoever hesitates or repeats drinks a sip.",
-      "drunkLevel": 4,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Kurzurlaube - wer stockt oder wiederholt, trinkt einen Schluck.",
-      "en": "Category: Kurzurlaube - whoever hesitates or repeats drinks a sip.",
+      "de": "Kategorie: Chemische Elemente. Reihum nennt jede Person etwas. Wer stockt oder etwas wiederholt, trinkt zwei Schlucke.",
+      "en": "Category: chemical elements. Go round, everyone names one. Whoever hesitates or repeats takes two sips.",
       "drunkLevel": 5,
-      "deepness": 2,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Arten von Kaffeegetränken - wer stockt oder wiederholt, trinkt einen Schluck.",
-      "en": "Category: Arten von Kaffeegetränken - whoever hesitates or repeats drinks a sip.",
-      "drunkLevel": 6,
-      "deepness": 3,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Rollenspiele - wer stockt oder wiederholt, trinkt einen Schluck.",
-      "en": "Category: Rollenspiele - whoever hesitates or repeats drinks a sip.",
-      "drunkLevel": 1,
-      "deepness": 1,
-      "drink": true,
-      "drinking": false,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Sachen mit Knopf - wer stockt oder wiederholt, trinkt einen Schluck.",
-      "en": "Category: Sachen mit Knopf - whoever hesitates or repeats drinks a sip.",
-      "drunkLevel": 2,
-      "deepness": 2,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Lieblingsgerichte aus der Kindheit - wer stockt oder wiederholt, trinkt einen Schluck.",
-      "en": "Category: Favourite childhood dishes - whoever hesitates or repeats drinks a sip.",
-      "drunkLevel": 3,
-      "deepness": 3,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Autos-Marken — wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: Car brands — whoever hesitates or repeats drinks one sip.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Hauptstädte — wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: Capital cities — whoever hesitates or repeats drinks one sip.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Superhelden — wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: Superheroes — whoever hesitates or repeats drinks one sip.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Pizza-Belag — wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: Pizza toppings — whoever hesitates or repeats drinks one sip.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Filme mit Tieren im Titel — wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: Movies with animals in the title — whoever hesitates or repeats drinks one sip.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Berufe, die es bald nicht mehr gibt — wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: Jobs that might soon disappear — whoever hesitates or repeats drinks one sip.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Dinge, die man im Sommer macht — wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: Things you do in summer — whoever hesitates or repeats drinks one sip.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Musikinstrumente — wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: Musical instruments — whoever hesitates or repeats drinks one sip.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Serien mit mehr als 5 Staffeln — wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: Shows with more than 5 seasons — whoever hesitates or repeats drinks one sip.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Gemüsesorten — wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: Vegetable varieties — whoever hesitates or repeats drinks one sip.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Dinge im Bad — wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: Things found in a bathroom — whoever hesitates or repeats drinks one sip.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Wörter für 'betrunken' — wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: Words for 'drunk' — whoever hesitates or repeats drinks one sip.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Sportarten mit Ball — wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: Sports played with a ball — whoever hesitates or repeats drinks one sip.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Dinge, die rund sind — wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: Things that are round — whoever hesitates or repeats drinks one sip.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Videospiel-Klassiker — wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: Classic video games — whoever hesitates or repeats drinks one sip.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Cocktailnamen — wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: Cocktail names — whoever hesitates or repeats drinks one sip.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Wörter, die auf '-heit' enden — wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: German words ending in '-heit' — whoever hesitates or repeats drinks one sip.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Tiere im Zoo — wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: Animals at a zoo — whoever hesitates or repeats drinks one sip.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Comicfiguren — wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: Comic book characters — whoever hesitates or repeats drinks one sip.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Dinge, die man verliert — wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: Things people lose — whoever hesitates or repeats drinks one sip.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Boybands oder Girlgroups — wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: Boy bands or girl groups — whoever hesitates or repeats drinks one sip.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Süßigkeiten aus der Kindheit — wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: Childhood candies — whoever hesitates or repeats drinks one sip.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Dinge im Kühlschrank — wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: Things in a fridge — whoever hesitates or repeats drinks one sip.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Namen für Haustiere — wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: Pet names — whoever hesitates or repeats drinks one sip.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Farben von Verkehrsschildern — wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: Colors of traffic signs — whoever hesitates or repeats drinks one sip.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Wörter mit Doppelbuchstaben — wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: Words with double letters — whoever hesitates or repeats drinks one sip.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Berufe mit Uniform — wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: Jobs with a uniform — whoever hesitates or repeats drinks one sip.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Filme aus den 90ern — wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: Movies from the 90s — whoever hesitates or repeats drinks one sip.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Dinge, die man mitnimmt in den Urlaub — wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: Things you pack for vacation — whoever hesitates or repeats drinks one sip.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Tanzstile — wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: Dance styles — whoever hesitates or repeats drinks one sip.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Wörter für 'schnell' — wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: Words for 'fast' — whoever hesitates or repeats drinks one sip.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Getränke ohne Alkohol — wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: Non-alcoholic drinks — whoever hesitates or repeats drinks one sip.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Dinge im Werkzeugkasten — wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: Things in a toolbox — whoever hesitates or repeats drinks one sip.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Berühmte Brücken oder Bauwerke — wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: Famous bridges or landmarks — whoever hesitates or repeats drinks one sip.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Fahrzeuge ohne Motor — wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: Vehicles without an engine — whoever hesitates or repeats drinks one sip.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Dinge, die man in der Schule benutzt — wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: Things used at school — whoever hesitates or repeats drinks one sip.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Wörter, die man im Ausland zuerst lernt — wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: Words you learn first abroad — whoever hesitates or repeats drinks one sip.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Dinge auf einem Schreibtisch — wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: Things on a desk — whoever hesitates or repeats drinks one sip.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Berufe im Krankenhaus — wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: Jobs in a hospital — whoever hesitates or repeats drinks one sip.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Filmreihen mit mehr als 3 Teilen — wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: Movie franchises with more than 3 parts — whoever hesitates or repeats drinks one sip.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Dinge, die fliegen können — wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: Things that can fly — whoever hesitates or repeats drinks one sip.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Wörter für 'verrückt' — wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: Words for 'crazy' — whoever hesitates or repeats drinks one sip.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Kräuter und Gewürze — wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: Herbs and spices — whoever hesitates or repeats drinks one sip.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Dinge im Werkzeugkeller — wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: Things in a basement — whoever hesitates or repeats drinks one sip.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Serien-Detektive — wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: TV detectives — whoever hesitates or repeats drinks one sip.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Dinge, die man auf einem Festival braucht — wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: Things you need at a festival — whoever hesitates or repeats drinks one sip.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Berufe, die man als Kind wollte — wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: Jobs kids want to have — whoever hesitates or repeats drinks one sip.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Wörter für 'Freund' — wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: Words for 'friend' — whoever hesitates or repeats drinks one sip.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Dinge, die knallen — wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: Things that go bang — whoever hesitates or repeats drinks one sip.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Automarken-Logos — wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: Car brand logos — whoever hesitates or repeats drinks one sip.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Fantasy-Wesen — wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: Fantasy creatures — whoever hesitates or repeats drinks one sip.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Dinge im Handschuhfach — wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: Things in a glove compartment — whoever hesitates or repeats drinks one sip.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Getränke zum Anstoßen — wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: Drinks for a toast — whoever hesitates or repeats drinks one sip.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Wörter, die man beim Streiten benutzt — wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: Words used in an argument — whoever hesitates or repeats drinks one sip.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Dinge, die man auf einer Insel bräuchte — wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: Things you'd need on an island — whoever hesitates or repeats drinks one sip.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Zeichentrickserien — wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: Animated shows — whoever hesitates or repeats drinks one sip.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Dinge, die man teilt — wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: Things people share — whoever hesitates or repeats drinks one sip.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Wörter für 'Party' — wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: Words for 'party' — whoever hesitates or repeats drinks one sip.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Sportarten im Wasser — wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: Water sports — whoever hesitates or repeats drinks one sip.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Dinge, die glitzern — wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: Things that sparkle — whoever hesitates or repeats drinks one sip.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Berühmte Duos — wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: Famous duos — whoever hesitates or repeats drinks one sip.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Snacks fürs Kino — wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: Cinema snacks — whoever hesitates or repeats drinks one sip.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Dinge, die man im Zelt braucht — wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: Things you need in a tent — whoever hesitates or repeats drinks one sip.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Wörter für 'lecker' — wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: Words for 'tasty' — whoever hesitates or repeats drinks one sip.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Musikgenres — wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: Music genres — whoever hesitates or repeats drinks one sip.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Dinge, die man nachts hört — wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: Things you hear at night — whoever hesitates or repeats drinks one sip.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Berufe mit vielen Reisen — wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: Jobs that involve lots of travel — whoever hesitates or repeats drinks one sip.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Videospiel-Charaktere — wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: Video game characters — whoever hesitates or repeats drinks one sip.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Dinge in einem Rucksack — wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: Things in a backpack — whoever hesitates or repeats drinks one sip.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Wörter für 'nervig' — wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: Words for 'annoying' — whoever hesitates or repeats drinks one sip.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Blumenarten — wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: Types of flowers — whoever hesitates or repeats drinks one sip.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Dinge, die man im Regen macht — wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: Things you do in the rain — whoever hesitates or repeats drinks one sip.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Berühmte Gebäude in Deutschland — wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: Famous buildings in Germany — whoever hesitates or repeats drinks one sip.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Serien-Anführer — wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: TV show leaders — whoever hesitates or repeats drinks one sip.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Dinge auf einem Spielplatz — wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: Things on a playground — whoever hesitates or repeats drinks one sip.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Wörter, die man nur in SMS abkürzt — wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: Words only ever abbreviated in texts — whoever hesitates or repeats drinks one sip.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Berufe mit Schutzhelm — wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: Jobs that require a hard hat — whoever hesitates or repeats drinks one sip.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Dinge, die man beim Camping vergisst — wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: Things people forget when camping — whoever hesitates or repeats drinks one sip.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Serien, die zu früh abgesetzt wurden — wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: Shows cancelled too soon — whoever hesitates or repeats drinks one sip.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Fahrgeschäfte auf dem Jahrmarkt — wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: Rides at a fun fair — whoever hesitates or repeats drinks one sip.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Dinge, die piepen — wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: Things that beep — whoever hesitates or repeats drinks one sip.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Wörter für 'kalt' — wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: Words for 'cold' — whoever hesitates or repeats drinks one sip.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Berufe mit Werkzeug — wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: Jobs that use tools — whoever hesitates or repeats drinks one sip.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Snacks am Flughafen — wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: Airport snacks — whoever hesitates or repeats drinks one sip.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Dinge, die man auf Wanderungen mitnimmt — wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: Things you bring on a hike — whoever hesitates or repeats drinks one sip.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Serien mit Zeitreisen — wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: Shows involving time travel — whoever hesitates or repeats drinks one sip.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Dinge in einer Handtasche — wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: Things in a handbag — whoever hesitates or repeats drinks one sip.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Berufe im Weltraum — wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: Jobs in space — whoever hesitates or repeats drinks one sip.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Wörter für 'winzig' — wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: Words for 'tiny' — whoever hesitates or repeats drinks one sip.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Milchprodukte — wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: Dairy products — whoever hesitates or repeats drinks one sip.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Dinge, die man auf einem Boot braucht — wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: Things you need on a boat — whoever hesitates or repeats drinks one sip.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Serien mit Superkräften — wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: Shows involving superpowers — whoever hesitates or repeats drinks one sip.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Dinge im Fitnessstudio — wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: Things in a gym — whoever hesitates or repeats drinks one sip.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Berufe mit Kittel — wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: Jobs that require a lab coat — whoever hesitates or repeats drinks one sip.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Wörter für 'laut' — wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: Words for 'loud' — whoever hesitates or repeats drinks one sip.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Getreidesorten — wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: Types of grain — whoever hesitates or repeats drinks one sip.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Dinge, die man zu Silvester macht — wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: Things people do on New Year's Eve — whoever hesitates or repeats drinks one sip.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Serien mit Roboterfiguren — wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: Shows with robot characters — whoever hesitates or repeats drinks one sip.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Dinge in einem Werkzeugkoffer — wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: Things in a tool bag — whoever hesitates or repeats drinks one sip.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Berufe an Bord eines Flugzeugs — wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: Jobs on board a plane — whoever hesitates or repeats drinks one sip.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Wörter für 'stark' — wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: Words for 'strong' — whoever hesitates or repeats drinks one sip.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Nussarten — wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: Types of nuts — whoever hesitates or repeats drinks one sip.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Dinge, die man zum Grillen braucht — wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: Things you need for a barbecue — whoever hesitates or repeats drinks one sip.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Serien mit Gerichtssaal-Szenen — wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: Shows with courtroom scenes — whoever hesitates or repeats drinks one sip.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Dinge auf einer Werkbank — wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: Things on a workbench — whoever hesitates or repeats drinks one sip.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Berufe im Kino — wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: Jobs at a cinema — whoever hesitates or repeats drinks one sip.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Wörter für 'sauber' — wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: Words for 'clean' — whoever hesitates or repeats drinks one sip.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Fischarten — wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: Types of fish — whoever hesitates or repeats drinks one sip.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Dinge, die man beim Umzug findet — wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: Things you find while moving apartments — whoever hesitates or repeats drinks one sip.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Serien mit Musical-Elementen — wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: Shows with musical elements — whoever hesitates or repeats drinks one sip.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Dinge in einer Werkzeugschublade — wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: Things in a tool drawer — whoever hesitates or repeats drinks one sip.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Berufe auf einem Bauernhof — wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: Jobs on a farm — whoever hesitates or repeats drinks one sip.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Wörter für 'dunkel' — wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: Words for 'dark' — whoever hesitates or repeats drinks one sip.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Brotsorten — wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: Types of bread — whoever hesitates or repeats drinks one sip.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Dinge, die man am Strand vergisst — wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: Things people forget at the beach — whoever hesitates or repeats drinks one sip.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Serien mit Zombies — wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: Shows with zombies — whoever hesitates or repeats drinks one sip.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Dinge in einem Erste-Hilfe-Kasten — wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: Things in a first-aid kit — whoever hesitates or repeats drinks one sip.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Berufe auf einer Baustelle — wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: Jobs on a construction site — whoever hesitates or repeats drinks one sip.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Wörter für 'hell' — wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: Words for 'bright' — whoever hesitates or repeats drinks one sip.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Käsesorten — wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: Types of cheese — whoever hesitates or repeats drinks one sip.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Dinge, die man vor einer Prüfung macht — wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: Things people do before an exam — whoever hesitates or repeats drinks one sip.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Serien mit Gesangswettbewerben — wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: Shows with singing competitions — whoever hesitates or repeats drinks one sip.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Dinge im Handschuhkasten — wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: Things in a car's glove box — whoever hesitates or repeats drinks one sip.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Berufe in einer Bäckerei — wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: Jobs at a bakery — whoever hesitates or repeats drinks one sip.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Wörter für 'groß' — wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: Words for 'huge' — whoever hesitates or repeats drinks one sip.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Teesorten — wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: Types of tea — whoever hesitates or repeats drinks one sip.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Dinge, die man auf einer Hochzeit macht — wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: Things people do at a wedding — whoever hesitates or repeats drinks one sip.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Serien mit Detektivarbeit — wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: Shows involving detective work — whoever hesitates or repeats drinks one sip.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Dinge in einem Nähkorb — wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: Things in a sewing basket — whoever hesitates or repeats drinks one sip.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Berufe in einem Hotel — wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: Jobs at a hotel — whoever hesitates or repeats drinks one sip.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Wörter für 'klein' — wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: Words for 'small' — whoever hesitates or repeats drinks one sip.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Beerenarten — wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: Types of berries — whoever hesitates or repeats drinks one sip.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Dinge, die man in den Ferien macht — wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: Things people do on holiday — whoever hesitates or repeats drinks one sip.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Serien mit Liebesdreiecken — wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: Shows with love triangles — whoever hesitates or repeats drinks one sip.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Dinge in einer Kamera-Tasche — wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: Things in a camera bag — whoever hesitates or repeats drinks one sip.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Berufe im Zirkus — wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: Jobs at a circus — whoever hesitates or repeats drinks one sip.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Wörter für 'schwer' — wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: Words for 'heavy' — whoever hesitates or repeats drinks one sip.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Fleischgerichte — wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: Meat dishes — whoever hesitates or repeats drinks one sip.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Dinge, die man beim Wandern trägt — wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: Things worn while hiking — whoever hesitates or repeats drinks one sip.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Serien mit Anwaltsfiguren — wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: Shows with lawyer characters — whoever hesitates or repeats drinks one sip.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Dinge in einer Küchenschublade — wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: Things in a kitchen drawer — whoever hesitates or repeats drinks one sip.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Berufe in einer Bibliothek — wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: Jobs at a library — whoever hesitates or repeats drinks one sip.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Wörter für 'leicht' — wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: Words for 'light (weight)' — whoever hesitates or repeats drinks one sip.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Suppenarten — wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: Types of soup — whoever hesitates or repeats drinks one sip.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Dinge, die man auf einer Beerdigung nicht sagt — wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: Things you shouldn't say at a funeral — whoever hesitates or repeats drinks one sip.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Serien mit Vampiren — wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: Shows with vampires — whoever hesitates or repeats drinks one sip.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Dinge in einer Sporttasche — wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: Things in a gym bag — whoever hesitates or repeats drinks one sip.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Sätze, die man in einem Aufzug sagt — wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: Things you say in an elevator — whoever hesitates or repeats drinks one sip.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Berufe mit viel Verantwortung — wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: Jobs with a lot of responsibility — whoever hesitates or repeats drinks one sip.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Dinge, die man an einem Flughafen sieht — wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: Things you see at an airport — whoever hesitates or repeats drinks one sip.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Serien mit starken weiblichen Hauptfiguren — wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: Shows with strong female leads — whoever hesitates or repeats drinks one sip.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Dinge, die man in einer Garage findet — wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: Things you find in a garage — whoever hesitates or repeats drinks one sip.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Wörter für 'müde' — wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: Words for 'tired' — whoever hesitates or repeats drinks one sip.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Nudelgerichte — wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: Pasta dishes — whoever hesitates or repeats drinks one sip.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Dinge, die man beim Zelten hört — wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: Sounds you hear while camping — whoever hesitates or repeats drinks one sip.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Serien mit Anwaltskanzleien — wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: Shows set in law firms — whoever hesitates or repeats drinks one sip.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Dinge in einer Aktentasche — wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: Things in a briefcase — whoever hesitates or repeats drinks one sip.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Berufe im Theater — wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: Jobs at a theater — whoever hesitates or repeats drinks one sip.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Wörter für 'traurig' — wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: Words for 'sad' — whoever hesitates or repeats drinks one sip.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Getränke mit Kohlensäure — wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: Carbonated drinks — whoever hesitates or repeats drinks one sip.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Dinge, die man beim Angeln braucht — wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: Things you need for fishing — whoever hesitates or repeats drinks one sip.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Serien mit Zeitschleifen — wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: Shows with time loops — whoever hesitates or repeats drinks one sip.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Dinge in einer Federmappe — wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: Things in a pencil case — whoever hesitates or repeats drinks one sip.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Berufe an Bord eines Schiffes — wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: Jobs on board a ship — whoever hesitates or repeats drinks one sip.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Wörter für 'glücklich' — wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: Words for 'happy' — whoever hesitates or repeats drinks one sip.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Suppentopf-Zutaten — wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: Ingredients for a pot of soup — whoever hesitates or repeats drinks one sip.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Dinge, die man beim Skifahren braucht — wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: Things you need for skiing — whoever hesitates or repeats drinks one sip.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Serien mit Geheimagenten — wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: Shows with secret agents — whoever hesitates or repeats drinks one sip.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Dinge in einem Portemonnaie — wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: Things in a wallet — whoever hesitates or repeats drinks one sip.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Berufe im Restaurant — wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: Jobs at a restaurant — whoever hesitates or repeats drinks one sip.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Wörter für 'wütend' — wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: Words for 'angry' — whoever hesitates or repeats drinks one sip.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Salate — wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: Types of salad — whoever hesitates or repeats drinks one sip.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Dinge, die man beim Snowboarden trägt — wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: Things worn while snowboarding — whoever hesitates or repeats drinks one sip.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Serien mit Piraten — wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: Shows with pirates — whoever hesitates or repeats drinks one sip.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Dinge in einer Reisetasche — wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: Things in a travel bag — whoever hesitates or repeats drinks one sip.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Berufe auf einer Farm mit Tieren — wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: Jobs on a farm with animals — whoever hesitates or repeats drinks one sip.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Wörter für 'aufgeregt' — wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: Words for 'excited' — whoever hesitates or repeats drinks one sip.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Frühlingsrollen-Zutaten — wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: Spring roll ingredients — whoever hesitates or repeats drinks one sip.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Dinge, die man beim Segeln braucht — wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: Things you need for sailing — whoever hesitates or repeats drinks one sip.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Serien mit Hexen oder Magie — wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: Shows with witches or magic — whoever hesitates or repeats drinks one sip.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Dinge in einer Sporttasche fürs Schwimmbad — wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: Things in a swim bag — whoever hesitates or repeats drinks one sip.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Berufe in einem Museum — wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: Jobs at a museum — whoever hesitates or repeats drinks one sip.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Wörter für 'gelangweilt' — wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: Words for 'bored' — whoever hesitates or repeats drinks one sip.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Currygerichte — wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: Curry dishes — whoever hesitates or repeats drinks one sip.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Dinge, die man beim Skaten braucht — wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: Things you need for skating — whoever hesitates or repeats drinks one sip.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Serien mit Königshäusern — wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: Shows about royal families — whoever hesitates or repeats drinks one sip.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Dinge in einer Kühltasche — wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: Things in a cooler bag — whoever hesitates or repeats drinks one sip.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Berufe im Sicherheitsdienst — wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: Jobs in security — whoever hesitates or repeats drinks one sip.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Wörter für 'neugierig' — wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: Words for 'curious' — whoever hesitates or repeats drinks one sip.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Dips und Saucen — wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: Dips and sauces — whoever hesitates or repeats drinks one sip.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Dinge, die man beim Snorcheln braucht — wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: Things you need for snorkeling — whoever hesitates or repeats drinks one sip.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Serien mit Alien-Invasionen — wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: Shows with alien invasions — whoever hesitates or repeats drinks one sip.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Dinge in einem Werkzeuggürtel — wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: Things on a tool belt — whoever hesitates or repeats drinks one sip.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Berufe in einer Werkstatt — wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: Jobs at a workshop — whoever hesitates or repeats drinks one sip.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Wörter für 'überrascht' — wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: Words for 'surprised' — whoever hesitates or repeats drinks one sip.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Smoothie-Zutaten — wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: Smoothie ingredients — whoever hesitates or repeats drinks one sip.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Dinge, die man beim Reiten braucht — wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: Things you need for horseback riding — whoever hesitates or repeats drinks one sip.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Serien mit Superschurken — wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: Shows with supervillains — whoever hesitates or repeats drinks one sip.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Wörter für 'Chef' oder 'Chefin' — wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: Words for 'boss' — whoever hesitates or repeats drinks one sip.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Dinge, die man auf einem Konzert dabei hat — wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: Things you bring to a concert — whoever hesitates or repeats drinks one sip.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Serien mit Geistern — wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: Shows with ghosts — whoever hesitates or repeats drinks one sip.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Dinge in einer Laptop-Tasche — wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: Things in a laptop bag — whoever hesitates or repeats drinks one sip.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Berufe im Fernsehen — wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: Jobs in television — whoever hesitates or repeats drinks one sip.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Wörter für 'reich' — wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: Words for 'rich' — whoever hesitates or repeats drinks one sip.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Nachspeisen mit Schokolade — wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: Chocolate desserts — whoever hesitates or repeats drinks one sip.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Dinge, die man beim Bouldern trägt — wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: Things worn while bouldering — whoever hesitates or repeats drinks one sip.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Serien mit Raumschiffen — wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: Shows with spaceships — whoever hesitates or repeats drinks one sip.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Dinge in einem Schulranzen — wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: Things in a school bag — whoever hesitates or repeats drinks one sip.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Berufe auf dem roten Teppich — wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: Jobs on the red carpet — whoever hesitates or repeats drinks one sip.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Wörter für 'arm' — wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: Words for 'broke' — whoever hesitates or repeats drinks one sip.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Getränke mit Minze — wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: Drinks with mint — whoever hesitates or repeats drinks one sip.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Dinge, die man beim Joggen dabei hat — wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: Things you bring while jogging — whoever hesitates or repeats drinks one sip.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Serien mit Gangsterfiguren — wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: Shows with gangster characters — whoever hesitates or repeats drinks one sip.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Dinge in einem Rucksack fürs Büro — wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: Things in an office backpack — whoever hesitates or repeats drinks one sip.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Berufe bei der Feuerwehr — wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: Jobs in the fire department — whoever hesitates or repeats drinks one sip.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Wörter für 'schlau' — wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: Words for 'smart' — whoever hesitates or repeats drinks one sip.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Wraps und Burritos — wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: Wraps and burritos — whoever hesitates or repeats drinks one sip.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Dinge, die man beim Golfen trägt — wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: Things worn while golfing — whoever hesitates or repeats drinks one sip.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Serien mit Zeitreise-Paradoxien — wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: Shows with time-travel paradoxes — whoever hesitates or repeats drinks one sip.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Dinge in einer Wickeltasche — wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: Things in a diaper bag — whoever hesitates or repeats drinks one sip.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Berufe im Krankenwagen — wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: Jobs in an ambulance — whoever hesitates or repeats drinks one sip.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Wörter für 'dumm' — wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: Words for 'silly' — whoever hesitates or repeats drinks one sip.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Frühstücksaufstriche — wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: Breakfast spreads — whoever hesitates or repeats drinks one sip.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Dinge, die man beim Tennis braucht — wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: Things you need for tennis — whoever hesitates or repeats drinks one sip.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Serien mit Roboter-Aufständen — wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: Shows with robot uprisings — whoever hesitates or repeats drinks one sip.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Dinge in einem Fotorucksack — wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: Things in a camera backpack — whoever hesitates or repeats drinks one sip.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Berufe bei der Polizei — wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: Jobs in the police force — whoever hesitates or repeats drinks one sip.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Wörter für 'schön' — wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: Words for 'beautiful' — whoever hesitates or repeats drinks one sip.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Wörter für 'schnell fahren' — wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: Words for 'driving fast' — whoever hesitates or repeats drinks one sip.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Dinge, die man beim Klettern braucht — wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: Things you need for climbing — whoever hesitates or repeats drinks one sip.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Serien mit Familiendrama — wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: Shows with family drama — whoever hesitates or repeats drinks one sip.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Dinge in einer Yogatasche — wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: Things in a yoga bag — whoever hesitates or repeats drinks one sip.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Berufe im Labor — wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: Jobs in a lab — whoever hesitates or repeats drinks one sip.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Wörter für 'langweilig' — wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: Words for 'boring' — whoever hesitates or repeats drinks one sip.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Toast-Belege — wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: Toast toppings — whoever hesitates or repeats drinks one sip.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Kategorie: Dinge, die man beim Angeln am See braucht — wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: Things you need fishing at a lake — whoever hesitates or repeats drinks one sip.",
-      "drunkLevel": 2,
       "deepness": 1,
       "drink": true,
       "drinking": true,
       "manual_approval": 0
     },
     {
-      "de": "Kategorie: Serien mit Highschool-Setting — wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: Shows set in high school — whoever hesitates or repeats drinks one sip.",
-      "drunkLevel": 2,
+      "de": "Kategorie: Sternbilder. Reihum nennt jede Person etwas. Wer stockt oder etwas wiederholt, trinkt zwei Schlucke.",
+      "en": "Category: constellations. Go round, everyone names one. Whoever hesitates or repeats takes two sips.",
+      "drunkLevel": 5,
       "deepness": 1,
       "drink": true,
       "drinking": true,
       "manual_approval": 0
     },
     {
-      "de": "Kategorie: Dinge in einer Strandtasche — wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: Things in a beach bag — whoever hesitates or repeats drinks one sip.",
-      "drunkLevel": 2,
+      "de": "Kategorie: Tiere, die mit S anfangen. Reihum nennt jede Person etwas. Wer stockt oder etwas wiederholt, trinkt zwei Schlucke.",
+      "en": "Category: animals starting with S. Go round, everyone names one. Whoever hesitates or repeats takes two sips.",
+      "drunkLevel": 5,
       "deepness": 1,
       "drink": true,
       "drinking": true,
       "manual_approval": 0
     },
     {
-      "de": "Kategorie: Berufe auf einem Raumschiff — wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: Jobs on a spaceship — whoever hesitates or repeats drinks one sip.",
-      "drunkLevel": 2,
+      "de": "Kategorie: Romane mit einer Stadt im Titel. Reihum nennt jede Person etwas. Wer stockt oder etwas wiederholt, trinkt zwei Schlucke.",
+      "en": "Category: novels with a city in the title. Go round, everyone names one. Whoever hesitates or repeats takes two sips.",
+      "drunkLevel": 5,
       "deepness": 1,
       "drink": true,
       "drinking": true,
       "manual_approval": 0
     },
     {
-      "de": "Kategorie: Wörter für 'interessant' — wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: Words for 'interesting' — whoever hesitates or repeats drinks one sip.",
-      "drunkLevel": 2,
+      "de": "Kategorie: Wörter, die auf „-ung“ enden. Reihum nennt jede Person etwas. Wer stockt oder etwas wiederholt, trinkt zwei Schlucke.",
+      "en": "Category: words ending in \"-tion\". Go round, everyone names one. Whoever hesitates or repeats takes two sips.",
+      "drunkLevel": 5,
       "deepness": 1,
       "drink": true,
       "drinking": true,
       "manual_approval": 0
     },
     {
-      "de": "Kategorie: Muffin-Sorten — wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: Muffin flavors — whoever hesitates or repeats drinks one sip.",
-      "drunkLevel": 2,
+      "de": "Kategorie: Dinge, die man in einem Museum nicht darf. Reihum nennt jede Person etwas. Wer stockt oder etwas wiederholt, trinkt zwei Schlucke.",
+      "en": "Category: things you're not allowed to do in a museum. Go round, everyone names one. Whoever hesitates or repeats takes two sips.",
+      "drunkLevel": 5,
       "deepness": 1,
       "drink": true,
       "drinking": true,
       "manual_approval": 0
     },
     {
-      "de": "Kategorie: Dinge, die man beim Skifahren im Rucksack hat — wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: Things you carry skiing — whoever hesitates or repeats drinks one sip.",
-      "drunkLevel": 2,
+      "de": "Kategorie: Fußballweltmeister. Reihum nennt jede Person etwas. Wer stockt oder etwas wiederholt, trinkt zwei Schlucke.",
+      "en": "Category: World Cup winning countries. Go round, everyone names one. Whoever hesitates or repeats takes two sips.",
+      "drunkLevel": 5,
       "deepness": 1,
       "drink": true,
       "drinking": true,
       "manual_approval": 0
     },
     {
-      "de": "Kategorie: Serien mit Mafia-Themen — wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: Shows with mafia themes — whoever hesitates or repeats drinks one sip.",
-      "drunkLevel": 2,
+      "de": "Kategorie: Formel-1-Fahrer. Reihum nennt jede Person etwas. Wer stockt oder etwas wiederholt, trinkt zwei Schlucke.",
+      "en": "Category: Formula 1 drivers. Go round, everyone names one. Whoever hesitates or repeats takes two sips.",
+      "drunkLevel": 5,
       "deepness": 1,
       "drink": true,
       "drinking": true,
       "manual_approval": 0
     },
     {
-      "de": "Kategorie: Dinge in einer Werkzeugbox fürs Fahrrad — wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: Things in a bike toolkit — whoever hesitates or repeats drinks one sip.",
-      "drunkLevel": 2,
+      "de": "Kategorie: Programmiersprachen. Reihum nennt jede Person etwas. Wer stockt oder etwas wiederholt, trinkt zwei Schlucke.",
+      "en": "Category: programming languages. Go round, everyone names one. Whoever hesitates or repeats takes two sips.",
+      "drunkLevel": 5,
       "deepness": 1,
       "drink": true,
       "drinking": true,
       "manual_approval": 0
     },
     {
-      "de": "Kategorie: Berufe im Zug — wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: Jobs on a train — whoever hesitates or repeats drinks one sip.",
-      "drunkLevel": 2,
+      "de": "Kategorie: Fremdwörter aus dem Französischen. Reihum nennt jede Person etwas. Wer stockt oder etwas wiederholt, trinkt zwei Schlucke.",
+      "en": "Category: French loanwords. Go round, everyone names one. Whoever hesitates or repeats takes two sips.",
+      "drunkLevel": 5,
       "deepness": 1,
       "drink": true,
       "drinking": true,
       "manual_approval": 0
     },
     {
-      "de": "Kategorie: Wörter für 'seltsam' — wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: Words for 'weird' — whoever hesitates or repeats drinks one sip.",
-      "drunkLevel": 2,
+      "de": "Kategorie: Wörter mit nur einem Vokal. Reihum nennt jede Person etwas. Wer stockt oder etwas wiederholt, trinkt zwei Schlucke.",
+      "en": "Category: words with only one vowel. Go round, everyone names one. Whoever hesitates or repeats takes two sips.",
+      "drunkLevel": 5,
       "deepness": 1,
       "drink": true,
       "drinking": true,
       "manual_approval": 0
     },
     {
-      "de": "Kategorie: Kuchensorten — wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: Cake varieties — whoever hesitates or repeats drinks one sip.",
-      "drunkLevel": 2,
+      "de": "Kategorie: Biere aus Belgien. Reihum nennt jede Person etwas. Wer stockt oder etwas wiederholt, trinkt zwei Schlucke.",
+      "en": "Category: Belgian beers. Go round, everyone names one. Whoever hesitates or repeats takes two sips.",
+      "drunkLevel": 5,
       "deepness": 1,
       "drink": true,
       "drinking": true,
       "manual_approval": 0
     },
     {
-      "de": "Kategorie: Dinge, die man beim Bergsteigen braucht — wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: Things you need mountaineering — whoever hesitates or repeats drinks one sip.",
-      "drunkLevel": 2,
+      "de": "Kategorie: Cocktails mit Rum. Reihum nennt jede Person etwas. Wer stockt oder etwas wiederholt, trinkt zwei Schlucke.",
+      "en": "Category: rum cocktails. Go round, everyone names one. Whoever hesitates or repeats takes two sips.",
+      "drunkLevel": 5,
       "deepness": 1,
       "drink": true,
       "drinking": true,
       "manual_approval": 0
     },
     {
-      "de": "Kategorie: Serien mit Undercover-Agenten — wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: Shows with undercover agents — whoever hesitates or repeats drinks one sip.",
-      "drunkLevel": 2,
+      "de": "Kategorie: Stadtteile dieser Stadt. Reihum nennt jede Person etwas. Wer stockt oder etwas wiederholt, trinkt zwei Schlucke.",
+      "en": "Category: neighbourhoods of this city. Go round, everyone names one. Whoever hesitates or repeats takes two sips.",
+      "drunkLevel": 5,
       "deepness": 1,
       "drink": true,
       "drinking": true,
