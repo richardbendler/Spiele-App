@@ -141,8 +141,8 @@
       }
     },
     {
-      "de": "Schätzen: Wie lang ist ein Marathon in Kilometern? Alle tippen, wer am nächsten liegt, verteilt 3 Schlucke.",
-      "en": "Estimate: How long is a marathon in kilometres? Everyone guesses, the closest hands out 3 sips.",
+      "de": "Schätzen: Wie hoch ist der Berliner Fernsehturm in Metern? Alle tippen, wer am nächsten liegt, verteilt 3 Schlucke.",
+      "en": "Estimate: How tall is the Berlin TV tower in metres? Everyone guesses, the closest hands out 3 sips.",
       "drunkLevel": 3,
       "deepness": 1,
       "drink": true,
@@ -154,245 +154,7 @@
           {
             "id": "question",
             "text": {
-              "de": "Wie lang ist ein Marathon in Kilometern?",
-              "en": "How long is a marathon in kilometres?"
-            },
-            "hidden": false
-          },
-          {
-            "id": "answer",
-            "text": {
-              "de": "Antwort: 42,195 Kilometer. Wer am nächsten dran ist, verteilt 3 Schlucke.",
-              "en": "Answer: 42.195 kilometres. Closest guess hands out 3 sips."
-            },
-            "hidden": true,
-            "revealLabel": {
-              "de": "Auflösung",
-              "en": "Reveal answer"
-            }
-          }
-        ]
-      }
-    },
-    {
-      "de": "Schätzen: Wie viele Bundesländer hat Deutschland? Alle tippen, wer am nächsten liegt, verteilt 2 Schlucke.",
-      "en": "Estimate: How many federal states does Germany have? Everyone guesses, the closest hands out 2 sips.",
-      "drunkLevel": 3,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0,
-      "payload": {
-        "type": "hiddenReveal",
-        "sections": [
-          {
-            "id": "question",
-            "text": {
-              "de": "Wie viele Bundesländer hat Deutschland?",
-              "en": "How many federal states does Germany have?"
-            },
-            "hidden": false
-          },
-          {
-            "id": "answer",
-            "text": {
-              "de": "Antwort: 16. Wer am nächsten dran ist, verteilt 2 Schlucke.",
-              "en": "Answer: 16. Closest guess hands out 2 sips."
-            },
-            "hidden": true,
-            "revealLabel": {
-              "de": "Auflösung",
-              "en": "Reveal answer"
-            }
-          }
-        ]
-      }
-    },
-    {
-      "de": "Schätzen: In welchem Jahr fiel die Berliner Mauer? Alle tippen, wer am nächsten liegt, verteilt 3 Schlucke.",
-      "en": "Estimate: In which year did the Berlin Wall fall? Everyone guesses, the closest hands out 3 sips.",
-      "drunkLevel": 3,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0,
-      "payload": {
-        "type": "hiddenReveal",
-        "sections": [
-          {
-            "id": "question",
-            "text": {
-              "de": "In welchem Jahr fiel die Berliner Mauer?",
-              "en": "In which year did the Berlin Wall fall?"
-            },
-            "hidden": false
-          },
-          {
-            "id": "answer",
-            "text": {
-              "de": "Antwort: 1989. Wer am nächsten dran ist, verteilt 3 Schlucke.",
-              "en": "Answer: 1989. Closest guess hands out 3 sips."
-            },
-            "hidden": true,
-            "revealLabel": {
-              "de": "Auflösung",
-              "en": "Reveal answer"
-            }
-          }
-        ]
-      }
-    },
-    {
-      "de": "Schätzen: Wie viele Spieler stehen bei einem Fußballspiel insgesamt auf dem Platz, zu Beginn? Alle tippen, wer am nächsten liegt, verteilt 2 Schlucke.",
-      "en": "Estimate: How many players are on the pitch at the start of a football match, both teams together? Everyone guesses, the closest hands out 2 sips.",
-      "drunkLevel": 3,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0,
-      "payload": {
-        "type": "hiddenReveal",
-        "sections": [
-          {
-            "id": "question",
-            "text": {
-              "de": "Wie viele Spieler stehen bei einem Fußballspiel insgesamt auf dem Platz, zu Beginn?",
-              "en": "How many players are on the pitch at the start of a football match, both teams together?"
-            },
-            "hidden": false
-          },
-          {
-            "id": "answer",
-            "text": {
-              "de": "Antwort: 22. Wer am nächsten dran ist, verteilt 2 Schlucke.",
-              "en": "Answer: 22. Closest guess hands out 2 sips."
-            },
-            "hidden": true,
-            "revealLabel": {
-              "de": "Auflösung",
-              "en": "Reveal answer"
-            }
-          }
-        ]
-      }
-    },
-    {
-      "de": "Schätzen: Wie viele Karten hat ein Skatblatt? Alle tippen, wer am nächsten liegt, verteilt 3 Schlucke.",
-      "en": "Estimate: How many cards are in a skat deck? Everyone guesses, the closest hands out 3 sips.",
-      "drunkLevel": 3,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0,
-      "payload": {
-        "type": "hiddenReveal",
-        "sections": [
-          {
-            "id": "question",
-            "text": {
-              "de": "Wie viele Karten hat ein Skatblatt?",
-              "en": "How many cards are in a skat deck?"
-            },
-            "hidden": false
-          },
-          {
-            "id": "answer",
-            "text": {
-              "de": "Antwort: 32. Wer am nächsten dran ist, verteilt 3 Schlucke.",
-              "en": "Answer: 32. Closest guess hands out 3 sips."
-            },
-            "hidden": true,
-            "revealLabel": {
-              "de": "Auflösung",
-              "en": "Reveal answer"
-            }
-          }
-        ]
-      }
-    },
-    {
-      "de": "Schätzen: Wie viele Augen hat ein normaler Würfel insgesamt? Alle tippen, wer am nächsten liegt, verteilt 2 Schlucke.",
-      "en": "Estimate: How many pips are on a standard die in total? Everyone guesses, the closest hands out 2 sips.",
-      "drunkLevel": 3,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0,
-      "payload": {
-        "type": "hiddenReveal",
-        "sections": [
-          {
-            "id": "question",
-            "text": {
-              "de": "Wie viele Augen hat ein normaler Würfel insgesamt?",
-              "en": "How many pips are on a standard die in total?"
-            },
-            "hidden": false
-          },
-          {
-            "id": "answer",
-            "text": {
-              "de": "Antwort: 21. Wer am nächsten dran ist, verteilt 2 Schlucke.",
-              "en": "Answer: 21. Closest guess hands out 2 sips."
-            },
-            "hidden": true,
-            "revealLabel": {
-              "de": "Auflösung",
-              "en": "Reveal answer"
-            }
-          }
-        ]
-      }
-    },
-    {
-      "de": "Schätzen: Wie viele Minuten dauert ein Fußballspiel ohne Nachspielzeit? Alle tippen, wer am nächsten liegt, verteilt 3 Schlucke.",
-      "en": "Estimate: How many minutes does a football match last without stoppage time? Everyone guesses, the closest hands out 3 sips.",
-      "drunkLevel": 3,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0,
-      "payload": {
-        "type": "hiddenReveal",
-        "sections": [
-          {
-            "id": "question",
-            "text": {
-              "de": "Wie viele Minuten dauert ein Fußballspiel ohne Nachspielzeit?",
-              "en": "How many minutes does a football match last without stoppage time?"
-            },
-            "hidden": false
-          },
-          {
-            "id": "answer",
-            "text": {
-              "de": "Antwort: 90. Wer am nächsten dran ist, verteilt 3 Schlucke.",
-              "en": "Answer: 90. Closest guess hands out 3 sips."
-            },
-            "hidden": true,
-            "revealLabel": {
-              "de": "Auflösung",
-              "en": "Reveal answer"
-            }
-          }
-        ]
-      }
-    },
-    {
-      "de": "Schätzen: Wie viele Meter ist der Berliner Fernsehturm hoch? Alle tippen, wer am nächsten liegt, verteilt 2 Schlucke.",
-      "en": "Estimate: How tall is the Berlin TV tower in metres? Everyone guesses, the closest hands out 2 sips.",
-      "drunkLevel": 3,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0,
-      "payload": {
-        "type": "hiddenReveal",
-        "sections": [
-          {
-            "id": "question",
-            "text": {
-              "de": "Wie viele Meter ist der Berliner Fernsehturm hoch?",
+              "de": "Wie hoch ist der Berliner Fernsehturm in Metern?",
               "en": "How tall is the Berlin TV tower in metres?"
             },
             "hidden": false
@@ -400,8 +162,8 @@
           {
             "id": "answer",
             "text": {
-              "de": "Antwort: 368 Meter. Wer am nächsten dran ist, verteilt 2 Schlucke.",
-              "en": "Answer: 368 metres. Closest guess hands out 2 sips."
+              "de": "Antwort: 368 Meter. Wer am nächsten dran ist, verteilt 3 Schlucke.",
+              "en": "Answer: 368 metres. Closest guess hands out 3 sips."
             },
             "hidden": true,
             "revealLabel": {
@@ -413,144 +175,8 @@
       }
     },
     {
-      "de": "Schätzen: Wie viele Zähne hat ein erwachsener Mensch normalerweise? Alle tippen, wer am nächsten liegt, verteilt 3 Schlucke.",
-      "en": "Estimate: How many teeth does an adult usually have? Everyone guesses, the closest hands out 3 sips.",
-      "drunkLevel": 3,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0,
-      "payload": {
-        "type": "hiddenReveal",
-        "sections": [
-          {
-            "id": "question",
-            "text": {
-              "de": "Wie viele Zähne hat ein erwachsener Mensch normalerweise?",
-              "en": "How many teeth does an adult usually have?"
-            },
-            "hidden": false
-          },
-          {
-            "id": "answer",
-            "text": {
-              "de": "Antwort: 32. Wer am nächsten dran ist, verteilt 3 Schlucke.",
-              "en": "Answer: 32. Closest guess hands out 3 sips."
-            },
-            "hidden": true,
-            "revealLabel": {
-              "de": "Auflösung",
-              "en": "Reveal answer"
-            }
-          }
-        ]
-      }
-    },
-    {
-      "de": "Schätzen: Wie viele Tage hat ein Schaltjahr? Alle tippen, wer am nächsten liegt, verteilt 2 Schlucke.",
-      "en": "Estimate: How many days are in a leap year? Everyone guesses, the closest hands out 2 sips.",
-      "drunkLevel": 3,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0,
-      "payload": {
-        "type": "hiddenReveal",
-        "sections": [
-          {
-            "id": "question",
-            "text": {
-              "de": "Wie viele Tage hat ein Schaltjahr?",
-              "en": "How many days are in a leap year?"
-            },
-            "hidden": false
-          },
-          {
-            "id": "answer",
-            "text": {
-              "de": "Antwort: 366. Wer am nächsten dran ist, verteilt 2 Schlucke.",
-              "en": "Answer: 366. Closest guess hands out 2 sips."
-            },
-            "hidden": true,
-            "revealLabel": {
-              "de": "Auflösung",
-              "en": "Reveal answer"
-            }
-          }
-        ]
-      }
-    },
-    {
-      "de": "Schätzen: Wie viele Liter fasst eine Maß auf dem Oktoberfest? Alle tippen, wer am nächsten liegt, verteilt 3 Schlucke.",
-      "en": "Estimate: How many litres is a stein at Oktoberfest? Everyone guesses, the closest hands out 3 sips.",
-      "drunkLevel": 3,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0,
-      "payload": {
-        "type": "hiddenReveal",
-        "sections": [
-          {
-            "id": "question",
-            "text": {
-              "de": "Wie viele Liter fasst eine Maß auf dem Oktoberfest?",
-              "en": "How many litres is a stein at Oktoberfest?"
-            },
-            "hidden": false
-          },
-          {
-            "id": "answer",
-            "text": {
-              "de": "Antwort: 1 Liter. Wer am nächsten dran ist, verteilt 3 Schlucke.",
-              "en": "Answer: 1 litre. Closest guess hands out 3 sips."
-            },
-            "hidden": true,
-            "revealLabel": {
-              "de": "Auflösung",
-              "en": "Reveal answer"
-            }
-          }
-        ]
-      }
-    },
-    {
-      "de": "Schätzen: Wie viele Felder hat ein Schachbrett? Alle tippen, wer am nächsten liegt, verteilt 2 Schlucke.",
-      "en": "Estimate: How many squares are on a chessboard? Everyone guesses, the closest hands out 2 sips.",
-      "drunkLevel": 3,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0,
-      "payload": {
-        "type": "hiddenReveal",
-        "sections": [
-          {
-            "id": "question",
-            "text": {
-              "de": "Wie viele Felder hat ein Schachbrett?",
-              "en": "How many squares are on a chessboard?"
-            },
-            "hidden": false
-          },
-          {
-            "id": "answer",
-            "text": {
-              "de": "Antwort: 64. Wer am nächsten dran ist, verteilt 2 Schlucke.",
-              "en": "Answer: 64. Closest guess hands out 2 sips."
-            },
-            "hidden": true,
-            "revealLabel": {
-              "de": "Auflösung",
-              "en": "Reveal answer"
-            }
-          }
-        ]
-      }
-    },
-    {
-      "de": "Schätzen: Wie viele Herzen hat ein Oktopus? Alle tippen, wer am nächsten liegt, verteilt 3 Schlucke.",
-      "en": "Estimate: How many hearts does an octopus have? Everyone guesses, the closest hands out 3 sips.",
+      "de": "Schätzen: Wie viele Herzen hat ein Oktopus? Alle tippen, wer am nächsten liegt, verteilt 2 Schlucke.",
+      "en": "Estimate: How many hearts does an octopus have? Everyone guesses, the closest hands out 2 sips.",
       "drunkLevel": 3,
       "deepness": 1,
       "drink": true,
@@ -570,8 +196,8 @@
           {
             "id": "answer",
             "text": {
-              "de": "Antwort: 3. Wer am nächsten dran ist, verteilt 3 Schlucke.",
-              "en": "Answer: 3. Closest guess hands out 3 sips."
+              "de": "Antwort: 3. Wer am nächsten dran ist, verteilt 2 Schlucke.",
+              "en": "Answer: 3. Closest guess hands out 2 sips."
             },
             "hidden": true,
             "revealLabel": {
@@ -583,8 +209,8 @@
       }
     },
     {
-      "de": "Schätzen: In welchem Jahr landeten Menschen zum ersten Mal auf dem Mond? Alle tippen, wer am nächsten liegt, verteilt 2 Schlucke.",
-      "en": "Estimate: In which year did humans first land on the Moon? Everyone guesses, the closest hands out 2 sips.",
+      "de": "Schätzen: Wie viele Felder hat ein Monopoly-Brett? Alle tippen, wer am nächsten liegt, verteilt 3 Schlucke.",
+      "en": "Estimate: How many spaces are on a Monopoly board? Everyone guesses, the closest hands out 3 sips.",
       "drunkLevel": 3,
       "deepness": 1,
       "drink": true,
@@ -596,211 +222,7 @@
           {
             "id": "question",
             "text": {
-              "de": "In welchem Jahr landeten Menschen zum ersten Mal auf dem Mond?",
-              "en": "In which year did humans first land on the Moon?"
-            },
-            "hidden": false
-          },
-          {
-            "id": "answer",
-            "text": {
-              "de": "Antwort: 1969. Wer am nächsten dran ist, verteilt 2 Schlucke.",
-              "en": "Answer: 1969. Closest guess hands out 2 sips."
-            },
-            "hidden": true,
-            "revealLabel": {
-              "de": "Auflösung",
-              "en": "Reveal answer"
-            }
-          }
-        ]
-      }
-    },
-    {
-      "de": "Schätzen: Wie viele Planeten hat unser Sonnensystem? Alle tippen, wer am nächsten liegt, verteilt 3 Schlucke.",
-      "en": "Estimate: How many planets are in our solar system? Everyone guesses, the closest hands out 3 sips.",
-      "drunkLevel": 3,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0,
-      "payload": {
-        "type": "hiddenReveal",
-        "sections": [
-          {
-            "id": "question",
-            "text": {
-              "de": "Wie viele Planeten hat unser Sonnensystem?",
-              "en": "How many planets are in our solar system?"
-            },
-            "hidden": false
-          },
-          {
-            "id": "answer",
-            "text": {
-              "de": "Antwort: 8. Wer am nächsten dran ist, verteilt 3 Schlucke.",
-              "en": "Answer: 8. Closest guess hands out 3 sips."
-            },
-            "hidden": true,
-            "revealLabel": {
-              "de": "Auflösung",
-              "en": "Reveal answer"
-            }
-          }
-        ]
-      }
-    },
-    {
-      "de": "Schätzen: Wie viele Sekunden hat eine Stunde? Alle tippen, wer am nächsten liegt, verteilt 2 Schlucke.",
-      "en": "Estimate: How many seconds are in an hour? Everyone guesses, the closest hands out 2 sips.",
-      "drunkLevel": 3,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0,
-      "payload": {
-        "type": "hiddenReveal",
-        "sections": [
-          {
-            "id": "question",
-            "text": {
-              "de": "Wie viele Sekunden hat eine Stunde?",
-              "en": "How many seconds are in an hour?"
-            },
-            "hidden": false
-          },
-          {
-            "id": "answer",
-            "text": {
-              "de": "Antwort: 3.600. Wer am nächsten dran ist, verteilt 2 Schlucke.",
-              "en": "Answer: 3,600. Closest guess hands out 2 sips."
-            },
-            "hidden": true,
-            "revealLabel": {
-              "de": "Auflösung",
-              "en": "Reveal answer"
-            }
-          }
-        ]
-      }
-    },
-    {
-      "de": "Schätzen: Wie viele Streifen hat die Flagge der USA? Alle tippen, wer am nächsten liegt, verteilt 3 Schlucke.",
-      "en": "Estimate: How many stripes are on the US flag? Everyone guesses, the closest hands out 3 sips.",
-      "drunkLevel": 3,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0,
-      "payload": {
-        "type": "hiddenReveal",
-        "sections": [
-          {
-            "id": "question",
-            "text": {
-              "de": "Wie viele Streifen hat die Flagge der USA?",
-              "en": "How many stripes are on the US flag?"
-            },
-            "hidden": false
-          },
-          {
-            "id": "answer",
-            "text": {
-              "de": "Antwort: 13. Wer am nächsten dran ist, verteilt 3 Schlucke.",
-              "en": "Answer: 13. Closest guess hands out 3 sips."
-            },
-            "hidden": true,
-            "revealLabel": {
-              "de": "Auflösung",
-              "en": "Reveal answer"
-            }
-          }
-        ]
-      }
-    },
-    {
-      "de": "Schätzen: Wie viele Länder grenzen an Deutschland? Alle tippen, wer am nächsten liegt, verteilt 2 Schlucke.",
-      "en": "Estimate: How many countries border Germany? Everyone guesses, the closest hands out 2 sips.",
-      "drunkLevel": 3,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0,
-      "payload": {
-        "type": "hiddenReveal",
-        "sections": [
-          {
-            "id": "question",
-            "text": {
-              "de": "Wie viele Länder grenzen an Deutschland?",
-              "en": "How many countries border Germany?"
-            },
-            "hidden": false
-          },
-          {
-            "id": "answer",
-            "text": {
-              "de": "Antwort: 9. Wer am nächsten dran ist, verteilt 2 Schlucke.",
-              "en": "Answer: 9. Closest guess hands out 2 sips."
-            },
-            "hidden": true,
-            "revealLabel": {
-              "de": "Auflösung",
-              "en": "Reveal answer"
-            }
-          }
-        ]
-      }
-    },
-    {
-      "de": "Schätzen: Wie viele Grad Celsius hat kochendes Wasser auf Meereshöhe? Alle tippen, wer am nächsten liegt, verteilt 3 Schlucke.",
-      "en": "Estimate: At how many degrees Celsius does water boil at sea level? Everyone guesses, the closest hands out 3 sips.",
-      "drunkLevel": 3,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0,
-      "payload": {
-        "type": "hiddenReveal",
-        "sections": [
-          {
-            "id": "question",
-            "text": {
-              "de": "Wie viele Grad Celsius hat kochendes Wasser auf Meereshöhe?",
-              "en": "At how many degrees Celsius does water boil at sea level?"
-            },
-            "hidden": false
-          },
-          {
-            "id": "answer",
-            "text": {
-              "de": "Antwort: 100. Wer am nächsten dran ist, verteilt 3 Schlucke.",
-              "en": "Answer: 100. Closest guess hands out 3 sips."
-            },
-            "hidden": true,
-            "revealLabel": {
-              "de": "Auflösung",
-              "en": "Reveal answer"
-            }
-          }
-        ]
-      }
-    },
-    {
-      "de": "Schätzen: Wie viele Spielfelder hat ein Monopoly-Brett? Alle tippen, wer am nächsten liegt, verteilt 2 Schlucke.",
-      "en": "Estimate: How many spaces are on a Monopoly board? Everyone guesses, the closest hands out 2 sips.",
-      "drunkLevel": 3,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0,
-      "payload": {
-        "type": "hiddenReveal",
-        "sections": [
-          {
-            "id": "question",
-            "text": {
-              "de": "Wie viele Spielfelder hat ein Monopoly-Brett?",
+              "de": "Wie viele Felder hat ein Monopoly-Brett?",
               "en": "How many spaces are on a Monopoly board?"
             },
             "hidden": false
@@ -808,8 +230,8 @@
           {
             "id": "answer",
             "text": {
-              "de": "Antwort: 40. Wer am nächsten dran ist, verteilt 2 Schlucke.",
-              "en": "Answer: 40. Closest guess hands out 2 sips."
+              "de": "Antwort: 40. Wer am nächsten dran ist, verteilt 3 Schlucke.",
+              "en": "Answer: 40. Closest guess hands out 3 sips."
             },
             "hidden": true,
             "revealLabel": {
@@ -821,8 +243,8 @@
       }
     },
     {
-      "de": "Schätzen: Wie viele Kilometer ist der Rhein lang, ungefähr? Alle tippen, wer am nächsten liegt, verteilt 3 Schlucke.",
-      "en": "Estimate: Roughly how long is the Rhine in kilometres? Everyone guesses, the closest hands out 3 sips.",
+      "de": "Schätzen: Wie lang ist der Rhein in Kilometern? Alle tippen, wer am nächsten liegt, verteilt 2 Schlucke.",
+      "en": "Estimate: How long is the Rhine in kilometres? Everyone guesses, the closest hands out 2 sips.",
       "drunkLevel": 3,
       "deepness": 1,
       "drink": true,
@@ -834,16 +256,16 @@
           {
             "id": "question",
             "text": {
-              "de": "Wie viele Kilometer ist der Rhein lang, ungefähr?",
-              "en": "Roughly how long is the Rhine in kilometres?"
+              "de": "Wie lang ist der Rhein in Kilometern?",
+              "en": "How long is the Rhine in kilometres?"
             },
             "hidden": false
           },
           {
             "id": "answer",
             "text": {
-              "de": "Antwort: etwa 1.230 Kilometer. Wer am nächsten dran ist, verteilt 3 Schlucke.",
-              "en": "Answer: about 1,230 kilometres. Closest guess hands out 3 sips."
+              "de": "Antwort: etwa 1.230 Kilometer. Wer am nächsten dran ist, verteilt 2 Schlucke.",
+              "en": "Answer: about 1,230 kilometres. Closest guess hands out 2 sips."
             },
             "hidden": true,
             "revealLabel": {
@@ -855,76 +277,8 @@
       }
     },
     {
-      "de": "Schätzen: Wie viele Tore fielen im WM-Halbfinale Brasilien gegen Deutschland 2014 insgesamt? Alle tippen, wer am nächsten liegt, verteilt 2 Schlucke.",
-      "en": "Estimate: How many goals were scored in total in the 2014 World Cup semi-final Brazil vs Germany? Everyone guesses, the closest hands out 2 sips.",
-      "drunkLevel": 3,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0,
-      "payload": {
-        "type": "hiddenReveal",
-        "sections": [
-          {
-            "id": "question",
-            "text": {
-              "de": "Wie viele Tore fielen im WM-Halbfinale Brasilien gegen Deutschland 2014 insgesamt?",
-              "en": "How many goals were scored in total in the 2014 World Cup semi-final Brazil vs Germany?"
-            },
-            "hidden": false
-          },
-          {
-            "id": "answer",
-            "text": {
-              "de": "Antwort: 8 (1:7). Wer am nächsten dran ist, verteilt 2 Schlucke.",
-              "en": "Answer: 8 (1-7). Closest guess hands out 2 sips."
-            },
-            "hidden": true,
-            "revealLabel": {
-              "de": "Auflösung",
-              "en": "Reveal answer"
-            }
-          }
-        ]
-      }
-    },
-    {
-      "de": "Schätzen: Wie viele Buchstaben hat das deutsche Alphabet ohne Umlaute und ß? Alle tippen, wer am nächsten liegt, verteilt 3 Schlucke.",
-      "en": "Estimate: How many letters are in the English alphabet? Everyone guesses, the closest hands out 3 sips.",
-      "drunkLevel": 3,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0,
-      "payload": {
-        "type": "hiddenReveal",
-        "sections": [
-          {
-            "id": "question",
-            "text": {
-              "de": "Wie viele Buchstaben hat das deutsche Alphabet ohne Umlaute und ß?",
-              "en": "How many letters are in the English alphabet?"
-            },
-            "hidden": false
-          },
-          {
-            "id": "answer",
-            "text": {
-              "de": "Antwort: 26. Wer am nächsten dran ist, verteilt 3 Schlucke.",
-              "en": "Answer: 26. Closest guess hands out 3 sips."
-            },
-            "hidden": true,
-            "revealLabel": {
-              "de": "Auflösung",
-              "en": "Reveal answer"
-            }
-          }
-        ]
-      }
-    },
-    {
-      "de": "Schätzen: Wie viele Stockwerke hat der Burj Khalifa? Alle tippen, wer am nächsten liegt, verteilt 2 Schlucke.",
-      "en": "Estimate: How many floors does the Burj Khalifa have? Everyone guesses, the closest hands out 2 sips.",
+      "de": "Schätzen: Wie viele Stockwerke hat der Burj Khalifa? Alle tippen, wer am nächsten liegt, verteilt 3 Schlucke.",
+      "en": "Estimate: How many floors does the Burj Khalifa have? Everyone guesses, the closest hands out 3 sips.",
       "drunkLevel": 3,
       "deepness": 1,
       "drink": true,
@@ -944,8 +298,8 @@
           {
             "id": "answer",
             "text": {
-              "de": "Antwort: 163. Wer am nächsten dran ist, verteilt 2 Schlucke.",
-              "en": "Answer: 163. Closest guess hands out 2 sips."
+              "de": "Antwort: 163. Wer am nächsten dran ist, verteilt 3 Schlucke.",
+              "en": "Answer: 163. Closest guess hands out 3 sips."
             },
             "hidden": true,
             "revealLabel": {
@@ -957,8 +311,8 @@
       }
     },
     {
-      "de": "Schätzen: Wie viele Jahre dauerte der Hundertjährige Krieg wirklich? Alle tippen, wer am nächsten liegt, verteilt 3 Schlucke.",
-      "en": "Estimate: How many years did the Hundred Years' War actually last? Everyone guesses, the closest hands out 3 sips.",
+      "de": "Schätzen: Wie viele Jahre dauerte der Hundertjährige Krieg wirklich? Alle tippen, wer am nächsten liegt, verteilt 2 Schlucke.",
+      "en": "Estimate: How many years did the Hundred Years' War actually last? Everyone guesses, the closest hands out 2 sips.",
       "drunkLevel": 3,
       "deepness": 1,
       "drink": true,
@@ -978,8 +332,8 @@
           {
             "id": "answer",
             "text": {
-              "de": "Antwort: 116 Jahre. Wer am nächsten dran ist, verteilt 3 Schlucke.",
-              "en": "Answer: 116 years. Closest guess hands out 3 sips."
+              "de": "Antwort: 116 Jahre. Wer am nächsten dran ist, verteilt 2 Schlucke.",
+              "en": "Answer: 116 years. Closest guess hands out 2 sips."
             },
             "hidden": true,
             "revealLabel": {
@@ -991,8 +345,8 @@
       }
     },
     {
-      "de": "Schätzen: Wie viele Meter ist ein olympisches Schwimmbecken lang? Alle tippen, wer am nächsten liegt, verteilt 2 Schlucke.",
-      "en": "Estimate: How long is an Olympic swimming pool in metres? Everyone guesses, the closest hands out 2 sips.",
+      "de": "Schätzen: Wie viele Länder gibt es in Afrika? Alle tippen, wer am nächsten liegt, verteilt 3 Schlucke.",
+      "en": "Estimate: How many countries are there in Africa? Everyone guesses, the closest hands out 3 sips.",
       "drunkLevel": 3,
       "deepness": 1,
       "drink": true,
@@ -1004,16 +358,662 @@
           {
             "id": "question",
             "text": {
-              "de": "Wie viele Meter ist ein olympisches Schwimmbecken lang?",
-              "en": "How long is an Olympic swimming pool in metres?"
+              "de": "Wie viele Länder gibt es in Afrika?",
+              "en": "How many countries are there in Africa?"
             },
             "hidden": false
           },
           {
             "id": "answer",
             "text": {
-              "de": "Antwort: 50. Wer am nächsten dran ist, verteilt 2 Schlucke.",
-              "en": "Answer: 50. Closest guess hands out 2 sips."
+              "de": "Antwort: 54. Wer am nächsten dran ist, verteilt 3 Schlucke.",
+              "en": "Answer: 54. Closest guess hands out 3 sips."
+            },
+            "hidden": true,
+            "revealLabel": {
+              "de": "Auflösung",
+              "en": "Reveal answer"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "de": "Schätzen: Wie viele Einwohner hat Berlin? Alle tippen, wer am nächsten liegt, verteilt 2 Schlucke.",
+      "en": "Estimate: How many people live in Berlin? Everyone guesses, the closest hands out 2 sips.",
+      "drunkLevel": 3,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0,
+      "payload": {
+        "type": "hiddenReveal",
+        "sections": [
+          {
+            "id": "question",
+            "text": {
+              "de": "Wie viele Einwohner hat Berlin?",
+              "en": "How many people live in Berlin?"
+            },
+            "hidden": false
+          },
+          {
+            "id": "answer",
+            "text": {
+              "de": "Antwort: rund 3,9 Millionen. Wer am nächsten dran ist, verteilt 2 Schlucke.",
+              "en": "Answer: about 3.9 million. Closest guess hands out 2 sips."
+            },
+            "hidden": true,
+            "revealLabel": {
+              "de": "Auflösung",
+              "en": "Reveal answer"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "de": "Schätzen: Wie weit ist es von Berlin nach München, Luftlinie in Kilometern? Alle tippen, wer am nächsten liegt, verteilt 3 Schlucke.",
+      "en": "Estimate: How far is it from Berlin to Munich as the crow flies, in kilometres? Everyone guesses, the closest hands out 3 sips.",
+      "drunkLevel": 3,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0,
+      "payload": {
+        "type": "hiddenReveal",
+        "sections": [
+          {
+            "id": "question",
+            "text": {
+              "de": "Wie weit ist es von Berlin nach München, Luftlinie in Kilometern?",
+              "en": "How far is it from Berlin to Munich as the crow flies, in kilometres?"
+            },
+            "hidden": false
+          },
+          {
+            "id": "answer",
+            "text": {
+              "de": "Antwort: rund 500 Kilometer. Wer am nächsten dran ist, verteilt 3 Schlucke.",
+              "en": "Answer: about 500 kilometres. Closest guess hands out 3 sips."
+            },
+            "hidden": true,
+            "revealLabel": {
+              "de": "Auflösung",
+              "en": "Reveal answer"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "de": "Schätzen: Wie hoch ist der Eiffelturm in Metern? Alle tippen, wer am nächsten liegt, verteilt 2 Schlucke.",
+      "en": "Estimate: How tall is the Eiffel Tower in metres? Everyone guesses, the closest hands out 2 sips.",
+      "drunkLevel": 3,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0,
+      "payload": {
+        "type": "hiddenReveal",
+        "sections": [
+          {
+            "id": "question",
+            "text": {
+              "de": "Wie hoch ist der Eiffelturm in Metern?",
+              "en": "How tall is the Eiffel Tower in metres?"
+            },
+            "hidden": false
+          },
+          {
+            "id": "answer",
+            "text": {
+              "de": "Antwort: rund 330 Meter. Wer am nächsten dran ist, verteilt 2 Schlucke.",
+              "en": "Answer: about 330 metres. Closest guess hands out 2 sips."
+            },
+            "hidden": true,
+            "revealLabel": {
+              "de": "Auflösung",
+              "en": "Reveal answer"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "de": "Schätzen: Wie viele Liter Bier trinkt man in Deutschland im Schnitt pro Kopf und Jahr? Alle tippen, wer am nächsten liegt, verteilt 3 Schlucke.",
+      "en": "Estimate: How many litres of beer does the average person in Germany drink per year? Everyone guesses, the closest hands out 3 sips.",
+      "drunkLevel": 3,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0,
+      "payload": {
+        "type": "hiddenReveal",
+        "sections": [
+          {
+            "id": "question",
+            "text": {
+              "de": "Wie viele Liter Bier trinkt man in Deutschland im Schnitt pro Kopf und Jahr?",
+              "en": "How many litres of beer does the average person in Germany drink per year?"
+            },
+            "hidden": false
+          },
+          {
+            "id": "answer",
+            "text": {
+              "de": "Antwort: rund 90 Liter. Wer am nächsten dran ist, verteilt 3 Schlucke.",
+              "en": "Answer: about 90 litres. Closest guess hands out 3 sips."
+            },
+            "hidden": true,
+            "revealLabel": {
+              "de": "Auflösung",
+              "en": "Reveal answer"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "de": "Schätzen: Wie viele Maß Bier wurden auf dem Oktoberfest 2023 ausgeschenkt? Alle tippen, wer am nächsten liegt, verteilt 2 Schlucke.",
+      "en": "Estimate: How many litre steins of beer were served at Oktoberfest 2023? Everyone guesses, the closest hands out 2 sips.",
+      "drunkLevel": 3,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0,
+      "payload": {
+        "type": "hiddenReveal",
+        "sections": [
+          {
+            "id": "question",
+            "text": {
+              "de": "Wie viele Maß Bier wurden auf dem Oktoberfest 2023 ausgeschenkt?",
+              "en": "How many litre steins of beer were served at Oktoberfest 2023?"
+            },
+            "hidden": false
+          },
+          {
+            "id": "answer",
+            "text": {
+              "de": "Antwort: rund 7 Millionen. Wer am nächsten dran ist, verteilt 2 Schlucke.",
+              "en": "Answer: about 7 million. Closest guess hands out 2 sips."
+            },
+            "hidden": true,
+            "revealLabel": {
+              "de": "Auflösung",
+              "en": "Reveal answer"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "de": "Schätzen: Wie lang war die Berliner Mauer rund um West-Berlin in Kilometern? Alle tippen, wer am nächsten liegt, verteilt 3 Schlucke.",
+      "en": "Estimate: How long was the Berlin Wall around West Berlin in kilometres? Everyone guesses, the closest hands out 3 sips.",
+      "drunkLevel": 3,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0,
+      "payload": {
+        "type": "hiddenReveal",
+        "sections": [
+          {
+            "id": "question",
+            "text": {
+              "de": "Wie lang war die Berliner Mauer rund um West-Berlin in Kilometern?",
+              "en": "How long was the Berlin Wall around West Berlin in kilometres?"
+            },
+            "hidden": false
+          },
+          {
+            "id": "answer",
+            "text": {
+              "de": "Antwort: rund 155 Kilometer. Wer am nächsten dran ist, verteilt 3 Schlucke.",
+              "en": "Answer: about 155 kilometres. Closest guess hands out 3 sips."
+            },
+            "hidden": true,
+            "revealLabel": {
+              "de": "Auflösung",
+              "en": "Reveal answer"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "de": "Schätzen: Wie weit ist der Mond von der Erde entfernt, in Kilometern? Alle tippen, wer am nächsten liegt, verteilt 2 Schlucke.",
+      "en": "Estimate: How far is the Moon from Earth in kilometres? Everyone guesses, the closest hands out 2 sips.",
+      "drunkLevel": 3,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0,
+      "payload": {
+        "type": "hiddenReveal",
+        "sections": [
+          {
+            "id": "question",
+            "text": {
+              "de": "Wie weit ist der Mond von der Erde entfernt, in Kilometern?",
+              "en": "How far is the Moon from Earth in kilometres?"
+            },
+            "hidden": false
+          },
+          {
+            "id": "answer",
+            "text": {
+              "de": "Antwort: rund 384.000 Kilometer. Wer am nächsten dran ist, verteilt 2 Schlucke.",
+              "en": "Answer: about 384,000 kilometres. Closest guess hands out 2 sips."
+            },
+            "hidden": true,
+            "revealLabel": {
+              "de": "Auflösung",
+              "en": "Reveal answer"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "de": "Schätzen: Wie viele Kilometer misst die Erde einmal um den Äquator? Alle tippen, wer am nächsten liegt, verteilt 3 Schlucke.",
+      "en": "Estimate: How many kilometres is it once around the equator? Everyone guesses, the closest hands out 3 sips.",
+      "drunkLevel": 3,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0,
+      "payload": {
+        "type": "hiddenReveal",
+        "sections": [
+          {
+            "id": "question",
+            "text": {
+              "de": "Wie viele Kilometer misst die Erde einmal um den Äquator?",
+              "en": "How many kilometres is it once around the equator?"
+            },
+            "hidden": false
+          },
+          {
+            "id": "answer",
+            "text": {
+              "de": "Antwort: rund 40.000 Kilometer. Wer am nächsten dran ist, verteilt 3 Schlucke.",
+              "en": "Answer: about 40,000 kilometres. Closest guess hands out 3 sips."
+            },
+            "hidden": true,
+            "revealLabel": {
+              "de": "Auflösung",
+              "en": "Reveal answer"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "de": "Schätzen: Wie viele U-Bahnhöfe hat Berlin? Alle tippen, wer am nächsten liegt, verteilt 2 Schlucke.",
+      "en": "Estimate: How many U-Bahn stations does Berlin have? Everyone guesses, the closest hands out 2 sips.",
+      "drunkLevel": 3,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0,
+      "payload": {
+        "type": "hiddenReveal",
+        "sections": [
+          {
+            "id": "question",
+            "text": {
+              "de": "Wie viele U-Bahnhöfe hat Berlin?",
+              "en": "How many U-Bahn stations does Berlin have?"
+            },
+            "hidden": false
+          },
+          {
+            "id": "answer",
+            "text": {
+              "de": "Antwort: 175. Wer am nächsten dran ist, verteilt 2 Schlucke.",
+              "en": "Answer: 175. Closest guess hands out 2 sips."
+            },
+            "hidden": true,
+            "revealLabel": {
+              "de": "Auflösung",
+              "en": "Reveal answer"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "de": "Schätzen: Wie alt wurde Goethe? Alle tippen, wer am nächsten liegt, verteilt 3 Schlucke.",
+      "en": "Estimate: How old was Goethe when he died? Everyone guesses, the closest hands out 3 sips.",
+      "drunkLevel": 3,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0,
+      "payload": {
+        "type": "hiddenReveal",
+        "sections": [
+          {
+            "id": "question",
+            "text": {
+              "de": "Wie alt wurde Goethe?",
+              "en": "How old was Goethe when he died?"
+            },
+            "hidden": false
+          },
+          {
+            "id": "answer",
+            "text": {
+              "de": "Antwort: 82. Wer am nächsten dran ist, verteilt 3 Schlucke.",
+              "en": "Answer: 82. Closest guess hands out 3 sips."
+            },
+            "hidden": true,
+            "revealLabel": {
+              "de": "Auflösung",
+              "en": "Reveal answer"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "de": "Schätzen: Wie viele Kalorien hat ein halber Liter Pils? Alle tippen, wer am nächsten liegt, verteilt 2 Schlucke.",
+      "en": "Estimate: How many calories are in half a litre of lager? Everyone guesses, the closest hands out 2 sips.",
+      "drunkLevel": 3,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0,
+      "payload": {
+        "type": "hiddenReveal",
+        "sections": [
+          {
+            "id": "question",
+            "text": {
+              "de": "Wie viele Kalorien hat ein halber Liter Pils?",
+              "en": "How many calories are in half a litre of lager?"
+            },
+            "hidden": false
+          },
+          {
+            "id": "answer",
+            "text": {
+              "de": "Antwort: rund 210. Wer am nächsten dran ist, verteilt 2 Schlucke.",
+              "en": "Answer: about 210. Closest guess hands out 2 sips."
+            },
+            "hidden": true,
+            "revealLabel": {
+              "de": "Auflösung",
+              "en": "Reveal answer"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "de": "Schätzen: Wie viele Folgen hat die Serie Friends? Alle tippen, wer am nächsten liegt, verteilt 3 Schlucke.",
+      "en": "Estimate: How many episodes does Friends have? Everyone guesses, the closest hands out 3 sips.",
+      "drunkLevel": 3,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0,
+      "payload": {
+        "type": "hiddenReveal",
+        "sections": [
+          {
+            "id": "question",
+            "text": {
+              "de": "Wie viele Folgen hat die Serie Friends?",
+              "en": "How many episodes does Friends have?"
+            },
+            "hidden": false
+          },
+          {
+            "id": "answer",
+            "text": {
+              "de": "Antwort: 236. Wer am nächsten dran ist, verteilt 3 Schlucke.",
+              "en": "Answer: 236. Closest guess hands out 3 sips."
+            },
+            "hidden": true,
+            "revealLabel": {
+              "de": "Auflösung",
+              "en": "Reveal answer"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "de": "Schätzen: Wie lang ist die Chinesische Mauer mit allen Abschnitten, in Kilometern? Alle tippen, wer am nächsten liegt, verteilt 2 Schlucke.",
+      "en": "Estimate: How long is the Great Wall of China including all sections, in kilometres? Everyone guesses, the closest hands out 2 sips.",
+      "drunkLevel": 3,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0,
+      "payload": {
+        "type": "hiddenReveal",
+        "sections": [
+          {
+            "id": "question",
+            "text": {
+              "de": "Wie lang ist die Chinesische Mauer mit allen Abschnitten, in Kilometern?",
+              "en": "How long is the Great Wall of China including all sections, in kilometres?"
+            },
+            "hidden": false
+          },
+          {
+            "id": "answer",
+            "text": {
+              "de": "Antwort: rund 21.000 Kilometer. Wer am nächsten dran ist, verteilt 2 Schlucke.",
+              "en": "Answer: about 21,000 kilometres. Closest guess hands out 2 sips."
+            },
+            "hidden": true,
+            "revealLabel": {
+              "de": "Auflösung",
+              "en": "Reveal answer"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "de": "Schätzen: Wie lang wird ein Blauwal höchstens, in Metern? Alle tippen, wer am nächsten liegt, verteilt 3 Schlucke.",
+      "en": "Estimate: How long can a blue whale grow, in metres? Everyone guesses, the closest hands out 3 sips.",
+      "drunkLevel": 3,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0,
+      "payload": {
+        "type": "hiddenReveal",
+        "sections": [
+          {
+            "id": "question",
+            "text": {
+              "de": "Wie lang wird ein Blauwal höchstens, in Metern?",
+              "en": "How long can a blue whale grow, in metres?"
+            },
+            "hidden": false
+          },
+          {
+            "id": "answer",
+            "text": {
+              "de": "Antwort: rund 30 Meter. Wer am nächsten dran ist, verteilt 3 Schlucke.",
+              "en": "Answer: about 30 metres. Closest guess hands out 3 sips."
+            },
+            "hidden": true,
+            "revealLabel": {
+              "de": "Auflösung",
+              "en": "Reveal answer"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "de": "Schätzen: Wie viele Sprachen werden auf der Welt gesprochen? Alle tippen, wer am nächsten liegt, verteilt 2 Schlucke.",
+      "en": "Estimate: How many languages are spoken in the world? Everyone guesses, the closest hands out 2 sips.",
+      "drunkLevel": 3,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0,
+      "payload": {
+        "type": "hiddenReveal",
+        "sections": [
+          {
+            "id": "question",
+            "text": {
+              "de": "Wie viele Sprachen werden auf der Welt gesprochen?",
+              "en": "How many languages are spoken in the world?"
+            },
+            "hidden": false
+          },
+          {
+            "id": "answer",
+            "text": {
+              "de": "Antwort: rund 7.000. Wer am nächsten dran ist, verteilt 2 Schlucke.",
+              "en": "Answer: about 7,000. Closest guess hands out 2 sips."
+            },
+            "hidden": true,
+            "revealLabel": {
+              "de": "Auflösung",
+              "en": "Reveal answer"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "de": "Schätzen: Wie viele Tore hat Miroslav Klose für die deutsche Nationalmannschaft geschossen? Alle tippen, wer am nächsten liegt, verteilt 3 Schlucke.",
+      "en": "Estimate: How many goals did Miroslav Klose score for Germany? Everyone guesses, the closest hands out 3 sips.",
+      "drunkLevel": 3,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0,
+      "payload": {
+        "type": "hiddenReveal",
+        "sections": [
+          {
+            "id": "question",
+            "text": {
+              "de": "Wie viele Tore hat Miroslav Klose für die deutsche Nationalmannschaft geschossen?",
+              "en": "How many goals did Miroslav Klose score for Germany?"
+            },
+            "hidden": false
+          },
+          {
+            "id": "answer",
+            "text": {
+              "de": "Antwort: 71. Wer am nächsten dran ist, verteilt 3 Schlucke.",
+              "en": "Answer: 71. Closest guess hands out 3 sips."
+            },
+            "hidden": true,
+            "revealLabel": {
+              "de": "Auflösung",
+              "en": "Reveal answer"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "de": "Schätzen: Wie hoch ist die Zugspitze in Metern? Alle tippen, wer am nächsten liegt, verteilt 2 Schlucke.",
+      "en": "Estimate: How tall is the Zugspitze in metres? Everyone guesses, the closest hands out 2 sips.",
+      "drunkLevel": 3,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0,
+      "payload": {
+        "type": "hiddenReveal",
+        "sections": [
+          {
+            "id": "question",
+            "text": {
+              "de": "Wie hoch ist die Zugspitze in Metern?",
+              "en": "How tall is the Zugspitze in metres?"
+            },
+            "hidden": false
+          },
+          {
+            "id": "answer",
+            "text": {
+              "de": "Antwort: 2.962 Meter. Wer am nächsten dran ist, verteilt 2 Schlucke.",
+              "en": "Answer: 2,962 metres. Closest guess hands out 2 sips."
+            },
+            "hidden": true,
+            "revealLabel": {
+              "de": "Auflösung",
+              "en": "Reveal answer"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "de": "Schätzen: Wie viele offizielle James-Bond-Filme gibt es? Alle tippen, wer am nächsten liegt, verteilt 3 Schlucke.",
+      "en": "Estimate: How many official James Bond films are there? Everyone guesses, the closest hands out 3 sips.",
+      "drunkLevel": 3,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0,
+      "payload": {
+        "type": "hiddenReveal",
+        "sections": [
+          {
+            "id": "question",
+            "text": {
+              "de": "Wie viele offizielle James-Bond-Filme gibt es?",
+              "en": "How many official James Bond films are there?"
+            },
+            "hidden": false
+          },
+          {
+            "id": "answer",
+            "text": {
+              "de": "Antwort: 25. Wer am nächsten dran ist, verteilt 3 Schlucke.",
+              "en": "Answer: 25. Closest guess hands out 3 sips."
+            },
+            "hidden": true,
+            "revealLabel": {
+              "de": "Auflösung",
+              "en": "Reveal answer"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "de": "Schätzen: Wie viele Brücken hat Berlin? Alle tippen, wer am nächsten liegt, verteilt 2 Schlucke.",
+      "en": "Estimate: How many bridges does Berlin have? Everyone guesses, the closest hands out 2 sips.",
+      "drunkLevel": 3,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0,
+      "payload": {
+        "type": "hiddenReveal",
+        "sections": [
+          {
+            "id": "question",
+            "text": {
+              "de": "Wie viele Brücken hat Berlin?",
+              "en": "How many bridges does Berlin have?"
+            },
+            "hidden": false
+          },
+          {
+            "id": "answer",
+            "text": {
+              "de": "Antwort: rund 1.700. Wer am nächsten dran ist, verteilt 2 Schlucke.",
+              "en": "Answer: about 1,700. Closest guess hands out 2 sips."
             },
             "hidden": true,
             "revealLabel": {
