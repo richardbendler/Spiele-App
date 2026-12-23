@@ -188,9 +188,10 @@ const modalStyles = StyleSheet.create({
     marginBottom: 15,
     textAlign: 'center',
     color: 'white', // Sanfte Textfarbe
-    fontSize: 34,
-    lineHeight: 40,
-    fontWeight: 'bold',
+    fontSize: 36,
+    lineHeight: 39,
+    fontFamily: 'BarlowCondensed_800ExtraBold',
+    textTransform: 'uppercase',
   },
   modalText: {
     marginBottom: 15,
@@ -273,26 +274,26 @@ const buttonTextStyles = StyleSheet.create({
 const fontStyles = StyleSheet.create({
   //Headers
   textHeader1:{
-    fontWeight: 'bold',
-    fontFamily: font1,
+    fontFamily: 'BarlowCondensed_800ExtraBold',
     color: 'white',
-    fontSize: 40,
+    fontSize: 48,
+    lineHeight: 50,
+    textTransform: 'uppercase',
   },
   textHeader2:{
-    fontWeight: 'bold',
-    fontFamily: font1,
+    fontFamily: 'BarlowCondensed_800ExtraBold',
     color: 'white',
-    fontSize: 30,
+    fontSize: 34,
+    lineHeight: 37,
+    textTransform: 'uppercase',
   },
   textHeader3:{
-    fontWeight: 'bold',
-    fontFamily: font1,
+    fontFamily: font1_bold,
     color: 'white',
     fontSize: 25,
   },
   textHeader4:{
-    fontWeight: 'bold',
-    fontFamily: font1,
+    fontFamily: font1_bold,
     color: 'white',
     fontSize: 15,
   },
