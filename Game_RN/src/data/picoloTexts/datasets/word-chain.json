@@ -5,145 +5,91 @@
   "poolKey": "word-chain",
   "items": [
     {
-      "de": "Startet ein Wort mit „Trink…“. Wer stockt oder unmögliche Wörter bildet, trinkt 2 Schlucke.",
-      "en": "Start a word with “drink…”. Hesitate or invent nonsense and you drink 2 sips.",
+      "de": "Nennt reihum Wörter. Jedes neue Wort beginnt mit dem letzten Buchstaben des vorigen. Wer stockt oder etwas wiederholt, trinkt einen Schluck.",
+      "en": "Take turns saying words. Each new word starts with the last letter of the previous one. Whoever hesitates or repeats drinks one sip.",
+      "drunkLevel": 3,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Bildet reihum zusammengesetzte Wörter. Das neue Wort beginnt mit dem Ende des alten, zum Beispiel Bierdeckel, Deckelglas, Glastür. Wer stockt, trinkt einen Schluck.",
+      "en": "Take turns building compound words. Each new word starts with the end of the last, for example beer mat, mat finish, finish line. Whoever hesitates drinks one sip.",
+      "drunkLevel": 3,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Erzählt reihum eine Geschichte, jede Person sagt ein Wort. Wer stockt oder lacht, trinkt einen Schluck.",
+      "en": "Tell a story together, one word per person. Whoever hesitates or laughs drinks one sip.",
+      "drunkLevel": 3,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Ich packe meinen Koffer: Reihum wiederholt jede Person alles und packt etwas dazu. Wer etwas vergisst, trinkt zwei Schlucke.",
+      "en": "I packed my bag: take turns repeating everything and adding something. Whoever forgets something drinks two sips.",
+      "drunkLevel": 3,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Zählt reihum bis 40. Statt jeder Zahl mit einer 7 oder durch 7 teilbar sagt ihr „Prost“. Wer sich vertut, trinkt einen Schluck.",
+      "en": "Count up to 40 in turns. Instead of any number with a 7 in it or divisible by 7, say “cheers”. Whoever gets it wrong drinks one sip.",
+      "drunkLevel": 3,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Nennt reihum Vornamen, von A bis Z. Wer stockt, trinkt einen Schluck.",
+      "en": "Take turns naming first names from A to Z. Whoever hesitates drinks one sip.",
+      "drunkLevel": 3,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Nennt reihum bekannte Personen. Der Vorname beginnt mit dem Anfangsbuchstaben des Nachnamens davor, zum Beispiel Lady Gaga, Gwen Stefani. Wer stockt, trinkt einen Schluck.",
+      "en": "Take turns naming famous people. Each first name starts with the first letter of the previous surname, for example Lady Gaga, Gwen Stefani. Whoever hesitates drinks one sip.",
       "drunkLevel": 4,
+      "deepness": 1,
       "drink": true,
       "drinking": true,
       "manual_approval": 0
     },
     {
-      "de": "Jemand beginnt mit einem Songtitel, die Runde erweitert ihn Wort für Wort. Fehlerhafte Ergänzung trinkt.",
-      "en": "Someone says the start of a song title, the group adds one word at a time. Wrong addition drinks.",
-      "drunkLevel": 4,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Sagt reihum ein Wort zu einem gemeinsamen Zungenbrecher. Wer stolpert, trinkt.",
-      "en": "Go around adding one word to a tongue twister. If you stumble, you drink.",
-      "drunkLevel": 4,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Beginnt mit \"Heute\" und erzählt Wort für Wort eine chaotische Party-Story. Wer lacht oder stottert, trinkt 2 Schlucke.",
-      "en": "Start with “Today” and build a chaotic party story one word at a time. Laugh or stutter and drink 2 sips.",
-      "drunkLevel": 4,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Macht eine Wortkette, bei der jedes neue Wort mit dem letzten Buchstaben des vorigen beginnt. Fail = 1 Schluck.",
-      "en": "Create a word chain where each word starts with the last letter of the previous one. Fail = drink 1 sip.",
+      "de": "Nennt reihum Filme. Jeder Titel beginnt mit dem letzten Buchstaben des vorigen. Wer stockt, trinkt einen Schluck.",
+      "en": "Take turns naming films. Each title starts with the last letter of the previous one. Whoever hesitates drinks one sip.",
       "drunkLevel": 3,
+      "deepness": 1,
       "drink": true,
       "drinking": true,
       "manual_approval": 0
     },
     {
-      "de": "Startet ein Wort mit „Party…“. Wer stockt oder unmögliche Wörter bildet, trinkt 2 Schlucke.",
-      "en": "Start a word with “party…”. Hesitate or invent nonsense and you drink 2 sips.",
+      "de": "Eine Person nennt ein Land, die nächste die Hauptstadt und ein neues Land. Wer stockt oder falsch liegt, trinkt einen Schluck.",
+      "en": "One person names a country, the next names its capital and a new country. Whoever hesitates or is wrong drinks one sip.",
       "drunkLevel": 3,
+      "deepness": 1,
       "drink": true,
       "drinking": true,
       "manual_approval": 0
     },
     {
-      "de": "Startet ein Wort mit „Sommer…“. Wer stockt oder unmögliche Wörter bildet, trinkt 2 Schlucke.",
-      "en": "Start a word with “summer…”. Hesitate or invent nonsense and you drink 2 sips.",
+      "de": "Nennt reihum Wörter, die sich auf „Haus“ reimen. Wer stockt oder etwas wiederholt, trinkt einen Schluck.",
+      "en": "Take turns naming words that rhyme with “cat”. Whoever hesitates or repeats drinks one sip.",
       "drunkLevel": 3,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Startet ein Wort mit „Freund…“. Wer stockt oder unmögliche Wörter bildet, trinkt 2 Schlucke.",
-      "en": "Start a word with “friend…”. Hesitate or invent nonsense and you drink 2 sips.",
-      "drunkLevel": 3,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Startet ein Wort mit „Nacht…“. Wer stockt oder unmögliche Wörter bildet, trinkt 2 Schlucke.",
-      "en": "Start a word with “night…”. Hesitate or invent nonsense and you drink 2 sips.",
-      "drunkLevel": 3,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Startet ein Wort mit „Glück…“. Wer stockt oder unmögliche Wörter bildet, trinkt 2 Schlucke.",
-      "en": "Start a word with “luck…”. Hesitate or invent nonsense and you drink 2 sips.",
-      "drunkLevel": 3,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Startet ein Wort mit „Wasser…“. Wer stockt oder unmögliche Wörter bildet, trinkt 2 Schlucke.",
-      "en": "Start a word with “water…”. Hesitate or invent nonsense and you drink 2 sips.",
-      "drunkLevel": 3,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Startet ein Wort mit „Herz…“. Wer stockt oder unmögliche Wörter bildet, trinkt 2 Schlucke.",
-      "en": "Start a word with “heart…”. Hesitate or invent nonsense and you drink 2 sips.",
-      "drunkLevel": 3,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Startet ein Wort mit „Sonnen…“. Wer stockt oder unmögliche Wörter bildet, trinkt 2 Schlucke.",
-      "en": "Start a word with “sun…”. Hesitate or invent nonsense and you drink 2 sips.",
-      "drunkLevel": 3,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Startet ein Wort mit „Stadt…“. Wer stockt oder unmögliche Wörter bildet, trinkt 2 Schlucke.",
-      "en": "Start a word with “city…”. Hesitate or invent nonsense and you drink 2 sips.",
-      "drunkLevel": 3,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Startet ein Wort mit „Musik…“. Wer stockt oder unmögliche Wörter bildet, trinkt 2 Schlucke.",
-      "en": "Start a word with “music…”. Hesitate or invent nonsense and you drink 2 sips.",
-      "drunkLevel": 3,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Startet ein Wort mit „Reise…“. Wer stockt oder unmögliche Wörter bildet, trinkt 2 Schlucke.",
-      "en": "Start a word with “travel…”. Hesitate or invent nonsense and you drink 2 sips.",
-      "drunkLevel": 3,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Startet ein Wort mit „Traum…“. Wer stockt oder unmögliche Wörter bildet, trinkt 2 Schlucke.",
-      "en": "Start a word with “dream…”. Hesitate or invent nonsense and you drink 2 sips.",
-      "drunkLevel": 3,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Startet ein Wort mit „Feuer…“. Wer stockt oder unmögliche Wörter bildet, trinkt 2 Schlucke.",
-      "en": "Start a word with “fire…”. Hesitate or invent nonsense and you drink 2 sips.",
-      "drunkLevel": 3,
+      "deepness": 1,
       "drink": true,
       "drinking": true,
       "manual_approval": 0

@@ -5,348 +5,274 @@
   "poolKey": "everyone-drink",
   "items": [
     {
-      "de": "Alle, die heute schon einen Screenshot verschickt haben, trinken 1 Schluck.",
-      "en": "Everyone who has sent a screenshot today drinks 1 sip.",
-      "drunkLevel": 2,
+      "de": "Alle, die heute mit dem Fahrrad gekommen sind, trinken einen Schluck.",
+      "en": "Everyone who came by bike today drinks one sip.",
+      "drunkLevel": 1,
+      "deepness": 1,
       "drink": true,
       "drinking": true,
       "manual_approval": 0
     },
     {
-      "de": "Alle, die schon einmal eine Party ghosteten, trinken 2 Schlucke.",
-      "en": "Everyone who has ghosted a party before drinks 2 sips.",
+      "de": "Alle, die schon mal einen Flug verpasst haben, trinken zwei Schlucke.",
+      "en": "Everyone who has ever missed a flight drinks two sips.",
       "drunkLevel": 2,
+      "deepness": 1,
       "drink": true,
       "drinking": true,
       "manual_approval": 0
     },
     {
-      "de": "Alle, die lieber Sprachnachrichten als Texte schicken, trinken 1 Schluck.",
-      "en": "Everyone who prefers voice notes over texts drinks 1 sip.",
-      "drunkLevel": 2,
+      "de": "Alle, die lieber Sprachnachrichten schicken als schreiben, trinken einen Schluck.",
+      "en": "Everyone who prefers sending voice messages to texting drinks one sip.",
+      "drunkLevel": 1,
+      "deepness": 1,
       "drink": true,
       "drinking": true,
       "manual_approval": 0
     },
     {
-      "de": "Alle, die dieses Jahr schon ein neues Hobby ausprobiert haben, trinken 2 Schlucke.",
-      "en": "Everyone who tried a new hobby this year drinks 2 sips.",
-      "drunkLevel": 3,
+      "de": "Alle, die mehr als drei Streaming-Abos bezahlen, trinken zwei Schlucke.",
+      "en": "Everyone paying for more than three streaming services drinks two sips.",
+      "drunkLevel": 2,
+      "deepness": 1,
       "drink": true,
       "drinking": true,
       "manual_approval": 0
     },
     {
-      "de": "Alle, die mehr als drei Streaming-Abos zahlen, trinken 2 Schlucke.",
-      "en": "Everyone paying for more than three streaming subscriptions drinks 2 sips.",
-      "drunkLevel": 3,
+      "de": "Alle, die heute noch nichts Richtiges gegessen haben, trinken ein Glas Wasser.",
+      "en": "Everyone who hasn't had a proper meal today drinks a glass of water.",
+      "drunkLevel": 1,
+      "deepness": 1,
       "drink": true,
       "drinking": true,
       "manual_approval": 0
     },
     {
-      "de": "Alle, die schon mal im Schlafanzug Essen bestellt haben, trinken 1 Schluck.",
-      "en": "Everyone who has ordered food in pajamas drinks 1 sip.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true
-    },
-    {
-      "de": "Alle, die diese Woche schon mal den Wecker weggedrückt haben, trinken 1 Schluck.",
-      "en": "Everyone who has snoozed their alarm this week drinks 1 sip.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true
-    },
-    {
-      "de": "Alle mit mehr als drei ungelesenen Nachrichten trinken 1 Schluck.",
-      "en": "Everyone with more than three unread messages drinks 1 sip.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true
-    },
-    {
-      "de": "Alle, die heute schon jemanden umarmt haben, trinken 1 Schluck.",
-      "en": "Everyone who has hugged someone today drinks 1 sip.",
+      "de": "Alle, die schon mal in einer anderen Stadt gewohnt haben, trinken einen Schluck.",
+      "en": "Everyone who has ever lived in another city drinks one sip.",
       "drunkLevel": 1,
       "deepness": 1,
       "drink": true,
-      "drinking": true
+      "drinking": true,
+      "manual_approval": 0
     },
     {
-      "de": "Alle, die schon mal in der falschen Bahn/im falschen Bus saßen, trinken 2 Schlucke.",
-      "en": "Everyone who has been on the wrong train or bus before drinks 2 sips.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true
-    },
-    {
-      "de": "Alle, die heute schon ein Kompliment bekommen haben, trinken 1 Schluck.",
-      "en": "Everyone who has received a compliment today drinks 1 sip.",
+      "de": "Alle, die gerade weniger als 20 Prozent Akku haben, trinken einen Schluck.",
+      "en": "Everyone with less than 20 percent battery drinks one sip.",
       "drunkLevel": 1,
       "deepness": 1,
       "drink": true,
-      "drinking": true
+      "drinking": true,
+      "manual_approval": 0
     },
     {
-      "de": "Alle, die schon mal live vor der Kamera eingefroren sind, trinken 2 Schlucke.",
-      "en": "Everyone who has frozen up on camera before drinks 2 sips.",
+      "de": "Alle, die schon mal eine Nachricht an die falsche Person geschickt haben, trinken zwei Schlucke.",
+      "en": "Everyone who has ever sent a message to the wrong person drinks two sips.",
       "drunkLevel": 2,
-      "deepness": 1,
+      "deepness": 2,
       "drink": true,
-      "drinking": true
+      "drinking": true,
+      "manual_approval": 0
     },
     {
-      "de": "Alle, die schon mal etwas gekauft haben, das sie nie benutzt haben, trinken 2 Schlucke.",
-      "en": "Everyone who has bought something they never used drinks 2 sips.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true
-    },
-    {
-      "de": "Alle, die heute schon gelacht haben, bis es wehtat, trinken 1 Schluck.",
-      "en": "Everyone who has laughed until it hurt today drinks 1 sip.",
+      "de": "Alle, die morgen früh arbeiten müssen, trinken einen Schluck und dann ein Glas Wasser.",
+      "en": "Everyone who has to work tomorrow morning drinks one sip and then a glass of water.",
       "drunkLevel": 1,
       "deepness": 1,
       "drink": true,
-      "drinking": true
+      "drinking": true,
+      "manual_approval": 0
     },
     {
-      "de": "Alle, die schon mal ihr Passwort vergessen und zurücksetzen mussten, trinken 2 Schlucke.",
-      "en": "Everyone who has forgotten a password and had to reset it drinks 2 sips.",
+      "de": "Alle, die schon mal auf einem Festival gezeltet haben, trinken zwei Schlucke.",
+      "en": "Everyone who has ever camped at a festival drinks two sips.",
       "drunkLevel": 2,
       "deepness": 1,
       "drink": true,
-      "drinking": true
+      "drinking": true,
+      "manual_approval": 0
     },
     {
-      "de": "Alle, die schon mal versehentlich laut in einer stillen Umgebung gelacht haben, trinken 2 Schlucke.",
-      "en": "Everyone who has accidentally laughed loudly in a quiet place drinks 2 sips.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true
-    },
-    {
-      "de": "Alle mit einem ungeöffneten Karton irgendwo zu Hause trinken 1 Schluck.",
-      "en": "Everyone with an unopened box somewhere at home drinks 1 sip.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true
-    },
-    {
-      "de": "Alle, die schon mal aus Versehen den Wecker auf die falsche Uhrzeit gestellt haben, trinken 2 Schlucke.",
-      "en": "Everyone who has accidentally set their alarm for the wrong time drinks 2 sips.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true
-    },
-    {
-      "de": "Alle, die heute schon einen Kaffee getrunken haben, trinken 1 Schluck.",
-      "en": "Everyone who has had coffee today drinks 1 sip.",
+      "de": "Alle, die ein Instrument spielen können, trinken einen Schluck.",
+      "en": "Everyone who can play an instrument drinks one sip.",
       "drunkLevel": 1,
       "deepness": 1,
       "drink": true,
-      "drinking": true
+      "drinking": true,
+      "manual_approval": 0
     },
     {
-      "de": "Alle, die schon mal ein Konzert alleine besucht haben, trinken 2 Schlucke.",
-      "en": "Everyone who has been to a concert alone drinks 2 sips.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true
-    },
-    {
-      "de": "Alle mit mehr als zwei Geschwistern trinken 1 Schluck.",
-      "en": "Everyone with more than two siblings drinks 1 sip.",
+      "de": "Alle, die schon mal eine Pflanze sterben lassen haben, trinken einen Schluck.",
+      "en": "Everyone who has ever let a plant die drinks one sip.",
       "drunkLevel": 1,
       "deepness": 1,
       "drink": true,
-      "drinking": true
+      "drinking": true,
+      "manual_approval": 0
     },
     {
-      "de": "Alle, die schon mal ihr Zimmer für ein Foto extra aufgeräumt haben, trinken 1 Schluck.",
-      "en": "Everyone who has tidied their room just for a photo drinks 1 sip.",
+      "de": "Alle, die dieses Jahr schon im Ausland waren, trinken zwei Schlucke.",
+      "en": "Everyone who has been abroad this year drinks two sips.",
+      "drunkLevel": 2,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Alle, die ihre Wecker mehr als dreimal schlummern lassen, trinken einen Schluck.",
+      "en": "Everyone who hits snooze more than three times drinks one sip.",
       "drunkLevel": 1,
       "deepness": 1,
       "drink": true,
-      "drinking": true
+      "drinking": true,
+      "manual_approval": 0
     },
     {
-      "de": "Alle, die heute schon Musik laut aufgedreht haben, trinken 1 Schluck.",
-      "en": "Everyone who has turned up music loud today drinks 1 sip.",
+      "de": "Alle, die schon mal bei einem Konzert in der ersten Reihe standen, trinken zwei Schlucke.",
+      "en": "Everyone who has ever been in the front row at a concert drinks two sips.",
+      "drunkLevel": 2,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Alle, die gerade ein Buch lesen, trinken einen Schluck.",
+      "en": "Everyone currently reading a book drinks one sip.",
       "drunkLevel": 1,
       "deepness": 1,
       "drink": true,
-      "drinking": true
+      "drinking": true,
+      "manual_approval": 0
     },
     {
-      "de": "Alle, die schon mal einen Film wegen zu großer Angst abgebrochen haben, trinken 2 Schlucke.",
-      "en": "Everyone who has stopped watching a movie because it was too scary drinks 2 sips.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true
-    },
-    {
-      "de": "Alle mit einem ungelesenen Buch im Regal seit über einem Jahr trinken 1 Schluck.",
-      "en": "Everyone with an unread book on their shelf for over a year drinks 1 sip.",
+      "de": "Alle, die heute schon Sport gemacht haben, verteilen einen Schluck.",
+      "en": "Everyone who has exercised today hands out one sip.",
       "drunkLevel": 1,
       "deepness": 1,
       "drink": true,
-      "drinking": true
+      "drinking": true,
+      "manual_approval": 0
     },
     {
-      "de": "Alle, die schon mal versehentlich ein privates Foto in eine falsche Gruppe geschickt haben, trinken 2 Schlucke.",
-      "en": "Everyone who has accidentally sent a private photo to the wrong group chat drinks 2 sips.",
+      "de": "Alle, die schon mal einen Job nach dem ersten Tag hingeschmissen haben, trinken zwei Schlucke.",
+      "en": "Everyone who has ever quit a job after the first day drinks two sips.",
       "drunkLevel": 2,
-      "deepness": 1,
+      "deepness": 2,
       "drink": true,
-      "drinking": true
+      "drinking": true,
+      "manual_approval": 0
     },
     {
-      "de": "Alle, die heute schon draußen waren, trinken 1 Schluck.",
-      "en": "Everyone who has been outside today drinks 1 sip.",
+      "de": "Alle, die Geschwister haben, trinken einen Schluck.",
+      "en": "Everyone with siblings drinks one sip.",
       "drunkLevel": 1,
       "deepness": 1,
       "drink": true,
-      "drinking": true
+      "drinking": true,
+      "manual_approval": 0
     },
     {
-      "de": "Alle, die schon mal aus Versehen im falschen Stockwerk aus dem Aufzug gestiegen sind, trinken 2 Schlucke.",
-      "en": "Everyone who has gotten off the elevator on the wrong floor by mistake drinks 2 sips.",
+      "de": "Alle, die schon mal auf einer Hochzeit eine Rede gehalten haben, trinken zwei Schlucke.",
+      "en": "Everyone who has ever given a speech at a wedding drinks two sips.",
       "drunkLevel": 2,
       "deepness": 1,
       "drink": true,
-      "drinking": true
+      "drinking": true,
+      "manual_approval": 0
     },
     {
-      "de": "Alle mit einer ungenutzten Mitgliedschaft (Fitnessstudio o.Ä.) trinken 2 Schlucke.",
-      "en": "Everyone with an unused membership (gym or similar) drinks 2 sips.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true
-    },
-    {
-      "de": "Alle, die schon mal ein Handy fallen gelassen haben, trinken 2 Schlucke.",
-      "en": "Everyone who has dropped a phone before drinks 2 sips.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true
-    },
-    {
-      "de": "Alle mit mehr als drei offenen Browser-Tabs gerade trinken 1 Schluck.",
-      "en": "Everyone with more than three open browser tabs right now drinks 1 sip.",
+      "de": "Alle, die in den letzten 24 Stunden Pizza gegessen haben, trinken einen Schluck.",
+      "en": "Everyone who has eaten pizza in the last 24 hours drinks one sip.",
       "drunkLevel": 1,
       "deepness": 1,
       "drink": true,
-      "drinking": true
+      "drinking": true,
+      "manual_approval": 0
     },
     {
-      "de": "Alle, die diese Woche schon zu spät gekommen sind, trinken 2 Schlucke.",
-      "en": "Everyone who has been late this week drinks 2 sips.",
+      "de": "Alle, die schon mal ohne Ticket in der Bahn erwischt wurden, trinken zwei Schlucke.",
+      "en": "Everyone who has ever been caught without a ticket on public transport drinks two sips.",
       "drunkLevel": 2,
       "deepness": 1,
       "drink": true,
-      "drinking": true
+      "drinking": true,
+      "manual_approval": 0
     },
     {
-      "de": "Alle, die schon mal ein Wort falsch ausgesprochen und es gemerkt haben, trinken 1 Schluck.",
-      "en": "Everyone who has mispronounced a word and noticed drinks 1 sip.",
+      "de": "Alle, die eine Brille oder Kontaktlinsen tragen, trinken einen Schluck.",
+      "en": "Everyone who wears glasses or contact lenses drinks one sip.",
       "drunkLevel": 1,
       "deepness": 1,
       "drink": true,
-      "drinking": true
+      "drinking": true,
+      "manual_approval": 0
     },
     {
-      "de": "Alle, die heute schon jemandem geholfen haben, trinken 1 Schluck.",
-      "en": "Everyone who has helped someone today drinks 1 sip.",
+      "de": "Alle, die schon mal bis zum Sonnenaufgang draußen waren, trinken zwei Schlucke.",
+      "en": "Everyone who has ever stayed out until sunrise drinks two sips.",
+      "drunkLevel": 2,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Alle, die ihren ersten Kuss noch mit Datum wissen, trinken einen Schluck.",
+      "en": "Everyone who still knows the date of their first kiss drinks one sip.",
+      "drunkLevel": 2,
+      "deepness": 2,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Alle, die heute schon mehr als eine Stunde am Handy waren, trinken einen Schluck.",
+      "en": "Everyone who has spent more than an hour on their phone today drinks one sip.",
       "drunkLevel": 1,
       "deepness": 1,
       "drink": true,
-      "drinking": true
+      "drinking": true,
+      "manual_approval": 0
     },
     {
-      "de": "Alle, die schon mal in der falschen Reihe angestanden haben, trinken 2 Schlucke.",
-      "en": "Everyone who has stood in the wrong line before drinks 2 sips.",
+      "de": "Alle, die schon mal ein Tattoo bereut haben, trinken zwei Schlucke.",
+      "en": "Everyone who has ever regretted a tattoo drinks two sips.",
       "drunkLevel": 2,
-      "deepness": 1,
+      "deepness": 2,
       "drink": true,
-      "drinking": true
+      "drinking": true,
+      "manual_approval": 0
     },
     {
-      "de": "Alle mit einem ungenutzten Gutschein zu Hause trinken 1 Schluck.",
-      "en": "Everyone with an unused voucher at home drinks 1 sip.",
+      "de": "Alle, die heute als Erste da waren, verteilen zwei Schlucke.",
+      "en": "Everyone who arrived first tonight hands out two sips.",
       "drunkLevel": 1,
       "deepness": 1,
       "drink": true,
-      "drinking": true
+      "drinking": true,
+      "manual_approval": 0
     },
     {
-      "de": "Alle, die schon mal jemanden mit dem falschen Namen gerufen haben, trinken 2 Schlucke.",
-      "en": "Everyone who has called someone the wrong name drinks 2 sips.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true
-    },
-    {
-      "de": "Alle, die schon mal ein Paket verloren haben, trinken 2 Schlucke.",
-      "en": "Everyone who has lost a package before drinks 2 sips.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true
-    },
-    {
-      "de": "Alle, die schon mal einen Film im Kino verpasst haben, weil sie zu spät kamen, trinken 2 Schlucke.",
-      "en": "Everyone who has missed the start of a movie because they were late drinks 2 sips.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true
-    },
-    {
-      "de": "Alle, die schon mal ein falsches Gericht bestellt haben, trinken 2 Schlucke.",
-      "en": "Everyone who has ordered the wrong dish before drinks 2 sips.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true
-    },
-    {
-      "de": "Alle mit einem Haustier, das gerade zu Hause wartet, trinken 1 Schluck.",
-      "en": "Everyone with a pet waiting at home right now drinks 1 sip.",
+      "de": "Alle, die schon mal in einer WG gewohnt haben, trinken einen Schluck.",
+      "en": "Everyone who has ever lived in a flatshare drinks one sip.",
       "drunkLevel": 1,
       "deepness": 1,
       "drink": true,
-      "drinking": true
+      "drinking": true,
+      "manual_approval": 0
     },
     {
-      "de": "Alle, die schon mal auf dem Weg zur Arbeit oder Uni umgedreht sind, weil sie etwas vergessen haben, trinken 2 Schlucke.",
-      "en": "Everyone who has turned back on their way to work or class because they forgot something drinks 2 sips.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true
-    },
-    {
-      "de": "Alle, die heute schon eine gute Nachricht bekommen haben, trinken 1 Schluck.",
-      "en": "Everyone who has received good news today drinks 1 sip.",
+      "de": "Alle, die einen Führerschein haben, aber nie fahren, trinken einen Schluck.",
+      "en": "Everyone with a driving licence who never drives drinks one sip.",
       "drunkLevel": 1,
       "deepness": 1,
       "drink": true,
-      "drinking": true
+      "drinking": true,
+      "manual_approval": 0
     }
   ]
 }

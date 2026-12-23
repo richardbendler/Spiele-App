@@ -5,8 +5,8 @@
   "poolKey": "worst-drinker",
   "items": [
     {
-      "de": "Challenge: Summt eine bekannte Melodie. Wer sie am wenigsten erkenntlich summt, trinkt 3 Schlucke.",
-      "en": "Challenge: hum a famous melody. If yours is the least recognizable, drink 3 sips.",
+      "de": "Reihum summt jede Person den Anfang eines bekannten Liedes. Wessen Lied niemand erkennt, trinkt zwei Schlucke.",
+      "en": "Take turns humming the start of a well-known song. Whoever's song nobody recognises drinks two sips.",
       "drunkLevel": 3,
       "deepness": 1,
       "drink": true,
@@ -14,17 +14,8 @@
       "manual_approval": 0
     },
     {
-      "de": "Challenge: Bastelt aus Papier den kleinsten Turm in 30 Sekunden. Wessen Turm zuerst kippt, trinkt 2 Schlucke.",
-      "en": "Challenge: build the smallest paper tower in 30 seconds. First tower to fall drinks 2 sips.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Challenge: Flüster ein Wort durch die Runde (Stille Post). Wenn es bei dir falsch endet, trink 3 Schlucke.",
-      "en": "Challenge: whisper a word around (telephone). If it ends wrong on you, drink 3 sips.",
+      "de": "Alle schließen die Augen und zeigen nach Norden. Ein Handy-Kompass entscheidet: Wer am weitesten daneben liegt, trinkt zwei Schlucke.",
+      "en": "Everyone closes their eyes and points north. A phone compass decides: whoever is furthest off drinks two sips.",
       "drunkLevel": 3,
       "deepness": 1,
       "drink": true,
@@ -32,26 +23,8 @@
       "manual_approval": 0
     },
     {
-      "de": "Challenge: Alle klatschen einen Beat nach. Wer am weitesten daneben liegt, trinkt 2 Schlucke.",
-      "en": "Challenge: everyone mirrors a clap beat. Most off-beat player drinks 2 sips.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Challenge: Erkläre einen Film ohne Titel in 15 Sekunden. Wenn niemand es rafft, trink 3 Schlucke.",
-      "en": "Challenge: explain a movie without naming it in 15 seconds. If nobody gets it, drink 3 sips.",
-      "drunkLevel": 4,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Challenge: 10-Sekunden-Reim. Wer keinen passenden Reim findet, trinkt 2 Schlucke.",
-      "en": "Challenge: 10-second rhyme. Fail to find a rhyme, drink 2 sips.",
+      "de": "Alle schätzen, ohne nachzusehen, wie viel Akku ihr Handy noch hat. Wer am weitesten daneben liegt, trinkt zwei Schlucke.",
+      "en": "Everyone guesses their phone battery level without checking. Whoever is furthest off drinks two sips.",
       "drunkLevel": 3,
       "deepness": 1,
       "drink": true,
@@ -59,8 +32,8 @@
       "manual_approval": 0
     },
     {
-      "de": "Challenge: Balanciert 10 Sekunden auf einem Bein. Wer zuerst wackelt, trinkt 3 Schlucke.",
-      "en": "Challenge: balance on one leg for 10 seconds. First to wobble drinks 3 sips.",
+      "de": "Alle malen in 20 Sekunden ein Fahrrad aus dem Kopf, auf eine Serviette oder ins Handy. Die Runde wählt das schlechteste Bild. Diese Person trinkt zwei Schlucke.",
+      "en": "Everyone draws a bicycle from memory in 20 seconds, on a napkin or on their phone. The group picks the worst drawing. That person drinks two sips.",
       "drunkLevel": 3,
       "deepness": 1,
       "drink": true,
@@ -68,8 +41,8 @@
       "manual_approval": 0
     },
     {
-      "de": "Challenge: Spricht einen Zungenbrecher. Wer sich verhaspelt, trinkt 3 Schlucke.",
-      "en": "Challenge: say a tongue twister. Whoever trips up drinks 3 sips.",
+      "de": "Reihum sagt jede Person dreimal schnell: „Fischers Fritz fischt frische Fische.“ Wer sich am meisten verhaspelt, trinkt zwei Schlucke.",
+      "en": "Take turns saying “Red lorry, yellow lorry” three times fast. Whoever stumbles most drinks two sips.",
       "drunkLevel": 3,
       "deepness": 1,
       "drink": true,
@@ -77,8 +50,8 @@
       "manual_approval": 0
     },
     {
-      "de": "Challenge: Zählt rückwärts von 30. Wer sich verzählt, trinkt 3 Schlucke.",
-      "en": "Challenge: count backward from 30. Whoever miscounts drinks 3 sips.",
+      "de": "Jede Person schätzt, wie viele Leute gerade im Raum sind. Dann zählt ihr nach. Wer am weitesten daneben liegt, trinkt zwei Schlucke.",
+      "en": "Everyone guesses how many people are in the room. Then count. Whoever is furthest off drinks two sips.",
       "drunkLevel": 3,
       "deepness": 1,
       "drink": true,
@@ -86,8 +59,8 @@
       "manual_approval": 0
     },
     {
-      "de": "Challenge: Sprecht einen Satz nur rückwärts. Wer scheitert, trinkt 3 Schlucke.",
-      "en": "Challenge: say a sentence backward. Whoever fails drinks 3 sips.",
+      "de": "Reihum beschreibt jede Person einen Film in einem Satz, ohne Titel oder Namen zu nennen. Wessen Film niemand errät, trinkt zwei Schlucke.",
+      "en": "Take turns describing a film in one sentence without saying its title or any names. Whoever's film nobody guesses drinks two sips.",
       "drunkLevel": 3,
       "deepness": 1,
       "drink": true,
@@ -95,8 +68,8 @@
       "manual_approval": 0
     },
     {
-      "de": "Challenge: Bleibt am längsten ernst, während alle Grimassen schneiden. Wer zuerst lacht, trinkt 3 Schlucke.",
-      "en": "Challenge: stay serious longest while everyone makes faces. First to laugh drinks 3 sips.",
+      "de": "Alle schätzen, wie lange ihr heute schon zusammensitzt. Wer am weitesten daneben liegt, trinkt zwei Schlucke.",
+      "en": "Everyone guesses how long you have been sitting together tonight. Whoever is furthest off drinks two sips.",
       "drunkLevel": 3,
       "deepness": 1,
       "drink": true,
@@ -104,8 +77,26 @@
       "manual_approval": 0
     },
     {
-      "de": "Challenge: Sagt das Alphabet rückwärts auf. Wer zuerst patzt, trinkt 3 Schlucke.",
-      "en": "Challenge: recite the alphabet backward. Whoever slips first drinks 3 sips.",
+      "de": "Jede Person nennt so schnell wie möglich fünf Tiere mit B. Die langsamste Person trinkt zwei Schlucke.",
+      "en": "Everyone names five animals starting with B as fast as possible. The slowest person drinks two sips.",
+      "drunkLevel": 3,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Jede Person sagt, wann die Person rechts von ihr Geburtstag hat. Wer falsch liegt, trinkt zwei Schlucke.",
+      "en": "Everyone says when the person on their right has their birthday. Whoever is wrong drinks two sips.",
+      "drunkLevel": 3,
+      "deepness": 2,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Alle schätzen, wie viele ungelesene Nachrichten sie gerade haben. Dann wird nachgesehen. Wer am weitesten daneben liegt, trinkt zwei Schlucke.",
+      "en": "Everyone guesses how many unread messages they have. Then check. Whoever is furthest off drinks two sips.",
       "drunkLevel": 3,
       "deepness": 1,
       "drink": true,

@@ -5,204 +5,94 @@
   "poolKey": "direct-challenge",
   "items": [
     {
-      "de": "Herausforderung: Freeze Frame — Fordere jemanden heraus, mit dir zusammen 10 Sekunden eine lustige Pose einzufrieren. Wer zuerst wackelt, trinkt.",
-      "en": "Challenge: freeze frame — challenge someone to hold a funny pose with you for 10 seconds. First to wobble drinks.",
+      "de": "Herausforderung: Fordere eine Person deiner Wahl zum Armdrücken heraus. Wer verliert, trinkt zwei Schlucke.",
+      "en": "Challenge: challenge anyone you like to an arm wrestle. The loser drinks two sips.",
       "drunkLevel": 2,
       "deepness": 1,
       "drink": true,
-      "drinking": true
+      "drinking": true,
+      "manual_approval": 0
     },
     {
-      "de": "Herausforderung: Remix — Fordere jemanden heraus, mit dir gemeinsam einen bekannten Songtext umzudichten. Runde entscheidet, wer besser war.",
-      "en": "Challenge: remix — challenge someone to rewrite the lyrics of a well-known song with you. The group decides who did better.",
+      "de": "Herausforderung: Fordere eine Person deiner Wahl heraus: Wer zuerst fünf Hauptstädte in Afrika nennt, gewinnt. Wer verliert, trinkt zwei Schlucke.",
+      "en": "Challenge: challenge anyone you like: first to name five African capitals wins. The loser drinks two sips.",
+      "drunkLevel": 2,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Herausforderung: Fordere eine Person deiner Wahl heraus, schneller als du von 30 rückwärts bis 0 zu zählen. Wer verliert, trinkt zwei Schlucke.",
+      "en": "Challenge: challenge anyone you like to count backwards from 30 to 0 faster than you. The loser drinks two sips.",
+      "drunkLevel": 2,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Herausforderung: Fordere eine Person deiner Wahl heraus: Ihr nennt abwechselnd Lieder mit „Love“ im Titel. Wer stockt, trinkt zwei Schlucke.",
+      "en": "Challenge: challenge anyone you like: take turns naming songs with “love” in the title. Whoever hesitates drinks two sips.",
+      "drunkLevel": 2,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Herausforderung: Fordere eine Person deiner Wahl heraus, dich zum Lachen zu bringen. Schafft sie es in 30 Sekunden, trinkst du zwei Schlucke, sonst sie.",
+      "en": "Challenge: challenge anyone you like to make you laugh. If they manage it within 30 seconds you drink two sips, otherwise they do.",
+      "drunkLevel": 2,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Herausforderung: Fordere eine Person deiner Wahl zum Bierdeckel-Weitwurf heraus. Wer kürzer wirft, trinkt zwei Schlucke.",
+      "en": "Challenge: challenge anyone you like to a coaster throw. The shorter throw drinks two sips.",
+      "drunkLevel": 2,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Herausforderung: Fordere eine Person deiner Wahl heraus, das Alphabet schneller aufzusagen als du. Wer verliert, trinkt zwei Schlucke.",
+      "en": "Challenge: challenge anyone you like to say the alphabet faster than you. The loser drinks two sips.",
+      "drunkLevel": 2,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Herausforderung: Fordere eine Person deiner Wahl heraus: Wer weiß mehr über die andere Person? Ihr stellt euch abwechselnd drei Fragen. Wer weniger richtig hat, trinkt zwei Schlucke.",
+      "en": "Challenge: challenge anyone you like: who knows more about the other? Ask each other three questions in turn. Whoever gets fewer right drinks two sips.",
       "drunkLevel": 3,
       "deepness": 2,
-      "drink": false,
-      "drinking": false
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
     },
     {
-      "de": "Herausforderung: Emoji-Story — Fordere jemanden heraus, mit dir eine Geschichte abwechselnd nur in Emojis zu erzählen.",
-      "en": "Challenge: emoji story — challenge someone to tell a story with you using only emojis, taking turns.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": false,
-      "drinking": false
-    },
-    {
-      "de": "Herausforderung: Power-Playlist — Fordere jemanden heraus, in 20 Sekunden mehr Songtitel eines Genres zu nennen als du. Verlierer*in trinkt.",
-      "en": "Challenge: power playlist — challenge someone to name more songs from one genre than you in 20 seconds. Loser drinks.",
+      "de": "Herausforderung: Fordere eine Person deiner Wahl zu einem Wettrennen heraus: Wer sein Glas zuerst einmal um den Tisch getragen hat, ohne zu kleckern, gewinnt. Wer verliert, trinkt zwei Schlucke.",
+      "en": "Challenge: challenge anyone you like to a race: first to carry their glass once around the table without spilling wins. The loser drinks two sips.",
       "drunkLevel": 2,
       "deepness": 1,
       "drink": true,
-      "drinking": true
+      "drinking": true,
+      "manual_approval": 0
     },
     {
-      "de": "Herausforderung: Chaos-Block — Fordere jemanden zu einem Armdrücken oder Daumenkrieg heraus. Verlierer*in trinkt 2 Schlucke.",
-      "en": "Challenge: chaos block — challenge someone to arm wrestling or thumb war. Loser drinks 2 sips.",
+      "de": "Herausforderung: Fordere eine Person deiner Wahl heraus, den Text eines Liedes deiner Wahl weiter mitzusingen als du. Wer zuerst nicht weiterweiß, trinkt zwei Schlucke.",
+      "en": "Challenge: challenge anyone you like to sing along to a song of your choice for longer than you. Whoever runs out of lyrics first drinks two sips.",
       "drunkLevel": 2,
       "deepness": 1,
       "drink": true,
-      "drinking": true
-    },
-    {
-      "de": "Herausforderung: Augenkontakt — Fordere jemanden zu einem 15-Sekunden-Blickduell heraus. Wer zuerst lacht, trinkt.",
-      "en": "Challenge: eye contact — challenge someone to a 15-second staring contest. First to laugh drinks.",
-      "drunkLevel": 3,
-      "deepness": 3,
-      "drink": true,
-      "drinking": true
-    },
-    {
-      "de": "Herausforderung: Impro-Szene — Fordere jemanden heraus, mit dir 15 Sekunden eine Impro-Szene zum Thema \"Bewerbungsgespräch\" zu spielen.",
-      "en": "Challenge: impro scene — challenge someone to act out a 15-second improv scene about a \"job interview\" with you.",
-      "drunkLevel": 2,
-      "deepness": 2,
-      "drink": false,
-      "drinking": false
-    },
-    {
-      "de": "Herausforderung: Wortduell — Fordere jemanden heraus, abwechselnd Wörter zu einem Thema zu nennen. Wer stockt, trinkt.",
-      "en": "Challenge: word duel — challenge someone to alternate naming words on a topic. Whoever stalls drinks.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true
-    },
-    {
-      "de": "Herausforderung: Augen zu — Fordere jemanden heraus, 10 Sekunden mit geschlossenen Augen zu balancieren. Wer wackelt zuerst, trinkt.",
-      "en": "Challenge: eyes closed — challenge someone to balance for 10 seconds with eyes closed. First to wobble drinks.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true
-    },
-    {
-      "de": "Herausforderung: Grimassen-Battle — Fordere jemanden zu einem Grimassen-Duell heraus. Wer zuerst lacht, trinkt.",
-      "en": "Challenge: face-off — challenge someone to a face-pulling duel. First to laugh drinks.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true
-    },
-    {
-      "de": "Herausforderung: Reimschlacht — Fordere jemanden heraus, abwechselnd Reime zu bilden. Wer zuerst stockt, trinkt.",
-      "en": "Challenge: rhyme battle — challenge someone to alternate rhymes. Whoever stalls first drinks.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true
-    },
-    {
-      "de": "Herausforderung: Rhythmus-Duell — Fordere jemanden heraus, abwechselnd einen Rhythmus fortzuführen. Wer den Takt verliert, trinkt.",
-      "en": "Challenge: rhythm duel — challenge someone to keep a beat going in turn. Whoever loses the rhythm drinks.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true
-    },
-    {
-      "de": "Herausforderung: Spiegel-Duell — Fordere jemanden heraus, 10 Sekunden lang jede deiner Bewegungen zu spiegeln. Wer zuerst danebenliegt, trinkt.",
-      "en": "Challenge: mirror duel — challenge someone to mirror your movements for 10 seconds. Whoever slips up first drinks.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true
-    },
-    {
-      "de": "Herausforderung: Gedächtnis-Kette — Fordere jemanden heraus, eine wachsende Wortliste fehlerfrei zu wiederholen. Wer zuerst patzt, trinkt.",
-      "en": "Challenge: memory chain — challenge someone to repeat a growing word list. Whoever slips up first drinks.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true
-    },
-    {
-      "de": "Herausforderung: Flüster-Test — Fordere jemanden heraus, einen Satz nur per Lippenlesen zu erraten. Falsch geraten heißt trinken.",
-      "en": "Challenge: lip-reading test — challenge someone to guess a sentence by lip-reading only. Wrong guess drinks.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true
-    },
-    {
-      "de": "Herausforderung: Stiller Countdown — Fordere jemanden heraus, lautlos bis 10 zu zählen und dabei synchron zu bleiben. Wer daneben liegt, trinkt.",
-      "en": "Challenge: silent countdown — challenge someone to silently count to 10 in sync. Whoever's off drinks.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true
-    },
-    {
-      "de": "Herausforderung: Emoji-Übersetzung — Fordere jemanden heraus, einen Satz nur mit Emojis zu erklären. Rät die Runde falsch, trinkt der Erklärende.",
-      "en": "Challenge: emoji translation — challenge someone to explain a sentence using only emojis. Wrong group guess means the explainer drinks.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true
-    },
-    {
-      "de": "Herausforderung: Wortfindungs-Duell — Fordere jemanden heraus, abwechselnd Synonyme für ein Wort zu finden. Wer zuerst stockt, trinkt.",
-      "en": "Challenge: word-find duel — challenge someone to alternate finding synonyms for a word. Whoever stalls first drinks.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true
-    },
-    {
-      "de": "Herausforderung: Stimmimitation — Fordere jemanden heraus, deine Stimme nachzuahmen. Die Runde stimmt ab, schlechtere Person trinkt.",
-      "en": "Challenge: voice impression — challenge someone to imitate your voice. Group votes, worse impression drinks.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true
-    },
-    {
-      "de": "Herausforderung: Reaktionstest — Fordere jemanden heraus, bei einem Klatschen so schnell wie möglich stillzustehen. Wer sich zuletzt bewegt, trinkt.",
-      "en": "Challenge: reaction test — challenge someone to freeze instantly on a clap. Last to freeze drinks.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true
-    },
-    {
-      "de": "Herausforderung: Zahlenspiel — Fordere jemanden heraus, abwechselnd bis 30 zu zählen, ohne '3' oder ein Vielfaches davon zu sagen (Klatschen stattdessen). Wer patzt, trinkt.",
-      "en": "Challenge: number game — challenge someone to count to 30 in turn, clapping instead of saying '3' or multiples. Whoever slips drinks.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true
-    },
-    {
-      "de": "Herausforderung: Geheimwort — Fordere jemanden heraus, ein vereinbartes Wort möglichst oft unauffällig ins Gespräch einzubauen, ohne dass die Runde es merkt. Wird es entdeckt, trinkt die Person.",
-      "en": "Challenge: secret word — challenge someone to sneak an agreed word into conversation without the group noticing. Caught means drinking.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true
-    },
-    {
-      "de": "Herausforderung: Standbild — Fordere jemanden heraus, ein Gefühl als Standbild darzustellen. Rät die Runde falsch, trinkt die darstellende Person.",
-      "en": "Challenge: freeze pose — challenge someone to represent an emotion as a freeze pose. Wrong group guess means the poser drinks.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true
-    },
-    {
-      "de": "Herausforderung: Blindtest — Fordere jemanden heraus, mit geschlossenen Augen einen Gegenstand zu ertasten und zu erraten. Falsch geraten heißt trinken.",
-      "en": "Challenge: blind test — challenge someone to feel and guess an object with eyes closed. Wrong guess drinks.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true
-    },
-    {
-      "de": "Herausforderung: Impro-Werbespot — Fordere jemanden heraus, einen 10-Sekunden-Werbespot für einen zufälligen Gegenstand zu improvisieren. Die Runde bewertet, schlechterer Auftritt trinkt.",
-      "en": "Challenge: improv commercial — challenge someone to improvise a 10-second ad for a random object. Group rates, weaker performance drinks.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true
+      "drinking": true,
+      "manual_approval": 0
     }
   ]
 }

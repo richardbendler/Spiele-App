@@ -5,164 +5,112 @@
   "poolKey": "fake-news",
   "items": [
     {
-      "de": "Fake News: Katzen — Erfinde in 15 Sekunden eine absurde Falschmeldung über Katzen und verkünde sie wie im Nachrichtenstudio.",
-      "en": "Fake News: cats — in 15 seconds invent an absurd fake headline about cats and deliver it like a news anchor.",
+      "de": "Erzähl zwei kurze Geschichten über deinen ersten Job, eine wahr, eine erfunden. Alle zeigen auf drei, welche sie für erfunden halten. Wer falsch liegt, trinkt einen Schluck.",
+      "en": "Tell two short stories about your first job, one true, one made up. On three, everyone shows which one they think is fake. Whoever is wrong drinks one sip.",
       "drunkLevel": 2,
-      "deepness": 1,
-      "drink": false,
-      "drinking": false
+      "deepness": 2,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
     },
     {
-      "de": "Fake News: Mond — Erfinde eine absurde Falschmeldung über den Mond und verkünde sie überzeugend.",
-      "en": "Fake News: the moon — invent an absurd fake headline about the moon and deliver it convincingly.",
+      "de": "Erzähl zwei kurze Geschichten über deine Schulzeit, eine wahr, eine erfunden. Alle zeigen auf drei, welche sie für erfunden halten. Wer falsch liegt, trinkt einen Schluck.",
+      "en": "Tell two short stories about your school days, one true, one made up. On three, everyone shows which one they think is fake. Whoever is wrong drinks one sip.",
       "drunkLevel": 2,
-      "deepness": 1,
-      "drink": false,
-      "drinking": false
+      "deepness": 2,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
     },
     {
-      "de": "Fake News: Selfies — Erfinde eine absurde Falschmeldung über Selfies und verkünde sie der Runde.",
-      "en": "Fake News: selfies — invent an absurd fake headline about selfies and announce it to the group.",
+      "de": "Erzähl zwei kurze Geschichten über einen Urlaub, eine wahr, eine erfunden. Alle zeigen auf drei, welche sie für erfunden halten. Wer falsch liegt, trinkt einen Schluck.",
+      "en": "Tell two short stories about a holiday, one true, one made up. On three, everyone shows which one they think is fake. Whoever is wrong drinks one sip.",
       "drunkLevel": 2,
-      "deepness": 1,
-      "drink": false,
-      "drinking": false
+      "deepness": 2,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
     },
     {
-      "de": "Fake News: Espresso — Erfinde eine absurde Falschmeldung über Kaffee und verkünde sie dramatisch.",
-      "en": "Fake News: espresso — invent an absurd fake headline about coffee and deliver it dramatically.",
+      "de": "Erzähl zwei kurze Geschichten über deine Familie, eine wahr, eine erfunden. Alle zeigen auf drei, welche sie für erfunden halten. Wer falsch liegt, trinkt einen Schluck.",
+      "en": "Tell two short stories about your family, one true, one made up. On three, everyone shows which one they think is fake. Whoever is wrong drinks one sip.",
       "drunkLevel": 2,
-      "deepness": 1,
-      "drink": false,
-      "drinking": false
+      "deepness": 2,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
     },
     {
-      "de": "Fake News: Pflanzen — Erfinde eine absurde Falschmeldung über Zimmerpflanzen und verkünde sie der Runde.",
-      "en": "Fake News: houseplants — invent an absurd fake headline about houseplants and announce it to the group.",
+      "de": "Erzähl zwei kurze Geschichten über eine Begegnung mit einer bekannten Person, eine wahr, eine erfunden. Alle zeigen auf drei, welche sie für erfunden halten. Wer falsch liegt, trinkt einen Schluck.",
+      "en": "Tell two short stories about meeting someone famous, one true, one made up. On three, everyone shows which one they think is fake. Whoever is wrong drinks one sip.",
       "drunkLevel": 2,
-      "deepness": 1,
-      "drink": false,
-      "drinking": false
+      "deepness": 2,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
     },
     {
-      "de": "Fake News: Wetter — Erfinde in 15 Sekunden eine absurde Wetter-Schlagzeile und verkünde sie wie im Nachrichtenstudio.",
-      "en": "Fake News: weather — in 15 seconds invent an absurd weather headline and deliver it like a news anchor.",
+      "de": "Erzähl zwei kurze Geschichten über deinen schlimmsten Kater, eine wahr, eine erfunden. Alle zeigen auf drei, welche sie für erfunden halten. Wer falsch liegt, trinkt einen Schluck.",
+      "en": "Tell two short stories about your worst hangover, one true, one made up. On three, everyone shows which one they think is fake. Whoever is wrong drinks one sip.",
       "drunkLevel": 2,
-      "deepness": 1,
-      "drink": false,
-      "drinking": false
+      "deepness": 2,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
     },
     {
-      "de": "Fake News: Technik — Erfinde in 15 Sekunden eine absurde Falschmeldung über eine neue Erfindung.",
-      "en": "Fake News: tech — in 15 seconds invent an absurd fake headline about a new invention.",
+      "de": "Erzähl zwei kurze Geschichten über ein Date, eine wahr, eine erfunden. Alle zeigen auf drei, welche sie für erfunden halten. Wer falsch liegt, trinkt einen Schluck.",
+      "en": "Tell two short stories about a date, one true, one made up. On three, everyone shows which one they think is fake. Whoever is wrong drinks one sip.",
       "drunkLevel": 2,
-      "deepness": 1,
-      "drink": false,
-      "drinking": false
+      "deepness": 2,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
     },
     {
-      "de": "Fake News: Promi — Erfinde in 15 Sekunden eine absurde Schlagzeile über eine erfundene Berühmtheit.",
-      "en": "Fake News: celebrity — in 15 seconds invent an absurd headline about a made-up celebrity.",
+      "de": "Erzähl zwei kurze Geschichten über ein Konzert oder Festival, eine wahr, eine erfunden. Alle zeigen auf drei, welche sie für erfunden halten. Wer falsch liegt, trinkt einen Schluck.",
+      "en": "Tell two short stories about a concert or festival, one true, one made up. On three, everyone shows which one they think is fake. Whoever is wrong drinks one sip.",
       "drunkLevel": 2,
-      "deepness": 1,
-      "drink": false,
-      "drinking": false
+      "deepness": 2,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
     },
     {
-      "de": "Fake News: Wissenschaft — Erfinde in 15 Sekunden eine absurde 'wissenschaftliche' Entdeckung.",
-      "en": "Fake News: science — in 15 seconds invent an absurd 'scientific' discovery.",
+      "de": "Erzähl zwei kurze Geschichten über eine Verletzung, eine wahr, eine erfunden. Alle zeigen auf drei, welche sie für erfunden halten. Wer falsch liegt, trinkt einen Schluck.",
+      "en": "Tell two short stories about an injury, one true, one made up. On three, everyone shows which one they think is fake. Whoever is wrong drinks one sip.",
       "drunkLevel": 2,
-      "deepness": 1,
-      "drink": false,
-      "drinking": false
+      "deepness": 2,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
     },
     {
-      "de": "Fake News: Lokales — Erfinde in 15 Sekunden eine absurde Lokalnachricht über diesen Raum.",
-      "en": "Fake News: local — in 15 seconds invent an absurd local news story about this room.",
+      "de": "Erzähl zwei kurze Geschichten über dein erstes Auto oder Fahrrad, eine wahr, eine erfunden. Alle zeigen auf drei, welche sie für erfunden halten. Wer falsch liegt, trinkt einen Schluck.",
+      "en": "Tell two short stories about your first car or bike, one true, one made up. On three, everyone shows which one they think is fake. Whoever is wrong drinks one sip.",
       "drunkLevel": 2,
-      "deepness": 1,
-      "drink": false,
-      "drinking": false
+      "deepness": 2,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
     },
     {
-      "de": "Fake News: Handys — Erfinde in 15 Sekunden eine absurde Falschmeldung über Smartphones.",
-      "en": "Fake News: phones — in 15 seconds invent an absurd fake headline about smartphones.",
+      "de": "Erzähl zwei kurze Geschichten über etwas, das du mal gewonnen hast, eine wahr, eine erfunden. Alle zeigen auf drei, welche sie für erfunden halten. Wer falsch liegt, trinkt einen Schluck.",
+      "en": "Tell two short stories about something you once won, one true, one made up. On three, everyone shows which one they think is fake. Whoever is wrong drinks one sip.",
       "drunkLevel": 2,
-      "deepness": 1,
-      "drink": false,
-      "drinking": false
+      "deepness": 2,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
     },
     {
-      "de": "Fake News: Haustiere — Erfinde eine absurde Schlagzeile über ein Haustier, das berühmt wird.",
-      "en": "Fake News: pets — invent an absurd headline about a pet that becomes famous.",
+      "de": "Erzähl zwei kurze Geschichten über deine Nachbarn, eine wahr, eine erfunden. Alle zeigen auf drei, welche sie für erfunden halten. Wer falsch liegt, trinkt einen Schluck.",
+      "en": "Tell two short stories about your neighbours, one true, one made up. On three, everyone shows which one they think is fake. Whoever is wrong drinks one sip.",
       "drunkLevel": 2,
-      "deepness": 1,
-      "drink": false,
-      "drinking": false
-    },
-    {
-      "de": "Fake News: Reisen — Erfinde eine absurde Falschmeldung über eine neu entdeckte Insel.",
-      "en": "Fake News: travel — invent an absurd fake headline about a newly discovered island.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": false,
-      "drinking": false
-    },
-    {
-      "de": "Fake News: Essen — Erfinde eine absurde Schlagzeile über ein neues Trend-Gericht.",
-      "en": "Fake News: food — invent an absurd headline about a new trendy dish.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": false,
-      "drinking": false
-    },
-    {
-      "de": "Fake News: Musik — Erfinde eine absurde Falschmeldung über eine Band, die es nicht gibt.",
-      "en": "Fake News: music — invent an absurd fake headline about a band that doesn't exist.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": false,
-      "drinking": false
-    },
-    {
-      "de": "Fake News: Sport — Erfinde eine absurde Schlagzeile über eine neue Sportart.",
-      "en": "Fake News: sports — invent an absurd headline about a brand-new sport.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": false,
-      "drinking": false
-    },
-    {
-      "de": "Fake News: Mode — Erfinde eine absurde Falschmeldung über einen neuen Modetrend.",
-      "en": "Fake News: fashion — invent an absurd fake headline about a new fashion trend.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": false,
-      "drinking": false
-    },
-    {
-      "de": "Fake News: Weltraum — Erfinde eine absurde Schlagzeile über eine Entdeckung im All.",
-      "en": "Fake News: space — invent an absurd headline about a discovery in space.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": false,
-      "drinking": false
-    },
-    {
-      "de": "Fake News: Nachbarschaft — Erfinde eine absurde Lokalmeldung über diese Straße.",
-      "en": "Fake News: neighborhood — invent an absurd local news story about this street.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": false,
-      "drinking": false
-    },
-    {
-      "de": "Fake News: Zukunft — Erfinde eine absurde Schlagzeile aus dem Jahr 2050.",
-      "en": "Fake News: future — invent an absurd headline from the year 2050.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": false,
-      "drinking": false
+      "deepness": 2,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
     }
   ]
 }

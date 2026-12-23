@@ -5,148 +5,94 @@
   "poolKey": "silent-task",
   "items": [
     {
-      "de": "Nicht vorlesen: Halte bis zur nächsten Karte ununterbrochen Augenkontakt mit einer Person deiner Wahl.",
-      "en": "Don't read aloud: keep eye contact with someone of your choice until the next card.",
-      "drunkLevel": 3,
-      "deepness": 3,
-      "drink": false,
-      "drinking": false
-    },
-    {
-      "de": "Nicht vorlesen: Tu bis zur nächsten Karte so, als würdest du ein wichtiges Telefonat führen, sobald jemand deinen Namen sagt.",
-      "en": "Don't read aloud: whenever someone says your name until the next card, act like you're on an important phone call.",
+      "de": "Nicht vorlesen: Bring in den nächsten drei Karten unauffällig das Wort „Ananas“ in ein Gespräch ein. Merkt es niemand, verteilst du zwei Schlucke.",
+      "en": "Don't read aloud: slip the word “pineapple” into a conversation within the next three cards. If nobody notices, hand out two sips.",
       "drunkLevel": 2,
       "deepness": 1,
-      "drink": false,
-      "drinking": false
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
     },
     {
-      "de": "Nicht vorlesen: Grinse bis zur nächsten Karte geheimnisvoll, sobald eine bestimmte Person spricht (du wählst wen).",
-      "en": "Don't read aloud: smirk mysteriously whenever a specific person speaks (you choose who) until the next card.",
+      "de": "Nicht vorlesen: Stell in den nächsten drei Karten jeder Person eine Frage, ohne dass es auffällt. Schaffst du es, verteilst du zwei Schlucke.",
+      "en": "Don't read aloud: ask every person a question within the next three cards without anyone noticing. If you manage it, hand out two sips.",
+      "drunkLevel": 2,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Nicht vorlesen: Sag bis zur übernächsten Karte zu allem, was jemand erzählt, „Ach, echt?“. Fragt jemand, warum, trinkst du einen Schluck.",
+      "en": "Don't read aloud: until the card after next, reply “Oh, really?” to everything anyone says. If someone asks why, drink one sip.",
       "drunkLevel": 2,
       "deepness": 2,
-      "drink": false,
-      "drinking": false
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
     },
     {
-      "de": "Nicht vorlesen: Verhalte dich bis zur nächsten Karte wie ein Geheimagent — flüstere, schau dich verstohlen um, wirke wichtig.",
-      "en": "Don't read aloud: act like a secret agent until the next card — whisper, glance around, look important.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": false,
-      "drinking": false
-    },
-    {
-      "de": "Nicht vorlesen: Erstarre bis zur nächsten Karte in einer Emoji-Pose, sobald jemand lacht.",
-      "en": "Don't read aloud: freeze in an emoji pose whenever someone laughs until the next card.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": false,
-      "drinking": false
-    },
-    {
-      "de": "Nicht vorlesen: Wiederhole bis zur nächsten Karte das letzte Wort jedes Satzes leise für dich.",
-      "en": "Don't read aloud: quietly repeat the last word of every sentence to yourself until the next card.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": false,
-      "drinking": false
-    },
-    {
-      "de": "Nicht vorlesen: Halte bis zur nächsten Karte die Arme verschränkt, egal was passiert.",
-      "en": "Don't read aloud: keep your arms crossed until the next card, no matter what happens.",
+      "de": "Nicht vorlesen: Trink bis zur übernächsten Karte immer gleichzeitig mit der Person rechts von dir. Merkt sie es, trinkst du einen Schluck, sonst verteilst du zwei.",
+      "en": "Don't read aloud: until the card after next, always drink at the same time as the person on your right. If they notice, drink one sip, otherwise hand out two.",
       "drunkLevel": 2,
       "deepness": 2,
-      "drink": false,
-      "drinking": false
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
     },
     {
-      "de": "Nicht vorlesen: Halte bis zur nächsten Karte ein Bein leicht angehoben, wann immer du sprichst.",
-      "en": "Don't read aloud: keep one leg slightly raised whenever you speak until the next card.",
+      "de": "Nicht vorlesen: Bring in den nächsten drei Karten jemanden dazu, „Prost“ zu sagen, ohne es selbst zu sagen. Schaffst du es, verteilst du zwei Schlucke.",
+      "en": "Don't read aloud: get someone to say “cheers” within the next three cards without saying it yourself. If you manage it, hand out two sips.",
+      "drunkLevel": 2,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Nicht vorlesen: Kopier bis zur übernächsten Karte unauffällig die Sitzhaltung einer Person deiner Wahl. Merkt sie es, trinkst du einen Schluck.",
+      "en": "Don't read aloud: until the card after next, quietly copy the posture of someone of your choice. If they notice, drink one sip.",
+      "drunkLevel": 2,
+      "deepness": 2,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Nicht vorlesen: Erzähl in den nächsten drei Karten eine kleine erfundene Geschichte über dich, so dass alle sie glauben. Zum Schluss löst du auf. Hat es jemand gemerkt, trinkst du zwei Schlucke, sonst verteilst du zwei.",
+      "en": "Don't read aloud: within the next three cards, tell a small made-up story about yourself that everyone believes. Reveal it at the end. If anyone saw through it, drink two sips, otherwise hand out two.",
       "drunkLevel": 3,
       "deepness": 2,
-      "drink": false,
-      "drinking": false
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
     },
     {
-      "de": "Nicht vorlesen: Zwinkere bis zur nächsten Karte jedem zu, der deinen Namen sagt.",
-      "en": "Don't read aloud: wink at anyone who says your name until the next card.",
+      "de": "Nicht vorlesen: Benutz bis zur übernächsten Karte drei Wörter, die du sonst nie sagst. Errät danach jemand eins davon, trinkst du einen Schluck.",
+      "en": "Don't read aloud: until the card after next, use three words you would never normally say. If someone can name one of them afterwards, drink one sip.",
       "drunkLevel": 2,
-      "deepness": 2,
-      "drink": false,
-      "drinking": false
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
     },
     {
-      "de": "Nicht vorlesen: Halte bis zur nächsten Karte deine Hand auf dem Herzen, wenn du zustimmst.",
-      "en": "Don't read aloud: hold your hand over your heart whenever you agree with something until the next card.",
+      "de": "Nicht vorlesen: Lenk das Gespräch in den nächsten drei Karten auf das Thema Urlaub. Schaffst du es unauffällig, verteilst du zwei Schlucke.",
+      "en": "Don't read aloud: steer the conversation to holidays within the next three cards. If you manage it subtly, hand out two sips.",
       "drunkLevel": 2,
-      "deepness": 2,
-      "drink": false,
-      "drinking": false
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
     },
     {
-      "de": "Nicht vorlesen: Tippe bis zur nächsten Karte dreimal auf den Tisch, bevor du trinkst.",
-      "en": "Don't read aloud: tap the table three times before drinking, until the next card.",
+      "de": "Nicht vorlesen: Mach in den nächsten drei Karten jeder Person ein ehrliches Kompliment, ohne dass es auffällt. Schaffst du es, verteilst du zwei Schlucke.",
+      "en": "Don't read aloud: give every person an honest compliment within the next three cards without it standing out. If you manage it, hand out two sips.",
       "drunkLevel": 2,
       "deepness": 2,
-      "drink": false,
-      "drinking": false
-    },
-    {
-      "de": "Nicht vorlesen: Zwinkere bis zur nächsten Karte jedem zu, der ein bestimmtes Wort sagt.",
-      "en": "Don't read aloud: wink at anyone who says a specific word until the next card.",
-      "drunkLevel": 2,
-      "deepness": 2,
-      "drink": false,
-      "drinking": false
-    },
-    {
-      "de": "Nicht vorlesen: Nicke bis zur nächsten Karte zu allem, was gesagt wird.",
-      "en": "Don't read aloud: nod to everything said until the next card.",
-      "drunkLevel": 2,
-      "deepness": 2,
-      "drink": false,
-      "drinking": false
-    },
-    {
-      "de": "Nicht vorlesen: Sprich bis zur nächsten Karte nur im Flüsterton.",
-      "en": "Don't read aloud: speak only in a whisper until the next card.",
-      "drunkLevel": 2,
-      "deepness": 2,
-      "drink": false,
-      "drinking": false
-    },
-    {
-      "de": "Nicht vorlesen: Halte bis zur nächsten Karte die Hände gefaltet.",
-      "en": "Don't read aloud: keep your hands folded until the next card.",
-      "drunkLevel": 2,
-      "deepness": 2,
-      "drink": false,
-      "drinking": false
-    },
-    {
-      "de": "Nicht vorlesen: Lächle bis zur nächsten Karte bei allem, was du hörst.",
-      "en": "Don't read aloud: smile at everything you hear until the next card.",
-      "drunkLevel": 2,
-      "deepness": 2,
-      "drink": false,
-      "drinking": false
-    },
-    {
-      "de": "Nicht vorlesen: Berühre bis zur nächsten Karte bei jedem Schluck kurz den Tisch.",
-      "en": "Don't read aloud: briefly touch the table with every sip until the next card.",
-      "drunkLevel": 2,
-      "deepness": 2,
-      "drink": false,
-      "drinking": false
-    },
-    {
-      "de": "Nicht vorlesen: Halte bis zur nächsten Karte die Füße nebeneinander, egal wie du sitzt.",
-      "en": "Don't read aloud: keep your feet together no matter how you sit, until the next card.",
-      "drunkLevel": 2,
-      "deepness": 2,
-      "drink": false,
-      "drinking": false
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
     }
   ]
 }

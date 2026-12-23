@@ -5,164 +5,148 @@
   "poolKey": "explain",
   "items": [
     {
-      "de": "Erklären: Random Item — Erkläre einen zufälligen Gegenstand in Reichweite, als wäre er außerirdische Technologie.",
-      "en": "Explain: random item — explain a random object within reach as if it were alien technology.",
+      "de": "Erkläre den Begriff „Flughafen“, ohne „Flugzeug“, „fliegen“ oder „Urlaub“ zu sagen. Errät ihn jemand in 30 Sekunden, verteilt ihr beide einen Schluck. Sonst trinkst du einen.",
+      "en": "Explain the word “airport” without saying “plane”, “fly” or “holiday”. If someone guesses it within 30 seconds, you both hand out one sip. Otherwise you drink one.",
       "drunkLevel": 2,
       "deepness": 1,
-      "drink": false,
-      "drinking": false
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
     },
     {
-      "de": "Erklären: Worst Job — Erkläre den schlimmsten denkbaren Job, den du dir vorstellen kannst, in 20 Sekunden.",
-      "en": "Explain: worst job — describe the worst possible job you can imagine in 20 seconds.",
+      "de": "Erkläre den Begriff „Kater“, ohne „Katze“, „Kopfschmerzen“ oder „Alkohol“ zu sagen. Errät ihn jemand in 30 Sekunden, verteilt ihr beide einen Schluck. Sonst trinkst du einen.",
+      "en": "Explain the word “hangover” without saying “head”, “morning” or “alcohol”. If someone guesses it within 30 seconds, you both hand out one sip. Otherwise you drink one.",
       "drunkLevel": 2,
       "deepness": 1,
-      "drink": false,
-      "drinking": false
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
     },
     {
-      "de": "Erklären: Dating-Phrase — Erkläre einer außerirdischen Person, was eine typische Dating-App-Nachricht bedeutet.",
-      "en": "Explain: dating phrase — explain to an alien what a typical dating-app message actually means.",
-      "drunkLevel": 2,
-      "deepness": 2,
-      "drink": false,
-      "drinking": false
-    },
-    {
-      "de": "Erklären: Trend-Alarm — Erkläre einen aktuellen Internet-Trend jemandem, der seit 10 Jahren offline ist.",
-      "en": "Explain: trend alert — explain a current internet trend to someone who has been offline for 10 years.",
+      "de": "Erkläre den Begriff „Bierdeckel“, ohne „Bier“, „Glas“ oder „Pappe“ zu sagen. Errät ihn jemand in 30 Sekunden, verteilt ihr beide einen Schluck. Sonst trinkst du einen.",
+      "en": "Explain the word “coaster” without saying “beer”, “glass” or “cardboard”. If someone guesses it within 30 seconds, you both hand out one sip. Otherwise you drink one.",
       "drunkLevel": 2,
       "deepness": 1,
-      "drink": false,
-      "drinking": false
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
     },
     {
-      "de": "Erklären: Chaos-Rezept — Erkläre ein Rezept für ein Gericht, das aus drei zufällig genannten Zutaten der Runde besteht.",
-      "en": "Explain: chaos recipe — explain a recipe for a dish made from three random ingredients called out by the group.",
+      "de": "Erkläre den Begriff „Spätkauf“, ohne „Kiosk“, „Laden“ oder „nachts“ zu sagen. Errät ihn jemand in 30 Sekunden, verteilt ihr beide einen Schluck. Sonst trinkst du einen.",
+      "en": "Explain the word “corner shop” without saying “kiosk”, “shop” or “night”. If someone guesses it within 30 seconds, you both hand out one sip. Otherwise you drink one.",
       "drunkLevel": 2,
       "deepness": 1,
-      "drink": false,
-      "drinking": false
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
     },
     {
-      "de": "Erklären: Türklinke — Erkläre eine Türklinke, als wärst du ein Alien, das sie zum ersten Mal sieht.",
-      "en": "Explain: door handle — explain a door handle as if you were an alien seeing it for the first time.",
+      "de": "Erkläre den Begriff „Hochzeit“, ohne „heiraten“, „Braut“ oder „Ring“ zu sagen. Errät ihn jemand in 30 Sekunden, verteilt ihr beide einen Schluck. Sonst trinkst du einen.",
+      "en": "Explain the word “wedding” without saying “marry”, “bride” or “ring”. If someone guesses it within 30 seconds, you both hand out one sip. Otherwise you drink one.",
       "drunkLevel": 2,
       "deepness": 1,
-      "drink": false,
-      "drinking": false
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
     },
     {
-      "de": "Erklären: Handy — Erkläre ein Handy einem imaginären Publikum aus dem Mittelalter.",
-      "en": "Explain: phone — explain a phone to an imaginary audience from medieval times.",
+      "de": "Erkläre den Begriff „Zahnbürste“, ohne „Zähne“, „putzen“ oder „Bad“ zu sagen. Errät ihn jemand in 30 Sekunden, verteilt ihr beide einen Schluck. Sonst trinkst du einen.",
+      "en": "Explain the word “toothbrush” without saying “teeth”, “brush” or “bathroom”. If someone guesses it within 30 seconds, you both hand out one sip. Otherwise you drink one.",
       "drunkLevel": 2,
       "deepness": 1,
-      "drink": false,
-      "drinking": false
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
     },
     {
-      "de": "Erklären: Getränk — Erkläre dein Getränk, als wäre es ein Zaubertrank mit besonderen Kräften.",
-      "en": "Explain: drink — explain your drink as if it were a magic potion with special powers.",
+      "de": "Erkläre den Begriff „Ferienwohnung“, ohne „Urlaub“, „mieten“ oder „Hotel“ zu sagen. Errät ihn jemand in 30 Sekunden, verteilt ihr beide einen Schluck. Sonst trinkst du einen.",
+      "en": "Explain the word “holiday flat” without saying “holiday”, “rent” or “hotel”. If someone guesses it within 30 seconds, you both hand out one sip. Otherwise you drink one.",
       "drunkLevel": 2,
       "deepness": 1,
-      "drink": false,
-      "drinking": false
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
     },
     {
-      "de": "Erklären: Sitzmöbel — Erkläre einen Stuhl im Raum, als wäre er ein Kunstwerk in einem Museum.",
-      "en": "Explain: chair — explain a chair in the room as if it were an artwork in a museum.",
+      "de": "Erkläre den Begriff „Fernbedienung“, ohne „Fernseher“, „Knopf“ oder „Sofa“ zu sagen. Errät ihn jemand in 30 Sekunden, verteilt ihr beide einen Schluck. Sonst trinkst du einen.",
+      "en": "Explain the word “remote control” without saying “TV”, “button” or “sofa”. If someone guesses it within 30 seconds, you both hand out one sip. Otherwise you drink one.",
       "drunkLevel": 2,
       "deepness": 1,
-      "drink": false,
-      "drinking": false
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
     },
     {
-      "de": "Erklären: Uhr — Erkläre eine Uhr, als hättest du gerade das Konzept von Zeit entdeckt.",
-      "en": "Explain: clock — explain a clock as if you just discovered the concept of time.",
+      "de": "Erkläre den Begriff „Geburtstag“, ohne „Kuchen“, „Geschenk“ oder „Jahr“ zu sagen. Errät ihn jemand in 30 Sekunden, verteilt ihr beide einen Schluck. Sonst trinkst du einen.",
+      "en": "Explain the word “birthday” without saying “cake”, “present” or “year”. If someone guesses it within 30 seconds, you both hand out one sip. Otherwise you drink one.",
       "drunkLevel": 2,
       "deepness": 1,
-      "drink": false,
-      "drinking": false
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
     },
     {
-      "de": "Erklären: Regenschirm — Erkläre einen Regenschirm, als wärst du ein Alien, das ihn zum ersten Mal sieht.",
-      "en": "Explain: umbrella — explain an umbrella as if you were an alien seeing it for the first time.",
+      "de": "Erkläre den Begriff „Regenschirm“, ohne „Regen“, „nass“ oder „aufspannen“ zu sagen. Errät ihn jemand in 30 Sekunden, verteilt ihr beide einen Schluck. Sonst trinkst du einen.",
+      "en": "Explain the word “umbrella” without saying “rain”, “wet” or “open”. If someone guesses it within 30 seconds, you both hand out one sip. Otherwise you drink one.",
       "drunkLevel": 2,
       "deepness": 1,
-      "drink": false,
-      "drinking": false
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
     },
     {
-      "de": "Erklären: Wecker — Erkläre einen Wecker jemandem, der noch nie geschlafen hat.",
-      "en": "Explain: alarm clock — explain an alarm clock to someone who has never slept.",
+      "de": "Erkläre den Begriff „Sonnenbrille“, ohne „Sonne“, „Augen“ oder „Sommer“ zu sagen. Errät ihn jemand in 30 Sekunden, verteilt ihr beide einen Schluck. Sonst trinkst du einen.",
+      "en": "Explain the word “sunglasses” without saying “sun”, “eyes” or “summer”. If someone guesses it within 30 seconds, you both hand out one sip. Otherwise you drink one.",
       "drunkLevel": 2,
       "deepness": 1,
-      "drink": false,
-      "drinking": false
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
     },
     {
-      "de": "Erklären: Kalender — Erkläre einen Kalender, als wäre Zeit ein neues Konzept für dich.",
-      "en": "Explain: calendar — explain a calendar as if time were a brand-new concept to you.",
+      "de": "Erkläre den Begriff „Lieferdienst“, ohne „Essen“, „bestellen“ oder „Fahrrad“ zu sagen. Errät ihn jemand in 30 Sekunden, verteilt ihr beide einen Schluck. Sonst trinkst du einen.",
+      "en": "Explain the word “food delivery” without saying “food”, “order” or “bike”. If someone guesses it within 30 seconds, you both hand out one sip. Otherwise you drink one.",
       "drunkLevel": 2,
       "deepness": 1,
-      "drink": false,
-      "drinking": false
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
     },
     {
-      "de": "Erklären: Kopfhörer — Erkläre Kopfhörer einem imaginären Publikum aus dem Mittelalter.",
-      "en": "Explain: headphones — explain headphones to an imaginary medieval audience.",
+      "de": "Erkläre den Begriff „Wecker“, ohne „aufstehen“, „klingeln“ oder „morgens“ zu sagen. Errät ihn jemand in 30 Sekunden, verteilt ihr beide einen Schluck. Sonst trinkst du einen.",
+      "en": "Explain the word “alarm clock” without saying “wake”, “ring” or “morning”. If someone guesses it within 30 seconds, you both hand out one sip. Otherwise you drink one.",
       "drunkLevel": 2,
       "deepness": 1,
-      "drink": false,
-      "drinking": false
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
     },
     {
-      "de": "Erklären: Spiegel — Erkläre einen Spiegel, als hättest du dein eigenes Gesicht noch nie gesehen.",
-      "en": "Explain: mirror — explain a mirror as if you'd never seen your own face before.",
+      "de": "Erkläre den Begriff „Fußball“, ohne „Tor“, „Ball“ oder „Spiel“ zu sagen. Errät ihn jemand in 30 Sekunden, verteilt ihr beide einen Schluck. Sonst trinkst du einen.",
+      "en": "Explain the word “football” without saying “goal”, “ball” or “match”. If someone guesses it within 30 seconds, you both hand out one sip. Otherwise you drink one.",
       "drunkLevel": 2,
       "deepness": 1,
-      "drink": false,
-      "drinking": false
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
     },
     {
-      "de": "Erklären: Kreditkarte — Erkläre eine Kreditkarte, als wäre sie magisches Papier.",
-      "en": "Explain: credit card — explain a credit card as if it were magic paper.",
+      "de": "Erkläre den Begriff „Karaoke“, ohne „singen“, „Lied“ oder „Mikrofon“ zu sagen. Errät ihn jemand in 30 Sekunden, verteilt ihr beide einen Schluck. Sonst trinkst du einen.",
+      "en": "Explain the word “karaoke” without saying “sing”, “song” or “microphone”. If someone guesses it within 30 seconds, you both hand out one sip. Otherwise you drink one.",
       "drunkLevel": 2,
       "deepness": 1,
-      "drink": false,
-      "drinking": false
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
     },
     {
-      "de": "Erklären: Fahrstuhl — Erkläre einen Fahrstuhl, als wäre er ein Zauberkasten.",
-      "en": "Explain: elevator — explain an elevator as if it were a magic box.",
+      "de": "Erkläre den Begriff „Tinder“, ohne „Dating“, „App“ oder „wischen“ zu sagen. Errät ihn jemand in 30 Sekunden, verteilt ihr beide einen Schluck. Sonst trinkst du einen.",
+      "en": "Explain the word “Tinder” without saying “dating”, “app” or “swipe”. If someone guesses it within 30 seconds, you both hand out one sip. Otherwise you drink one.",
       "drunkLevel": 2,
       "deepness": 1,
-      "drink": false,
-      "drinking": false
-    },
-    {
-      "de": "Erklären: Schuhe — Erkläre Schuhe jemandem, der noch nie gelaufen ist.",
-      "en": "Explain: shoes — explain shoes to someone who has never walked.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": false,
-      "drinking": false
-    },
-    {
-      "de": "Erklären: Regenbogen — Erkläre einen Regenbogen als wissenschaftliches Wunder, mit vollem Ernst.",
-      "en": "Explain: rainbow — explain a rainbow as a scientific miracle, with full seriousness.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": false,
-      "drinking": false
-    },
-    {
-      "de": "Erklären: Kissen — Erkläre ein Kissen, als wäre es ein hochtechnisches Gerät.",
-      "en": "Explain: pillow — explain a pillow as if it were high-tech equipment.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": false,
-      "drinking": false
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
     }
   ]
 }

@@ -5,164 +5,112 @@
   "poolKey": "pantomime-solo",
   "items": [
     {
-      "de": "Solo Mime: Superheld — Stelle 15 Sekunden lang pantomimisch einen erfundenen Superhelden samt Superkraft dar, Runde rät.",
-      "en": "Solo mime: superhero — mime a made-up superhero and their power for 15 seconds, group guesses.",
+      "de": "Stell ohne Worte einen Film deiner Wahl dar. Wer es zuerst errät, verteilt zwei Schlucke. Errät es niemand in einer Minute, trinkst du zwei.",
+      "en": "Act out a film of your choice without words. Whoever guesses it first hands out two sips. If nobody gets it within a minute, you drink two.",
       "drunkLevel": 2,
       "deepness": 1,
-      "drink": false,
-      "drinking": false
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
     },
     {
-      "de": "Solo Mime: Alltagsfail — Stelle pantomimisch ein alltägliches Missgeschick dar, Runde rät was passiert ist.",
-      "en": "Solo mime: everyday fail — mime an everyday mishap, group guesses what happened.",
+      "de": "Stell ohne Worte einen Beruf deiner Wahl dar. Wer es zuerst errät, verteilt zwei Schlucke. Errät es niemand in einer Minute, trinkst du zwei.",
+      "en": "Act out a job of your choice without words. Whoever guesses it first hands out two sips. If nobody gets it within a minute, you drink two.",
       "drunkLevel": 2,
       "deepness": 1,
-      "drink": false,
-      "drinking": false
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
     },
     {
-      "de": "Solo Mime: Tierfusion — Stelle pantomimisch ein Fantasietier aus zwei echten Tieren dar, Runde rät beide Tiere.",
-      "en": "Solo mime: animal fusion — mime a fantasy animal combining two real animals, group guesses both.",
+      "de": "Stell ohne Worte eine Sportart deiner Wahl dar. Wer es zuerst errät, verteilt zwei Schlucke. Errät es niemand in einer Minute, trinkst du zwei.",
+      "en": "Act out a sport of your choice without words. Whoever guesses it first hands out two sips. If nobody gets it within a minute, you drink two.",
       "drunkLevel": 2,
       "deepness": 1,
-      "drink": false,
-      "drinking": false
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
     },
     {
-      "de": "Solo Mime: Party-DJ — Stelle 15 Sekunden lang pantomimisch einen übertriebenen Party-DJ dar.",
-      "en": "Solo mime: party DJ — mime an over-the-top party DJ for 15 seconds.",
+      "de": "Stell ohne Worte ein Tier deiner Wahl dar. Wer es zuerst errät, verteilt zwei Schlucke. Errät es niemand in einer Minute, trinkst du zwei.",
+      "en": "Act out an animal of your choice without words. Whoever guesses it first hands out two sips. If nobody gets it within a minute, you drink two.",
       "drunkLevel": 2,
       "deepness": 1,
-      "drink": false,
-      "drinking": false
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
     },
     {
-      "de": "Solo Mime: Futuristischer Alltag — Stelle pantomimisch eine ganz normale Alltagstätigkeit dar, aber wie im Jahr 2150.",
-      "en": "Solo mime: futuristic routine — mime a completely normal daily task, but as if it were the year 2150.",
+      "de": "Stell ohne Worte ein Lied deiner Wahl dar. Wer es zuerst errät, verteilt zwei Schlucke. Errät es niemand in einer Minute, trinkst du zwei.",
+      "en": "Act out a song of your choice without words. Whoever guesses it first hands out two sips. If nobody gets it within a minute, you drink two.",
       "drunkLevel": 2,
       "deepness": 1,
-      "drink": false,
-      "drinking": false
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
     },
     {
-      "de": "Solo Mime: Roboter-Kellner — Stelle 15 Sekunden lang einen Roboter dar, der Getränke serviert, Runde rät.",
-      "en": "Solo mime: robot waiter — mime a robot serving drinks for 15 seconds, group guesses.",
+      "de": "Stell ohne Worte eine bekannte Person deiner Wahl dar. Wer es zuerst errät, verteilt zwei Schlucke. Errät es niemand in einer Minute, trinkst du zwei.",
+      "en": "Act out a famous person of your choice without words. Whoever guesses it first hands out two sips. If nobody gets it within a minute, you drink two.",
       "drunkLevel": 2,
       "deepness": 1,
-      "drink": false,
-      "drinking": false
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
     },
     {
-      "de": "Solo Mime: Verlorener Tourist — Stelle 15 Sekunden lang eine verlorene Touristin oder einen verlorenen Touristen dar, Runde rät den Ort.",
-      "en": "Solo mime: lost tourist — mime a lost tourist for 15 seconds, group guesses the location.",
+      "de": "Stell ohne Worte eine Serie deiner Wahl dar. Wer es zuerst errät, verteilt zwei Schlucke. Errät es niemand in einer Minute, trinkst du zwei.",
+      "en": "Act out a TV series of your choice without words. Whoever guesses it first hands out two sips. If nobody gets it within a minute, you drink two.",
       "drunkLevel": 2,
       "deepness": 1,
-      "drink": false,
-      "drinking": false
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
     },
     {
-      "de": "Solo Mime: Geheimagent — Stelle 15 Sekunden lang einen Geheimagenten im Einsatz dar, Runde rät die Mission.",
-      "en": "Solo mime: secret agent — mime a secret agent on a mission for 15 seconds, group guesses the mission.",
+      "de": "Stell ohne Worte ein Land deiner Wahl dar. Wer es zuerst errät, verteilt zwei Schlucke. Errät es niemand in einer Minute, trinkst du zwei.",
+      "en": "Act out a country of your choice without words. Whoever guesses it first hands out two sips. If nobody gets it within a minute, you drink two.",
       "drunkLevel": 2,
       "deepness": 1,
-      "drink": false,
-      "drinking": false
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
     },
     {
-      "de": "Solo Mime: Wettervorhersage — Stelle 15 Sekunden lang eine Wettervorhersage pantomimisch dar, Runde rät das Wetter.",
-      "en": "Solo mime: weather forecast — mime a weather forecast for 15 seconds, group guesses the weather.",
+      "de": "Stell ohne Worte eine Sehenswürdigkeit deiner Wahl dar. Wer es zuerst errät, verteilt zwei Schlucke. Errät es niemand in einer Minute, trinkst du zwei.",
+      "en": "Act out a famous sight of your choice without words. Whoever guesses it first hands out two sips. If nobody gets it within a minute, you drink two.",
       "drunkLevel": 2,
       "deepness": 1,
-      "drink": false,
-      "drinking": false
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
     },
     {
-      "de": "Solo Mime: Berühmtheit — Stelle 15 Sekunden lang eine berühmte Person dar, Runde rät wer.",
-      "en": "Solo mime: celebrity — mime a famous person for 15 seconds, group guesses who.",
+      "de": "Stell ohne Worte ein Märchen deiner Wahl dar. Wer es zuerst errät, verteilt zwei Schlucke. Errät es niemand in einer Minute, trinkst du zwei.",
+      "en": "Act out a fairy tale of your choice without words. Whoever guesses it first hands out two sips. If nobody gets it within a minute, you drink two.",
       "drunkLevel": 2,
       "deepness": 1,
-      "drink": false,
-      "drinking": false
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
     },
     {
-      "de": "Solo Mime: Detektiv — Stelle 15 Sekunden lang einen Detektiv bei der Arbeit dar, Runde rät den Fall.",
-      "en": "Solo mime: detective — mime a detective at work for 15 seconds, group guesses the case.",
+      "de": "Stell ohne Worte ein Gericht deiner Wahl dar. Wer es zuerst errät, verteilt zwei Schlucke. Errät es niemand in einer Minute, trinkst du zwei.",
+      "en": "Act out a dish of your choice without words. Whoever guesses it first hands out two sips. If nobody gets it within a minute, you drink two.",
       "drunkLevel": 2,
       "deepness": 1,
-      "drink": false,
-      "drinking": false
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
     },
     {
-      "de": "Solo Mime: Astronaut — Stelle 15 Sekunden lang einen Astronauten im All dar, Runde rät die Tätigkeit.",
-      "en": "Solo mime: astronaut — mime an astronaut in space for 15 seconds, group guesses the activity.",
+      "de": "Stell ohne Worte ein Haushaltsgerät deiner Wahl dar. Wer es zuerst errät, verteilt zwei Schlucke. Errät es niemand in einer Minute, trinkst du zwei.",
+      "en": "Act out a household appliance of your choice without words. Whoever guesses it first hands out two sips. If nobody gets it within a minute, you drink two.",
       "drunkLevel": 2,
       "deepness": 1,
-      "drink": false,
-      "drinking": false
-    },
-    {
-      "de": "Solo Mime: Koch — Stelle 15 Sekunden lang einen gestressten Koch dar, Runde rät das Gericht.",
-      "en": "Solo mime: chef — mime a stressed-out chef for 15 seconds, group guesses the dish.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": false,
-      "drinking": false
-    },
-    {
-      "de": "Solo Mime: Zauberer — Stelle 15 Sekunden lang einen Zauberer bei einem Trick dar, Runde rät den Trick.",
-      "en": "Solo mime: magician — mime a magician performing a trick for 15 seconds, group guesses the trick.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": false,
-      "drinking": false
-    },
-    {
-      "de": "Solo Mime: Pilot — Stelle 15 Sekunden lang einen Piloten beim Landen dar, Runde rät die Situation.",
-      "en": "Solo mime: pilot — mime a pilot landing a plane for 15 seconds, group guesses the situation.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": false,
-      "drinking": false
-    },
-    {
-      "de": "Solo Mime: Gärtner*in — Stelle 15 Sekunden lang eine Person beim Gärtnern dar, Runde rät die Pflanze.",
-      "en": "Solo mime: gardener — mime someone gardening for 15 seconds, group guesses the plant.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": false,
-      "drinking": false
-    },
-    {
-      "de": "Solo Mime: Feuerwehr — Stelle 15 Sekunden lang einen Feuerwehreinsatz dar, Runde rät die Situation.",
-      "en": "Solo mime: firefighter — mime a firefighting scene for 15 seconds, group guesses the situation.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": false,
-      "drinking": false
-    },
-    {
-      "de": "Solo Mime: Museumsführung — Stelle 15 Sekunden lang eine Museumsführung dar, Runde rät das Exponat.",
-      "en": "Solo mime: museum tour — mime a museum tour for 15 seconds, group guesses the exhibit.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": false,
-      "drinking": false
-    },
-    {
-      "de": "Solo Mime: Bäcker*in — Stelle 15 Sekunden lang eine Backszene dar, Runde rät das Gebäck.",
-      "en": "Solo mime: baker — mime a baking scene for 15 seconds, group guesses the baked good.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": false,
-      "drinking": false
-    },
-    {
-      "de": "Solo Mime: Filmregie — Stelle 15 Sekunden lang eine Filmregie-Szene dar, Runde rät das Genre.",
-      "en": "Solo mime: film directing — mime a film-directing scene for 15 seconds, group guesses the genre.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": false,
-      "drinking": false
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
     }
   ]
 }

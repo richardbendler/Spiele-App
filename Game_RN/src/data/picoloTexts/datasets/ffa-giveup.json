@@ -5,113 +5,82 @@
   "poolKey": "ffa-giveup",
   "items": [
     {
-      "de": "Plank-Contest: Alle gehen sofort in die Plank. Wer zuerst absetzt, trinkt 3 Schlucke.",
-      "en": "Plank contest: everyone goes into a plank now. First person to drop drinks 3 sips.",
+      "de": "Alle halten ihr Glas mit ausgestrecktem Arm. Wer den Arm zuerst senkt, trinkt zwei Schlucke.",
+      "en": "Everyone holds their glass at arm's length. Whoever lowers their arm first drinks two sips.",
       "drunkLevel": 4,
+      "deepness": 1,
       "drink": true,
       "drinking": true,
       "manual_approval": 0
     },
     {
-      "de": "Arme nach vorne strecken. Wer zuerst wackelt oder senkt, trinkt 2 Schlucke.",
-      "en": "Hold both arms out straight. First to wobble or lower them drinks 2 sips.",
+      "de": "Alle stehen auf einem Bein. Wer zuerst den Boden berührt, trinkt zwei Schlucke.",
+      "en": "Everyone stands on one leg. Whoever touches the floor first drinks two sips.",
       "drunkLevel": 4,
+      "deepness": 1,
       "drink": true,
       "drinking": true,
       "manual_approval": 0
     },
     {
-      "de": "Wer hält länger einen imaginären Flamingo-Stand? Erste Person, die den Boden berührt, trinkt 3 Schlucke.",
-      "en": "Who can hold an imaginary flamingo pose the longest? First foot that touches down drinks 3 sips.",
-      "drunkLevel": 4,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Finger-Sprint: Alle trommeln mit zwei Fingern auf dem Tisch. Erste Person, die stoppt, trinkt 2 Schlucke.",
-      "en": "Finger sprint: everyone drums two fingers on the table. First person to stop drinks 2 sips.",
+      "de": "Alle schauen sich ernst an. Wer zuerst lacht, trinkt zwei Schlucke.",
+      "en": "Everyone keeps a straight face. Whoever laughs first drinks two sips.",
       "drunkLevel": 3,
+      "deepness": 1,
       "drink": true,
       "drinking": true,
       "manual_approval": 0
     },
     {
-      "de": "Stillstand-Contest: Alle bleiben regungslos stehen. Wer sich zuerst bewegt, trinkt 3 Schlucke.",
-      "en": "Freeze contest: everyone stands motionless. First to move drinks 3 sips.",
+      "de": "Alle halten eine Hand flach über den Tisch, ohne ihn zu berühren. Wer zuerst aufgibt oder den Tisch berührt, trinkt zwei Schlucke.",
+      "en": "Everyone holds a hand flat above the table without touching it. Whoever gives up or touches the table first drinks two sips.",
       "drunkLevel": 4,
+      "deepness": 1,
       "drink": true,
       "drinking": true,
       "manual_approval": 0
     },
     {
-      "de": "Ernst-Contest: Alle versuchen, nicht zu lachen. Wer zuerst lacht, trinkt 3 Schlucke.",
-      "en": "Serious-face contest: everyone tries not to laugh. First to laugh drinks 3 sips.",
+      "de": "Alle gehen in die Hocke. Wer zuerst aufsteht, trinkt zwei Schlucke.",
+      "en": "Everyone squats down. Whoever stands up first drinks two sips.",
       "drunkLevel": 4,
+      "deepness": 1,
       "drink": true,
       "drinking": true,
       "manual_approval": 0
     },
     {
-      "de": "Blinzel-Contest: Alle starren sich an, ohne zu blinzeln. Wer zuerst blinzelt, trinkt 3 Schlucke.",
-      "en": "Staring contest: everyone stares without blinking. First to blink drinks 3 sips.",
+      "de": "Alle summen denselben Ton. Wer zuerst Luft holen muss, trinkt zwei Schlucke.",
+      "en": "Everyone hums the same note. Whoever has to take a breath first drinks two sips.",
       "drunkLevel": 4,
+      "deepness": 1,
       "drink": true,
       "drinking": true,
       "manual_approval": 0
     },
     {
-      "de": "Grimassen-Contest: Alle schneiden die schlimmste Grimasse. Wer zuerst lacht, trinkt 3 Schlucke.",
-      "en": "Grimace contest: everyone pulls their worst face. First to laugh drinks 3 sips.",
+      "de": "Alle balancieren einen Bierdeckel auf dem Handrücken. Wem er zuerst runterfällt, trinkt zwei Schlucke.",
+      "en": "Everyone balances a coaster on the back of their hand. Whoever drops it first drinks two sips.",
       "drunkLevel": 4,
+      "deepness": 1,
       "drink": true,
       "drinking": true,
       "manual_approval": 0
     },
     {
-      "de": "Balance-Contest: Alle stehen auf einem Bein. Wer zuerst umfällt, trinkt 3 Schlucke.",
-      "en": "Balance contest: everyone stands on one leg. First to fall drinks 3 sips.",
+      "de": "Ab jetzt sagt niemand mehr etwas. Wer zuerst spricht, trinkt zwei Schlucke.",
+      "en": "From now on nobody speaks. Whoever talks first drinks two sips.",
       "drunkLevel": 4,
+      "deepness": 1,
       "drink": true,
       "drinking": true,
       "manual_approval": 0
     },
     {
-      "de": "Sitzstreik: Alle sitzen so unbequem wie möglich. Wer zuerst umsitzt, trinkt 3 Schlucke.",
-      "en": "Sit-in: everyone sits as uncomfortably as possible. First to shift drinks 3 sips.",
+      "de": "Alle legen ihr Handy mit dem Bildschirm nach unten auf den Tisch. Wer es als Erstes wieder anfasst, trinkt drei Schlucke. Das Spiel-Handy zählt nicht.",
+      "en": "Everyone puts their phone face down on the table. Whoever touches theirs first drinks three sips. The game phone does not count.",
       "drunkLevel": 4,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Zungenbrecher-Marathon: Alle sagen denselben Zungenbrecher immer wieder. Wer zuerst patzt, trinkt 3 Schlucke.",
-      "en": "Tongue-twister marathon: everyone repeats the same twister. First to slip drinks 3 sips.",
-      "drunkLevel": 4,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Lächel-Contest: Alle lächeln so breit wie möglich. Wer zuerst aufhört, trinkt 3 Schlucke.",
-      "en": "Smile contest: everyone smiles as wide as possible. First to stop drinks 3 sips.",
-      "drunkLevel": 4,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Klatsch-Contest: Alle klatschen im gleichen Takt. Wer zuerst aus dem Takt fällt, trinkt 3 Schlucke.",
-      "en": "Clap contest: everyone claps in the same rhythm. First to lose the beat drinks 3 sips.",
-      "drunkLevel": 4,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Still-Contest: Alle bleiben so lange wie möglich stumm. Wer zuerst spricht, trinkt 3 Schlucke.",
-      "en": "Silence contest: everyone stays silent as long as possible. First to speak drinks 3 sips.",
-      "drunkLevel": 4,
+      "deepness": 1,
       "drink": true,
       "drinking": true,
       "manual_approval": 0

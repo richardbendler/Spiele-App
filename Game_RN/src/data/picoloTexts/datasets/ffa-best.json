@@ -5,113 +5,91 @@
   "poolKey": "ffa-best",
   "items": [
     {
-      "de": "Wer pitcht die absurdeste Fake-Werbung für ein Getränk? Beste Person verteilt 3 Schlucke.",
-      "en": "Who can pitch the most absurd fake commercial for a drink? Winner hands out 3 sips.",
+      "de": "Wer kann am längsten einen Ton halten? Alle gleichzeitig. Wer zuletzt noch summt, verteilt drei Schlucke.",
+      "en": "Who can hold a note the longest? Everyone at once. The last one humming hands out three sips.",
       "drunkLevel": 4,
+      "deepness": 1,
       "drink": true,
       "drinking": true,
       "manual_approval": 0
     },
     {
-      "de": "Baut in 45 Sekunden eine Statue aus allem, was auf dem Tisch liegt. Stabilste Skulptur verteilt 4 Schlucke.",
-      "en": "Build a statue in 45 seconds using whatever is on the table. The most stable creation hands out 4 sips.",
+      "de": "Wer stapelt in 30 Sekunden den höchsten Turm aus Bierdeckeln? Wer gewinnt, verteilt drei Schlucke.",
+      "en": "Who can stack the tallest coaster tower in 30 seconds? The winner hands out three sips.",
       "drunkLevel": 4,
+      "deepness": 1,
       "drink": true,
       "drinking": true,
       "manual_approval": 0
     },
     {
-      "de": "Wer in 20 Sekunden den besten neuen Team-Namen inklusive Logo pantomimisch darstellt, verteilt 3 Schlucke.",
-      "en": "Whoever invents and pantomimes the best new team name plus logo in 20 seconds hands out 3 sips.",
-      "drunkLevel": 5,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Wer den kreativsten Party-Lifehack präsentiert, darf 4 Schlucke an beliebige Leute vergeben.",
-      "en": "Whoever presents the most creative party life hack gets to hand out 4 sips to anyone.",
-      "drunkLevel": 5,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Wer erfindet die beste Ausrede für ein imaginäres Zuspätkommen? Beste Person verteilt 3 Schlucke.",
-      "en": "Who invents the best excuse for an imaginary late arrival? Winner hands out 3 sips.",
+      "de": "Nennt reihum Länder mit E. Wer zuletzt noch eins weiß, verteilt drei Schlucke.",
+      "en": "Take turns naming countries starting with E. Whoever names the last one hands out three sips.",
       "drunkLevel": 4,
+      "deepness": 1,
       "drink": true,
       "drinking": true,
       "manual_approval": 0
     },
     {
-      "de": "Wer hält die überzeugendste 20-Sekunden-Motivationsrede? Beste Person verteilt 3 Schlucke.",
-      "en": "Who gives the most convincing 20-second motivational speech? Winner hands out 3 sips.",
+      "de": "Wer hat das älteste Foto in der Galerie? Zeigt das Datum. Wer gewinnt, verteilt zwei Schlucke.",
+      "en": "Who has the oldest photo in their gallery? Show the date. The winner hands out two sips.",
       "drunkLevel": 4,
+      "deepness": 1,
       "drink": true,
       "drinking": true,
       "manual_approval": 0
     },
     {
-      "de": "Wer erzählt die beste (frei erfundene) Verschwörungstheorie? Beste Person verteilt 3 Schlucke.",
-      "en": "Who tells the best (made-up) conspiracy theory? Winner hands out 3 sips.",
+      "de": "Wer ist heute am meisten gelaufen? Schaut auf die Schritte im Handy. Wer gewinnt, verteilt zwei Schlucke.",
+      "en": "Who has walked the most today? Check the step count on your phone. The winner hands out two sips.",
       "drunkLevel": 4,
+      "deepness": 1,
       "drink": true,
       "drinking": true,
       "manual_approval": 0
     },
     {
-      "de": "Wer hält die überzeugendste Wahlkampfrede für sich selbst? Beste Person verteilt 3 Schlucke.",
-      "en": "Who gives the most convincing campaign speech for themselves? Winner hands out 3 sips.",
+      "de": "Wer kann am längsten geradeaus schauen, ohne zu blinzeln? Wer gewinnt, verteilt drei Schlucke.",
+      "en": "Who can stare straight ahead the longest without blinking? The winner hands out three sips.",
       "drunkLevel": 4,
+      "deepness": 1,
       "drink": true,
       "drinking": true,
       "manual_approval": 0
     },
     {
-      "de": "Wer erfindet den besten Bandnamen für eine Fantasieband? Beste Person verteilt 3 Schlucke.",
-      "en": "Who invents the best name for a fantasy band? Winner hands out 3 sips.",
+      "de": "Legt einen Bierdeckel so an die Tischkante, dass er übersteht, schnippt ihn hoch und fangt ihn. Drei Versuche pro Person. Wer es schafft, verteilt zwei Schlucke.",
+      "en": "Place a coaster so it sticks out over the table edge, flick it up and catch it. Three tries each. Whoever manages it hands out two sips.",
       "drunkLevel": 4,
+      "deepness": 1,
       "drink": true,
       "drinking": true,
       "manual_approval": 0
     },
     {
-      "de": "Wer macht das überzeugendste Interview mit sich selbst? Beste Person verteilt 3 Schlucke.",
-      "en": "Who does the most convincing self-interview? Winner hands out 3 sips.",
+      "de": "Wer kann die meisten Bundesländer mit Hauptstadt in 30 Sekunden aufzählen? Nacheinander, die Runde stoppt. Wer gewinnt, verteilt drei Schlucke.",
+      "en": "Who can name the most German states with their capitals in 30 seconds? One after another, the group times it. The winner hands out three sips.",
       "drunkLevel": 4,
+      "deepness": 1,
       "drink": true,
       "drinking": true,
       "manual_approval": 0
     },
     {
-      "de": "Wer erfindet die beste Superkraft für sich selbst? Beste Person verteilt 3 Schlucke.",
-      "en": "Who invents the best superpower for themselves? Winner hands out 3 sips.",
+      "de": "Wer hat zuletzt die längste Sprachnachricht bekommen? Zeigt die Länge. Wer gewinnt, verteilt zwei Schlucke.",
+      "en": "Who has received the longest voice message recently? Show the length. The winner hands out two sips.",
       "drunkLevel": 4,
+      "deepness": 1,
       "drink": true,
       "drinking": true,
       "manual_approval": 0
     },
     {
-      "de": "Wer hält die überzeugendste Dankesrede für einen erfundenen Preis? Beste Person verteilt 3 Schlucke.",
-      "en": "Who gives the most convincing acceptance speech for a made-up award? Winner hands out 3 sips.",
+      "de": "Jede Person sagt einen Satz in einer Sprache, die sie nicht fließend spricht. Die Runde stimmt ab, der überzeugendste verteilt drei Schlucke.",
+      "en": "Everyone says a sentence in a language they don't speak fluently. The group votes, the most convincing hands out three sips.",
       "drunkLevel": 4,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Wer erfindet den besten Namen für ein neues Land? Beste Person verteilt 3 Schlucke.",
-      "en": "Who invents the best name for a new country? Winner hands out 3 sips.",
-      "drunkLevel": 4,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Wer macht das überzeugendste Wetter-Update? Beste Person verteilt 3 Schlucke.",
-      "en": "Who does the most convincing weather update? Winner hands out 3 sips.",
-      "drunkLevel": 4,
+      "deepness": 1,
       "drink": true,
       "drinking": true,
       "manual_approval": 0

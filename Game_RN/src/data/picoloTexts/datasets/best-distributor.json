@@ -5,8 +5,8 @@
   "poolKey": "best-distributor",
   "items": [
     {
-      "de": "Challenge: Bastelt in 30 Sekunden ein Papierfliegerchen. Wer am weitesten fliegt, verteilt 3 Schlucke.",
-      "en": "Challenge: fold a paper plane in 30 seconds. Farthest flight hands out 3 sips.",
+      "de": "Faltet in einer Minute einen Papierflieger aus einer Serviette. Wessen Flieger am weitesten fliegt, verteilt drei Schlucke.",
+      "en": "Fold a paper plane from a napkin in one minute. Whoever's plane flies farthest hands out three sips.",
       "drunkLevel": 3,
       "deepness": 1,
       "drink": true,
@@ -14,125 +14,98 @@
       "manual_approval": 0
     },
     {
-      "de": "Challenge: 15-Sekunden-Verkaufs-Pitch für einen zufälligen Gegenstand im Raum. Überzeugendste Person verteilt 4 Schlucke.",
-      "en": "Challenge: 15-second sales pitch for a random object in the room. Most convincing hands out 4 sips.",
-      "drunkLevel": 5,
+      "de": "Jede Person erzählt die beste Ausrede, mit der sie je durchgekommen ist. Die Runde stimmt ab, die beste Ausrede verteilt drei Schlucke.",
+      "en": "Everyone tells the best excuse they ever got away with. The group votes, the best excuse hands out three sips.",
+      "drunkLevel": 3,
+      "deepness": 2,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Jede Person nennt in einem Satz, was sie mit einem Lottogewinn als Erstes machen würde. Die beste Antwort verteilt drei Schlucke.",
+      "en": "Everyone says in one sentence what they would do first after winning the lottery. The best answer hands out three sips.",
+      "drunkLevel": 3,
+      "deepness": 2,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Wer schnippt einen Bierdeckel am weitesten über den Tisch, ohne dass er runterfällt? Jede Person hat einen Versuch. Wer gewinnt, verteilt zwei Schlucke.",
+      "en": "Who can flick a coaster farthest across the table without it falling off? One try each. The winner hands out two sips.",
+      "drunkLevel": 3,
       "deepness": 1,
       "drink": true,
       "drinking": true,
       "manual_approval": 0
     },
     {
-      "de": "Challenge: Mini-Dance-Freeze. Wer den smoothesten Freeze nach 10 Sekunden Drop hinlegt, verteilt 3 Schlucke.",
-      "en": "Challenge: mini dance freeze. Smoothest freeze after a 10-second drop hands out 3 sips.",
+      "de": "Jede Person nennt ein Lied, das jetzt die Stimmung retten würde. Abstimmung: Wer gewinnt, verteilt drei Schlucke.",
+      "en": "Everyone names a song that would lift the mood right now. Vote: the winner hands out three sips.",
+      "drunkLevel": 3,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Jede Person macht ihre beste Imitation einer bekannten Person. Die Runde stimmt ab, die beste Imitation verteilt drei Schlucke.",
+      "en": "Everyone does their best impression of a famous person. The group votes, the best one hands out three sips.",
+      "drunkLevel": 3,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Wer schätzt am genauesten, wie spät es gerade ist, ohne nachzusehen? Die beste Schätzung verteilt zwei Schlucke.",
+      "en": "Who can guess the exact time without checking? The closest guess hands out two sips.",
+      "drunkLevel": 3,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Jede Person gibt ihren besten Tipp für einen Abend in eurer Stadt. Die Runde stimmt ab, der beste Tipp verteilt zwei Schlucke.",
+      "en": "Everyone gives their best tip for a night out in your city. The group votes, the best tip hands out two sips.",
+      "drunkLevel": 3,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Wer balanciert einen Bierdeckel am längsten auf dem Kopf und steht dabei einmal auf? Wer gewinnt, verteilt drei Schlucke.",
+      "en": "Who can balance a coaster on their head the longest while standing up once? The winner hands out three sips.",
+      "drunkLevel": 3,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Jede Person erfindet einen Namen für diese Runde, als wärt ihr eine Band. Der beste Name verteilt drei Schlucke.",
+      "en": "Everyone invents a name for this group as if you were a band. The best name hands out three sips.",
+      "drunkLevel": 3,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Jede Person erzählt in drei Sätzen ihren peinlichsten Moment im Urlaub. Die Runde stimmt ab, die beste Geschichte verteilt drei Schlucke.",
+      "en": "Everyone tells their most embarrassing holiday moment in three sentences. The group votes, the best story hands out three sips.",
       "drunkLevel": 4,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Challenge: 10-Sekunden-Beatklatsch. Wer den knackigsten Clap-Beat vormacht, verteilt 2 Schlucke an zwei Personen.",
-      "en": "Challenge: 10-second clap beat. Tightest beat hands out 2 sips to two people.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Challenge: Erfindet einen 12-Wort-Reim über die Runde. Bestes Reimfeuer verteilt 5 Schlucke.",
-      "en": "Challenge: craft a 12-word rhyme about the group. Best rhyme blast hands out 5 sips.",
-      "drunkLevel": 6,
       "deepness": 2,
       "drink": true,
       "drinking": true,
       "manual_approval": 0
     },
     {
-      "de": "Challenge: 20-Sekunden-Rätsel erfinden. Wer das cleverste kurze Rätsel liefert, verteilt 3 Schlucke.",
-      "en": "Challenge: invent a 20-second riddle. Cleverest short riddle hands out 3 sips.",
-      "drunkLevel": 3,
-      "deepness": 2,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Challenge: Stapelt drei Gegenstände so hoch wie möglich in 20 Sekunden. Höchster Stapel verteilt 3 Schlucke.",
-      "en": "Challenge: stack three objects as high as possible in 20 seconds. Tallest stack hands out 3 sips.",
-      "drunkLevel": 3,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Challenge: Zeichnet blind ein Gesicht auf Papier. Erkennbarstes Ergebnis verteilt 3 Schlucke.",
-      "en": "Challenge: draw a face blindfolded on paper. Most recognizable result hands out 3 sips.",
-      "drunkLevel": 3,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Challenge: Erfindet in 20 Sekunden einen Werbeslogan. Bester Slogan verteilt 3 Schlucke.",
-      "en": "Challenge: invent an ad slogan in 20 seconds. Best slogan hands out 3 sips.",
-      "drunkLevel": 3,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Challenge: Baut in 20 Sekunden den höchsten Turm aus Bierdeckeln. Höchster Turm verteilt 3 Schlucke.",
-      "en": "Challenge: build the tallest coaster tower in 20 seconds. Tallest tower hands out 3 sips.",
-      "drunkLevel": 3,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Challenge: Erfindet einen Fantasienamen für euch selbst. Bester Name verteilt 3 Schlucke.",
-      "en": "Challenge: invent a fantasy name for yourself. Best name hands out 3 sips.",
-      "drunkLevel": 3,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Challenge: Haltet die längste Zeit ein Pokerface. Beste Person verteilt 3 Schlucke.",
-      "en": "Challenge: hold a poker face the longest. Best person hands out 3 sips.",
-      "drunkLevel": 3,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Challenge: Erfindet den besten Namen für einen Cocktail. Bester Name verteilt 3 Schlucke.",
-      "en": "Challenge: invent the best cocktail name. Best name hands out 3 sips.",
-      "drunkLevel": 3,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Challenge: Macht die überzeugendste Filmtrailer-Stimme. Beste Person verteilt 3 Schlucke.",
-      "en": "Challenge: do the most convincing movie-trailer voice. Best one hands out 3 sips.",
-      "drunkLevel": 3,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Challenge: Erfindet in 20 Sekunden einen Comic-Superhelden. Bester Held verteilt 3 Schlucke.",
-      "en": "Challenge: invent a comic superhero in 20 seconds. Best hero hands out 3 sips.",
+      "de": "Wer kennt die meisten Telefonnummern auswendig? Aufsagen, die Runde prüft nach. Wer gewinnt, verteilt zwei Schlucke.",
+      "en": "Who knows the most phone numbers by heart? Recite them, the group checks. The winner hands out two sips.",
       "drunkLevel": 3,
       "deepness": 1,
       "drink": true,
