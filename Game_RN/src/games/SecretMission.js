@@ -65,8 +65,8 @@ const SecretMission = () => {
       info:
         copy.info ||
         (language === 'de'
-          ? 'Nimm reihum das Handy und decke nur auf, wenn du dran bist. Merke dir deine Mission und verdecke sie wieder, damit die nächste Person ihre eigene Mission ziehen kann.\n\nErfülle deine Mission irgendwann im Laufe des Abends. Sobald sie erfüllt ist, darfst du einen Schluck an eine beliebige Person verteilen.'
-          : 'Take turns with the phone. Reveal only when it is your turn. Remember your mission and hide it again so the next person can draw theirs.\n\nComplete your mission at any point during the evening. Once it is done, you get to hand out one sip to anyone you like.'),
+          ? 'Einigt euch vorher auf einen Einsatz, zum Beispiel: Wer seine Mission schafft, bekommt von den anderen ein Getränk ausgegeben.\n\nDann nimmt jede Person reihum das Handy, deckt ihre Mission auf, merkt sie sich und verdeckt sie wieder, bevor sie weitergibt.\n\nErledige deine Mission irgendwann im Lauf des Abends. Geschafft ist sie nur, wenn niemand gemerkt hat, dass es eine Mission war. Danach löst du sie auf und kassierst den Einsatz. Wer dich vorher erwischt und deine Mission errät, bekommt den Einsatz stattdessen.'
+          : 'Agree on a stake first, for example: whoever completes their mission gets a drink bought by the others.\n\nThen everyone takes the phone in turn, reveals their mission, remembers it and hides it again before passing it on.\n\nComplete your mission at some point during the evening. It only counts if nobody noticed it was a mission. Then reveal it and collect the stake. If someone catches you first and guesses your mission, they get the stake instead.'),
     };
   }, [copy, language]);
 
@@ -136,7 +136,7 @@ const SecretMission = () => {
             <View style={[styles.chip, { backgroundColor: '#B784D7' }]}><Text style={styles.chipText}>{de ? 'DEINE MISSION' : 'YOUR MISSION'}</Text></View>
             <Text android_hyphenationFrequency="normal" style={styles.missionText}>{missionText}</Text>
             <Text style={styles.rewardText}>
-              {de ? 'Geschafft? Dann verteile einen Schluck.' : 'Done it? Hand out one sip.'}
+              {de ? 'Erledige sie im Lauf des Abends. Sie zählt nur, wenn niemand etwas gemerkt hat.' : 'Do it at some point tonight. It only counts if nobody noticed.'}
             </Text>
           </View>
         </Animated.View>

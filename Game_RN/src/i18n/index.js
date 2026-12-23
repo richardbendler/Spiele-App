@@ -168,7 +168,7 @@ const translations = {
         secretMission: {
           title: 'Geheime Mission',
           parameters: 'Trinklevel: ★★☆☆☆ (2/5)\\nKennenlernen: ★★★☆☆ (3/5)',
-          description: 'Jede Person zieht verdeckt eine leichte, lustige Mission für den Abend - aufdecken, merken, wieder verdecken.'
+          description: 'Jede Person zieht verdeckt eine Mission für den Abend. Sie zählt nur, wenn niemand etwas merkt. Um was ihr spielt, legt ihr vorher fest.'
         },
         drinkCounter: {
           title: 'Getränkezähler',
@@ -383,7 +383,7 @@ const translations = {
         secretMission: {
           title: 'Secret Mission',
           parameters: 'Drink level: ★★☆☆☆ (2/5)\nGetting to know each other: ★★★☆☆ (3/5)',
-          description: 'Each person draws a light, fun mission for the evening – reveal it, remember it, hide it again.',
+          description: 'Everyone secretly draws a mission for the night. It only counts if nobody notices. You agree on the stake beforehand.',
         },
         drinkCounter: {
           title: 'Drink Counter',
