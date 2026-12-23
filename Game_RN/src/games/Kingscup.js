@@ -59,7 +59,7 @@ const cardMeaningsSimpleByLanguage = {
     '4': { title: 'Vier – Boden!', description: 'Alle berühren den Boden. Wer als Letztes unten ist, trinkt.' },
     '5': { title: 'Fünf – High Five!', description: 'Die ersten beiden, die sich abklatschen, dürfen je einen Schluck verteilen.' },
     '6': { title: 'Sechs – nix!', description: 'Alle schauen ernst. Wer zuerst lacht, trinkt.' },
-    '7': { title: 'Sieben – Himmel!', description: 'Alle strecken die Hände nach oben. Wer als Letztes dran ist, trinkt.' },
+    '7': { title: 'Sieben – Himmel!', description: 'Alle strecken die Hände nach oben. Wer als Letztes die Hände oben hat, trinkt.' },
     '8': { title: 'Acht – Trinkbuddy!', description: 'Such dir eine Person aus. Bis zur nächsten Acht trinkt sie immer mit, wenn du trinkst.' },
     '9': { title: 'Neun – Reim!', description: 'Sag ein Wort. Reihum reimen alle darauf. Wer keinen Reim mehr findet, trinkt.' },
     '10': { title: 'Zehn – Kategorie!', description: 'Nenne eine Kategorie, zum Beispiel Automarken. Reihum nennt jede Person etwas dazu. Wer nichts weiß, trinkt.' },
