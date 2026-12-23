@@ -42,7 +42,7 @@ export const SliderBlock = ({ title, value, max, onChange, valueLabel, last }) =
       value={value}
       onValueChange={onChange}
       minimumTrackTintColor={colors.accent}
-      maximumTrackTintColor={colors.line}
+      maximumTrackTintColor={colors.faint}
       thumbTintColor={colors.accent}
     />
     <Text style={styles.sliderValue}>{valueLabel}</Text>
