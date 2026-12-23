@@ -31,7 +31,7 @@ const NAME_ICON_SUGGESTIONS = [
   { pattern: /biermix|radler|shandy/i, icon: '\uD83C\uDF7A' },
   { pattern: /alkoholfrei|wasser|soft|saft|juice/i, icon: '\uD83D\uDCA7' },
 ];
-const EMOJI_CHOICES = ['\uD83C\uDF7A','\uD83C\uDF77','\uD83E\uDD42','\uD83C\uDF78','\uD83C\uDF79','\uD83E\uDD43','\uD83E\uDD64','\u26A1','\uD83D\uDCA7'];
+const EMOJI_CHOICES = ['\uD83C\uDF7A','\uD83C\uDF77','\uD83C\uDF78','\uD83E\uDD43','\u2615','\uD83E\uDD64','\u26A1','\uD83D\uDCA7'];
 
 const DrinkCounter = () => {
   const { drinkCatalog, setDrinkCatalog, drinkLog, setDrinkLog, tutorialEnabled, setTutorialEnabled } = useContext(VariablesContext);

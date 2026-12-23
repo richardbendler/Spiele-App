@@ -159,7 +159,7 @@ const AddPlayer = ({ navigation, route }) => {
           )}
           <PlayerInput onAddPlayer={handleAddPlayer} copy={playerInputCopy} atLimit={atPlayerLimit} />
           {players.length > 0 ? (
-            <GhostButton label={addPlayerText.clearAll} icon="trash" onPress={handleClearPlayers} style={styles.clear} />
+            <GhostButton label={addPlayerText.clearAll} onPress={handleClearPlayers} style={styles.clear} />
           ) : null}
         </Card>
 
@@ -192,7 +192,6 @@ const AddPlayer = ({ navigation, route }) => {
 
         <PrimaryButton
           label={addPlayerText.startButton}
-          icon="arrowRight"
           onPress={startGame}
           style={{ marginTop: 10 }}
           disabled={players.length < 2}

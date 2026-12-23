@@ -673,7 +673,7 @@ const PartyBoardGame = ({ navigation }) => {
       if (p.type === "bonus") {
         return (
           <ModalCard note={rollNote}>
-            <View style={styles.titleRow}><GameIcon name={TYPE_META.bonus.icon} size={26} /><Text style={[styles.overlayTitle, styles.titleRowText]}>{copy.legend.entries.bonus.title}</Text></View>
+            <Text style={styles.overlayTitle}>{copy.legend.entries.bonus.title}</Text>
             <Text style={styles.overlayBody}>{formatTemplate(p.flavor[lang], { player: playerName(p.playerIndex), coins: p.coins })}</Text>
             <TouchableOpacity style={styles.overlayButton} onPress={resolveBonus}>
               <Text style={styles.overlayButtonText}>{copy.buttons.continue}</Text>
@@ -684,7 +684,7 @@ const PartyBoardGame = ({ navigation }) => {
       if (p.type === "drink") {
         return (
           <ModalCard note={rollNote}>
-            <View style={styles.titleRow}><GameIcon name={TYPE_META.drink.icon} size={26} /><Text style={[styles.overlayTitle, styles.titleRowText]}>{copy.legend.entries.drink.title}</Text></View>
+            <Text style={styles.overlayTitle}>{copy.legend.entries.drink.title}</Text>
             <Text style={styles.overlayBody}>{formatTemplate(p.flavor[lang], { player: playerName(p.playerIndex), sips: p.sips })}</Text>
             <TouchableOpacity style={styles.overlayButton} onPress={resolveDrink}>
               <Text style={styles.overlayButtonText}>{copy.buttons.continue}</Text>
@@ -695,7 +695,7 @@ const PartyBoardGame = ({ navigation }) => {
       if (p.type === "star") {
         return (
           <ModalCard note={rollNote}>
-            <View style={styles.titleRow}><GameIcon name={TYPE_META.star.icon} size={26} /><Text style={[styles.overlayTitle, styles.titleRowText]}>{copy.legend.entries.star.title}</Text></View>
+            <Text style={styles.overlayTitle}>{copy.legend.entries.star.title}</Text>
             <Text style={styles.overlayBody}>{copy.legend.entries.star.body}</Text>
             <TouchableOpacity style={styles.overlayButton} onPress={resolveStar}>
               <Text style={styles.overlayButtonText}>{copy.buttons.continue}</Text>
@@ -706,7 +706,7 @@ const PartyBoardGame = ({ navigation }) => {
       if (p.type === "warp") {
         return (
           <ModalCard note={rollNote}>
-            <View style={styles.titleRow}><GameIcon name={TYPE_META.warp.icon} size={26} /><Text style={[styles.overlayTitle, styles.titleRowText]}>{copy.legend.entries.warp.title}</Text></View>
+            <Text style={styles.overlayTitle}>{copy.legend.entries.warp.title}</Text>
             <Text style={styles.overlayBody}>{formatTemplate(p.flavor[lang], { player: playerName(p.playerIndex) })}</Text>
             <TouchableOpacity style={styles.overlayButton} onPress={resolveWarp}>
               <Text style={styles.overlayButtonText}>{copy.buttons.continue}</Text>
@@ -717,7 +717,7 @@ const PartyBoardGame = ({ navigation }) => {
       if (p.type === "lounge") {
         return (
           <ModalCard note={rollNote}>
-            <View style={styles.titleRow}><GameIcon name={TYPE_META.lounge.icon} size={26} /><Text style={[styles.overlayTitle, styles.titleRowText]}>{copy.legend.entries.lounge.title}</Text></View>
+            <Text style={styles.overlayTitle}>{copy.legend.entries.lounge.title}</Text>
             <Text style={styles.overlayBody}>{formatTemplate(p.flavor[lang], { player: playerName(p.playerIndex) })}</Text>
             <TouchableOpacity style={styles.overlayButton} onPress={resolveLounge}>
               <Text style={styles.overlayButtonText}>{copy.buttons.continue}</Text>
@@ -728,7 +728,7 @@ const PartyBoardGame = ({ navigation }) => {
       if (p.type === "theOne") {
         return (
           <ModalCard note={rollNote}>
-            <View style={styles.titleRow}><GameIcon name={TYPE_META.theOne.icon} size={26} /><Text style={[styles.overlayTitle, styles.titleRowText]}>{copy.legend.entries.theOne.title}</Text></View>
+            <Text style={styles.overlayTitle}>{copy.legend.entries.theOne.title}</Text>
             <Text style={styles.overlaySubtitle}>{playerName(p.playerIndex)}</Text>
             <Text style={styles.overlayBody}>{promptText(p.entry, "—")}</Text>
             <Text style={styles.overlayFootnote}>{copy.events.theOneReward}</Text>
@@ -742,7 +742,7 @@ const PartyBoardGame = ({ navigation }) => {
         if (p.stage === "choice") {
           return (
             <ModalCard note={rollNote}>
-              <View style={styles.titleRow}><GameIcon name={TYPE_META.truthOrDare.icon} size={26} /><Text style={[styles.overlayTitle, styles.titleRowText]}>{copy.legend.entries.truthOrDare.title}</Text></View>
+              <Text style={styles.overlayTitle}>{copy.legend.entries.truthOrDare.title}</Text>
               <Text style={styles.overlayBody}>{formatTemplate(copy.events.truthOrDareChoice, { player: playerName(p.playerIndex) })}</Text>
               <View style={styles.playerButtonWrap}>
                 <TouchableOpacity style={styles.playerButton} onPress={() => chooseTruthOrDare("truth")}>
@@ -757,10 +757,7 @@ const PartyBoardGame = ({ navigation }) => {
         }
         return (
           <ModalCard note={rollNote}>
-            <View style={styles.titleRow}>
-              <GameIcon name={TYPE_META.truthOrDare.icon} size={26} />
-              <Text style={[styles.overlayTitle, styles.titleRowText]}>{p.kind === "truth" ? copy.events.truthOrDareTruth : copy.events.truthOrDareDare}</Text>
-            </View>
+            <Text style={styles.overlayTitle}>{p.kind === "truth" ? copy.events.truthOrDareTruth : copy.events.truthOrDareDare}</Text>
             <Text style={styles.overlaySubtitle}>{playerName(p.playerIndex)}</Text>
             <Text style={styles.overlayBody}>{promptText(p.entry, "—")}</Text>
             <Text style={styles.overlayFootnote}>{copy.events.truthOrDareReward}</Text>
@@ -773,7 +770,7 @@ const PartyBoardGame = ({ navigation }) => {
       if (p.type === "duel") {
         return (
           <ModalCard note={rollNote}>
-            <View style={styles.titleRow}><GameIcon name={TYPE_META.duel.icon} size={26} /><Text style={[styles.overlayTitle, styles.titleRowText]}>{formatTemplate(copy.events.duelPrompt, { player: playerName(p.playerIndex), opponent: playerName(p.opponentIndex) })}</Text></View>
+            <Text style={styles.overlayTitle}>{formatTemplate(copy.events.duelPrompt, { player: playerName(p.playerIndex), opponent: playerName(p.opponentIndex) })}</Text>
             <Text style={styles.overlayBody}>{promptText(p.challenge, "—")}</Text>
             <Text style={styles.overlayFootnote}>{formatTemplate(copy.events.duelReward, { opponent: playerName(p.opponentIndex) })}</Text>
             <Text style={[styles.overlayBody, { marginTop: 12 }]}>{copy.events.duelQuestion}</Text>
@@ -841,7 +838,7 @@ const PartyBoardGame = ({ navigation }) => {
                     >
                       <Text style={styles.boardIndex}>{String(cell.index + 1).padStart(2, "0")}</Text>
                       <View style={styles.boardSymbolWrap}>
-                        {theme.icon ? <GameIcon name={theme.icon} size={24} tone="light" /> : null}
+                        {theme.icon ? <GameIcon name={theme.icon} size={20} tone="light" /> : null}
                       </View>
                       <View style={styles.boardOccupants}>
                         {occupantIndices.length === 0 ? (
@@ -869,7 +866,7 @@ const PartyBoardGame = ({ navigation }) => {
             return (
               <View key={type} style={styles.legendRow}>
                 <View style={[styles.legendSwatch, { backgroundColor: theme.backgroundColor, borderColor: theme.borderColor }]}>
-                  {theme.icon ? <GameIcon name={theme.icon} size={18} tone="light" /> : null}
+                  {theme.icon ? <GameIcon name={theme.icon} size={16} tone="light" /> : null}
                 </View>
                 <View style={styles.legendTextBlock}>
                   <Text style={styles.legendTitle}>{item.title}</Text>

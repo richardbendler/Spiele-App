@@ -129,7 +129,7 @@ function MainMenu({ navigation }) {
 
         <TouchableOpacity style={styles.counter} onPress={() => navigation.navigate('DrinkCounter')} activeOpacity={0.85}>
           <View style={[styles.iconTile, styles.iconTileAccent]}>
-            <GameIcon name="drinkCounter" size={30} tone="onAccent" />
+            <GameIcon name="drinkCounter" size={22} tone="onAccent" />
           </View>
           <View style={styles.rowText}>
             <Text style={styles.rowTitle}>{de ? 'Getränkezähler' : 'Drink counter'}</Text>
@@ -147,7 +147,7 @@ function MainMenu({ navigation }) {
               activeOpacity={0.85}
             >
               <View style={styles.iconTile}>
-                <GameIcon name={g.icon} size={32} />
+                <GameIcon name={g.icon} size={22} />
               </View>
               <View style={styles.rowText}>
                 <Text style={styles.rowTitle} numberOfLines={1}>{g.title}</Text>
@@ -159,7 +159,6 @@ function MainMenu({ navigation }) {
         </View>
 
         <TouchableOpacity onPress={() => Linking.openURL(STORE_URL)} style={styles.rate} activeOpacity={0.7}>
-          <UIIcon name="star" size={14} color={colors.muted} />
           <Text style={styles.rateLabel}>{rateLabel(language)}</Text>
         </TouchableOpacity>
       </ScrollView>
@@ -171,7 +170,7 @@ function MainMenu({ navigation }) {
               <View style={styles.sheetHandle} />
               <View style={styles.sheetHeader}>
                 <View style={[styles.iconTile, styles.iconTileLarge]}>
-                  <GameIcon name={selected.icon} size={40} />
+                  <GameIcon name={selected.icon} size={28} />
                 </View>
                 <View style={styles.rowText}>
                   <Text style={styles.sheetTitle}>{selected.title}</Text>

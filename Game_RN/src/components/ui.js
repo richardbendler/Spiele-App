@@ -57,13 +57,11 @@ export const PrimaryButton = ({ label, onPress, disabled, style, icon }) => (
     style={[styles.primary, disabled && styles.disabled, style]}
   >
     <Text style={styles.primaryLabel}>{label}</Text>
-    {icon ? <UIIcon name={icon} size={18} color={colors.onAccent} /> : null}
   </TouchableOpacity>
 );
 
 export const GhostButton = ({ label, onPress, icon, style }) => (
   <TouchableOpacity onPress={onPress} activeOpacity={0.8} style={[styles.ghost, style]}>
-    {icon ? <UIIcon name={icon} size={15} color={colors.muted} strokeWidth={3.6} /> : null}
     <Text style={styles.ghostLabel}>{label}</Text>
   </TouchableOpacity>
 );
