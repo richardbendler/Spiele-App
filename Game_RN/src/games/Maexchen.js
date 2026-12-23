@@ -122,7 +122,7 @@ const buildCopy = (language) => {
       },
       revealed: {
         headline: 'Aufgedeckt!',
-        body: 'Es wurde tatsächlich {{combination}} gewürfelt — angesagt war {{announced}}.',
+        body: 'Es wurde tatsächlich {{combination}} gewürfelt – angesagt war {{announced}}.',
       },
     },
     buttons: {
@@ -144,15 +144,15 @@ const buildCopy = (language) => {
       default: '',
     },
     pickerTitle: 'Was sagst du an?',
-    pickerHintFirst: 'Das ist die erste Ansage der Runde — alles ist erlaubt.',
+    pickerHintFirst: 'Das ist die erste Ansage der Runde – alles ist erlaubt.',
     pickerHintBeat: 'Muss höher sein als: {{value}}',
-    pickerHintForced: 'Dein echter Wurf reicht nicht — du musst bluffen.',
-    maxAnnounced: 'Mäxchen wurde angesagt — das kann niemand mehr toppen. Nur noch Anzweifeln möglich!',
+    pickerHintForced: 'Dein echter Wurf reicht nicht – du musst bluffen.',
+    maxAnnounced: 'Mäxchen wurde angesagt – das kann niemand mehr toppen. Nur noch Anzweifeln möglich!',
     verdictHonest: 'Ehrlich angesagt (oder sogar tiefgestapelt)! Die zweifelnde Person lag falsch und trinkt.',
     verdictBluff: 'Beim Bluffen erwischt! Die ansagende Person trinkt.',
     infoTitle: 'Mäxchen!',
     rules:
-      'Würfelt reihum so, dass nur ihr selbst das Ergebnis seht. Wählt aus der Liste unter den Würfeln eure Ansage, verdeckt die Würfel und gebt das Handy weiter. Eure Ansage muss die zuletzt gehörte übertreffen – entweder weil ihr wirklich höher liegt oder indem ihr blufft.\n\nWürfelergebnisse werden immer zur zweistelligen Zahl mit der höheren Ziffer vorne gelesen. Pasche schlagen normale Zahlen. Das höchste Ergebnis ist Mäxchen (2 und 1). Wer anzweifelt und die ansagende Person hat gelogen, die trinkt dann; war die Ansage ehrlich (oder untertrieben), trinkt die zweifelnde Person.',
+      'Würfelt reihum so, dass nur ihr selbst das Ergebnis seht. Wählt aus der Liste unter den Würfeln eure Ansage, verdeckt die Würfel und gebt das Handy weiter. Eure Ansage muss die zuletzt gehörte übertreffen – entweder weil ihr wirklich höher liegt oder indem ihr blufft.\n\nWürfelergebnisse werden immer zur zweistelligen Zahl mit der höheren Ziffer vorne gelesen. Pasche schlagen normale Zahlen. Das höchste Ergebnis ist Mäxchen (2 und 1). Wird angezweifelt und die Ansage war gelogen, trinkt die ansagende Person. War sie ehrlich (oder untertrieben), trinkt die zweifelnde Person.',
   };
 };
 

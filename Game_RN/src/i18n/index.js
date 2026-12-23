@@ -102,7 +102,7 @@ const translations = {
           title: 'Kingscup',
           parameters: 'Trinklevel: ★★★★☆ (4/5)\\nKennenlernen: ★★☆☆☆ (2/5)',
           description:
-            'Kein Kartenspiel dabei? Kein Problem! Jede Karte hat eine eigene Aktion. Einfach starten und reihum aufdecken.',
+            'Der Kartenklassiker ohne echte Karten. Jede Karte hat ihre eigene Aktion, ihr deckt reihum auf.',
         },
         schöneberg: {
           title: 'Schöneberg',
@@ -201,7 +201,7 @@ const translations = {
     whoWould: {
       infoTitle: 'Wer würde am ehesten?',
       info:
-        'Lest die Aussage laut vor. Zählt gemeinsam bis drei und zeigt gleichzeitig auf die Person, auf die sie am ehesten zutrifft. Wer die meisten Stimmen bekommt, trinkt – oder denkt sich eine kleine Aufgabe für die Runde aus. Wechselt reihum, wer vorliest.',
+        'Lest die Aussage laut vor. Zählt gemeinsam bis drei und zeigt gleichzeitig auf die Person, auf die sie am ehesten zutrifft. Wer die meisten Stimmen hat, trinkt so viele Schlucke, wie auf der Karte stehen. Wechselt reihum, wer vorliest.',
       next: 'Nächste Aussage',
       end: 'Ihr habt alle Aussagen durch!',
       restart: 'Neue Runde mischen',
@@ -322,7 +322,7 @@ const translations = {
           title: 'Kings Cup',
           parameters: 'Drink level: ★★★★☆ (4/5)\nGetting to know each other: ★★☆☆☆ (2/5)',
           description:
-            'No physical cards? No problem! Every card has its own action. Just start and reveal cards in turn.',
+            'The card classic without real cards. Every card has its own action, you reveal them in turn.',
         },
         schöneberg: {
           title: 'Schöneberg',
@@ -375,9 +375,14 @@ const translations = {
           parameters: 'Drink level: ★★☆☆☆ (2/5)\nGetting to know each other: ★★☆☆☆ (2/5)',
           description: 'The classic card-on-the-forehead bluff. Coming soon.',
         },
+        neverHaveIEver: {
+          title: 'Never Have I Ever',
+          parameters: 'Drink level: ★★★☆☆ (3/5)\nGetting to know each other: ★★★★☆ (4/5)',
+          description: 'Draw a statement, and whoever has done it drinks. Quick, simple rounds for in between.',
+        },
         partyBoard: {
           title: 'Bar Odyssey',
-          parameters: 'Drink level: ★★☆☆☆ (2/5)\nGetting to know each other: ★★★☆☆ (3/5)',
+          parameters: 'Drink level: ★★★☆☆ (3/5)\nGetting to know each other: ★★★☆☆ (3/5)',
           description: 'Round-based board game: real group challenges set the turn order, then you roll around a loop full of drink, duel, truth-or-dare, and Picology tiles. First to 5 stars wins.',
         },
         secretMission: {
@@ -416,7 +421,7 @@ const translations = {
     whoWould: {
       infoTitle: 'Who Would Most Likely?',
       info:
-        'Read the prompt aloud. Count down from three and point at the person it fits best. Whoever gets the most votes drinks – or sets a fun mini challenge. Rotate who reads the next card.',
+        'Read the prompt aloud. Count to three and everyone points at the person it fits best at the same time. Whoever gets the most votes drinks the sips on the card. Take turns reading.',
       next: 'Next prompt',
       end: 'You reached the end!',
       restart: 'Shuffle again',
