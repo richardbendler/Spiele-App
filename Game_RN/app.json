@@ -10,7 +10,7 @@
     "splash": {
       "image": "./assets/images/logo/pubology_games_splash.png",
       "resizeMode": "contain",
-      "backgroundColor": "#1C1714"
+      "backgroundColor": "#171614"
     },
     "assetBundlePatterns": [
       "**/*"
@@ -29,7 +29,7 @@
       "adaptiveIcon": {
         "foregroundImage": "./assets/images/logo/pubology_games_adaptive.png",
         "monochromeImage": "./assets/images/logo/pubology_games_monochrome.png",
-        "backgroundColor": "#DA8A3E"
+        "backgroundColor": "#191917"
       },
       "permissions": [
         "android.permission.INTERNET"
@@ -46,6 +46,6 @@
         "projectId": "4d547569-94ac-4d42-9c81-ce22f29f0460"
       }
     },
-    "backgroundColor": "#1C1714"
+    "backgroundColor": "#171614"
   }
 }
