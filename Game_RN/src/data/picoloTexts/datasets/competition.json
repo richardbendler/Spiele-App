@@ -1,12 +1,12 @@
 {
   "_meta": {
-    "description": "Wettkampf: Gruppen-Challenges für alle gleichzeitig."
+    "description": "Wettkampf für die ganze Runde. Neu am 23.12.2026"
   },
   "poolKey": "competition",
   "items": [
     {
-      "de": "Mini-Competition: Wer zuerst fünf blaue Dinge im Raum aufzählt, gewinnt. Alle anderen nippen.",
-      "en": "Mini-Competition: First to list five blue things in the room wins. Everyone else takes a sip.",
+      "de": "Challenge: Wer zuerst fünf Lieder mit „Nacht“ im Titel nennt, gewinnt. Alle anderen trinken einen Schluck.",
+      "en": "Challenge: First to name five songs with \"night\" in the title wins. Everyone else takes a sip.",
       "drunkLevel": 2,
       "deepness": 1,
       "drink": true,
@@ -14,8 +14,8 @@
       "manual_approval": 0
     },
     {
-      "de": "Mini-Competition: Baut aus euren Händen ein Herz. Schönstes Herz verteilt einen Schluck.",
-      "en": "Mini-Competition: Shape a heart with your hands. Prettiest heart hands out a sip.",
+      "de": "Challenge: Alle schließen die Augen und stehen auf. Wer glaubt, dass genau 30 Sekunden vergangen sind, setzt sich. Wer am weitesten daneben liegt, trinkt zwei Schlucke. Eine Person mit offenen Augen stoppt die Zeit.",
+      "en": "Challenge: Everyone closes their eyes and stands. Sit down when you think exactly 30 seconds have passed. Furthest off takes two sips. One person keeps time with eyes open.",
       "drunkLevel": 2,
       "deepness": 1,
       "drink": true,
@@ -23,8 +23,8 @@
       "manual_approval": 0
     },
     {
-      "de": "Mini-Competition: Wer zuerst einen Reim auf den Namen des Hosts findet, darf zwei Schlucke verteilen.",
-      "en": "Mini-Competition: First rhyme for the host's name hands out two sips.",
+      "de": "Challenge: Wer kann das Alphabet am schnellsten rückwärts aufsagen? Die langsamste Person trinkt zwei Schlucke.",
+      "en": "Challenge: Who can say the alphabet backwards fastest? The slowest takes two sips.",
       "drunkLevel": 2,
       "deepness": 1,
       "drink": true,
@@ -32,8 +32,8 @@
       "manual_approval": 0
     },
     {
-      "de": "Mini-Competition: Schnelles Pantomime — wer errät, verteilt einen Schluck.",
-      "en": "Mini-Competition: Speed charades — whoever guesses hands out a sip.",
+      "de": "Challenge: Jede Person schreibt eine Zahl von 1 bis 10 auf. Wer dieselbe Zahl hat wie jemand anderes, trinkt.",
+      "en": "Challenge: Everyone secretly writes a number from 1 to 10. Anyone who matches someone else drinks.",
       "drunkLevel": 2,
       "deepness": 1,
       "drink": true,
@@ -41,8 +41,8 @@
       "manual_approval": 0
     },
     {
-      "de": "Mini-Competition: Wer bei „Stein“ am längsten still sitzen bleibt, ist safe. Bewegte trinken.",
-      "en": "Mini-Competition: Play “statue” — whoever stays frozen the longest is safe. Anyone who moves drinks.",
+      "de": "Challenge: Wer als Letztes einen Bierdeckel, eine Serviette oder etwas Rundes in der Hand hat, trinkt. Los!",
+      "en": "Challenge: Last to hold up a coaster, napkin or something round drinks. Go!",
       "drunkLevel": 2,
       "deepness": 1,
       "drink": true,
@@ -50,396 +50,62 @@
       "manual_approval": 0
     },
     {
-      "de": "Challenge: Jeder tippt heimlich eine Zahl zwischen 1 und 20. Wer am weitesten weg ist, trinkt.",
-      "en": "Challenge: Everyone secretly picks a number between 1 and 20. Farthest guess drinks.",
-      "drunkLevel": 4,
-      "deepness": 3,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Challenge: Wer in 30 Sekunden die meisten Songtitel nennt, gewinnt.",
-      "en": "Challenge: Name as many song titles as you can in 30 seconds. Most titles wins.",
-      "drunkLevel": 4,
-      "deepness": 3,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Challenge: Alle legen ein Accessoire in die Mitte. Schnellste Zuordnung gewinnt.",
-      "en": "Challenge: Everyone drops an accessory in the middle. Fastest match wins.",
-      "drunkLevel": 4,
-      "deepness": 3,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Challenge: Macht ein Selfie mit der ganzen Runde. Wer den Timer versemmelt, trinkt.",
-      "en": "Challenge: Take a selfie with the whole group. Whoever botches the timer drinks.",
-      "drunkLevel": 4,
-      "deepness": 3,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Challenge: Impro-Handschlag mit Person neben dir. Kreativster bestimmt drei Schlucke.",
-      "en": "Challenge: Create an improvised handshake with the person next to you. Most creative assigns three sips.",
-      "drunkLevel": 4,
-      "deepness": 3,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Battle: Zwei Teams bauen in 60 Sekunden das höchste Kartenhaus. Losing Team trinkt.",
-      "en": "Battle: Two teams build the tallest card tower in 60 seconds. Losing team drinks.",
-      "drunkLevel": 6,
-      "deepness": 5,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Battle: Wer kann das Alphabet rückwärts fehlerfrei sagen? Verlierer trinken zwei Schlucke.",
-      "en": "Battle: Recite the alphabet backwards without errors. Losers take two sips.",
-      "drunkLevel": 6,
-      "deepness": 5,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Battle: Erfindet ein Motto für den Abend. Bestes Motto verteilt Schlucke.",
-      "en": "Battle: Invent a motto for the night. Best motto hands out sips.",
-      "drunkLevel": 6,
-      "deepness": 5,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Battle: Macht einen Mini-Rap über die Runde. Schwächster Part trinkt.",
-      "en": "Battle: Drop a mini rap about the group. Weakest verse drinks.",
-      "drunkLevel": 6,
-      "deepness": 5,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Battle: Bildet zwei Seilschaften. Jede nennt Insider. Stillere Seite trinkt.",
-      "en": "Battle: Split into two crews and share inside jokes. The quieter side drinks.",
-      "drunkLevel": 6,
-      "deepness": 5,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "High Stakes: Teilt euch in Paare. Wer den flirtigsten Blickkontakt hält, verteilt vier Schlucke.",
-      "en": "High Stakes: Pair up. The flirtiest eye contact hands out four sips.",
-      "drunkLevel": 8,
-      "deepness": 7,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "High Stakes: Macht eine Slow-Motion-Tanzbattle. Mutigere Performance gewinnt.",
-      "en": "High Stakes: Stage a slow-motion dance battle. Boldest performance wins.",
-      "drunkLevel": 8,
-      "deepness": 7,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "High Stakes: Schreibt ein gewagtes Truth-or-Dare auf einen Zettel. Zieht und entscheidet, wer trinkt.",
-      "en": "High Stakes: Write a daring truth-or-dare on a slip, draw one, and decide who drinks.",
-      "drunkLevel": 8,
-      "deepness": 7,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "High Stakes: Alle erzählen kurz ihre chaotischste Crush-Story. Langweiligste Truppe trinkt.",
-      "en": "High Stakes: Everyone shares their messiest crush story. Most boring crew drinks.",
-      "drunkLevel": 8,
-      "deepness": 7,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "High Stakes: Wählt zwei Fürsprecher, die euch verkaufen. Unterlegenes Team trinkt.",
-      "en": "High Stakes: Pick two hype people to pitch your team. Losing team drinks.",
-      "drunkLevel": 8,
-      "deepness": 7,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Spicy Match: Zwei Teams planen das wildeste Fantasie-Date. Publikum stimmt, Verlierer trinkt.",
-      "en": "Spicy Match: Two teams plan the wildest fantasy date. Crowd votes, loser drinks.",
-      "drunkLevel": 10,
-      "deepness": 9,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Spicy Match: Wer kann den sexiesten Toast erfinden? Schwächste Version trinkt.",
-      "en": "Spicy Match: Invent the sexiest toast. Weakest version drinks.",
-      "drunkLevel": 10,
-      "deepness": 9,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Spicy Match: Beschreibt reihum das heißeste Outfit, das ihr tragen würdet. Zaghafte trinken.",
-      "en": "Spicy Match: Describe the hottest outfit you'd wear. Anyone timid drinks.",
-      "drunkLevel": 10,
-      "deepness": 9,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Spicy Match: Macht eine Komplimente-Kette. Wer stockt, nimmt zwei Schlucke.",
-      "en": "Spicy Match: Start a compliment chain. Whoever hesitates takes two sips.",
-      "drunkLevel": 10,
-      "deepness": 9,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Spicy Match: Teams schreiben gegenseitig einen pikanten Fakt auf. Wer errät, verteilt Schlucke.",
-      "en": "Spicy Match: Teams write a spicy fact about each other. Guess right to hand out sips.",
-      "drunkLevel": 10,
-      "deepness": 9,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Mini-Competition: Wer kann am längsten auf einem Bein stehen? Verlierer*in trinkt 2 Schlucke.",
-      "en": "Mini-competition: who can balance on one leg the longest? Loser drinks 2 sips.",
+      "de": "Challenge: Stille Post: Die Person links von dir denkt sich einen Satz aus und flüstert ihn weiter. Kommt er falsch an, trinken alle.",
+      "en": "Challenge: Telephone: the person on your left whispers a sentence around the table. If it arrives wrong, everyone drinks.",
       "drunkLevel": 2,
       "deepness": 1,
       "drink": true,
-      "drinking": true
+      "drinking": true,
+      "manual_approval": 0
     },
     {
-      "de": "Mini-Competition: Wer nennt die meisten Städte in 15 Sekunden? Verlierer*in trinkt 2 Schlucke.",
-      "en": "Mini-competition: who can name the most cities in 15 seconds? Loser drinks 2 sips.",
+      "de": "Challenge: Jede Person nennt den Namen ihres ersten Haustiers oder Kuscheltiers. Die Runde stimmt ab: Der beste Name verteilt drei Schlucke.",
+      "en": "Challenge: Everyone names their first pet or soft toy. The group votes: the best name hands out three sips.",
       "drunkLevel": 2,
       "deepness": 1,
       "drink": true,
-      "drinking": true
+      "drinking": true,
+      "manual_approval": 0
     },
     {
-      "de": "Mini-Competition: Daumenkrieg zu zweit — bester aus drei Runden gewinnt. Verlierer*in trinkt 1 Schluck.",
-      "en": "Mini-competition: thumb war, best of three. Loser drinks 1 sip.",
-      "drunkLevel": 1,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true
-    },
-    {
-      "de": "Mini-Competition: Wer kann am längsten ein Pokerface halten, während die anderen versuchen, sie/ihn zum Lachen zu bringen? Verlierer*in trinkt 2 Schlucke.",
-      "en": "Mini-competition: who can hold a poker face longest while everyone else tries to crack them up? Loser drinks 2 sips.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true
-    },
-    {
-      "de": "Mini-Competition: Wer stapelt die höchste Türme aus Bierdeckeln oder Untersetzern in 20 Sekunden? Verlierer*in trinkt 2 Schlucke.",
-      "en": "Mini-competition: who builds the tallest tower from coasters in 20 seconds? Loser drinks 2 sips.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true
-    },
-    {
-      "de": "Mini-Competition: Schnick-Schnack-Schnuck, bestes aus drei. Verlierer*in trinkt 1 Schluck.",
-      "en": "Mini-competition: rock-paper-scissors, best of three. Loser drinks 1 sip.",
-      "drunkLevel": 1,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true
-    },
-    {
-      "de": "Mini-Competition: Wer kann am längsten ohne zu blinzeln in die Kamera schauen? Verlierer*in trinkt 2 Schlucke.",
-      "en": "Mini-competition: who can stare at the camera longest without blinking? Loser drinks 2 sips.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true
-    },
-    {
-      "de": "Mini-Competition: Wer errät zuerst das Lied, das leise gesummt wird? Verlierer*in trinkt 2 Schlucke.",
-      "en": "Mini-competition: who guesses the hummed song first? Everyone else drinks 2 sips.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true
-    },
-    {
-      "de": "Mini-Competition: Wer hält die Luft am längsten an? Verlierer*in trinkt 2 Schlucke.",
-      "en": "Mini-competition: who can hold their breath the longest? Loser drinks 2 sips.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true
-    },
-    {
-      "de": "Mini-Competition: Wer zeichnet in 20 Sekunden das erkennbarste Tier? Runde entscheidet, Verlierer*in trinkt 2 Schlucke.",
-      "en": "Mini-competition: who draws the most recognizable animal in 20 seconds? Group decides, loser drinks 2 sips.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true
-    },
-    {
-      "de": "Mini-Competition: Wer kann am schnellsten ein Wort rückwärts buchstabieren, das die Gruppe vorgibt? Verlierer*in trinkt 2 Schlucke.",
-      "en": "Mini-competition: who spells a group-chosen word backward fastest? Loser drinks 2 sips.",
+      "de": "Challenge: Wer kann am längsten über das Getränk vor sich reden, ohne „äh“ zu sagen? Die Runde stoppt. Der Rekord verteilt drei Schlucke.",
+      "en": "Challenge: Who can talk about their drink longest without saying \"um\"? The record holder hands out three sips.",
       "drunkLevel": 3,
-      "deepness": 2,
+      "deepness": 1,
       "drink": true,
-      "drinking": true
+      "drinking": true,
+      "manual_approval": 0
     },
     {
-      "de": "Mini-Competition: Wer macht das überzeugendste Tiergeräusch? Runde stimmt ab, Verlierer*in trinkt 2 Schlucke.",
-      "en": "Mini-competition: who makes the most convincing animal sound? Group votes, loser drinks 2 sips.",
+      "de": "Challenge: Jede Person erzählt einen Satz einer gemeinsamen Geschichte, die mit „Es war einmal in einer Kneipe …“ beginnt. Wer stockt, trinkt.",
+      "en": "Challenge: Build a story one sentence each, starting with \"Once upon a time in a pub …\". Whoever stalls drinks.",
       "drunkLevel": 2,
       "deepness": 1,
       "drink": true,
-      "drinking": true
+      "drinking": true,
+      "manual_approval": 0
     },
     {
-      "de": "Mini-Competition: Wer kann am längsten rückwärts zählen ohne Fehler? Verlierer*in trinkt 2 Schlucke.",
-      "en": "Mini-competition: who can count backward the longest without a mistake? Loser drinks 2 sips.",
+      "de": "Challenge: Wer findet am schnellsten das älteste Foto auf seinem Handy? Die Runde stimmt ab, welches das beste ist. Diese Person verteilt drei Schlucke.",
+      "en": "Challenge: Who can find the oldest photo on their phone fastest? The group picks the best one; its owner hands out three sips.",
       "drunkLevel": 2,
       "deepness": 1,
       "drink": true,
-      "drinking": true
+      "drinking": true,
+      "manual_approval": 0
     },
     {
-      "de": "Mini-Competition: Wer findet zuerst drei Gemeinsamkeiten mit der Person gegenüber? Langsamere Person trinkt 2 Schlucke.",
-      "en": "Mini-competition: who finds three things in common with the person across first? Slower person drinks 2 sips.",
-      "drunkLevel": 2,
-      "deepness": 2,
-      "drink": true,
-      "drinking": true
-    },
-    {
-      "de": "Mini-Competition: Wer kann am überzeugendsten so tun, als würde die Klingel läuten? Runde stimmt ab, Verlierer*in trinkt 2 Schlucke.",
-      "en": "Mini-competition: who fakes a doorbell ring most convincingly? Group votes, loser drinks 2 sips.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true
-    },
-    {
-      "de": "Mini-Competition: Wer nennt die meisten Wörter, die auf 'Bar' enden, in 15 Sekunden? Verlierer*in trinkt 2 Schlucke.",
-      "en": "Mini-competition: who names the most words ending in 'bar' in 15 seconds? Loser drinks 2 sips.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true
-    },
-    {
-      "de": "Mini-Competition: Wer kann am schnellsten die Schuhe wechseln mit der Person daneben? Langsamere Person trinkt 2 Schlucke.",
-      "en": "Mini-competition: who can swap shoes fastest with the person next to them? Slower person drinks 2 sips.",
+      "de": "Challenge: Alle zählen gemeinsam bis 20, immer nur eine Person sagt eine Zahl, ohne Absprache. Sagen zwei gleichzeitig eine Zahl, trinken beide und ihr fangt von vorne an.",
+      "en": "Challenge: Count to 20 as a group, one number per person, no plan. If two people speak at once, both drink and you start again.",
       "drunkLevel": 3,
-      "deepness": 2,
-      "drink": true,
-      "drinking": true
-    },
-    {
-      "de": "Mini-Competition: Wer kann die überzeugendste Filmtrailer-Stimme machen? Runde stimmt ab, Verlierer*in trinkt 2 Schlucke.",
-      "en": "Mini-competition: who does the most convincing movie-trailer voice? Group votes, loser drinks 2 sips.",
-      "drunkLevel": 2,
       "deepness": 1,
       "drink": true,
-      "drinking": true
+      "drinking": true,
+      "manual_approval": 0
     },
     {
-      "de": "Mini-Competition: Wer kann am längsten mit geschlossenen Augen geradeaus gehen? Verlierer*in trinkt 2 Schlucke.",
-      "en": "Mini-competition: who can walk straight the longest with eyes closed? Loser drinks 2 sips.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true
-    },
-    {
-      "de": "Mini-Competition: Wer errät zuerst, was auf einem Zettel steht, nur durch Lippenlesen? Verlierer*in trinkt 2 Schlucke.",
-      "en": "Mini-competition: who lip-reads a hidden note first? Loser drinks 2 sips.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true
-    },
-    {
-      "de": "Mini-Competition: Wer kann am längsten ernst bleiben, während alle anderen Grimassen schneiden? Verlierer*in trinkt 2 Schlucke.",
-      "en": "Mini-competition: who stays serious longest while everyone else makes faces? Loser drinks 2 sips.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true
-    },
-    {
-      "de": "Mini-Competition: Wer kann am schnellsten fünf Reime auf 'Nacht' finden? Verlierer*in trinkt 2 Schlucke.",
-      "en": "Mini-competition: who finds five rhymes for 'night' fastest? Loser drinks 2 sips.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true
-    },
-    {
-      "de": "Mini-Competition: Wer kann am überzeugendsten eine Berühmtheit imitieren? Runde stimmt ab, Verlierer*in trinkt 2 Schlucke.",
-      "en": "Mini-competition: who does the most convincing celebrity impression? Group votes, loser drinks 2 sips.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true
-    },
-    {
-      "de": "Mini-Competition: Wer schafft die meisten Klatscher in 10 Sekunden? Verlierer*in trinkt 2 Schlucke.",
-      "en": "Mini-competition: who claps the most times in 10 seconds? Loser drinks 2 sips.",
-      "drunkLevel": 1,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true
-    },
-    {
-      "de": "Mini-Competition: Wer kann am längsten die Zunge rausstrecken, ohne zu lachen? Verlierer*in trinkt 2 Schlucke.",
-      "en": "Mini-competition: who sticks their tongue out longest without laughing? Loser drinks 2 sips.",
-      "drunkLevel": 1,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true
-    },
-    {
-      "de": "Mini-Competition: Wer erfindet den besten Fantasienamen für einen Cocktail in 10 Sekunden? Runde stimmt ab, Verlierer*in trinkt 2 Schlucke.",
-      "en": "Mini-competition: who invents the best fantasy cocktail name in 10 seconds? Group votes, loser drinks 2 sips.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true
-    },
-    {
-      "de": "Mini-Competition: Wer kann am schnellsten fünf Farben im Raum finden und zeigen? Verlierer*in trinkt 2 Schlucke.",
-      "en": "Mini-competition: Who finds and points at five colors in the room fastest? Loser drinks 2 sips.",
+      "de": "Challenge: Wer kann in 30 Sekunden die meisten Bundesländer mit Hauptstadt nennen? Die schlechteste Person trinkt zwei Schlucke.",
+      "en": "Challenge: Who can name the most US states in 30 seconds? Worst score takes two sips.",
       "drunkLevel": 2,
       "deepness": 1,
       "drink": true,
@@ -447,8 +113,8 @@
       "manual_approval": 0
     },
     {
-      "de": "Mini-Competition: Wer kann am längsten wie eine Statue stillstehen? Verlierer*in trinkt 2 Schlucke.",
-      "en": "Mini-competition: Who can stand still like a statue the longest? Loser drinks 2 sips.",
+      "de": "Challenge: Jede Person imitiert eine bekannte Person. Wer am schnellsten erraten wird, verteilt zwei Schlucke.",
+      "en": "Challenge: Everyone impersonates a famous person. Whoever is guessed fastest hands out two sips.",
       "drunkLevel": 2,
       "deepness": 1,
       "drink": true,
@@ -456,8 +122,8 @@
       "manual_approval": 0
     },
     {
-      "de": "Mini-Competition: Wer errät zuerst, wie viele Personen im Raum gerade lächeln? Verlierer*in trinkt 2 Schlucke.",
-      "en": "Mini-competition: Who guesses first how many people in the room are smiling right now? Loser drinks 2 sips.",
+      "de": "Challenge: Jede Person nennt ein Land, das noch nicht genannt wurde. Wer stockt oder sich wiederholt, trinkt.",
+      "en": "Challenge: Everyone names a country not yet named. Whoever stalls or repeats drinks.",
       "drunkLevel": 2,
       "deepness": 1,
       "drink": true,
@@ -465,8 +131,17 @@
       "manual_approval": 0
     },
     {
-      "de": "Mini-Competition: Wer kann am überzeugendsten weinen auf Kommando? Runde stimmt ab, Verlierer*in trinkt 2 Schlucke.",
-      "en": "Mini-competition: Who can cry most convincingly on command? Group votes, loser drinks 2 sips.",
+      "de": "Challenge: Wer kann am längsten auf einem Bein stehen und dabei sein Getränk halten? Die erste Person, die absetzt, trinkt.",
+      "en": "Challenge: Who can stand on one leg holding their drink the longest? First to put a foot down drinks.",
+      "drunkLevel": 3,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Challenge: Schnick, Schnack, Schnuck im K.-o.-System. Die Siegerin oder der Sieger verteilt fünf Schlucke.",
+      "en": "Challenge: Rock, paper, scissors knockout. The winner hands out five sips.",
       "drunkLevel": 2,
       "deepness": 1,
       "drink": true,
@@ -474,8 +149,8 @@
       "manual_approval": 0
     },
     {
-      "de": "Mini-Competition: Wer stapelt am schnellsten drei Gegenstände vom Tisch aufeinander? Verlierer*in trinkt 2 Schlucke.",
-      "en": "Mini-competition: Who stacks three objects from the table fastest? Loser drinks 2 sips.",
+      "de": "Challenge: Jede Person sagt ein Wort, das mit dem letzten Buchstaben des vorherigen Worts anfängt. Thema: Essen. Wer stockt, trinkt.",
+      "en": "Challenge: Each person says a word starting with the last letter of the previous one. Theme: food. Whoever stalls drinks.",
       "drunkLevel": 2,
       "deepness": 1,
       "drink": true,
@@ -483,8 +158,8 @@
       "manual_approval": 0
     },
     {
-      "de": "Mini-Competition: Wer kann am schnellsten ein Wort auf Zeit buchstabieren, das die Gruppe vorgibt? Verlierer*in trinkt 2 Schlucke.",
-      "en": "Mini-competition: Who spells a group-given word fastest against the clock? Loser drinks 2 sips.",
+      "de": "Challenge: Wer hat die meisten ungelesenen Nachrichten? Diese Person darf zwei Schlucke verteilen, weil sie offensichtlich beliebt ist.",
+      "en": "Challenge: Who has the most unread messages? They hand out two sips because they're clearly popular.",
       "drunkLevel": 2,
       "deepness": 1,
       "drink": true,
@@ -492,8 +167,8 @@
       "manual_approval": 0
     },
     {
-      "de": "Mini-Competition: Wer hält den Kopf am längsten schief, ohne zu lachen? Verlierer*in trinkt 2 Schlucke.",
-      "en": "Mini-competition: Who tilts their head the longest without laughing? Loser drinks 2 sips.",
+      "de": "Challenge: Wer hat den niedrigsten Akkustand? Diese Person trinkt zwei Schlucke.",
+      "en": "Challenge: Whose phone battery is lowest? They take two sips.",
       "drunkLevel": 2,
       "deepness": 1,
       "drink": true,
@@ -501,8 +176,8 @@
       "manual_approval": 0
     },
     {
-      "de": "Mini-Competition: Wer kann am längsten flüstern, ohne normal zu sprechen? Verlierer*in trinkt 2 Schlucke.",
-      "en": "Mini-competition: Who can whisper the longest without slipping into normal speech? Loser drinks 2 sips.",
+      "de": "Challenge: Wer zuerst ein Lied summt, das die Runde in fünf Sekunden errät, verteilt drei Schlucke.",
+      "en": "Challenge: First to hum a song the group guesses within five seconds hands out three sips.",
       "drunkLevel": 2,
       "deepness": 1,
       "drink": true,
@@ -510,8 +185,8 @@
       "manual_approval": 0
     },
     {
-      "de": "Mini-Competition: Wer errät als Erstes, welches Lied gepfiffen wird? Runde pfeift, Verlierer*in trinkt 2 Schlucke.",
-      "en": "Mini-competition: Who guesses the whistled song first? Loser drinks 2 sips.",
+      "de": "Challenge: Jede Person sagt, wie viele Minuten sie heute schon am Handy war, geschätzt. Dann wird nachgeschaut. Wer am weitesten danebenliegt, trinkt.",
+      "en": "Challenge: Everyone guesses today's screen time, then checks. Furthest off drinks.",
       "drunkLevel": 2,
       "deepness": 1,
       "drink": true,
@@ -519,8 +194,8 @@
       "manual_approval": 0
     },
     {
-      "de": "Mini-Competition: Wer kann am längsten mit ausgestrecktem Arm zeigen, ohne zu zittern? Verlierer*in trinkt 2 Schlucke.",
-      "en": "Mini-competition: Who can point with an outstretched arm the longest without shaking? Loser drinks 2 sips.",
+      "de": "Challenge: Wer als Letztes die Hand auf den Kopf legt, trinkt. Jetzt.",
+      "en": "Challenge: Last to put a hand on their head drinks. Now.",
       "drunkLevel": 2,
       "deepness": 1,
       "drink": true,
@@ -528,8 +203,17 @@
       "manual_approval": 0
     },
     {
-      "de": "Mini-Competition: Wer nennt zuerst drei Wörter, die mit dem letzten Buchstaben des Vornamens beginnen? Verlierer*in trinkt 2 Schlucke.",
-      "en": "Mini-competition: Who names three words starting with the last letter of their first name fastest? Loser drinks 2 sips.",
+      "de": "Challenge: Jede Person nennt eine Sache, die sie noch nie gemacht hat und die alle anderen schon gemacht haben. Wer das schafft, verteilt zwei Schlucke.",
+      "en": "Challenge: Everyone names something they've never done that everyone else has. Anyone who manages it hands out two sips.",
+      "drunkLevel": 3,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Challenge: Wer in 20 Sekunden die meisten Wörter findet, die sich auf „Durst“ reimen, gewinnt und verteilt zwei Schlucke.",
+      "en": "Challenge: Whoever finds the most rhymes for \"drink\" in 20 seconds hands out two sips.",
       "drunkLevel": 2,
       "deepness": 1,
       "drink": true,
@@ -537,8 +221,26 @@
       "manual_approval": 0
     },
     {
-      "de": "Mini-Competition: Wer kann am überzeugendsten so tun, als hätte er/sie gerade eine gute Nachricht bekommen? Runde stimmt ab, Verlierer*in trinkt 2 Schlucke.",
-      "en": "Mini-competition: Who acts most convincingly like they just got good news? Group votes, loser drinks 2 sips.",
+      "de": "Challenge: Alle zeigen gleichzeitig mit Fingern eine Zahl von 0 bis 5. Ist die Summe gerade, trinken alle, die eine gerade Zahl gezeigt haben, sonst die anderen.",
+      "en": "Challenge: Everyone shows 0 to 5 fingers at once. If the total is even, those who showed an even number drink; otherwise the others.",
+      "drunkLevel": 3,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Challenge: Wer kann am glaubwürdigsten eine erfundene Geschichte erzählen? Die anderen raten, ob sie wahr ist. Wer sich irrt, trinkt.",
+      "en": "Challenge: Who can tell the most believable made-up story? The others guess if it's true. Wrong guesses drink.",
+      "drunkLevel": 3,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Challenge: Der Raum ist ein Museum. Jede Person beschreibt in einem Satz einen Gegenstand auf dem Tisch wie ein Kunstwerk. Der beste Satz verteilt drei Schlucke.",
+      "en": "Challenge: The room is a gallery. Everyone describes an object on the table as a work of art in one sentence. Best sentence hands out three sips.",
       "drunkLevel": 2,
       "deepness": 1,
       "drink": true,
@@ -546,8 +248,26 @@
       "manual_approval": 0
     },
     {
-      "de": "Mini-Competition: Wer kann am schnellsten die Schuhe aus- und wieder anziehen? Verlierer*in trinkt 2 Schlucke.",
-      "en": "Mini-competition: Who can take off and put back on their shoes fastest? Loser drinks 2 sips.",
+      "de": "Challenge: Wer kann am längsten Blickkontakt mit der Person gegenüber halten, ohne zu lachen? Wer zuerst lacht, trinkt zwei Schlucke.",
+      "en": "Challenge: Who can hold eye contact with the person opposite longest without laughing? First to laugh takes two sips.",
+      "drunkLevel": 3,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Challenge: Alle legen ihr Handy in die Mitte. Wessen Handy als Erstes eine Nachricht bekommt, trinkt zwei Schlucke.",
+      "en": "Challenge: Everyone puts their phone in the middle. Whoever gets a message first takes two sips.",
+      "drunkLevel": 3,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Challenge: Wer in 30 Sekunden die meisten Cocktails nennt, verteilt zwei Schlucke. Wer am wenigsten nennt, trinkt sie.",
+      "en": "Challenge: Most cocktails named in 30 seconds hands out two sips. The fewest drinks them.",
       "drunkLevel": 2,
       "deepness": 1,
       "drink": true,
@@ -555,8 +275,8 @@
       "manual_approval": 0
     },
     {
-      "de": "Mini-Competition: Wer kann am längsten die Zunge an die Nase halten (oder es versuchen)? Verlierer*in trinkt 2 Schlucke.",
-      "en": "Mini-competition: Who can hold their tongue to their nose longest (or attempt it)? Loser drinks 2 sips.",
+      "de": "Challenge: Jede Person sagt ihr Lebensmotto in drei Wörtern. Die Runde stimmt über das beste ab. Gewinner verteilt drei Schlucke.",
+      "en": "Challenge: Everyone shares their life motto in three words. The group votes; the winner hands out three sips.",
       "drunkLevel": 2,
       "deepness": 1,
       "drink": true,
@@ -564,323 +284,26 @@
       "manual_approval": 0
     },
     {
-      "de": "Mini-Competition: Wer kann am schnellsten rückwärts bis zehn zählen? Verlierer*in trinkt 2 Schlucke.",
-      "en": "Mini-competition: Who can count backward to ten fastest? Loser drinks 2 sips.",
-      "drunkLevel": 2,
+      "de": "Challenge: Wer weiß, was die Person rechts von sich heute zu Mittag gegessen hat? Wer falsch liegt, trinkt.",
+      "en": "Challenge: Who knows what the person on their right had for lunch? Wrong guesses drink.",
+      "drunkLevel": 3,
       "deepness": 1,
       "drink": true,
       "drinking": true,
       "manual_approval": 0
     },
     {
-      "de": "Mini-Competition: Wer kann am schnellsten fünf Möbelstücke im Raum nennen? Verlierer*in trinkt 2 Schlucke.",
-      "en": "Mini-competition: Who names five pieces of furniture in the room fastest? Loser drinks 2 sips.",
-      "drunkLevel": 2,
+      "de": "Challenge: Wer kann am besten einen Bierdeckel von der Tischkante hochschnippen und fangen? Drei Versuche, die schlechteste Person trinkt.",
+      "en": "Challenge: Who can flip a coaster off the table edge and catch it? Three tries, worst one drinks.",
+      "drunkLevel": 3,
       "deepness": 1,
       "drink": true,
       "drinking": true,
       "manual_approval": 0
     },
     {
-      "de": "Mini-Competition: Wer kann am längsten die Zähne zusammenbeißen, ohne zu lächeln? Verlierer*in trinkt 2 Schlucke.",
-      "en": "Mini-competition: Who can clench their jaw longest without smiling? Loser drinks 2 sips.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Mini-Competition: Wer errät zuerst, welches Lied auf dem Tisch geklopft wird? Verlierer*in trinkt 2 Schlucke.",
-      "en": "Mini-competition: Who guesses the tapped-out song on the table first? Loser drinks 2 sips.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Mini-Competition: Wer kann am schnellsten die eigenen Schnürsenkel binden? Verlierer*in trinkt 2 Schlucke.",
-      "en": "Mini-competition: Who can tie their own shoelaces fastest? Loser drinks 2 sips.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Mini-Competition: Wer kann am überzeugendsten eine Stand-up-Minute improvisieren? Runde stimmt ab, Verlierer*in trinkt 2 Schlucke.",
-      "en": "Mini-competition: Who improvises the most convincing one-minute stand-up bit? Group votes, loser drinks 2 sips.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Mini-Competition: Wer kann am längsten die Hände über dem Kopf halten? Verlierer*in trinkt 2 Schlucke.",
-      "en": "Mini-competition: Who can hold their hands over their head the longest? Loser drinks 2 sips.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Mini-Competition: Wer errät als Erstes das gezeichnete Wort in 10 Sekunden? Verlierer*in trinkt 2 Schlucke.",
-      "en": "Mini-competition: Who guesses the drawn word first within 10 seconds? Loser drinks 2 sips.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Mini-Competition: Wer kann am schnellsten fünf Wörter mit 'Ge-' am Anfang nennen? Verlierer*in trinkt 2 Schlucke.",
-      "en": "Mini-competition: Who names five words starting with 'Ge-' fastest? Loser drinks 2 sips.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Mini-Competition: Wer kann am überzeugendsten weinen und dann sofort lachen? Runde stimmt ab, Verlierer*in trinkt 2 Schlucke.",
-      "en": "Mini-competition: Who cries then instantly laughs most convincingly? Group votes, loser drinks 2 sips.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Mini-Competition: Wer kann am schnellsten rückwärts das Alphabet aufsagen? Verlierer*in trinkt 2 Schlucke.",
-      "en": "Mini-competition: Who recites the alphabet backward fastest? Loser drinks 2 sips.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Mini-Competition: Wer kann am längsten mit ausgestrecktem Arm auf jemanden zeigen? Verlierer*in trinkt 2 Schlucke.",
-      "en": "Mini-competition: Who can point at someone with an outstretched arm the longest? Loser drinks 2 sips.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Mini-Competition: Wer errät zuerst, welche Zahl die Runde im Kopf hat? Verlierer*in trinkt 2 Schlucke.",
-      "en": "Mini-competition: Who guesses the number the group is thinking of first? Loser drinks 2 sips.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Mini-Competition: Wer kann am schnellsten fünf Wörter mit 'Bar' finden? Verlierer*in trinkt 2 Schlucke.",
-      "en": "Mini-competition: Who finds five words containing 'bar' fastest? Loser drinks 2 sips.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Mini-Competition: Wer kann am längsten die Zunge herausstrecken, ohne zu zittern? Verlierer*in trinkt 2 Schlucke.",
-      "en": "Mini-competition: Who can stick their tongue out longest without shaking? Loser drinks 2 sips.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Mini-Competition: Wer kann am überzeugendsten eine Kuh nachmachen? Runde stimmt ab, Verlierer*in trinkt 2 Schlucke.",
-      "en": "Mini-competition: Who does the most convincing cow impression? Group votes, loser drinks 2 sips.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Mini-Competition: Wer kann am schnellsten einen Knoten in ein Bändel machen? Verlierer*in trinkt 2 Schlucke.",
-      "en": "Mini-competition: Who ties a knot in a ribbon fastest? Loser drinks 2 sips.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Mini-Competition: Wer kann am längsten auf einem Fuß hüpfen? Verlierer*in trinkt 2 Schlucke.",
-      "en": "Mini-competition: Who can hop on one foot the longest? Loser drinks 2 sips.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Mini-Competition: Wer errät als Erstes, welches Tier gerade imitiert wird? Verlierer*in trinkt 2 Schlucke.",
-      "en": "Mini-competition: Who guesses the mimed animal first? Loser drinks 2 sips.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Mini-Competition: Wer kann am schnellsten fünf Berufe mit dem Buchstaben 'L' nennen? Verlierer*in trinkt 2 Schlucke.",
-      "en": "Mini-competition: Who names five jobs starting with 'L' fastest? Loser drinks 2 sips.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Mini-Competition: Wer kann am längsten mit geschlossenem Mund lächeln, ohne zu lachen? Verlierer*in trinkt 2 Schlucke.",
-      "en": "Mini-competition: Who can smile with a closed mouth longest without laughing? Loser drinks 2 sips.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Mini-Competition: Wer kann am überzeugendsten Schluchzen vortäuschen? Runde stimmt ab, Verlierer*in trinkt 2 Schlucke.",
-      "en": "Mini-competition: Who fakes sobbing most convincingly? Group votes, loser drinks 2 sips.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Mini-Competition: Wer kann am schnellsten von 20 rückwärts zählen? Verlierer*in trinkt 2 Schlucke.",
-      "en": "Mini-competition: Who counts down from 20 fastest? Loser drinks 2 sips.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Mini-Competition: Wer kann am längsten die Balance auf Zehenspitzen halten? Verlierer*in trinkt 2 Schlucke.",
-      "en": "Mini-competition: Who can balance on tiptoes the longest? Loser drinks 2 sips.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Mini-Competition: Wer errät zuerst das Wort, das die Runde buchstabiert? Verlierer*in trinkt 2 Schlucke.",
-      "en": "Mini-competition: Who guesses the word the group is spelling out first? Loser drinks 2 sips.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Mini-Competition: Wer kann am schnellsten fünf Wörter mit Doppelbuchstaben finden? Verlierer*in trinkt 2 Schlucke.",
-      "en": "Mini-competition: Who finds five words with double letters fastest? Loser drinks 2 sips.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Mini-Competition: Wer kann am überzeugendsten eine Kaffeemaschine imitieren? Runde stimmt ab, Verlierer*in trinkt 2 Schlucke.",
-      "en": "Mini-competition: Who imitates a coffee machine most convincingly? Group votes, loser drinks 2 sips.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Mini-Competition: Wer kann am längsten die Hände über dem Kopf verschränkt halten? Verlierer*in trinkt 2 Schlucke.",
-      "en": "Mini-competition: Who can hold their hands clasped above their head the longest? Loser drinks 2 sips.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Mini-Competition: Wer errät zuerst, wie viele Finger die Runde insgesamt zeigt? Verlierer*in trinkt 2 Schlucke.",
-      "en": "Mini-competition: Who guesses the total number of fingers shown by the group first? Loser drinks 2 sips.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Mini-Competition: Wer kann am schnellsten fünf Wörter mit 'Ecke' bilden? Verlierer*in trinkt 2 Schlucke.",
-      "en": "Mini-competition: Who forms five words containing 'corner' fastest? Loser drinks 2 sips.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Mini-Competition: Wer kann am überzeugendsten einen Roboter-Tanz vorführen? Runde stimmt ab, Verlierer*in trinkt 2 Schlucke.",
-      "en": "Mini-competition: Who performs the most convincing robot dance? Group votes, loser drinks 2 sips.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Mini-Competition: Wer kann am längsten mit den Ohren wackeln (oder es versuchen)? Verlierer*in trinkt 2 Schlucke.",
-      "en": "Mini-competition: Who can wiggle their ears longest (or attempt it)? Loser drinks 2 sips.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Mini-Competition: Wer kann am schnellsten drei Reime auf 'Glas' finden? Verlierer*in trinkt 2 Schlucke.",
-      "en": "Mini-competition: Who finds three rhymes for 'glass' fastest? Loser drinks 2 sips.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Mini-Competition: Wer kann am überzeugendsten weinen und dann sofort grinsen? Runde stimmt ab, Verlierer*in trinkt 2 Schlucke.",
-      "en": "Mini-competition: Who cries then instantly grins most convincingly? Group votes, loser drinks 2 sips.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Mini-Competition: Wer kann am längsten die Luft in den Wangen halten? Verlierer*in trinkt 2 Schlucke.",
-      "en": "Mini-competition: Who can hold air in their cheeks the longest? Loser drinks 2 sips.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Mini-Competition: Wer errät zuerst, welches Land gerade pantomimisch dargestellt wird? Verlierer*in trinkt 2 Schlucke.",
-      "en": "Mini-competition: Who guesses the mimed country first? Loser drinks 2 sips.",
+      "de": "Challenge: Jede Person nennt ein Getränk aus einem anderen Land. Wer stockt oder sich wiederholt, trinkt.",
+      "en": "Challenge: Everyone names a drink from another country. Whoever stalls or repeats drinks.",
       "drunkLevel": 2,
       "deepness": 1,
       "drink": true,

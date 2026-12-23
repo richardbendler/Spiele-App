@@ -1,112 +1,93 @@
 {
   "_meta": {
-    "description": "Sonstiges: Freestyle-Aufgaben und Fun-Prompts."
+    "description": "Sonstiges für die ganze Runde. Neu am 23.12.2026"
   },
   "poolKey": "misc",
   "items": [
     {
-      "de": "Stellt euch in Reihenfolge der bunten Socken. Wer keine trägt, trinkt 2 Schlucke.",
-      "en": "Line up according to sock color. No colorful socks? Drink 2 sips.",
-      "drunkLevel": 4,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Sync Clap: Alle klatschen gleichzeitig auf „3“. Wer daneben haut, trinkt.",
-      "en": "Sync clap: everyone claps exactly on “3”. Miss the beat and drink.",
-      "drunkLevel": 4,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Die Runde bestimmt eine neue Begrüßung für den Rest des Abends. Wer sie vergisst, trinkt.",
-      "en": "The group invents a new greeting for the night. Forget it and you drink.",
-      "drunkLevel": 4,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Erfindet einen kollektiven Jubelruf. Wer ihn nicht innerhalb von 3 Sekunden mitmacht, trinkt 1 Schluck.",
-      "en": "Create a collective cheer. Anyone who doesn’t join within 3 seconds drinks 1 sip.",
-      "drunkLevel": 3,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Alle tippen gleichzeitig jemanden an. Wer zwei Hände abbekommt, erzählt eine Mini-Anekdote oder trinkt 2 Schlucke.",
-      "en": "Everyone taps someone at once. Whoever gets two taps shares a quick story or drinks 2 sips.",
-      "drunkLevel": 4,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Tauscht bis zur nächsten Karte alle eure Plätze.",
-      "en": "Until the next card, everyone swap seats.",
-      "drunkLevel": 3,
-      "deepness": 2,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Schreibt einen Insider-Witz als Hashtag auf ein Handy.",
-      "en": "Write an inside joke as a hashtag on a phone.",
-      "drunkLevel": 3,
-      "deepness": 4,
-      "drink": false,
-      "drinking": false,
-      "manual_approval": 0
-    },
-    {
-      "de": "Baut einen Turm aus Dingen, die auf dem Tisch liegen.",
-      "en": "Build a tower out of things on the table.",
-      "drunkLevel": 3,
+      "de": "Alle stoßen auf die Person an, die heute den weitesten Weg hierher hatte. Diese Person verteilt zwei Schlucke.",
+      "en": "Everyone toasts the person who travelled furthest to be here. They hand out two sips.",
+      "drunkLevel": 2,
       "deepness": 1,
       "drink": true,
       "drinking": true,
       "manual_approval": 0
     },
     {
-      "de": "Startet einen leisen Gruppengesang.",
-      "en": "Start a quiet group sing-along.",
-      "drunkLevel": 3,
-      "deepness": 3,
-      "drink": false,
-      "drinking": false,
-      "manual_approval": 0
-    },
-    {
-      "de": "Tanzt alle im Sitzen zu einem Beat.",
-      "en": "Everyone dance in your seats to a beat.",
-      "drunkLevel": 3,
-      "deepness": 4,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Stellt einen Film in 8 Sekunden pantomimisch dar.",
-      "en": "Act out a film in 8 seconds without words.",
-      "drunkLevel": 3,
+      "de": "Wer heute schon Sport gemacht hat, verteilt zwei Schlucke. Alle anderen bewundern das kurz.",
+      "en": "Anyone who exercised today hands out two sips. Everyone else briefly admires them.",
+      "drunkLevel": 2,
       "deepness": 1,
       "drink": true,
       "drinking": true,
       "manual_approval": 0
     },
     {
-      "de": "Zeigt allen eure absurdeste Benachrichtigung.",
-      "en": "Show everyone your most absurd notification.",
-      "drunkLevel": 3,
-      "deepness": 2,
-      "drink": false,
-      "drinking": false,
+      "de": "Wer zuletzt Geburtstag hatte, sucht das nächste Lied in der Bar aus oder bestimmt, was als Nächstes bestellt wird.",
+      "en": "Whoever had the most recent birthday picks the next song or the next order.",
+      "drunkLevel": 2,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
       "manual_approval": 0
     },
     {
-      "de": "Denkt euch spontan einen gemeinsamen Refrain aus.",
-      "en": "Make up a group chorus on the spot.",
+      "de": "Alle, die ein Getränk mit Strohhalm haben, trinken einen Schluck. Ohne Strohhalm.",
+      "en": "Anyone with a straw in their drink takes a sip. Without the straw.",
+      "drunkLevel": 2,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Wer heute etwas Schwarzes trägt, trinkt einen Schluck. Wer ganz in Schwarz ist, zwei.",
+      "en": "Anyone wearing something black takes a sip. All black? Two.",
+      "drunkLevel": 2,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Wer heute schon mit seinen Eltern telefoniert hat, verteilt einen Schluck.",
+      "en": "Anyone who's spoken to their parents today hands out a sip.",
+      "drunkLevel": 2,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Alle zeigen ihren aktuellen Handy-Hintergrund. Der seltsamste trinkt zwei Schlucke.",
+      "en": "Everyone shows their phone wallpaper. The strangest one takes two sips.",
+      "drunkLevel": 2,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Wer am nächsten an dieser Bar wohnt, trinkt zwei Schlucke. Wer am weitesten weg wohnt, verteilt sie.",
+      "en": "Whoever lives closest to this bar takes two sips. Whoever lives furthest hands them out.",
+      "drunkLevel": 2,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Alle, die noch nie in dieser Bar waren, trinken auf ihren ersten Besuch.",
+      "en": "Everyone who's never been to this bar drinks to their first visit.",
+      "drunkLevel": 2,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Wer das älteste Getränk vor sich stehen hat, trinkt es aus oder zwei Schlucke, je nachdem, was weniger ist.",
+      "en": "Whoever's drink has been sitting longest finishes it or takes two sips, whichever is less.",
       "drunkLevel": 3,
       "deepness": 1,
       "drink": true,
@@ -114,573 +95,184 @@
       "manual_approval": 0
     },
     {
-      "de": "Macht gemeinsam einen Beat aus vier Takten auf dem Tisch.",
-      "en": "Drum a four-bar beat on the table together.",
-      "drunkLevel": 5,
-      "deepness": 4,
+      "de": "Wer als Letztes bei der Runde angekommen ist, bestimmt eine Person, die zwei Schlucke trinkt.",
+      "en": "Whoever arrived last picks someone to take two sips.",
+      "drunkLevel": 2,
+      "deepness": 1,
       "drink": true,
       "drinking": true,
       "manual_approval": 0
     },
     {
-      "de": "Erfindet gemeinsam einen Gruppennamen für den heutigen Abend.",
-      "en": "Invent a group name for tonight together.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": false,
-      "drinking": false
-    },
-    {
-      "de": "Alle stellen sich in einer Reihe nach Schuhgröße auf, ohne zu sprechen.",
-      "en": "Everyone lines up by shoe size without talking.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": false,
-      "drinking": false
-    },
-    {
-      "de": "Findet innerhalb von 15 Sekunden ein Wort, das alle in der Runde gemeinsam mögen.",
-      "en": "Within 15 seconds, find one word everyone in the group likes.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": false,
-      "drinking": false
-    },
-    {
-      "de": "Jede Person nennt ein Talent, das sie gerne hätte. Die Runde wählt das kreativste.",
-      "en": "Everyone names a talent they wish they had. The group votes for the most creative one.",
-      "drunkLevel": 2,
-      "deepness": 2,
-      "drink": false,
-      "drinking": false
-    },
-    {
-      "de": "Baut mit Händen und Armen gemeinsam eine Brücke, ohne zu sprechen.",
-      "en": "Build a bridge together using only hands and arms, no talking.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": false,
-      "drinking": false
-    },
-    {
-      "de": "Jede Person flüstert der nächsten ein Wort zu — am Ende wird verglichen, was ankam.",
-      "en": "Everyone whispers a word to the next person — compare what arrives at the end.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": false,
-      "drinking": false
-    },
-    {
-      "de": "Erfindet gemeinsam eine 10-Sekunden-Werbung für das Getränk, das gerade auf dem Tisch steht.",
-      "en": "Invent a 10-second commercial together for whatever drink is on the table.",
+      "de": "Alle, die heute schon einmal „Ich bin so müde“ gesagt haben, trinken.",
+      "en": "Anyone who's said \"I'm so tired\" today drinks.",
       "drunkLevel": 2,
       "deepness": 1,
       "drink": true,
-      "drinking": false
+      "drinking": true,
+      "manual_approval": 0
     },
     {
-      "de": "Stellt euch gegenseitig in einer Reihe nach Ankunftszeit heute Abend auf.",
-      "en": "Line up in order of when you arrived tonight.",
-      "drunkLevel": 1,
-      "deepness": 1,
-      "drink": false,
-      "drinking": false
-    },
-    {
-      "de": "Jede Person zeigt ihr aktuelles Handy-Hintergrundbild und erklärt es in einem Satz.",
-      "en": "Everyone shows their current phone wallpaper and explains it in one sentence.",
-      "drunkLevel": 2,
-      "deepness": 2,
-      "drink": false,
-      "drinking": false
-    },
-    {
-      "de": "Findet gemeinsam einen Rhythmus, den alle 10 Sekunden lang mitklatschen.",
-      "en": "Find a rhythm together and clap it in sync for 10 seconds.",
-      "drunkLevel": 1,
-      "deepness": 1,
-      "drink": false,
-      "drinking": false
-    },
-    {
-      "de": "Jede Person nennt die App, die sie am meisten nutzt, ohne nachzudenken.",
-      "en": "Everyone names the app they use most, no overthinking.",
-      "drunkLevel": 1,
-      "deepness": 1,
-      "drink": false,
-      "drinking": false
-    },
-    {
-      "de": "Die Runde einigt sich in 10 Sekunden auf ein gemeinsames Motto für heute Abend.",
-      "en": "The group agrees on a motto for tonight within 10 seconds.",
+      "de": "Wer heute mit dem Fahrrad gekommen ist, verteilt zwei Schlucke. Wer mit dem Auto da ist, trinkt nichts und bekommt Applaus.",
+      "en": "Anyone who came by bike hands out two sips. Anyone driving drinks nothing and gets a round of applause.",
       "drunkLevel": 2,
       "deepness": 1,
-      "drink": false,
-      "drinking": false
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
     },
     {
-      "de": "Erfindet einen kurzen Gruppentanz aus drei Bewegungen und führt ihn zusammen auf.",
-      "en": "Invent a short group dance with three moves and perform it together.",
+      "de": "Alle legen eine Hand auf den Tisch. Die Person mit den kältesten Händen trinkt einen Schluck.",
+      "en": "Everyone puts a hand on the table. Coldest hands take a sip.",
+      "drunkLevel": 2,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Wer ein Tattoo hat, verteilt pro Tattoo einen Schluck, höchstens drei.",
+      "en": "Anyone with a tattoo hands out one sip per tattoo, up to three.",
       "drunkLevel": 3,
-      "deepness": 2,
-      "drink": false,
-      "drinking": false
-    },
-    {
-      "de": "Jede Person zeigt pantomimisch ihren aktuellen Beruf oder Studiengang, Runde rät.",
-      "en": "Everyone mimes their current job or field of study, group guesses.",
-      "drunkLevel": 2,
-      "deepness": 2,
-      "drink": false,
-      "drinking": false
-    },
-    {
-      "de": "Baut aus den Händen aller ein gemeinsames Kunstwerk in der Luft.",
-      "en": "Build a shared piece of air-art using everyone's hands.",
-      "drunkLevel": 1,
       "deepness": 1,
-      "drink": false,
-      "drinking": false
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
     },
     {
-      "de": "Die Runde stimmt ab: Wer hat gerade das lustigste Gesicht? Diese Person bekommt Szenenapplaus.",
-      "en": "The group votes: who has the funniest face right now? That person gets a round of applause.",
-      "drunkLevel": 2,
+      "de": "Alle, die gerade Single sind, stoßen miteinander an.",
+      "en": "Everyone who's single right now clinks glasses together.",
+      "drunkLevel": 3,
       "deepness": 1,
-      "drink": false,
-      "drinking": false
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
     },
     {
-      "de": "Jede Person nennt ein Wort, das den heutigen Abend beschreibt. Zusammen ergibt das einen Gruppen-Sechszeiler.",
-      "en": "Everyone names one word describing tonight — together it becomes a group six-liner.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": false,
-      "drinking": false
-    },
-    {
-      "de": "Stellt in 20 Sekunden eine menschliche Statue zum Thema 'Feierabend' nach.",
-      "en": "In 20 seconds, form a human statue on the theme of 'end of the workday'.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": false,
-      "drinking": false
-    },
-    {
-      "de": "Jede Person nennt ihre aktuelle Lieblingsemoji-Kombination.",
-      "en": "Everyone names their current favorite emoji combo.",
-      "drunkLevel": 1,
-      "deepness": 1,
-      "drink": false,
-      "drinking": false
-    },
-    {
-      "de": "Die Runde erfindet gemeinsam eine Faustregel fürs Leben, in einem Satz.",
-      "en": "The group invents a one-sentence rule of thumb for life together.",
-      "drunkLevel": 2,
-      "deepness": 2,
-      "drink": false,
-      "drinking": false
-    },
-    {
-      "de": "Jede Person nennt eine Zahl zwischen 1 und 10 — bei Übereinstimmung applaudiert die Runde.",
-      "en": "Everyone names a number between 1 and 10 — if there's a match, the group applauds.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": false,
-      "drinking": false
-    },
-    {
-      "de": "Baut gemeinsam einen Turm aus allem, was gerade auf dem Tisch liegt.",
-      "en": "Build a tower together from everything currently on the table.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": false,
-      "drinking": false
-    },
-    {
-      "de": "Jede Person nennt ihre aktuelle Lieblingsserie, Runde stimmt für die beste ab.",
-      "en": "Everyone names their current favorite show, group votes for the best.",
-      "drunkLevel": 1,
-      "deepness": 1,
-      "drink": false,
-      "drinking": false
-    },
-    {
-      "de": "Erfindet gemeinsam eine Wettervorhersage für morgen, komplett übertrieben.",
-      "en": "Invent a completely over-the-top weather forecast for tomorrow, together.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": false,
-      "drinking": false
-    },
-    {
-      "de": "Jede Person zeigt ihre Handyhülle und erzählt kurz, warum sie diese gewählt hat.",
-      "en": "Everyone shows their phone case and briefly explains why they chose it.",
-      "drunkLevel": 1,
-      "deepness": 1,
-      "drink": false,
-      "drinking": false
-    },
-    {
-      "de": "Die Runde einigt sich auf ein gemeinsames Gruppenfoto-Pose-Konzept und macht es sofort.",
-      "en": "The group agrees on a pose concept and takes the photo right away.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": false,
-      "drinking": false
-    },
-    {
-      "de": "Jede Person nennt eine Fähigkeit, die sie gerne von der Person rechts hätte.",
-      "en": "Everyone names a skill they wish they had from the person to their right.",
-      "drunkLevel": 2,
-      "deepness": 2,
-      "drink": false,
-      "drinking": false
-    },
-    {
-      "de": "Baut aus Fingern gemeinsam eine Uhrzeit nach, die die Runde vorgibt.",
-      "en": "Use your fingers to form a time the group calls out, together.",
-      "drunkLevel": 1,
-      "deepness": 1,
-      "drink": false,
-      "drinking": false
-    },
-    {
-      "de": "Jede Person nennt ein Gericht, das sie noch nie gekocht hat, aber gerne würde.",
-      "en": "Everyone names a dish they've never cooked but would like to.",
-      "drunkLevel": 1,
-      "deepness": 1,
-      "drink": false,
-      "drinking": false
-    },
-    {
-      "de": "Die Runde erfindet gemeinsam einen Toast für einen komplett erfundenen Anlass.",
-      "en": "The group invents a toast for a completely made-up occasion.",
+      "de": "Wer diese Woche schon in einer anderen Kneipe war, trinkt einen Schluck.",
+      "en": "Anyone who's been to another pub this week takes a sip.",
       "drunkLevel": 2,
       "deepness": 1,
       "drink": true,
-      "drinking": false
+      "drinking": true,
+      "manual_approval": 0
     },
     {
-      "de": "Jede Person zeigt in 5 Sekunden ihre beste Yoga-Pose.",
-      "en": "Everyone shows their best yoga pose in 5 seconds.",
-      "drunkLevel": 1,
-      "deepness": 1,
-      "drink": false,
-      "drinking": false
-    },
-    {
-      "de": "Erfindet gemeinsam einen Namen für einen imaginären Cocktail und beschreibt ihn.",
-      "en": "Invent a name for an imaginary cocktail together and describe it.",
+      "de": "Alle zählen gleichzeitig ihre offenen Browser-Tabs. Die meisten Tabs trinken zwei Schlucke.",
+      "en": "Everyone counts their open browser tabs. The most tabs take two sips.",
       "drunkLevel": 2,
       "deepness": 1,
       "drink": true,
-      "drinking": false
+      "drinking": true,
+      "manual_approval": 0
     },
     {
-      "de": "Jede Person nennt das letzte Emoji, das sie verschickt hat.",
-      "en": "Everyone names the last emoji they sent.",
-      "drunkLevel": 1,
-      "deepness": 1,
-      "drink": false,
-      "drinking": false
-    },
-    {
-      "de": "Die Runde stellt sich in einer Reihe nach Länge des Vornamens auf, ohne zu sprechen.",
-      "en": "The group lines up by length of first name, without talking.",
+      "de": "Wer heute am frühesten aufgestanden ist, verteilt drei Schlucke.",
+      "en": "Whoever got up earliest today hands out three sips.",
       "drunkLevel": 2,
       "deepness": 1,
-      "drink": false,
-      "drinking": false
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
     },
     {
-      "de": "Jede Person nennt eine Sache, die sie diese Woche zum ersten Mal probiert hat.",
-      "en": "Everyone names something they tried for the first time this week.",
-      "drunkLevel": 2,
-      "deepness": 2,
-      "drink": false,
-      "drinking": false
-    },
-    {
-      "de": "Baut gemeinsam eine Pyramide aus Händen, ohne zu sprechen.",
-      "en": "Build a hand pyramid together, without talking.",
-      "drunkLevel": 1,
-      "deepness": 1,
-      "drink": false,
-      "drinking": false
-    },
-    {
-      "de": "Die Runde einigt sich in 10 Sekunden auf das beste Wort des Abends bisher.",
-      "en": "The group agrees within 10 seconds on the best word of the night so far.",
+      "de": "Alle, die Geschwister haben, trinken einen Schluck. Einzelkinder verteilen je einen.",
+      "en": "Everyone with siblings takes a sip. Only children hand one out each.",
       "drunkLevel": 2,
       "deepness": 1,
-      "drink": false,
-      "drinking": false
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
     },
     {
-      "de": "Jede Person zeigt ihre Wach-Werde-Pose vom heutigen Morgen nach.",
-      "en": "Everyone re-enacts their wake-up pose from this morning.",
+      "de": "Wer mit Brille hier sitzt, trinkt einen Schluck. Kontaktlinsen zählen nur, wenn ihr es zugebt.",
+      "en": "Anyone wearing glasses takes a sip. Contacts count only if you admit it.",
       "drunkLevel": 2,
       "deepness": 1,
-      "drink": false,
-      "drinking": false
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
     },
     {
-      "de": "Jede Person nennt eine Sache, für die sie diese Woche dankbar war.",
-      "en": "Everyone names something they were grateful for this week.",
-      "drunkLevel": 2,
-      "deepness": 2,
-      "drink": false,
-      "drinking": false
-    },
-    {
-      "de": "Baut aus Servietten oder Papier eine kleine Skulptur zum Thema 'Freundschaft'.",
-      "en": "Build a small sculpture from napkins or paper on the theme of 'friendship'.",
+      "de": "Jede Person sagt, was sie heute am liebsten noch essen würde. Wer das gleiche sagt wie jemand anderes, trinkt.",
+      "en": "Everyone says what they'd most like to eat tonight. Anyone who matches someone else drinks.",
       "drunkLevel": 2,
       "deepness": 1,
-      "drink": false,
-      "drinking": false
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
     },
     {
-      "de": "Jede Person nennt ihre aktuelle Lieblingsapp und begründet es in einem Satz.",
-      "en": "Everyone names their current favorite app and explains why in one sentence.",
-      "drunkLevel": 1,
-      "deepness": 1,
-      "drink": false,
-      "drinking": false
-    },
-    {
-      "de": "Die Runde einigt sich auf ein gemeinsames Codewort für 'alles gut'.",
-      "en": "The group agrees on a shared code word for 'all good'.",
-      "drunkLevel": 1,
-      "deepness": 1,
-      "drink": false,
-      "drinking": false
-    },
-    {
-      "de": "Jede Person zeigt ihre aktuelle Akkuanzeige — niedrigster Akku bekommt Szenenapplaus.",
-      "en": "Everyone shows their current battery level — lowest battery gets a round of applause.",
-      "drunkLevel": 1,
-      "deepness": 1,
-      "drink": false,
-      "drinking": false
-    },
-    {
-      "de": "Erfindet gemeinsam ein Emoji, das es noch nicht gibt, und beschreibt es.",
-      "en": "Invent an emoji that doesn't exist yet, together, and describe it.",
+      "de": "Die Person mit den meisten Ringen, Ketten oder Armbändern verteilt zwei Schlucke.",
+      "en": "The person wearing the most rings, necklaces or bracelets hands out two sips.",
       "drunkLevel": 2,
       "deepness": 1,
-      "drink": false,
-      "drinking": false
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
     },
     {
-      "de": "Jede Person nennt eine Kleinigkeit, die sie sich für morgen vornimmt.",
-      "en": "Everyone names one small thing they plan to do tomorrow.",
+      "de": "Wer heute schon über das Wetter geredet hat, trinkt.",
+      "en": "Anyone who's talked about the weather today drinks.",
       "drunkLevel": 2,
       "deepness": 1,
-      "drink": false,
-      "drinking": false
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
     },
     {
-      "de": "Die Runde stimmt ab: Wer hat heute Abend das beste Outfit? Diese Person bekommt Applaus.",
-      "en": "The group votes: who has the best outfit tonight? That person gets applause.",
-      "drunkLevel": 1,
-      "deepness": 1,
-      "drink": false,
-      "drinking": false
-    },
-    {
-      "de": "Jede Person nennt ein Wort, das sie diese Woche zum ersten Mal benutzt hat.",
-      "en": "Everyone names a word they used for the first time this week.",
+      "de": "Alle, die im Winter geboren sind, trinken einen Schluck auf die Sommerkinder.",
+      "en": "Everyone born in winter drinks to the summer babies.",
       "drunkLevel": 2,
       "deepness": 1,
-      "drink": false,
-      "drinking": false
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
     },
     {
-      "de": "Baut gemeinsam eine kleine Pyramide aus Gläsern oder Dosen (leer, versteht sich).",
-      "en": "Build a small pyramid together out of glasses or cans (empty ones, of course).",
+      "de": "Wer heute schon einmal geflucht hat, trinkt. Ehrlich bleiben.",
+      "en": "Anyone who has sworn today drinks. Be honest.",
       "drunkLevel": 2,
       "deepness": 1,
-      "drink": false,
-      "drinking": false
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
     },
     {
-      "de": "Jede Person nennt eine Erinnerung an diesen Abend, die sie behalten möchte.",
-      "en": "Everyone names a memory from tonight they want to keep.",
-      "drunkLevel": 2,
-      "deepness": 2,
-      "drink": false,
-      "drinking": false
-    },
-    {
-      "de": "Die Runde erfindet gemeinsam ein Motto für das nächste Jahr.",
-      "en": "The group invents a motto for next year together.",
-      "drunkLevel": 2,
-      "deepness": 2,
-      "drink": false,
-      "drinking": false
-    },
-    {
-      "de": "Jede Person nennt eine Zahl von 1 bis 100 — wer am nächsten an der Zahl der Runde liegt, gewinnt Szenenapplaus.",
-      "en": "Everyone names a number from 1 to 100 — closest to the group's chosen number wins applause.",
+      "de": "Die Person mit dem kürzesten Vornamen verteilt zwei Schlucke.",
+      "en": "The person with the shortest first name hands out two sips.",
       "drunkLevel": 2,
       "deepness": 1,
-      "drink": false,
-      "drinking": false
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
     },
     {
-      "de": "Baut aus euren Armen gemeinsam eine Uhrzeit nach, die vorgegeben wird.",
-      "en": "Use your arms together to form a given time on a clock.",
-      "drunkLevel": 1,
-      "deepness": 1,
-      "drink": false,
-      "drinking": false
-    },
-    {
-      "de": "Jede Person nennt ihr Lieblingswort in einer Fremdsprache und erklärt, warum.",
-      "en": "Everyone names their favorite word in a foreign language and explains why.",
-      "drunkLevel": 1,
-      "deepness": 1,
-      "drink": false,
-      "drinking": false
-    },
-    {
-      "de": "Die Runde einigt sich auf einen gemeinsamen Rhythmus und klatscht ihn 15 Sekunden synchron.",
-      "en": "The group agrees on a rhythm and claps it in sync for 15 seconds.",
+      "de": "Alle, die schon einmal in einem anderen Land gelebt haben, trinken einen Schluck und nennen das Land.",
+      "en": "Everyone who's lived in another country takes a sip and names it.",
       "drunkLevel": 2,
       "deepness": 1,
-      "drink": false,
-      "drinking": false
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
     },
     {
-      "de": "Jede Person zeigt die App, die sie diese Woche am meisten geöffnet hat.",
-      "en": "Everyone shows the app they opened most this week.",
-      "drunkLevel": 1,
-      "deepness": 1,
-      "drink": false,
-      "drinking": false
-    },
-    {
-      "de": "Erfindet gemeinsam ein Motto für die nächsten 24 Stunden.",
-      "en": "Invent a motto for the next 24 hours together.",
+      "de": "Wer ein Haustier hat, zeigt ein Foto davon. Das süßeste Tier verteilt zwei Schlucke.",
+      "en": "Pet owners show a photo. The cutest animal hands out two sips.",
       "drunkLevel": 2,
       "deepness": 1,
-      "drink": false,
-      "drinking": false
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
     },
     {
-      "de": "Jede Person nennt eine Kleinigkeit, die sie heute noch erledigen will.",
-      "en": "Everyone names one small thing they still want to get done today.",
-      "drunkLevel": 1,
-      "deepness": 1,
-      "drink": false,
-      "drinking": false
-    },
-    {
-      "de": "Baut gemeinsam eine Buchstabenkette: jede Person fügt einen Buchstaben zu einem Wort hinzu.",
-      "en": "Build a letter chain together: each person adds one letter to a word.",
+      "de": "Alle, die morgen arbeiten müssen, trinken einen Schluck Wasser. Die anderen einen Schluck von ihrem Getränk.",
+      "en": "Everyone working tomorrow takes a sip of water. Everyone else, a sip of their drink.",
       "drunkLevel": 2,
       "deepness": 1,
-      "drink": false,
-      "drinking": false
-    },
-    {
-      "de": "Die Runde stimmt ab: Wer hat gerade das gemütlichste Outfit an?",
-      "en": "The group votes: who's wearing the coziest outfit right now?",
-      "drunkLevel": 1,
-      "deepness": 1,
-      "drink": false,
-      "drinking": false
-    },
-    {
-      "de": "Jede Person nennt ein Wort, das sie diesen Monat zum ersten Mal gehört hat.",
-      "en": "Everyone names a word they heard for the first time this month.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": false,
-      "drinking": false
-    },
-    {
-      "de": "Erfindet gemeinsam eine Faustregel für gute Partys.",
-      "en": "Invent a rule of thumb for good parties together.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": false,
-      "drinking": false
-    },
-    {
-      "de": "Jede Person zeigt pantomimisch ihr Lieblingswetter.",
-      "en": "Everyone mimes their favorite kind of weather.",
-      "drunkLevel": 1,
-      "deepness": 1,
-      "drink": false,
-      "drinking": false
-    },
-    {
-      "de": "Die Runde baut gemeinsam einen Turm aus den Händen aller.",
-      "en": "The group builds a tower using everyone's hands.",
-      "drunkLevel": 1,
-      "deepness": 1,
-      "drink": false,
-      "drinking": false
-    },
-    {
-      "de": "Jede Person nennt eine App, die sie gerne löschen würde, aber nicht kann.",
-      "en": "Everyone names an app they wish they could delete but can't.",
-      "drunkLevel": 2,
-      "deepness": 2,
-      "drink": false,
-      "drinking": false
-    },
-    {
-      "de": "Erfindet gemeinsam einen Begrüßungssatz, den die Gruppe ab jetzt benutzt.",
-      "en": "Invent a greeting phrase the group uses from now on.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": false,
-      "drinking": false
-    },
-    {
-      "de": "Jede Person zeigt, wie sie sich fühlt, nur mit einer Handbewegung.",
-      "en": "Everyone shows how they feel using only a hand gesture.",
-      "drunkLevel": 1,
-      "deepness": 2,
-      "drink": false,
-      "drinking": false
-    },
-    {
-      "de": "Die Runde einigt sich in 10 Sekunden auf das schönste Wort des Abends.",
-      "en": "The group agrees within 10 seconds on the nicest word of the night.",
-      "drunkLevel": 1,
-      "deepness": 1,
-      "drink": false,
-      "drinking": false
-    },
-    {
-      "de": "Jede Person nennt ihre Lieblingszahl zwischen 1 und 10 und begründet es kurz.",
-      "en": "Everyone names their favorite number between 1 and 10 and briefly explains why.",
-      "drunkLevel": 1,
-      "deepness": 1,
-      "drink": false,
-      "drinking": false
-    },
-    {
-      "de": "Baut aus Gegenständen vom Tisch gemeinsam ein Fantasietier.",
-      "en": "Build a fantasy creature together using objects from the table.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": false,
-      "drinking": false
-    },
-    {
-      "de": "Jede Person nennt eine Sache, die sie diese Woche zum ersten Mal gemacht hat.",
-      "en": "Everyone names something they did for the first time this week.",
-      "drunkLevel": 2,
-      "deepness": 2,
-      "drink": false,
-      "drinking": false
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
     }
   ]
 }

@@ -1,12 +1,12 @@
 {
   "_meta": {
-    "description": "Wettkampf 1v1: Direktes Battle zwischen zwei Personen."
+    "description": "Duell zu zweit. Neu am 23.12.2026"
   },
   "poolKey": "duel",
   "items": [
     {
-      "de": "1v1: Blickduell — wer zuerst lacht, trinkt einen Schluck.",
-      "en": "1v1: Staring contest — the first to laugh drinks.",
+      "de": "1v1: Blickduell: Wer zuerst lacht oder wegschaut, trinkt zwei Schlucke.",
+      "en": "1v1: Staring contest: first to laugh or look away takes two sips.",
       "drunkLevel": 2,
       "deepness": 1,
       "drink": true,
@@ -14,8 +14,8 @@
       "manual_approval": 0
     },
     {
-      "de": "1v1: Malt gleichzeitig ein Herz in die Luft. Das bessere Herz entscheidet, der andere nippt.",
-      "en": "1v1: Trace a heart in the air at the same time. Better heart wins, loser sips.",
+      "de": "1v1: Schnick, Schnack, Schnuck, best of three. Wer verliert, trinkt zwei Schlucke.",
+      "en": "1v1: Rock, paper, scissors, best of three. Loser takes two sips.",
       "drunkLevel": 2,
       "deepness": 1,
       "drink": true,
@@ -23,8 +23,8 @@
       "manual_approval": 0
     },
     {
-      "de": "1v1: Hände hinter den Rücken, pfeift nacheinander ein Lied. Wer nicht erraten wird, trinkt.",
-      "en": "1v1: Hands behind your back, whistle turns. Whoever is not guessed drinks.",
+      "de": "1v1: Daumenringen. Wer verliert, trinkt zwei Schlucke.",
+      "en": "1v1: Thumb wrestling. Loser takes two sips.",
       "drunkLevel": 2,
       "deepness": 1,
       "drink": true,
@@ -32,8 +32,8 @@
       "manual_approval": 0
     },
     {
-      "de": "1v1: Nennt abwechselnd Städte mit gleichem Anfangsbuchstaben — wer stockt, trinkt.",
-      "en": "1v1: Name cities with the same starting letter in turn — whoever stalls drinks.",
+      "de": "1v1: Nennt abwechselnd Automarken. Wer stockt oder sich wiederholt, trinkt.",
+      "en": "1v1: Take turns naming car brands. Whoever stalls or repeats drinks.",
       "drunkLevel": 2,
       "deepness": 1,
       "drink": true,
@@ -41,8 +41,8 @@
       "manual_approval": 0
     },
     {
-      "de": "1v1: Hebt gleichzeitig einen Schuh. Wer zögert, trinkt.",
-      "en": "1v1: Lift a shoe at the same time. Anyone who hesitates drinks.",
+      "de": "1v1: Zungenbrecher: „Fischers Fritz fischt frische Fische“, dreimal schnell. Wer sich zuerst verhaspelt, trinkt.",
+      "en": "1v1: Tongue twister: \"She sells seashells by the seashore\", three times fast. First to slip drinks.",
       "drunkLevel": 2,
       "deepness": 1,
       "drink": true,
@@ -50,188 +50,8 @@
       "manual_approval": 0
     },
     {
-      "de": "1v1: Plank-Duell — wer zuerst aufgibt, trinkt zwei Schlucke.",
-      "en": "1v1: Plank duel — first to drop drinks two sips.",
-      "drunkLevel": 4,
-      "deepness": 3,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "1v1: Wer schneller ein Emoji mit dem Finger auf den Tisch malt, gewinnt. Verlierer trinkt.",
-      "en": "1v1: Draw an emoji on the table with your finger. Faster artist wins, loser drinks.",
-      "drunkLevel": 4,
-      "deepness": 3,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "1v1: Nennt abwechselnd Getränke ohne Alkohol — wer wiederholt, trinkt.",
-      "en": "1v1: Name non-alcoholic drinks in turn — repeats drink.",
-      "drunkLevel": 4,
-      "deepness": 3,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "1v1: Impro-Sprint vorführen. Lauteste Reaktion gewinnt, andere Person trinkt.",
-      "en": "1v1: Perform an improvised sprint. Loudest reaction wins, other player drinks.",
-      "drunkLevel": 4,
-      "deepness": 3,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "1v1: Schnick-Schnack-Schnuck Best-of-3. Verlierer trinkt.",
-      "en": "1v1: Rock-paper-scissors best of three. Loser drinks.",
-      "drunkLevel": 4,
-      "deepness": 3,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "1v1: Wer schneller drei gemeinsame Insider aufzählt, gewinnt. Verlierer nimmt drei Schlucke.",
-      "en": "1v1: List three shared inside jokes faster. Loser takes three sips.",
-      "drunkLevel": 6,
-      "deepness": 5,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "1v1: Karaoke-Battle ohne Musik. Lauteste Runde entscheidet.",
-      "en": "1v1: Karaoke battle without music. Loudest round wins.",
-      "drunkLevel": 6,
-      "deepness": 5,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "1v1: Haltet je einen Arm ausgestreckt — wer länger durchhält, verteilt drei Schlucke.",
-      "en": "1v1: Hold an outstretched arm — whoever lasts longer hands out three sips.",
-      "drunkLevel": 6,
-      "deepness": 5,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "1v1: Nennt abwechselnd Kosenamen — wer nichts mehr weiß, trinkt.",
-      "en": "1v1: Trade nicknames — whoever runs out of ideas drinks.",
-      "drunkLevel": 6,
-      "deepness": 5,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "1v1: Erfindet eine Synchronbewegung. Schlechtere Performance trinkt.",
-      "en": "1v1: Invent a synchronized move. Weaker performance drinks.",
-      "drunkLevel": 6,
-      "deepness": 5,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "1v1: Flüster-Challenge — flüstert euch einen Flirt-Satz zu. Wer röter wird, trinkt.",
-      "en": "1v1: Whisper a flirty line. Whoever blushes more drinks.",
-      "drunkLevel": 8,
-      "deepness": 7,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "1v1: Halt deine Stirn an die der anderen Person. Wer wegzieht, trinkt drei Schlucke.",
-      "en": "1v1: Press your forehead against the other player. First to pull away drinks three sips.",
-      "drunkLevel": 8,
-      "deepness": 7,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "1v1: Impro-Kuss-Szene ohne echten Kuss. Schlechtere Acting-Note trinkt.",
-      "en": "1v1: Improv kiss scene without a real kiss. Worse acting grade drinks.",
-      "drunkLevel": 8,
-      "deepness": 7,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "1v1: Erzählt der Runde abwechselnd Geheimnisse über euer Sternzeichen — wer zuerst stoppt, trinkt.",
-      "en": "1v1: Share secrets about your star sign in turns — first to stop drinks.",
-      "drunkLevel": 8,
-      "deepness": 7,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "1v1: Nennt euren letzten Crush. Wer weniger Details verrät, trinkt.",
-      "en": "1v1: Name your last crush. Fewer details means you drink.",
-      "drunkLevel": 8,
-      "deepness": 7,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "1v1: Flirt-Lobeshymne — wer weniger überzeugend Komplimente macht, trinkt vier Schlucke.",
-      "en": "1v1: Flirty praise battle — less convincing compliments drink four sips.",
-      "drunkLevel": 10,
-      "deepness": 9,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "1v1: Beschreibt euren perfekten Kuss in 20 Sekunden. Publikum entscheidet, Verlierer trinkt.",
-      "en": "1v1: Describe your perfect kiss in 20 seconds. Crowd decides, loser drinks.",
-      "drunkLevel": 10,
-      "deepness": 9,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "1v1: Macht gegenseitig einen sexy Walk-Off. Der mutigere Walk gewinnt.",
-      "en": "1v1: Do a sexy walk-off. Bolder walk wins.",
-      "drunkLevel": 10,
-      "deepness": 9,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "1v1: Nennt intime Bucket-List-Punkte. Wer zuerst kneift, trinkt.",
-      "en": "1v1: Name intimate bucket-list items. First to bail drinks.",
-      "drunkLevel": 10,
-      "deepness": 9,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "1v1: Wahrheitsschlacht — beantwortet die gleiche pikante Frage. Unpersönlichere Antwort trinkt.",
-      "en": "1v1: Truth duel — answer the same spicy question. More impersonal answer drinks.",
-      "drunkLevel": 10,
-      "deepness": 9,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "1v1: Daumenkrieg — Best-of-3. Verlierer trinkt einen Schluck.",
-      "en": "1v1: Thumb war — best of 3. Loser drinks one sip.",
+      "de": "1v1: Wer kann länger ohne zu blinzeln? Die Runde schaut zu. Wer blinzelt, trinkt.",
+      "en": "1v1: Who can go longer without blinking? Whoever blinks drinks.",
       "drunkLevel": 2,
       "deepness": 1,
       "drink": true,
@@ -239,8 +59,8 @@
       "manual_approval": 0
     },
     {
-      "de": "1v1: Nennt abwechselnd Tierarten — wer zuerst stockt, trinkt.",
-      "en": "1v1: Alternate naming animals — whoever stalls first drinks.",
+      "de": "1v1: Nennt abwechselnd Filme mit Tom Hanks. Wer stockt, trinkt.",
+      "en": "1v1: Take turns naming Tom Hanks films. Whoever stalls drinks.",
       "drunkLevel": 2,
       "deepness": 1,
       "drink": true,
@@ -248,8 +68,26 @@
       "manual_approval": 0
     },
     {
-      "de": "1v1: Wer hält länger die Luft an? Verlierer trinkt zwei Schlucke.",
-      "en": "1v1: Who can hold their breath longer? Loser drinks two sips.",
+      "de": "1v1: Jede Person hat 30 Sekunden, um die Runde von einem absurden Fakt zu überzeugen, den sie gerade erfindet. Die Runde stimmt ab. Wer verliert, trinkt.",
+      "en": "1v1: Each has 30 seconds to convince the group of an absurd fact they make up. The group votes; loser drinks.",
+      "drunkLevel": 3,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "1v1: Armdrücken. Wer verliert, trinkt zwei Schlucke. Wer nicht will, trinkt einen und gibt auf.",
+      "en": "1v1: Arm wrestling. Loser takes two sips. Don't want to? Take one and forfeit.",
+      "drunkLevel": 3,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "1v1: Wer zuerst eine Münze, einen Bierdeckel oder einen Stift auf den Tisch legt, gewinnt. Die andere Person trinkt.",
+      "en": "1v1: First to put a coin, coaster or pen on the table wins. The other drinks.",
       "drunkLevel": 2,
       "deepness": 1,
       "drink": true,
@@ -257,8 +95,8 @@
       "manual_approval": 0
     },
     {
-      "de": "1v1: Armdrücken zu zweit. Verlierer trinkt zwei Schlucke.",
-      "en": "1v1: Arm wrestling. Loser drinks two sips.",
+      "de": "1v1: Nennt abwechselnd Hauptstädte. Wer stockt oder eine falsche nennt, trinkt.",
+      "en": "1v1: Take turns naming capital cities. Whoever stalls or gets one wrong drinks.",
       "drunkLevel": 2,
       "deepness": 1,
       "drink": true,
@@ -266,8 +104,8 @@
       "manual_approval": 0
     },
     {
-      "de": "1v1: Nennt abwechselnd Filme mit gleichem Anfangsbuchstaben — wer zuerst stockt, trinkt.",
-      "en": "1v1: Alternate naming movies starting with the same letter — whoever stalls first drinks.",
+      "de": "1v1: Eine Minute Werbung für das Getränk der anderen Person. Die Runde stimmt ab, wer besser verkauft hat. Wer verliert, trinkt.",
+      "en": "1v1: One-minute advert for the other person's drink. The group votes; the worse salesperson drinks.",
       "drunkLevel": 2,
       "deepness": 1,
       "drink": true,
@@ -275,8 +113,8 @@
       "manual_approval": 0
     },
     {
-      "de": "1v1: Wer kann länger ein Pokerface halten, während der andere Grimassen schneidet? Verlierer trinkt.",
-      "en": "1v1: Who can hold a poker face longer while the other makes faces? Loser drinks.",
+      "de": "1v1: Beide erzählen den gleichen Witz, erst die eine, dann die andere Person. Die lustigere Version verteilt zwei Schlucke.",
+      "en": "1v1: Both tell the same joke, one after the other. The funnier version hands out two sips.",
       "drunkLevel": 2,
       "deepness": 1,
       "drink": true,
@@ -284,8 +122,17 @@
       "manual_approval": 0
     },
     {
-      "de": "1v1: Rate-Duell — beschreibt abwechselnd einen Begriff, der andere errät. Langsamer trinkt.",
-      "en": "1v1: Guessing duel — take turns describing a word, the other guesses. Slower one drinks.",
+      "de": "1v1: Wer weiß mehr über die andere Person? Jede stellt drei Fragen über sich. Wer weniger richtig hat, trinkt.",
+      "en": "1v1: Who knows the other better? Each asks three questions about themselves. Fewer correct answers drinks.",
+      "drunkLevel": 3,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "1v1: Nennt abwechselnd Biersorten. Wer stockt, trinkt.",
+      "en": "1v1: Take turns naming beer styles. Whoever stalls drinks.",
       "drunkLevel": 2,
       "deepness": 1,
       "drink": true,
@@ -293,8 +140,8 @@
       "manual_approval": 0
     },
     {
-      "de": "1v1: Wer kann am längsten auf einem Bein balancieren? Verlierer trinkt einen Schluck.",
-      "en": "1v1: Who can balance on one leg longer? Loser drinks one sip.",
+      "de": "1v1: Wer kann länger auf einem Bein stehen, mit geschlossenen Augen? Wer wackelt und absetzt, trinkt.",
+      "en": "1v1: Who can stand longer on one leg with eyes closed? First to put a foot down drinks.",
       "drunkLevel": 2,
       "deepness": 1,
       "drink": true,
@@ -302,8 +149,8 @@
       "manual_approval": 0
     },
     {
-      "de": "1v1: Nennt abwechselnd Wörter, die sich reimen — wer zuerst stockt, trinkt.",
-      "en": "1v1: Alternate saying words that rhyme — whoever stalls first drinks.",
+      "de": "1v1: Schreibt beide denselben Satz mit der falschen Hand auf. Die Runde wählt die schlechtere Schrift. Diese Person trinkt.",
+      "en": "1v1: Both write the same sentence with the wrong hand. The group picks the worse handwriting; that person drinks.",
       "drunkLevel": 2,
       "deepness": 1,
       "drink": true,
@@ -311,8 +158,8 @@
       "manual_approval": 0
     },
     {
-      "de": "1v1: Wer kann die überzeugendste Comic-Stimme machen? Publikum entscheidet, Verlierer trinkt.",
-      "en": "1v1: Who does the most convincing cartoon voice? Audience decides, loser drinks.",
+      "de": "1v1: Wer zuerst das Lied errät, das die Runde summt, gewinnt. Die andere Person trinkt.",
+      "en": "1v1: First to guess the song the group hums wins. The other drinks.",
       "drunkLevel": 2,
       "deepness": 1,
       "drink": true,
@@ -320,8 +167,17 @@
       "manual_approval": 0
     },
     {
-      "de": "1v1: Fingerhakeln — Best-of-3. Verlierer trinkt.",
-      "en": "1v1: Finger wrestling — best of 3. Loser drinks.",
+      "de": "1v1: Improvisiert eine Szene: Kundschaft und Kellnerin oder Kellner, der etwas schiefgeht. Die Runde stimmt ab, wer besser war. Wer verliert, trinkt.",
+      "en": "1v1: Improvise a scene: customer and waiter, and something goes wrong. The group votes; the weaker performer drinks.",
+      "drunkLevel": 3,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "1v1: Nennt abwechselnd Wörter, die mit „Bier“ beginnen. Wer stockt, trinkt.",
+      "en": "1v1: Take turns naming words that contain \"beer\". Whoever stalls drinks.",
       "drunkLevel": 2,
       "deepness": 1,
       "drink": true,
@@ -329,8 +185,8 @@
       "manual_approval": 0
     },
     {
-      "de": "1v1: Wer kann am schnellsten fünf Songtitel mit dem Wort 'Liebe' nennen? Langsamer trinkt.",
-      "en": "1v1: Who can name five song titles containing 'love' fastest? Slower one drinks.",
+      "de": "1v1: Wer hat das ältere Foto auf dem Handy? Wer das neuere hat, trinkt.",
+      "en": "1v1: Who has the older photo on their phone? The newer one drinks.",
       "drunkLevel": 2,
       "deepness": 1,
       "drink": true,
@@ -338,8 +194,26 @@
       "manual_approval": 0
     },
     {
-      "de": "1v1: Impro-Interview — einer interviewt, einer antwortet nur mit Ja/Nein. Wer zuerst lacht, trinkt.",
-      "en": "1v1: Improv interview — one interviews, one only answers yes/no. Whoever laughs first drinks.",
+      "de": "1v1: Wer kann länger ein Pokerface halten, während die Runde versucht, euch zum Lachen zu bringen? Wer lacht, trinkt drei Schlucke.",
+      "en": "1v1: Who can keep a straight face longer while the group tries to make you laugh? First to laugh takes three sips.",
+      "drunkLevel": 3,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "1v1: Jede Person sagt der anderen ein ehrliches Kompliment. Die Runde entscheidet, welches schöner war. Das schönere Kompliment verteilt zwei Schlucke.",
+      "en": "1v1: Each gives the other an honest compliment. The group picks the nicer one; it hands out two sips.",
+      "drunkLevel": 3,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "1v1: Nennt abwechselnd Länder mit B. Wer stockt, trinkt.",
+      "en": "1v1: Take turns naming countries starting with B. Whoever stalls drinks.",
       "drunkLevel": 2,
       "deepness": 1,
       "drink": true,
@@ -347,8 +221,8 @@
       "manual_approval": 0
     },
     {
-      "de": "1v1: Nennt abwechselnd Sportarten — wer zuerst stockt, trinkt.",
-      "en": "1v1: Alternate naming sports — whoever stalls first drinks.",
+      "de": "1v1: Wer kann schneller die Namen aller Personen in der Runde rückwärts aufsagen, von rechts nach links? Wer langsamer ist, trinkt.",
+      "en": "1v1: Who can name everyone in the group fastest, right to left? The slower one drinks.",
       "drunkLevel": 2,
       "deepness": 1,
       "drink": true,
@@ -356,8 +230,8 @@
       "manual_approval": 0
     },
     {
-      "de": "1v1: Wer kann am längsten ernst bleiben bei einem schlechten Witz des anderen? Verlierer trinkt.",
-      "en": "1v1: Who can stay serious longest at the other's bad joke? Loser drinks.",
+      "de": "1v1: Beide erzählen, was sie heute als Allererstes gemacht haben. Die langweiligere Antwort trinkt.",
+      "en": "1v1: Both say the very first thing they did today. The more boring answer drinks.",
       "drunkLevel": 2,
       "deepness": 1,
       "drink": true,
@@ -365,8 +239,8 @@
       "manual_approval": 0
     },
     {
-      "de": "1v1: Schnellste Reaktion — einer klatscht in die Hände, der andere muss so schnell wie möglich blinzeln. Verlierer trinkt.",
-      "en": "1v1: Fastest reaction — one claps, the other must blink as fast as possible. Loser drinks.",
+      "de": "1v1: Wer ist näher dran: Wie viele Personen sind gerade in diesem Raum? Wer weiter weg ist, trinkt.",
+      "en": "1v1: Who's closer: how many people are in this room right now? Further off drinks.",
       "drunkLevel": 2,
       "deepness": 1,
       "drink": true,
@@ -374,8 +248,8 @@
       "manual_approval": 0
     },
     {
-      "de": "1v1: Wer kann in 10 Sekunden mehr Namen aus der Gruppe aufsagen? Langsamer trinkt.",
-      "en": "1v1: Who can name more people in the group in 10 seconds? Slower one drinks.",
+      "de": "1v1: Beide machen ihr bestes Model-Gesicht für ein Foto. Die Runde stimmt ab. Wer verliert, trinkt.",
+      "en": "1v1: Both pull their best model face for a photo. The group votes; loser drinks.",
       "drunkLevel": 2,
       "deepness": 1,
       "drink": true,
@@ -383,341 +257,8 @@
       "manual_approval": 0
     },
     {
-      "de": "1v1: Grimassen-Duell — wer zuerst lacht, trinkt.",
-      "en": "1v1: Face-pulling duel — whoever laughs first drinks.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "1v1: Wer kann am längsten mit ausgestrecktem Arm ein Glas halten? Verlierer trinkt zwei Schlucke.",
-      "en": "1v1: Who can hold a glass with an outstretched arm longer? Loser drinks two sips.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "1v1: Nennt abwechselnd Wörter zu einem Thema eurer Wahl — wer zuerst stockt, trinkt.",
-      "en": "1v1: Alternate naming words on a topic of your choice — whoever stalls first drinks.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "1v1: Wer errät zuerst das pantomimisch dargestellte Wort des anderen? Langsamer trinkt.",
-      "en": "1v1: Who guesses the other's mimed word first? Slower one drinks.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "1v1: Rückwärts-Zählen-Duell — wer zuerst einen Fehler macht, trinkt.",
-      "en": "1v1: Backward-counting duel — whoever makes a mistake first drinks.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "1v1: Wer kann die dramatischste Filmszene improvisieren? Publikum entscheidet, Verlierer trinkt.",
-      "en": "1v1: Who improvises the most dramatic movie scene? Audience decides, loser drinks.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "1v1: Zungenbrecher-Duell — wer sich zuerst verhaspelt, trinkt.",
-      "en": "1v1: Tongue-twister duel — whoever trips up first drinks.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "1v1: Wer kann am überzeugendsten Nachrichtensprecher spielen? Publikum entscheidet, Verlierer trinkt.",
-      "en": "1v1: Who plays the most convincing news anchor? Audience decides, loser drinks.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "1v1: Nennt abwechselnd Marken — wer zuerst stockt, trinkt.",
-      "en": "1v1: Alternate naming brands — whoever stalls first drinks.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "1v1: Wer kann am längsten mit verschränkten Armen balancieren? Verlierer trinkt.",
-      "en": "1v1: Who can balance longest with arms crossed? Loser drinks.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "1v1: Reaktionstest — wer schneller auf ein Kommando reagiert, gewinnt. Verlierer trinkt.",
-      "en": "1v1: Reaction test — whoever reacts to a signal faster wins. Loser drinks.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "1v1: Wer kann die meisten Wörter mit dem Anfangsbuchstaben des Gegners nennen? Langsamer trinkt.",
-      "en": "1v1: Who can name the most words starting with the opponent's initial? Slower one drinks.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "1v1: Wer hält länger einen imaginären Handstand-Pose-Wettbewerb durch? Verlierer trinkt.",
-      "en": "1v1: Who holds a mock handstand pose longer? Loser drinks.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "1v1: Wortassoziations-Duell — schnellste Assoziationskette gewinnt. Verlierer trinkt.",
-      "en": "1v1: Word-association duel — fastest chain of associations wins. Loser drinks.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "1v1: Wer kann am überzeugendsten die Stimme einer Comicfigur nachmachen? Publikum entscheidet, Verlierer trinkt.",
-      "en": "1v1: Who does the most convincing cartoon-character voice? Audience decides, loser drinks.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "1v1: Wer stapelt schneller drei Münzen oder Kronkorken übereinander? Verlierer trinkt.",
-      "en": "1v1: Who stacks three coins or bottle caps faster? Loser drinks.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "1v1: Nennt abwechselnd Wörter mit Doppelbuchstaben — wer zuerst stockt, trinkt.",
-      "en": "1v1: Alternate naming words with double letters — whoever stalls first drinks.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "1v1: Wer kann am längsten die Balance auf einem Bein mit geschlossenen Augen halten? Verlierer trinkt.",
-      "en": "1v1: Who balances on one leg longest with eyes closed? Loser drinks.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "1v1: Wer kann am längsten ohne zu blinzeln in die Kamera schauen? Verlierer trinkt.",
-      "en": "1v1: Who can stare at the camera longest without blinking? Loser drinks.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "1v1: Nennt abwechselnd Obstsorten — wer zuerst stockt, trinkt.",
-      "en": "1v1: Alternate naming fruits — whoever stalls first drinks.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "1v1: Wer kann am schnellsten fünf Wörter rückwärts aussprechen? Verlierer trinkt.",
-      "en": "1v1: Who can say five words backward fastest? Loser drinks.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "1v1: Daumendruck-Wettbewerb: Wer hält länger durch? Verlierer trinkt.",
-      "en": "1v1: Thumb-press contest: who holds out longer? Loser drinks.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "1v1: Wer kann die überzeugendste Politiker-Rede improvisieren? Publikum entscheidet, Verlierer trinkt.",
-      "en": "1v1: Who improvises the most convincing politician's speech? Audience decides, loser drinks.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "1v1: Nennt abwechselnd Filmtitel mit einem Zahlwort darin — wer zuerst stockt, trinkt.",
-      "en": "1v1: Alternate naming movie titles with a number in them — whoever stalls first drinks.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "1v1: Wer kann am längsten mit verschränkten Armen auf einem Bein stehen? Verlierer trinkt.",
-      "en": "1v1: Who can stand on one leg with arms crossed the longest? Loser drinks.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "1v1: Wortkettenduell: reimt abwechselnd auf ein Wort. Wer stockt, trinkt.",
-      "en": "1v1: Word-chain duel: rhyme in turn on a word. Whoever stalls drinks.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "1v1: Wer kann am überzeugendsten eine Werbe-Jingle-Stimme machen? Publikum entscheidet, Verlierer trinkt.",
-      "en": "1v1: Who does the most convincing jingle voice? Audience decides, loser drinks.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "1v1: Wer kann am schnellsten die eigene Jacke an- und wieder ausziehen? Verlierer trinkt.",
-      "en": "1v1: Who can put on and take off their jacket fastest? Loser drinks.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "1v1: Nennt abwechselnd Automarken — wer zuerst stockt, trinkt.",
-      "en": "1v1: Alternate naming car brands — whoever stalls first drinks.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "1v1: Wer kann am längsten still sitzen, während der andere Grimassen schneidet? Verlierer trinkt.",
-      "en": "1v1: Who can sit still longest while the other makes faces? Loser drinks.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "1v1: Rate-Duell: beschreibt abwechselnd einen Ort ohne ihn zu nennen. Wer zuerst erraten wird, verliert.",
-      "en": "1v1: Guessing duel: describe a place without naming it. First to be guessed loses.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "1v1: Wer kann am schnellsten fünf Getränke ohne Alkohol nennen? Verlierer trinkt.",
-      "en": "1v1: Who names five non-alcoholic drinks fastest? Loser drinks.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "1v1: Wer hält am längsten ein Blatt Papier nur mit einem Finger balanciert? Verlierer trinkt.",
-      "en": "1v1: Who balances a sheet of paper on one finger the longest? Loser drinks.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "1v1: Nennt abwechselnd Wörter, die mit 'Sonne' beginnen — wer zuerst stockt, trinkt.",
-      "en": "1v1: Alternate naming words starting with 'sun' — whoever stalls first drinks.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "1v1: Wer kann die überzeugendste Zeitlupen-Bewegung machen? Publikum entscheidet, Verlierer trinkt.",
-      "en": "1v1: Who does the most convincing slow-motion movement? Audience decides, loser drinks.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "1v1: Wer kann am schnellsten rückwärts bis 15 zählen? Verlierer trinkt.",
-      "en": "1v1: Who can count backward to 15 fastest? Loser drinks.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "1v1: Fingerspitzenduell: haltet Zeigefinger aneinander und versucht, den anderen aus dem Gleichgewicht zu bringen. Verlierer trinkt.",
-      "en": "1v1: Fingertip duel: touch index fingers and try to unbalance the other. Loser drinks.",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "1v1: Wer kann am längsten ohne Punkt und Komma über ein Thema reden? Verlierer trinkt.",
-      "en": "1v1: Who can talk about a topic longest without pausing? Loser drinks.",
+      "de": "1v1: Nennt abwechselnd Gerichte aus Italien. Wer stockt, trinkt.",
+      "en": "1v1: Take turns naming Italian dishes. Whoever stalls drinks.",
       "drunkLevel": 2,
       "deepness": 1,
       "drink": true,
