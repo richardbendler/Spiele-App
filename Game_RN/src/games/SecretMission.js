@@ -190,7 +190,7 @@ const styles = StyleSheet.create({
   cardFront: { borderColor: '#2F9158' },
   cardBack: { borderColor: '#B784D7' },
   chip: { position: 'absolute', top: 18, left: 18, paddingHorizontal: 12, paddingVertical: 6, borderRadius: 4, backgroundColor: '#2F9158' },
-  chipText: { fontFamily: 'BarlowCondensed_800ExtraBold', fontSize: 12, letterSpacing: 0.8, color: '#171614' },
+  chipText: { fontFamily: 'BarlowCondensed_800ExtraBold', fontSize: 12, letterSpacing: 0.8, color: '#FFFFFF' },
   cardTitle: { color: '#F3EEE3', fontFamily: 'BarlowCondensed_800ExtraBold', fontSize: 26, textAlign: 'center', marginTop: 18 },
   hintText: { color: '#ABA497', fontFamily: 'Barlow_500Medium', fontSize: 15, lineHeight: 21, marginTop: 10, textAlign: 'center' },
   missionText: { color: '#F3EEE3', fontFamily: 'Barlow_700Bold', fontSize: 24, lineHeight: 32, textAlign: 'center' },

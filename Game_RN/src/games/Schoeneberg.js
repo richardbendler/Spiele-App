@@ -445,7 +445,7 @@ const Schoeneberg = () => {
                   <Text style={[styles.cardSuit]}>{wrongReveal.newCard.suit}</Text>
                 </View>
                 <TouchableOpacity onPress={confirmWrong} style={styles.modalClose}>
-                  <Text style={{ color: '#171614', fontFamily: 'Barlow_700Bold' }}>
+                  <Text style={{ color: '#FFFFFF', fontFamily: 'BarlowCondensed_700Bold', fontSize: 17, textTransform: 'uppercase', letterSpacing: 1 }}>
                     {language === 'de' ? 'Weiter' : 'Continue'}
                   </Text>
                 </TouchableOpacity>
