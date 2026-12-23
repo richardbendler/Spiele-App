@@ -595,7 +595,7 @@ const styles = StyleSheet.create({
     padding: 12,
   },
   helperText: {
-    fontFamily: 'Manrope_500Medium',
+    fontFamily: 'Barlow_500Medium',
     color: 'rgba(255,255,255,0.85)',
     textAlign: 'center',
     fontSize: 16,
@@ -609,7 +609,7 @@ const styles = StyleSheet.create({
   choiceButton: {
     paddingHorizontal: 18,
     paddingVertical: 10,
-    borderRadius: 24,
+    borderRadius: 4,
     borderWidth: 1,
     borderColor: 'rgba(255,255,255,0.5)',
     marginHorizontal: 6,
@@ -618,12 +618,12 @@ const styles = StyleSheet.create({
     backgroundColor: 'rgba(255,255,255,0.15)',
   },
   choiceLabel: {
-    fontFamily: 'Manrope_700Bold',
+    fontFamily: 'Barlow_700Bold',
     fontSize: 16,
     color: '#fff',
   },
   helperHint: {
-    fontFamily: 'Manrope_500Medium',
+    fontFamily: 'Barlow_500Medium',
     color: '#fff',
   },
   sectionContainer: {
@@ -632,13 +632,13 @@ const styles = StyleSheet.create({
     alignItems: 'center',
   },
   sectionLabel: {
-    fontFamily: 'Manrope_700Bold',
+    fontFamily: 'Barlow_700Bold',
     color: 'rgba(255,255,255,0.8)',
     fontSize: 16,
     marginBottom: 4,
   },
   sectionBody: {
-    fontFamily: 'Manrope_500Medium',
+    fontFamily: 'Barlow_500Medium',
     color: '#fff',
     fontSize: 18,
     textAlign: 'center',
@@ -647,48 +647,48 @@ const styles = StyleSheet.create({
   revealButton: {
     borderWidth: 1,
     borderColor: 'rgba(255,255,255,0.6)',
-    borderRadius: 24,
+    borderRadius: 4,
     paddingHorizontal: 18,
     paddingVertical: 8,
     marginTop: 8,
   },
   revealLabel: {
-    fontFamily: 'Manrope_700Bold',
+    fontFamily: 'Barlow_700Bold',
     color: '#fff',
     fontSize: 15,
   },
   timerValue: {
-    fontFamily: 'Manrope_700Bold',
+    fontFamily: 'Barlow_700Bold',
     color: '#fff',
     fontSize: 42,
   },
   counterButton: {
-    borderRadius: 32,
+    borderRadius: 4,
     paddingHorizontal: 24,
     paddingVertical: 10,
     backgroundColor: 'rgba(255,255,255,0.12)',
   },
   counterLabel: {
-    fontFamily: 'Manrope_700Bold',
+    fontFamily: 'Barlow_700Bold',
     color: '#fff',
     fontSize: 20,
   },
   counterValue: {
-    fontFamily: 'Manrope_500Medium',
+    fontFamily: 'Barlow_500Medium',
     color: '#fff',
     fontSize: 18,
   },
   highlightText: {
-    fontFamily: 'Manrope_700Bold',
-    color: '#E08E3C',
+    fontFamily: 'Barlow_700Bold',
+    color: '#2F9158',
     fontSize: 18,
     textAlign: 'center',
     paddingHorizontal: 12,
   },
   virusTitle: {
-    fontFamily: 'Manrope_700Bold',
+    fontFamily: 'Barlow_700Bold',
     fontSize: 28,
-    color: '#E07A6B',
+    color: '#E0553B',
   },
 });
 

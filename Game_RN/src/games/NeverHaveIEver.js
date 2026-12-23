@@ -75,7 +75,7 @@ const NeverHaveIEverGame = () => {
   const buttonLabel = finished ? copy.restart : (language === 'de' ? 'Nächste Karte' : 'Next card');
 
   return (
-    <View style={{ flex: 1, backgroundColor: '#1C1714' }}>
+    <View style={{ flex: 1, backgroundColor: '#171614' }}>
       <View style={appStyles.completeScreenGameContainer}>
         <View style={appStyles.gameContainer}>
           {finished ? (
@@ -120,8 +120,8 @@ const NeverHaveIEverGame = () => {
 };
 
 const styles = StyleSheet.create({
-  chip: { position: 'absolute', top: 18, left: 18, paddingHorizontal: 12, paddingVertical: 6, borderRadius: 999 },
-  chipText: { color: '#FFFFFF', fontFamily: 'Manrope_800ExtraBold', fontSize: 13, letterSpacing: 0.4, textTransform: 'uppercase' },
+  chip: { position: 'absolute', top: 18, left: 18, paddingHorizontal: 12, paddingVertical: 6, borderRadius: 4 },
+  chipText: { color: '#FFFFFF', fontFamily: 'BarlowCondensed_800ExtraBold', fontSize: 13, letterSpacing: 0.4, textTransform: 'uppercase' },
   nextButton: { alignSelf: 'stretch', marginHorizontal: 18, marginTop: 8, marginBottom: 8, height: 58, paddingVertical: 0 },
   statementWrapper: {
     flex: 1,
@@ -134,8 +134,8 @@ const styles = StyleSheet.create({
     textAlign: 'center',
     fontSize: 24,
     lineHeight: 32,
-    color: '#F3ECE4',
-    fontFamily: 'Manrope_700Bold',
+    color: '#F3EEE3',
+    fontFamily: 'Barlow_700Bold',
     backgroundColor: 'transparent',
     textShadowColor: 'transparent',
     textShadowOffset: { width: 0, height: 0 },
@@ -152,8 +152,8 @@ const styles = StyleSheet.create({
     justifyContent: 'center',
     paddingHorizontal: 24,
     paddingVertical: 56,
-    backgroundColor: '#26201B',
-    borderRadius: 28,
+    backgroundColor: '#201F1C',
+    borderRadius: 4,
     borderWidth: 1.5,
   },
   finishedCard: {
@@ -167,7 +167,7 @@ const styles = StyleSheet.create({
     fontSize: 26,
     lineHeight: 34,
     color: 'white',
-    fontFamily: 'Manrope_700Bold',
+    fontFamily: 'Barlow_700Bold',
     textShadowColor: 'transparent',
     textShadowOffset: { width: 0, height: 0 },
     textShadowRadius: 0,

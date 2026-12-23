@@ -120,7 +120,7 @@ const styles = StyleSheet.create({
   button: {
     padding: 5,
     marginHorizontal: 15, // Increased spacing between buttons
-    borderRadius: 5,
+    borderRadius: 2,
   },
   buttonText: {
     fontSize: 18,

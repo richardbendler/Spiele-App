@@ -21,7 +21,7 @@ const availH = windowHeight - SAFE.top - SAFE.bottom - 84 - 210;
 const availW = Math.min(windowWidth, 640) - 24 - GAP * (COLS + 1);
 const cellH = Math.min((availH - GAP * (ROWS - 1)) / ROWS, (availW / COLS) * 1.4);
 const CELL = { width: Math.floor(cellH / 1.4), height: Math.floor(cellH) };
-const SUIT_COLOR = { '♦': '#D9473B', '♥': '#D9473B', '♠': '#1C1714', '♣': '#1C1714' };
+const SUIT_COLOR = { '♦': '#D9473B', '♥': '#D9473B', '♠': '#171614', '♣': '#171614' };
 
 const createDeck = () => {
   const suits = ['♦', '♥', '♠', '♣'];
@@ -222,7 +222,7 @@ const App = () => {
   const started = discardPile.length > 0;
 
   return (
-    <View style={[{ flex: 1 }, { backgroundColor: '#1C1714' }]}>
+    <View style={[{ flex: 1 }, { backgroundColor: '#171614' }]}>
       <View style={styles.root}>
         <View style={styles.board}>
           {field.map((col, c) => (
@@ -301,7 +301,7 @@ const styles = StyleSheet.create({
   sideColumn: { marginRight: GAP * 2, opacity: 0.95 },
   card: {
     backgroundColor: '#FFFFFF',
-    borderRadius: 10,
+    borderRadius: 2,
     alignItems: 'center',
     justifyContent: 'center',
     overflow: 'hidden',
@@ -309,33 +309,33 @@ const styles = StyleSheet.create({
     borderColor: 'rgba(0,0,0,0.15)',
   },
   slot: {
-    backgroundColor: 'rgba(28,23,20,0.35)',
-    borderRadius: 10,
+    backgroundColor: 'rgba(23,22,20,0.35)',
+    borderRadius: 2,
     borderWidth: 1,
     borderColor: 'rgba(255,255,255,0.12)',
   },
   cardBack: { width: '100%', height: '100%' },
-  cardValue: { fontSize: 20, fontFamily: 'Manrope_800ExtraBold', lineHeight: 24 },
+  cardValue: { fontSize: 20, fontFamily: 'BarlowCondensed_800ExtraBold', lineHeight: 24 },
   cardSuit: { fontSize: 22, lineHeight: 26 },
   finishRow: { alignItems: 'center', marginTop: 6 },
-  finishText: { color: 'rgba(243,236,228,0.6)', fontFamily: 'Manrope_600SemiBold', fontSize: 12 },
+  finishText: { color: 'rgba(243,238,227,0.6)', fontFamily: 'Barlow_600SemiBold', fontSize: 12 },
   controls: { flex: 1, justifyContent: 'flex-end', alignItems: 'center', paddingBottom: 10 },
-  hint: { color: '#F3ECE4', fontFamily: 'Manrope_600SemiBold', fontSize: 14.5, lineHeight: 20, textAlign: 'center', paddingHorizontal: 18, marginBottom: 4 },
+  hint: { color: '#F3EEE3', fontFamily: 'Barlow_600SemiBold', fontSize: 14.5, lineHeight: 20, textAlign: 'center', paddingHorizontal: 18, marginBottom: 4 },
   lastRow: { flexDirection: 'row', alignItems: 'center', gap: 10, marginBottom: 4 },
-  lastLabel: { color: 'rgba(243,236,228,0.8)', fontFamily: 'Manrope_600SemiBold', fontSize: 14 },
-  lastCard: { backgroundColor: '#FFFFFF', borderRadius: 8, paddingHorizontal: 10, paddingVertical: 4 },
-  lastText: { fontFamily: 'Manrope_800ExtraBold', fontSize: 18 },
+  lastLabel: { color: 'rgba(243,238,227,0.8)', fontFamily: 'Barlow_600SemiBold', fontSize: 14 },
+  lastCard: { backgroundColor: '#FFFFFF', borderRadius: 2, paddingHorizontal: 10, paddingVertical: 4 },
+  lastText: { fontFamily: 'BarlowCondensed_800ExtraBold', fontSize: 18 },
   revealButton: { width: '92%', maxWidth: 520 },
   disabledButton: { opacity: 0.5 },
-  autoToggle: { marginTop: 2, borderRadius: 999, paddingVertical: 10, paddingHorizontal: 18, backgroundColor: 'rgba(28,23,20,0.55)' },
-  autoToggleActive: { backgroundColor: '#E08E3C' },
-  autoToggleText: { color: '#F3ECE4', fontSize: 13, fontFamily: 'Manrope_700Bold', textAlign: 'center' },
-  autoToggleTextActive: { color: '#1C1714' },
+  autoToggle: { marginTop: 2, borderRadius: 4, paddingVertical: 10, paddingHorizontal: 18, backgroundColor: 'rgba(23,22,20,0.55)' },
+  autoToggleActive: { backgroundColor: '#2F9158' },
+  autoToggleText: { color: '#F3EEE3', fontSize: 13, fontFamily: 'Barlow_700Bold', textAlign: 'center' },
+  autoToggleTextActive: { color: '#171614' },
   winnerWrap: { flex: 1, alignItems: 'center', justifyContent: 'center', paddingHorizontal: 28 },
-  winnerCard: { width: 120, height: 168, borderRadius: 16, backgroundColor: '#FFFFFF', alignItems: 'center', justifyContent: 'center', marginBottom: 24 },
+  winnerCard: { width: 120, height: 168, borderRadius: 4, backgroundColor: '#FFFFFF', alignItems: 'center', justifyContent: 'center', marginBottom: 24 },
   winnerSuit: { fontSize: 72 },
-  winnerTitle: { color: '#F3ECE4', fontFamily: 'Manrope_800ExtraBold', fontSize: 30, textAlign: 'center' },
-  winnerText: { color: '#A89A8C', fontFamily: 'Manrope_500Medium', fontSize: 16, lineHeight: 23, textAlign: 'center', marginTop: 10 },
+  winnerTitle: { color: '#F3EEE3', fontFamily: 'BarlowCondensed_800ExtraBold', fontSize: 30, textAlign: 'center' },
+  winnerText: { color: '#ABA497', fontFamily: 'Barlow_500Medium', fontSize: 16, lineHeight: 23, textAlign: 'center', marginTop: 10 },
 });
 
 export default App;

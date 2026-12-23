@@ -194,7 +194,7 @@ const Kingscup = () => {
 
   if (finished) {
     return (
-      <View style={[{ flex: 1 }, { backgroundColor: '#1C1714' }]}>
+      <View style={[{ flex: 1 }, { backgroundColor: '#171614' }]}>
         <View style={appStyles.winnerScreen}>
           <Animated.View
             style={[
@@ -206,7 +206,7 @@ const Kingscup = () => {
           </Animated.View>
           <Text style={appStyles.winnerText}>{kingscupCopy.winnerTitle}</Text>
           <Text
-            style={[appStyles.textNormal1, { fontStyle: 'italic', color: '#A89A8C', width: '80%', textAlign: 'center' }]}
+            style={[appStyles.textNormal1, { fontStyle: 'italic', color: '#ABA497', width: '80%', textAlign: 'center' }]}
           >
             {kingscupCopy.winnerDescription}
           </Text>
@@ -219,7 +219,7 @@ const Kingscup = () => {
   }
 
   return (
-    <View style={[{flex: 1}, { backgroundColor: '#1C1714' }]}>
+    <View style={[{flex: 1}, { backgroundColor: '#171614' }]}>
       <View style={styles.container}>
 
 
@@ -311,7 +311,7 @@ const styles = StyleSheet.create({
     height: '100%',
     textAlign: 'center',
     backgroundColor: '#FFF',
-    borderRadius: 6,
+    borderRadius: 2,
     borderWidth: 1,
     borderColor: 'rgba(0,0,0,0.25)',
     alignItems: 'center',
@@ -335,7 +335,7 @@ const styles = StyleSheet.create({
     width: 100,
     height: 140,
     backgroundColor: '#FFF',
-    borderRadius: 10,
+    borderRadius: 2,
     elevation: 8,
     shadowColor: '#000',
     shadowOpacity: 0.35,
@@ -346,7 +346,7 @@ const styles = StyleSheet.create({
   },
   centerCardValue: {
     fontSize: 36,
-    fontFamily: 'Manrope_800ExtraBold',
+    fontFamily: 'BarlowCondensed_800ExtraBold',
     color: '#000',
   },
   centerSuitIcon: {
@@ -361,15 +361,15 @@ const styles = StyleSheet.create({
     marginBottom: 8,
     paddingVertical: 18,
     paddingHorizontal: 20,
-    backgroundColor: 'rgba(28,23,20,0.92)',
-    borderRadius: 24,
+    backgroundColor: 'rgba(23,22,20,0.92)',
+    borderRadius: 4,
     borderWidth: 1,
-    borderColor: 'rgba(224,142,60,0.35)',
+    borderColor: 'rgba(47,145,88,0.35)',
     alignItems: 'center',
     justifyContent: 'center',
   },
-  meaningTitle: { color: '#F3ECE4', fontFamily: 'Manrope_800ExtraBold', fontSize: 22, textAlign: 'center' },
-  meaningText: { color: '#A89A8C', fontFamily: 'Manrope_500Medium', fontSize: 15, lineHeight: 21, textAlign: 'center', marginTop: 8 },
+  meaningTitle: { color: '#F3EEE3', fontFamily: 'BarlowCondensed_800ExtraBold', fontSize: 22, textAlign: 'center' },
+  meaningText: { color: '#ABA497', fontFamily: 'Barlow_500Medium', fontSize: 15, lineHeight: 21, textAlign: 'center', marginTop: 8 },
 
 
 
@@ -378,14 +378,14 @@ const styles = StyleSheet.create({
     width: 120,
     height: 120,
     borderRadius: 60,
-    backgroundColor: 'rgba(224,142,60,0.9)',
+    backgroundColor: 'rgba(47,145,88,0.9)',
     alignItems: 'center',
     justifyContent: 'center',
     marginBottom: 24,
   },
   celebrationIcon: {
     fontSize: 68,
-    color: '#231C18',
+    color: '#171614',
   },
 });
 

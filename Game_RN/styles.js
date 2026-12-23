@@ -6,8 +6,8 @@ const colorSchemeArray = [
   ['#48A9A6','#D4AC0D','#E56B6F'],
 ]
 
-const font1 = "Manrope_500Medium";
-const font1_bold = "Manrope_700Bold";
+const font1 = "Barlow_500Medium";
+const font1_bold = "Barlow_700Bold";
 const font2= "Caveat_400Regular";
 //const fontx = "Raleway_200ExtraLight";
 
@@ -75,17 +75,17 @@ const buttonStyles = StyleSheet.create({
   //Menu
   chalkboardButton: { //Wird in Menüs benutzt
     backgroundColor: 'rgba(0, 0, 0, 0.8)',  // Halbtransparentes Schwarz
-    borderRadius: 10,  // Abgerundete Ecken
+    borderRadius: 2,  // Abgerundete Ecken
     padding: 5,  // Innenabstand
   },
   chalkboardButtonPrimaryColor: { //Wird in Menüs benutzt
     backgroundColor: primaryColor,
-    borderRadius: 10,  // Abgerundete Ecken
+    borderRadius: 2,  // Abgerundete Ecken
     padding: 5,  // Innenabstand
   },
   chalkboardButtonGrey: { //Wird in Menüs benutzt
     backgroundColor: 'grey', 
-    borderRadius: 10,  // Abgerundete Ecken
+    borderRadius: 2,  // Abgerundete Ecken
     padding: 5,  // Innenabstand
   },
 
@@ -111,22 +111,22 @@ const buttonStyles = StyleSheet.create({
     backgroundColor: 'rgba(0, 0, 0, 0.7)',
     height: '30%',
     padding: 10, // Fügt ein bisschen Platz um den Text hinzu
-    borderRadius: 5, // Ecken des Hintergrunds abrunden
+    borderRadius: 2, // Ecken des Hintergrunds abrunden
   },
   
   //Submit
   submitButton: {
     backgroundColor: secondaryColor,
     padding: 20,
-    borderRadius: 5,
+    borderRadius: 2,
     width: '100%',
     alignItems: 'center',
   },
 
   //InGame
   gameActionButton: { // Hauptknopf in den Spielen, Pubology-Bernstein
-    backgroundColor: '#E08E3C',
-    borderRadius: 20,
+    backgroundColor: '#2F9158',
+    borderRadius: 4,
     paddingVertical: 15,
     paddingHorizontal: 28,
     margin: 10,
@@ -141,7 +141,7 @@ const buttonStyles = StyleSheet.create({
     backgroundColor: secondaryColor,
     paddingHorizontal: 12,
     paddingVertical: 8,
-    borderRadius: 26,
+    borderRadius: 4,
     borderWidth: 1,
     borderColor: 'rgba(255,255,255,0.4)',
     shadowColor: '#000',
@@ -157,7 +157,7 @@ const buttonStyles = StyleSheet.create({
   //Restart Button von Winnerpage
   restartButton: {
     padding: 15,
-    borderRadius: 8,
+    borderRadius: 2,
     backgroundColor: '#D84315',  // Use a color that stands out
   },
 });
@@ -245,9 +245,9 @@ const buttonTextStyles = StyleSheet.create({
 
   //InGame
   gameActionButtonText: {
-    fontFamily: 'Manrope_800ExtraBold',
+    fontFamily: 'BarlowCondensed_800ExtraBold',
     textAlign: 'center',
-    color: '#1C1714',
+    color: '#171614',
     fontSize: 18,
   },
 
@@ -318,12 +318,12 @@ const fontStyles = StyleSheet.create({
 
   //Spziell für Picolo und andere Spiele die sich nur um Text drehen
   onlyTextBasedGameText: {
-    fontFamily: 'Manrope_700Bold',
+    fontFamily: 'Barlow_700Bold',
     fontSize: 26,
     lineHeight: 35,
     textAlign: 'center',
     padding: 20,
-    color: '#F3ECE4',
+    color: '#F3EEE3',
   },
 
   //Winnerpage

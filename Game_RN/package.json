@@ -12,6 +12,8 @@
     "lint": "expo lint"
   },
   "dependencies": {
+    "@expo-google-fonts/barlow": "^0.4.1",
+    "@expo-google-fonts/barlow-condensed": "^0.4.1",
     "@expo-google-fonts/caveat": "^0.2.3",
     "@expo-google-fonts/manrope": "^0.4.3",
     "@expo-google-fonts/quicksand": "^0.2.3",

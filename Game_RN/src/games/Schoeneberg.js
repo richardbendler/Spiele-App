@@ -292,7 +292,7 @@ const Schoeneberg = () => {
   };
 
   return (
-    <View style={[{ flex: 1 }, { backgroundColor: '#1C1714' }]}>
+    <View style={[{ flex: 1 }, { backgroundColor: '#171614' }]}>
       <View style={appStyles.completeScreenGameContainer}>
         <View style={appStyles.gameContainer}>
 
@@ -360,7 +360,7 @@ const Schoeneberg = () => {
                             { left: offsetX + (c.slot - usedMin) * step, width: cardWidth, zIndex: i + 1 },
                           ]}
                         >
-                          <View style={[styles.card, { width: cardWidth, height: cardHeight, borderRadius: 10 * fontScale }]}>
+                          <View style={[styles.card, { width: cardWidth, height: cardHeight, borderRadius: 2 * fontScale }]}>
                             <Text style={[styles.cardRank, { fontSize: 20 * fontScale }]}>{c.card.rank}</Text>
                             <Text style={[styles.cardSuit, { fontSize: 18 * fontScale }]}>{c.card.suit}</Text>
                           </View>
@@ -400,7 +400,7 @@ const Schoeneberg = () => {
                     : 'You have 3 correct. You may pass now or continue. For each further correct card you can give 1 sip.'}
                 </Text>
                 <TouchableOpacity onPress={passTurn} style={styles.instructionButton}>
-                  <Text style={{ color: '#201a17', fontFamily: 'Manrope_700Bold' }}>{labels.passTurn}</Text>
+                  <Text style={{ color: '#171614', fontFamily: 'Barlow_700Bold' }}>{labels.passTurn}</Text>
                 </TouchableOpacity>
               </View>
             </View>
@@ -422,7 +422,7 @@ const Schoeneberg = () => {
                   }}
                 />
                 <TouchableOpacity onPress={() => setPending(null)} style={styles.cancelButton}>
-                  <Text style={{ color: '#A89A8C', fontFamily: 'Manrope_700Bold' }}>
+                  <Text style={{ color: '#ABA497', fontFamily: 'Barlow_700Bold' }}>
                     {language === 'de' ? 'Abbrechen' : 'Cancel'}
                   </Text>
                 </TouchableOpacity>
@@ -440,12 +440,12 @@ const Schoeneberg = () => {
                 <Text style={[styles.modalTitle, { fontSize: 14, opacity: 0.9 }]}>
                   {language === 'de' ? 'Gezogene Karte:' : 'Drawn card:'}
                 </Text>
-                <View style={[styles.card, { width: 60, height: 90, borderRadius: 10 }]}>
+                <View style={[styles.card, { width: 60, height: 90, borderRadius: 2 }]}>
                   <Text style={[styles.cardRank]}>{wrongReveal.newCard.rank}</Text>
                   <Text style={[styles.cardSuit]}>{wrongReveal.newCard.suit}</Text>
                 </View>
                 <TouchableOpacity onPress={confirmWrong} style={styles.modalClose}>
-                  <Text style={{ color: '#201a17', fontFamily: 'Manrope_700Bold' }}>
+                  <Text style={{ color: '#171614', fontFamily: 'Barlow_700Bold' }}>
                     {language === 'de' ? 'Weiter' : 'Continue'}
                   </Text>
                 </TouchableOpacity>
@@ -499,34 +499,34 @@ const styles = StyleSheet.create({
     marginTop: 8,
     marginBottom: 8,
   },
-  headerTitle: { color: '#fff', fontFamily: 'Manrope_700Bold', fontSize: 18 },
+  headerTitle: { color: '#fff', fontFamily: 'Barlow_700Bold', fontSize: 18 },
   streakPill: {
     paddingHorizontal: 12,
     paddingVertical: 6,
-    borderRadius: 14,
+    borderRadius: 2,
     backgroundColor: 'rgba(255,255,255,0.12)',
   },
-  streakText: { color: '#fff', fontFamily: 'Manrope_700Bold', fontSize: 12 },
+  streakText: { color: '#fff', fontFamily: 'Barlow_700Bold', fontSize: 12 },
   passButton: {
     paddingHorizontal: 12,
     paddingVertical: 8,
-    borderRadius: 12,
+    borderRadius: 2,
     backgroundColor: 'rgba(240,137,116,0.9)',
   },
-  passButtonText: { color: '#201a17', fontFamily: 'Manrope_700Bold' },
+  passButtonText: { color: '#171614', fontFamily: 'Barlow_700Bold' },
   rowsContainer: { paddingVertical: 8, paddingTop: 150, gap: 6 },
   row: { flexDirection: 'row', alignItems: 'center', justifyContent: 'center', gap: 10 },
   side: { width: 44, alignItems: 'center', justifyContent: 'center' },
-  plusPad: { width: 40, height: 130, borderRadius: 10, borderWidth: 1.5, alignItems: 'center', justifyContent: 'center' },
+  plusPad: { width: 40, height: 130, borderRadius: 2, borderWidth: 1.5, alignItems: 'center', justifyContent: 'center' },
   plusButton: { padding: 4 },
   plusIcon: { fontSize: 20, fontWeight: '600' },
   cardsStripOuter: { alignSelf: 'center' },
   cardFixed: { position: 'absolute', top: 0 },
-  targetSlot: { position: 'absolute', top: 0, borderRadius: 10, borderWidth: 2, borderColor: 'rgba(240,137,116,0.8)' },
+  targetSlot: { position: 'absolute', top: 0, borderRadius: 2, borderWidth: 2, borderColor: 'rgba(240,137,116,0.8)' },
   card: {
     width: 48,
     height: 130,
-    borderRadius: 10,
+    borderRadius: 2,
     backgroundColor: 'rgba(255,255,255,0.9)',
     alignItems: 'center',
     justifyContent: 'center',
@@ -536,24 +536,24 @@ const styles = StyleSheet.create({
     shadowOffset: { width: 0, height: 2 },
     elevation: 3,
   },
-  cardRank: { fontSize: 16, color: '#222', fontFamily: 'Manrope_700Bold' },
-  cardSuit: { fontSize: 14, color: '#222', marginTop: 2, fontFamily: 'Manrope_700Bold' },
+  cardRank: { fontSize: 16, color: '#222', fontFamily: 'Barlow_700Bold' },
+  cardSuit: { fontSize: 14, color: '#222', marginTop: 2, fontFamily: 'Barlow_700Bold' },
   guessBox: {
     flexDirection: 'row',
     gap: 8,
     alignSelf: 'stretch',
   },
-  guessBtn: { flex: 1, alignItems: 'center', backgroundColor: '#E08E3C', paddingVertical: 14, borderRadius: 14 },
-  guessLabel: { color: '#1C1714', fontSize: 15, fontFamily: 'Manrope_800ExtraBold' },
+  guessBtn: { flex: 1, alignItems: 'center', backgroundColor: '#2F9158', paddingVertical: 14, borderRadius: 2 },
+  guessLabel: { color: '#171614', fontSize: 15, fontFamily: 'BarlowCondensed_800ExtraBold' },
   toast: { position: 'absolute', bottom: 24, left: 0, right: 0, alignItems: 'center' },
   toastText: {
-    backgroundColor: '#302822',
-    color: '#F3ECE4',
+    backgroundColor: '#2A2825',
+    color: '#F3EEE3',
     paddingHorizontal: 14,
     paddingVertical: 10,
-    borderRadius: 14,
+    borderRadius: 2,
     overflow: 'hidden',
-    fontFamily: 'Manrope_700Bold',
+    fontFamily: 'Barlow_700Bold',
   },
   // Modal styles for guess and wrong-reveal overlays (top gap only)
   modalOverlay: {
@@ -585,22 +585,22 @@ const styles = StyleSheet.create({
   },
   modalBox: {
     width: '92%',
-    backgroundColor: '#26201B',
+    backgroundColor: '#201F1C',
     borderWidth: 1,
-    borderColor: '#3A312A',
-    borderRadius: 22,
+    borderColor: '#3A3732',
+    borderRadius: 4,
     paddingVertical: 22,
     paddingHorizontal: 18,
     alignItems: 'center',
     gap: 12,
   },
-  modalTitle: { color: '#F3ECE4', fontSize: 18, fontFamily: 'Manrope_700Bold', textAlign: 'center' },
+  modalTitle: { color: '#F3EEE3', fontSize: 18, fontFamily: 'Barlow_700Bold', textAlign: 'center' },
   modalClose: {
     marginTop: 8,
     alignSelf: 'stretch',
     alignItems: 'center',
-    backgroundColor: '#E08E3C',
-    borderRadius: 14,
+    backgroundColor: '#2F9158',
+    borderRadius: 2,
     paddingVertical: 14,
   },
   cancelButton: { paddingVertical: 8, paddingHorizontal: 18 },
@@ -615,28 +615,28 @@ const styles = StyleSheet.create({
     justifyContent: 'center',
     gap: 6,
   },
-  topHeaderTitle: { color: '#fff', fontFamily: 'Manrope_700Bold', fontSize: 22 },
-  topHeaderStreak: { color: '#A89A8C', fontFamily: 'Manrope_600SemiBold', fontSize: 13 },
+  topHeaderTitle: { color: '#fff', fontFamily: 'Barlow_700Bold', fontSize: 22 },
+  topHeaderStreak: { color: '#ABA497', fontFamily: 'Barlow_600SemiBold', fontSize: 13 },
   instructionPanel: {
     marginTop: 6,
     paddingHorizontal: 10,
     paddingVertical: 8,
-    borderRadius: 12,
+    borderRadius: 2,
     backgroundColor: 'rgba(0,0,0,0.35)',
   },
   instructionTitle: {
     color: '#fff',
-    fontFamily: 'Manrope_700Bold',
+    fontFamily: 'Barlow_700Bold',
     fontSize: 16,
     textAlign: 'center',
     marginBottom: 6,
   },
-  instructionText: { color: '#fff', fontFamily: 'Manrope_700Bold', fontSize: 14, textAlign: 'center' },
+  instructionText: { color: '#fff', fontFamily: 'Barlow_700Bold', fontSize: 14, textAlign: 'center' },
   instructionButton: {
     marginTop: 8,
     alignSelf: 'center',
     backgroundColor: 'rgba(240,137,116,0.97)',
-    borderRadius: 12,
+    borderRadius: 2,
     paddingVertical: 6,
     paddingHorizontal: 12,
   },

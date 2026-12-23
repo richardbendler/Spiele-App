@@ -51,7 +51,7 @@ const InfoHintOld = ({ durationMs = 2200, offsetTop = 26, offsetLeft = 70 }) => 
 };
 
 const styles = StyleSheet.create({
-  hint: { position: 'absolute', flexDirection: 'row', alignItems: 'center', gap: 6, backgroundColor: 'rgba(0,0,0,0.55)', paddingHorizontal: 10, paddingVertical: 6, borderRadius: 14 },
+  hint: { position: 'absolute', flexDirection: 'row', alignItems: 'center', gap: 6, backgroundColor: 'rgba(0,0,0,0.55)', paddingHorizontal: 10, paddingVertical: 6, borderRadius: 2 },
   dot: { width: 8, height: 8, borderRadius: 4, backgroundColor: '#E5C185' },
   label: { color: '#F5E9D7', fontSize: 12 },
 });

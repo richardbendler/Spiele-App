@@ -386,7 +386,7 @@ const styles = StyleSheet.create({
     marginHorizontal: 18,
     marginTop: 12,
     marginBottom: 28,
-    borderRadius: 28,
+    borderRadius: 4,
     borderWidth: 1.5,
     backgroundColor: colors.card,
     paddingHorizontal: 24,
@@ -395,7 +395,7 @@ const styles = StyleSheet.create({
     alignItems: 'center',
     justifyContent: 'center',
   },
-  chip: { position: 'absolute', top: 18, left: 18, paddingHorizontal: 12, paddingVertical: 6, borderRadius: 999 },
+  chip: { position: 'absolute', top: 18, left: 18, paddingHorizontal: 12, paddingVertical: 6, borderRadius: 4 },
   chipText: { fontFamily: fonts.extrabold, fontSize: 12, letterSpacing: 0.8, color: colors.onAccent },
   resultText: {
     fontFamily: fonts.bold,

@@ -8,9 +8,8 @@ import { VariablesContext } from '../../VariablesContext';
 import { useTranslation } from '../i18n';
 import { colors, fonts, radius } from '../theme';
 
-import { Quicksand_300Light, Quicksand_400Regular, Quicksand_500Medium, Quicksand_600SemiBold, Quicksand_700Bold } from '@expo-google-fonts/quicksand';
-import { Caveat_400Regular, Caveat_500Medium, Caveat_600SemiBold, Caveat_700Bold } from '@expo-google-fonts/caveat';
-import { Manrope_400Regular, Manrope_500Medium, Manrope_600SemiBold, Manrope_700Bold, Manrope_800ExtraBold } from '@expo-google-fonts/manrope';
+import { Barlow_400Regular, Barlow_500Medium, Barlow_600SemiBold, Barlow_700Bold } from '@expo-google-fonts/barlow';
+import { BarlowCondensed_700Bold, BarlowCondensed_800ExtraBold } from '@expo-google-fonts/barlow-condensed';
 import { useFonts } from 'expo-font';
 
 // Einmalige Altersabfrage beim ersten Start (Alkohol erst ab 18)
@@ -36,9 +35,7 @@ const StartMenu = ({ navigation }) => {
   };
 
   const [fontsLoaded] = useFonts({
-    Quicksand_300Light, Quicksand_400Regular, Quicksand_500Medium, Quicksand_600SemiBold, Quicksand_700Bold,
-    Caveat_400Regular, Caveat_500Medium, Caveat_600SemiBold, Caveat_700Bold,
-    Manrope_400Regular, Manrope_500Medium, Manrope_600SemiBold, Manrope_700Bold, Manrope_800ExtraBold,
+    Barlow_400Regular, Barlow_500Medium, Barlow_600SemiBold, Barlow_700Bold, BarlowCondensed_700Bold, BarlowCondensed_800ExtraBold,
   });
   if (!fontsLoaded) {
     return (
@@ -56,7 +53,7 @@ const StartMenu = ({ navigation }) => {
         imageStyle={styles.heroImage}
       >
         <LinearGradient
-          colors={['rgba(28,23,20,0.95)', 'rgba(28,23,20,0.6)', 'rgba(28,23,20,0.1)', 'rgba(28,23,20,0.85)', colors.bg]}
+          colors={['rgba(23,22,20,0.95)', 'rgba(23,22,20,0.6)', 'rgba(23,22,20,0.1)', 'rgba(23,22,20,0.85)', colors.bg]}
           locations={[0, 0.2, 0.42, 0.78, 1]}
           style={StyleSheet.absoluteFill}
         />
@@ -144,11 +141,11 @@ const styles = StyleSheet.create({
   hero: { flex: 1, minHeight: 260 },
   heroImage: { resizeMode: 'cover' },
   brandRow: { flexDirection: 'row', alignItems: 'center', gap: 10, paddingHorizontal: 24 },
-  brandMark: { width: 36, height: 36, borderRadius: 11, backgroundColor: colors.accent, alignItems: 'center', justifyContent: 'center' },
+  brandMark: { width: 36, height: 36, borderRadius: 2, backgroundColor: colors.accent, alignItems: 'center', justifyContent: 'center' },
   brandName: { color: colors.text, fontFamily: fonts.extrabold, fontSize: 15, letterSpacing: 3, textShadowColor: 'rgba(0,0,0,0.6)', textShadowRadius: 6 },
 
   content: { paddingHorizontal: 24, paddingTop: 4 },
-  title: { color: colors.text, fontFamily: fonts.extrabold, fontSize: 44, letterSpacing: -1 },
+  title: { color: colors.text, fontFamily: fonts.headHeavy, fontSize: 56, lineHeight: 58, letterSpacing: 0.5, textTransform: 'uppercase' },
   subtitle: { color: colors.muted, fontFamily: fonts.medium, fontSize: 16, lineHeight: 23, marginTop: 6, maxWidth: 520 },
 
   primary: {
@@ -161,24 +158,24 @@ const styles = StyleSheet.create({
     justifyContent: 'center',
     gap: 10,
   },
-  primaryLabel: { color: colors.onAccent, fontFamily: fonts.extrabold, fontSize: 18 },
+  primaryLabel: { color: colors.onAccent, fontFamily: fonts.head, fontSize: 21, letterSpacing: 1.2, textTransform: 'uppercase' },
   secondary: {
     marginTop: 12,
     height: 52,
     borderRadius: radius.lg,
-    borderWidth: 1,
-    borderColor: colors.line,
-    backgroundColor: colors.card,
+    borderWidth: 1.5,
+    borderColor: colors.ink,
+    backgroundColor: 'transparent',
     flexDirection: 'row',
     alignItems: 'center',
     justifyContent: 'center',
     gap: 10,
   },
-  secondaryLabel: { color: colors.text, fontFamily: fonts.bold, fontSize: 16 },
+  secondaryLabel: { color: colors.text, fontFamily: fonts.head, fontSize: 19, letterSpacing: 1.2, textTransform: 'uppercase' },
 
   footer: { marginTop: 22, gap: 10 },
-  langToggle: { flexDirection: 'row', backgroundColor: 'rgba(28,23,20,0.8)', borderRadius: radius.pill, borderWidth: 1, borderColor: colors.line, padding: 3 },
-  langOption: { color: colors.muted, fontFamily: fonts.bold, fontSize: 12.5, paddingHorizontal: 10, paddingVertical: 6, borderRadius: radius.pill, overflow: 'hidden' },
+  langToggle: { flexDirection: 'row', backgroundColor: 'rgba(23,22,20,0.8)', borderRadius: radius.pill, borderWidth: 1.5, borderColor: colors.ink, padding: 3 },
+  langOption: { color: colors.muted, fontFamily: fonts.head, fontSize: 15, letterSpacing: 1, paddingHorizontal: 10, paddingVertical: 6, borderRadius: radius.pill, overflow: 'hidden' },
   langActive: { color: colors.onAccent, backgroundColor: colors.accent },
   footerText: { color: colors.faint, fontFamily: fonts.medium, fontSize: 12.5, lineHeight: 18 },
   footerLink: { color: colors.muted, textDecorationLine: 'underline' },
@@ -186,13 +183,13 @@ const styles = StyleSheet.create({
   rateLabel: { color: colors.muted, fontFamily: fonts.semibold, fontSize: 13 },
 
   ageBackdrop: { flex: 1, backgroundColor: 'rgba(10,8,7,0.88)', justifyContent: 'center', padding: 24 },
-  ageCard: { backgroundColor: colors.card, borderRadius: radius.lg, padding: 24, borderWidth: 1, borderColor: colors.line, maxWidth: 520, alignSelf: 'center', width: '100%' },
-  ageTitle: { color: colors.text, fontSize: 24, fontFamily: fonts.extrabold },
+  ageCard: { backgroundColor: colors.card, borderRadius: radius.lg, padding: 24, borderWidth: 1.5, borderColor: colors.ink, maxWidth: 520, alignSelf: 'center', width: '100%' },
+  ageTitle: { color: colors.text, fontSize: 30, fontFamily: fonts.headHeavy, textTransform: 'uppercase' },
   ageText: { color: colors.muted, fontSize: 15, lineHeight: 22, marginTop: 12, fontFamily: fonts.medium },
   ageYes: { marginTop: 22, backgroundColor: colors.accent, borderRadius: radius.md, paddingVertical: 15, alignItems: 'center' },
-  ageYesLabel: { color: colors.onAccent, fontSize: 16, fontFamily: fonts.extrabold },
-  ageNo: { marginTop: 10, borderRadius: radius.md, paddingVertical: 14, alignItems: 'center', borderWidth: 1, borderColor: colors.line },
-  ageNoLabel: { color: colors.text, fontSize: 15, fontFamily: fonts.bold },
+  ageYesLabel: { color: colors.onAccent, fontSize: 19, fontFamily: fonts.head, letterSpacing: 1.2, textTransform: 'uppercase' },
+  ageNo: { marginTop: 10, borderRadius: radius.md, paddingVertical: 14, alignItems: 'center', borderWidth: 1.5, borderColor: colors.ink },
+  ageNoLabel: { color: colors.text, fontSize: 18, fontFamily: fonts.head, letterSpacing: 1.2, textTransform: 'uppercase' },
 });
 
 export default StartMenu;

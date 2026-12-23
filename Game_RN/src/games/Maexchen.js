@@ -318,7 +318,7 @@ const MaexchenGame = () => {
   }, [announcedIndex, announcedCode, myRollCode, maxLegalIndex, copy, getCombinationLabel]);
 
   return (
-    <View style={[{ flex: 1 }, { backgroundColor: '#1C1714' }]}>
+    <View style={[{ flex: 1 }, { backgroundColor: '#171614' }]}>
       <ScrollView contentContainerStyle={styles.container} showsVerticalScrollIndicator={false}>
         <View style={styles.headerRow}>
           <Text style={appStyles.textHeader1}>{copy.title}</Text>
@@ -421,22 +421,22 @@ const styles = StyleSheet.create({
     marginTop: 6,
     textAlign: 'center',
     color: 'rgba(255,255,255,0.7)',
-    fontFamily: 'Manrope_500Medium',
+    fontFamily: 'Barlow_500Medium',
   },
   phaseCard: {
-    backgroundColor: '#26201B',
+    backgroundColor: '#201F1C',
     borderWidth: 1,
-    borderColor: '#3A312A',
+    borderColor: '#3A3732',
     paddingVertical: 18,
     paddingHorizontal: 20,
-    borderRadius: 20,
+    borderRadius: 4,
     alignItems: 'center',
     gap: 8,
   },
   phaseHeadline: {
     color: 'white',
     fontSize: 18,
-    fontFamily: 'Manrope_700Bold',
+    fontFamily: 'Barlow_700Bold',
     textAlign: 'center',
   },
   phaseBody: {
@@ -444,22 +444,22 @@ const styles = StyleSheet.create({
     fontSize: 14,
     lineHeight: 20,
     textAlign: 'center',
-    fontFamily: 'Manrope_500Medium',
+    fontFamily: 'Barlow_500Medium',
   },
   warningText: {
     color: '#F08974',
     fontSize: 13,
     lineHeight: 18,
     textAlign: 'center',
-    fontFamily: 'Manrope_700Bold',
+    fontFamily: 'Barlow_700Bold',
     marginTop: 4,
   },
   verdictText: {
-    color: '#E08E3C',
+    color: '#2F9158',
     fontSize: 15,
     lineHeight: 20,
     textAlign: 'center',
-    fontFamily: 'Manrope_700Bold',
+    fontFamily: 'Barlow_700Bold',
     marginTop: 4,
   },
   diceRow: {
@@ -470,7 +470,7 @@ const styles = StyleSheet.create({
   diceSlot: {
     width: 118,
     height: 118,
-    borderRadius: 22,
+    borderRadius: 4,
     backgroundColor: 'rgba(255,255,255,0.08)',
     justifyContent: 'center',
     alignItems: 'center',
@@ -484,7 +484,7 @@ const styles = StyleSheet.create({
   hiddenMark: {
     fontSize: 46,
     color: 'rgba(255,255,255,0.45)',
-    fontFamily: 'Manrope_700Bold',
+    fontFamily: 'Barlow_700Bold',
   },
   diceImage: {
     width: 100,
@@ -492,15 +492,15 @@ const styles = StyleSheet.create({
   },
   resultArea: { minHeight: 22, justifyContent: 'center', alignItems: 'center' },
   resultLabel: {
-    color: '#E08E3C',
+    color: '#2F9158',
     fontSize: 20,
-    fontFamily: 'Manrope_700Bold',
+    fontFamily: 'Barlow_700Bold',
     textAlign: 'center',
   },
   pickerCard: {
     width: '100%',
     backgroundColor: 'rgba(255,255,255,0.07)',
-    borderRadius: 20,
+    borderRadius: 4,
     paddingVertical: 16,
     paddingHorizontal: 18,
     gap: 10,
@@ -508,13 +508,13 @@ const styles = StyleSheet.create({
   pickerTitle: {
     textAlign: 'center',
     color: 'white',
-    fontFamily: 'Manrope_700Bold',
+    fontFamily: 'Barlow_700Bold',
     fontSize: 16,
   },
   pickerHint: {
     textAlign: 'center',
     color: 'rgba(255,255,255,0.65)',
-    fontFamily: 'Manrope_500Medium',
+    fontFamily: 'Barlow_500Medium',
     fontSize: 12,
     marginBottom: 4,
   },
@@ -529,7 +529,7 @@ const styles = StyleSheet.create({
     alignItems: 'center',
     paddingVertical: 8,
     paddingHorizontal: 10,
-    borderRadius: 12,
+    borderRadius: 2,
     backgroundColor: 'rgba(255,255,255,0.1)',
     borderWidth: 1,
     borderColor: 'rgba(255,255,255,0.15)',
@@ -538,16 +538,16 @@ const styles = StyleSheet.create({
     opacity: 0.25,
   },
   pickerChipSelected: {
-    backgroundColor: '#E08E3C',
-    borderColor: '#E08E3C',
+    backgroundColor: '#2F9158',
+    borderColor: '#2F9158',
   },
   pickerChipValue: {
     color: 'white',
-    fontFamily: 'Manrope_700Bold',
+    fontFamily: 'Barlow_700Bold',
     fontSize: 14,
   },
   pickerChipValueSelected: {
-    color: '#231C18',
+    color: '#171614',
   },
   buttonColumn: {
     width: '100%',
@@ -557,14 +557,14 @@ const styles = StyleSheet.create({
   secondaryButton: {
     paddingHorizontal: 26,
     paddingVertical: 12,
-    borderRadius: 18,
+    borderRadius: 4,
     borderWidth: 1,
-    borderColor: 'rgba(224,142,60,0.6)',
+    borderColor: 'rgba(47,145,88,0.6)',
   },
   secondaryButtonText: {
     fontSize: 16,
-    fontFamily: 'Manrope_700Bold',
-    color: '#E08E3C',
+    fontFamily: 'Barlow_700Bold',
+    color: '#2F9158',
   },
 });
 

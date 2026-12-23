@@ -98,8 +98,8 @@ const ManyQuestionsGame = ({ route }) => {
         <View style={appStyles.gameContainer}>
           
           <View style={styles.questionArea}>
-            <Animated.View style={[styles.cardBox, { borderColor: '#E07A6B' }, { opacity: revealAnim, transform: [{ scale: revealAnim.interpolate({ inputRange: [0, 1], outputRange: [0.96, 1] }) }] }]}>
-                <View style={[styles.chip, { backgroundColor: '#E07A6B' }]}>
+            <Animated.View style={[styles.cardBox, { borderColor: '#E0553B' }, { opacity: revealAnim, transform: [{ scale: revealAnim.interpolate({ inputRange: [0, 1], outputRange: [0.96, 1] }) }] }]}>
+                <View style={[styles.chip, { backgroundColor: '#E0553B' }]}>
                   <Text style={styles.chipText}>{language === 'de' ? '100 Fragen' : '100 Questions'}</Text>
                 </View>
               {contentVisible ? (
@@ -137,19 +137,19 @@ const ManyQuestionsGame = ({ route }) => {
 };
 
 const styles = StyleSheet.create({
-  cardHint: { position: 'absolute', bottom: 18, left: 24, right: 24, textAlign: 'center', fontFamily: 'Manrope_500Medium', fontSize: 13, lineHeight: 18, color: '#A89A8C' },
-  chip: { position: 'absolute', top: 18, left: 18, paddingHorizontal: 12, paddingVertical: 6, borderRadius: 999 },
-  chipText: { color: '#FFFFFF', fontFamily: 'Manrope_800ExtraBold', fontSize: 13, letterSpacing: 0.4, textTransform: 'uppercase' },
+  cardHint: { position: 'absolute', bottom: 18, left: 24, right: 24, textAlign: 'center', fontFamily: 'Barlow_500Medium', fontSize: 13, lineHeight: 18, color: '#ABA497' },
+  chip: { position: 'absolute', top: 18, left: 18, paddingHorizontal: 12, paddingVertical: 6, borderRadius: 4 },
+  chipText: { color: '#FFFFFF', fontFamily: 'BarlowCondensed_800ExtraBold', fontSize: 13, letterSpacing: 0.4, textTransform: 'uppercase' },
   nextButton: { alignSelf: 'stretch', marginHorizontal: 18, marginTop: 8, marginBottom: 8, height: 58, paddingVertical: 0 },
   background: {
     flex: 1,
-    backgroundColor: '#1C1714',
+    backgroundColor: '#171614',
   },
   winnerScreen: {
     flex: 1,
     justifyContent: 'center',
     alignItems: 'center',
-    backgroundColor: '#1C1714',
+    backgroundColor: '#171614',
     alignContent: 'center',
   },
   winnerText: {
@@ -173,8 +173,8 @@ const styles = StyleSheet.create({
     textAlign: 'center',
     fontSize: 24,
     lineHeight: 32,
-    color: '#F3ECE4',
-    fontFamily: 'Manrope_700Bold',
+    color: '#F3EEE3',
+    fontFamily: 'Barlow_700Bold',
     backgroundColor: 'transparent',
     textShadowColor: 'transparent',
     textShadowOffset: { width: 0, height: 0 },
@@ -191,8 +191,8 @@ const styles = StyleSheet.create({
     justifyContent: 'center',
     paddingHorizontal: 24,
     paddingVertical: 56,
-    backgroundColor: '#26201B',
-    borderRadius: 28,
+    backgroundColor: '#201F1C',
+    borderRadius: 4,
     borderWidth: 1.5,
   },
 });

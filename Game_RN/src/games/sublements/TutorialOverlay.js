@@ -36,14 +36,14 @@ const styles = StyleSheet.create({
   overlay: { position: 'absolute', left: 0, right: 0, paddingHorizontal: 24 },
   top: { top: 16, alignItems: 'center' },
   bottom: { bottom: 32, alignItems: 'center' },
-  popup: { backgroundColor: 'rgba(0,0,0,0.85)', borderRadius: 14, padding: 14, maxWidth: 520, marginHorizontal: 10 },
+  popup: { backgroundColor: 'rgba(0,0,0,0.85)', borderRadius: 2, padding: 14, maxWidth: 520, marginHorizontal: 10 },
   text: { color: 'white', fontSize: 14, lineHeight: 18, textAlign: 'center' },
   row: { flexDirection: 'row', justifyContent: 'flex-end', gap: 8, marginTop: 10 },
-  btn: { backgroundColor: '#FFD166', borderRadius: 10, paddingVertical: 6, paddingHorizontal: 12 },
-  btnText: { color: '#231C18', fontFamily: 'Manrope_700Bold' },
+  btn: { backgroundColor: '#FFD166', borderRadius: 2, paddingVertical: 6, paddingHorizontal: 12 },
+  btnText: { color: '#171614', fontFamily: 'Barlow_700Bold' },
   btnGhost: { backgroundColor: 'transparent', borderWidth: 1, borderColor: 'rgba(255,255,255,0.5)' },
   btnGhostText: { color: 'white', fontSize: 16, lineHeight: 16 },
-  highlight: { position: 'absolute', borderWidth: 2, borderColor: '#FFD166', borderRadius: 8 },
+  highlight: { position: 'absolute', borderWidth: 2, borderColor: '#FFD166', borderRadius: 2 },
 });
 
 export default TutorialOverlay;

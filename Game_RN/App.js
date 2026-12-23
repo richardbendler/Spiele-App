@@ -8,7 +8,7 @@ import { StatusBar } from "expo-status-bar";
 
 // Abstand zu Notch/Dynamic Island und Home-Balken. Die App läuft nur im Hochformat, die Werte ändern sich also nicht
 const SAFE = initialWindowMetrics?.insets ?? { top: 0, bottom: 0 };
-const GAME_CARD_STYLE = { paddingTop: SAFE.top, paddingBottom: SAFE.bottom, backgroundColor: "#1C1714" };
+const GAME_CARD_STYLE = { paddingTop: SAFE.top, paddingBottom: SAFE.bottom, backgroundColor: "#171614" };
 
 //Import der Datenbankvorlagen
 // import { getGameData } from './src/general'; // API_RESTORE_STEP: uncomment to fetch texts from the server again
@@ -456,7 +456,7 @@ export default function App() {
         setTutorialEnabled,
       }}
     >
-      <View style={{ flex: 1, backgroundColor: "#1C1714" }}>
+      <View style={{ flex: 1, backgroundColor: "#171614" }}>
         <StatusBar style="light" />
         <NavigationContainer
           ref={navigationRef}

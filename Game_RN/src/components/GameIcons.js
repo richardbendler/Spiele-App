@@ -6,9 +6,9 @@ import { SymbolView } from 'expo-symbols';
 import { MaterialIcons } from '@expo/vector-icons';
 
 const TONES = {
-  default: '#E08E3C',
-  onAccent: '#1C1714',
-  light: '#F3ECE4',
+  default: '#5CC28A',
+  onAccent: '#FFFFFF',
+  light: '#F3EEE3',
 };
 
 // Name → [SF Symbol, Material Icon]
@@ -64,7 +64,7 @@ export function GameIcon({ name, size = 24, tone = 'default', color }) {
   return <NativeIcon symbol={SYMBOLS[name]} size={size} color={color || TONES[tone] || TONES.default} />;
 }
 
-export function UIIcon({ name, size = 20, color = '#F3ECE4' }) {
+export function UIIcon({ name, size = 20, color = '#F3EEE3' }) {
   const key = name === 'star' ? 'starOutline' : name;
   return <NativeIcon symbol={SYMBOLS[key]} size={size} color={color} />;
 }
