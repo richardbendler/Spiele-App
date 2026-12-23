@@ -12,17 +12,17 @@ const SAFE = initialWindowMetrics?.insets ?? { top: 0, bottom: 0 };
 // Reihenfolge der Spiele. key = interner Name, i18n = Schlüssel in mainMenu.games, route = Ziel
 const GAMES = [
   { key: 'The One', i18n: 'theOne', icon: 'picology', drink: 3, social: 3, route: 'AddPlayer', params: { nextGame: 'PicoloGame', showScales: true } },
-  { key: 'Kingscup', i18n: 'kingscup', icon: 'kingscup', drink: 3, social: 1, route: 'Kingscup' },
-  { key: 'HorseRace', i18n: 'horseRace', icon: 'horseRace', drink: 4, social: 1, route: 'HorseRace' },
+  { key: 'Kingscup', i18n: 'kingscup', icon: 'kingscup', drink: 4, social: 2, route: 'Kingscup' },
+  { key: 'HorseRace', i18n: 'horseRace', icon: 'horseRace', drink: 3, social: 1, route: 'HorseRace' },
   { key: 'ManyQuestionsGame', i18n: 'manyQuestions', icon: 'manyQuestions', drink: 1, social: 4, route: 'PreGameSettings', params: { nextGame: 'ManyQuestionsGame' } },
-  { key: 'WerWuerde', i18n: 'whoWould', icon: 'whoWould', drink: 3, social: 3, route: 'PreGameSettings', params: { nextGame: 'WhoWouldLikelyGame' } },
-  { key: 'IchHabNochNie', i18n: 'neverHaveIEver', icon: 'neverHaveIEver', drink: 2, social: 3, route: 'PreGameSettings', params: { nextGame: 'NeverHaveIEverGame' } },
-  { key: 'SpinTheBottle', i18n: 'spinTheBottle', icon: 'spinTheBottle', drink: 3, social: 3, route: 'PreGameSettings', params: { nextGame: 'SpinTheBottle' } },
+  { key: 'WerWuerde', i18n: 'whoWould', icon: 'whoWould', drink: 2, social: 3, route: 'PreGameSettings', params: { nextGame: 'WhoWouldLikelyGame' } },
+  { key: 'IchHabNochNie', i18n: 'neverHaveIEver', icon: 'neverHaveIEver', drink: 3, social: 4, route: 'PreGameSettings', params: { nextGame: 'NeverHaveIEverGame' } },
+  { key: 'SpinTheBottle', i18n: 'spinTheBottle', icon: 'spinTheBottle', drink: 2, social: 4, route: 'PreGameSettings', params: { nextGame: 'SpinTheBottle' } },
   { key: 'MaexchenGame', i18n: 'maexchen', icon: 'maexchen', drink: 3, social: 1, route: 'MaexchenGame' },
-  { key: 'Schoeneberg', i18n: 'schoeneberg', icon: 'schoeneberg', drink: 4, social: 1, route: 'Schoeneberg' },
-  { key: 'Geheime Mission', i18n: 'secretMission', icon: 'secretMission', drink: 2, social: 3, route: 'SecretMission' },
-  { key: '6by6', i18n: 'sixBySix', icon: 'sixBySix', drink: 5, social: 1, route: 'SixBySixGame' },
-  { key: 'PartyBoardGame', i18n: 'partyBoard', icon: 'partyBoard', drink: 2, social: 3, route: 'AddPlayer', params: { nextGame: 'PartyBoardGame', showScales: false } },
+  { key: 'Schoeneberg', i18n: 'schoeneberg', icon: 'schoeneberg', drink: 3, social: 1, route: 'Schoeneberg' },
+  { key: 'Geheime Mission', i18n: 'secretMission', icon: 'secretMission', drink: 1, social: 3, route: 'SecretMission' },
+  { key: '6by6', i18n: 'sixBySix', icon: 'sixBySix', drink: 4, social: 1, route: 'SixBySixGame' },
+  { key: 'PartyBoardGame', i18n: 'partyBoard', icon: 'partyBoard', drink: 3, social: 3, route: 'AddPlayer', params: { nextGame: 'PartyBoardGame', showScales: false } },
 ];
 
 // Kurze Zeile unter dem Namen

@@ -88,7 +88,7 @@ const translations = {
       games: {
         theOne: {
           title: 'Picology',
-          parameters: 'Trinklevel: ★★☆☆☆ (2/5)\\nKennenlernen: ★★★☆☆ (3/5)',
+          parameters: 'Trinklevel: ★★★☆☆ (3/5)\\nKennenlernen: ★★★☆☆ (3/5)',
           description:
             'Unser Klassiker: Macht einfach, was auf dem Bildschirm steht. Ein bunter Mix aus Wahrheit oder Pflicht, „Wer würde am ehesten“, Kategorien, Mini-Spielen und Regeln für die Runde, passend zu eurer Stimmung.',
         },
@@ -100,25 +100,25 @@ const translations = {
         },
         kingscup: {
           title: 'Kingscup',
-          parameters: 'Trinklevel: ★★☆☆☆ (2/5)\\nKennenlernen: ★★★☆☆ (3/5)',
+          parameters: 'Trinklevel: ★★★★☆ (4/5)\\nKennenlernen: ★★☆☆☆ (2/5)',
           description:
             'Kein Kartenspiel dabei? Kein Problem! Jede Karte hat eine eigene Aktion. Einfach starten und reihum aufdecken.',
         },
         schöneberg: {
           title: 'Schöneberg',
-          parameters: 'Trinklevel: ★★☆☆☆ (2/5)\\nKennenlernen: ★★★☆☆ (3/5)',
+          parameters: 'Trinklevel: ★★★☆☆ (3/5)\\nKennenlernen: ★☆☆☆☆ (1/5)',
           description:
             'Höher, niedriger oder gleich? Legt Karten an die Reihen an. Ein Fehler leert die Reihe, und du trinkst so viele Schlucke, wie Karten drin lagen.',
         },
         mäxchen: {
           title: 'Mäxchen',
-          parameters: 'Trinklevel: ★★☆☆☆ (2/5)\\nKennenlernen: ★★★☆☆ (3/5)',
+          parameters: 'Trinklevel: ★★★☆☆ (3/5)\\nKennenlernen: ★☆☆☆☆ (1/5)',
           description:
             'Der klassische Würfelbluff. Lest die Regeln im Spiel und legt direkt los.',
         },
         spinTheBottle: {
           title: 'Flaschendrehen',
-          parameters: 'Trinklevel: ★★☆☆☆ (2/5)\\nKennenlernen: ★★★☆☆ (3/5)',
+          parameters: 'Trinklevel: ★★☆☆☆ (2/5)\\nKennenlernen: ★★★★☆ (4/5)',
           description: 'Das klassische Flaschendrehen neu gemischt mit Wahrheit oder Pflicht.',
         },
         top10: {
@@ -131,28 +131,28 @@ const translations = {
           title: 'Wer würde am ehesten?',
           parameters: 'Trinklevel: ★★☆☆☆ (2/5)\\nKennenlernen: ★★★☆☆ (3/5)',
           description:
-            'Wer würde am ehesten? Gebt das Handy verdeckt weiter und deckt auf, wen ihr wirklich meint.',
+            'Lest die Frage vor, zählt bis drei und zeigt alle gleichzeitig auf die Person, die am ehesten passt. Wer die meisten Finger auf sich hat, trinkt.',
         },
         neverHaveIEver: {
           title: 'Ich hab noch nie',
-          parameters: 'Trinklevel: ★★☆☆☆ (2/5)\\nKennenlernen: ★★★☆☆ (3/5)',
+          parameters: 'Trinklevel: ★★★☆☆ (3/5)\\nKennenlernen: ★★★★☆ (4/5)',
           description: 'Zieh eine Aussage und wer es schon gemacht hat, trinkt. Einfache, schnelle Runden für zwischendurch.',
         },
         sixBySix: {
           title: 'Six by Six',
-          parameters: 'Trinklevel: ★★☆☆☆ (2/5)\\nKennenlernen: ★★★☆☆ (3/5)',
+          parameters: 'Trinklevel: ★★★★☆ (4/5)\\nKennenlernen: ★☆☆☆☆ (1/5)',
           description:
             '36 verdeckte Karten, reihum aufdecken: Trinkkarte oder frei. Bei Rot bist du nochmal dran, bei Schwarz die nächste Person.',
         },
         activity: {
           title: 'Activity',
-          parameters: 'Trinklevel: ★★☆☆☆ (2/5)\\nKennenlernen: ★★★☆☆ (3/5)',
+          parameters: 'Trinklevel: ★☆☆☆☆ (1/5)\\nKennenlernen: ★★☆☆☆ (2/5)',
           description:
             'Erklären, zeichnen, Pantomime – Activity für eure Runde, ganz ohne Kartenstapel.',
         },
         horseRace: {
           title: 'Pferderennen',
-          parameters: 'Trinklevel: ★★☆☆☆ (2/5)\\nKennenlernen: ★★★☆☆ (3/5)',
+          parameters: 'Trinklevel: ★★★☆☆ (3/5)\\nKennenlernen: ★☆☆☆☆ (1/5)',
           description: 'Setzt Schlucke auf euer Ass und deckt Karten auf, bis das erste Pferd im Ziel ist. Wer richtig getippt hat, verteilt doppelt.',
         },
         kopfpoker: {
@@ -162,12 +162,12 @@ const translations = {
         },
         partyBoard: {
           title: 'Bar-Odyssee',
-          parameters: 'Trinklevel: ★★☆☆☆ (2/5)\\nKennenlernen: ★★★☆☆ (3/5)',
+          parameters: 'Trinklevel: ★★★☆☆ (3/5)\\nKennenlernen: ★★★☆☆ (3/5)',
           description: 'Rundenbasiertes Brettspiel: echte Gruppen-Challenges entscheiden die Reihenfolge, dann würfelt ihr auf einen Rundkurs mit Trink-, Duell-, Wahrheit-oder-Pflicht- und Picology-Feldern. Wer zuerst 5 Sterne sammelt, gewinnt.',
         },
         secretMission: {
           title: 'Geheime Mission',
-          parameters: 'Trinklevel: ★★☆☆☆ (2/5)\\nKennenlernen: ★★★☆☆ (3/5)',
+          parameters: 'Trinklevel: ★☆☆☆☆ (1/5)\\nKennenlernen: ★★★☆☆ (3/5)',
           description: 'Jede Person zieht verdeckt eine Mission für den Abend. Sie zählt nur, wenn niemand etwas merkt. Um was ihr spielt, legt ihr vorher fest.'
         },
         drinkCounter: {
@@ -320,13 +320,13 @@ const translations = {
         },
         kingscup: {
           title: 'Kings Cup',
-          parameters: 'Drink level: ★★★☆☆ (3/5)\nGetting to know each other: ★☆☆☆☆ (1/5)',
+          parameters: 'Drink level: ★★★★☆ (4/5)\nGetting to know each other: ★★☆☆☆ (2/5)',
           description:
             'No physical cards? No problem! Every card has its own action. Just start and reveal cards in turn.',
         },
         schöneberg: {
           title: 'Schöneberg',
-          parameters: 'Drink level: ★★★★☆ (4/5)\nGetting to know each other: ★☆☆☆☆ (1/5)',
+          parameters: 'Drink level: ★★★☆☆ (3/5)\nGetting to know each other: ★☆☆☆☆ (1/5)',
           description:
             "Higher, lower or equal? Add cards to the rows. One wrong guess clears the row, and you drink one sip per card in it.",
         },
@@ -338,7 +338,7 @@ const translations = {
         },
         spinTheBottle: {
           title: 'Spin the Bottle',
-          parameters: 'Drink level: ★★★☆☆ (3/5)\nGetting to know each other: ★★★☆☆ (3/5)',
+          parameters: 'Drink level: ★★☆☆☆ (2/5)\nGetting to know each other: ★★★★☆ (4/5)',
           description: 'Classic spin the bottle combined with truth or dare.',
         },
         top10: {
@@ -349,25 +349,25 @@ const translations = {
         },
         whoWould: {
           title: 'Who Would Most Likely?',
-          parameters: 'Drink level: ★★★☆☆ (3/5)\nGetting to know each other: ★★★☆☆ (3/5)',
+          parameters: 'Drink level: ★★☆☆☆ (2/5)\nGetting to know each other: ★★★☆☆ (3/5)',
           description:
-            '“Who is most likely?”—pass the phone face down and reveal who you really meant.',
+            'Read the question, count to three and everyone points at the person who fits best at the same time. Whoever has the most fingers pointed at them drinks.',
         },
         sixBySix: {
           title: 'Six by Six',
-          parameters: 'Drink level: ★★★★★ (5/5)\nGetting to know each other: ★☆☆☆☆ (1/5)',
+          parameters: 'Drink level: ★★★★☆ (4/5)\nGetting to know each other: ★☆☆☆☆ (1/5)',
           description:
             '36 face-down cards, flip them in turn: drink card or safe. Red means go again, black passes to the next person.',
         },
         activity: {
           title: 'Activity',
-          parameters: 'Drink level: ★☆☆☆☆ (1/5)\nGetting to know each other: ★★★☆☆ (3/5)',
+          parameters: 'Drink level: ★☆☆☆☆ (1/5)\nGetting to know each other: ★★☆☆☆ (2/5)',
           description:
             'Explain, draw, mime – Activity for your crew, no physical cards needed.',
         },
         horseRace: {
           title: 'Horse Race',
-          parameters: 'Drink level: ★★★★☆ (4/5)\nGetting to know each other: ★☆☆☆☆ (1/5)',
+          parameters: 'Drink level: ★★★☆☆ (3/5)\nGetting to know each other: ★☆☆☆☆ (1/5)',
           description: 'Bet sips on your ace and flip cards until the first horse crosses the line. Whoever picked the winner hands out double.',
         },
         kopfpoker: {
@@ -382,7 +382,7 @@ const translations = {
         },
         secretMission: {
           title: 'Secret Mission',
-          parameters: 'Drink level: ★★☆☆☆ (2/5)\nGetting to know each other: ★★★☆☆ (3/5)',
+          parameters: 'Drink level: ★☆☆☆☆ (1/5)\nGetting to know each other: ★★★☆☆ (3/5)',
           description: 'Everyone secretly draws a mission for the night. It only counts if nobody notices. You agree on the stake beforehand.',
         },
         drinkCounter: {

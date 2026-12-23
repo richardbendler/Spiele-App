@@ -469,35 +469,6 @@
       }
     },
     {
-      "de": "Buttern: Serien-Fans",
-      "en": "Buttern: Show Fans",
-      "drunkLevel": 3,
-      "deepness": 2,
-      "drink": true,
-      "drinking": true,
-      "payload": {
-        "type": "buttern",
-        "topicBuckets": [
-          {
-            "min": 0,
-            "max": 9,
-            "label": {
-              "de": "Serien-Fans",
-              "en": "Show Fans"
-            },
-            "topics": [
-              "Cliffhanger",
-              "Serien-Marathon",
-              "Spoiler",
-              "Lieblingscharakter",
-              "Staffelfinale"
-            ]
-          }
-        ],
-        "rewardPerCorrect": 1
-      }
-    },
-    {
       "de": "Buttern: Grillmeister",
       "en": "Buttern: BBQ Masters",
       "drunkLevel": 3,
@@ -607,35 +578,6 @@
               "Sitzreihe",
               "3D-Brille",
               "Abspann"
-            ]
-          }
-        ],
-        "rewardPerCorrect": 1
-      }
-    },
-    {
-      "de": "Buttern: Streaming-Marathon",
-      "en": "Buttern: Streaming Marathon",
-      "drunkLevel": 3,
-      "deepness": 2,
-      "drink": true,
-      "drinking": true,
-      "payload": {
-        "type": "buttern",
-        "topicBuckets": [
-          {
-            "min": 0,
-            "max": 9,
-            "label": {
-              "de": "Streaming-Marathon",
-              "en": "Streaming Marathon"
-            },
-            "topics": [
-              "Bingewatchen",
-              "Cliffhanger",
-              "Autoplay",
-              "Empfehlungsalgorithmus",
-              "Staffelfinale"
             ]
           }
         ],
@@ -810,35 +752,6 @@
               "Bibliotheks-Panik",
               "Mensaessen",
               "Nachtschicht-Lernen"
-            ]
-          }
-        ],
-        "rewardPerCorrect": 1
-      }
-    },
-    {
-      "de": "Buttern: Wellness-Wochenende",
-      "en": "Buttern: Wellness Weekend",
-      "drunkLevel": 3,
-      "deepness": 2,
-      "drink": true,
-      "drinking": true,
-      "payload": {
-        "type": "buttern",
-        "topicBuckets": [
-          {
-            "min": 0,
-            "max": 9,
-            "label": {
-              "de": "Wellness-Wochenende",
-              "en": "Wellness Weekend"
-            },
-            "topics": [
-              "Massage",
-              "Whirlpool",
-              "Kräuterbad",
-              "Ruhezone",
-              "Aromaöl"
             ]
           }
         ],
@@ -1165,35 +1078,6 @@
       }
     },
     {
-      "de": "Buttern: Musikfestival",
-      "en": "Buttern: Music Festival",
-      "drunkLevel": 3,
-      "deepness": 2,
-      "drink": true,
-      "drinking": true,
-      "payload": {
-        "type": "buttern",
-        "topicBuckets": [
-          {
-            "min": 0,
-            "max": 9,
-            "label": {
-              "de": "Musikfestival",
-              "en": "Music Festival"
-            },
-            "topics": [
-              "Hauptbühne",
-              "Zeltcamp",
-              "Bändchenkontrolle",
-              "Zugabe",
-              "Foodstand"
-            ]
-          }
-        ],
-        "rewardPerCorrect": 1
-      }
-    },
-    {
       "de": "Buttern: Piratenleben",
       "en": "Buttern: Pirate Life",
       "drunkLevel": 3,
@@ -1216,35 +1100,6 @@
               "Kanonenkugel",
               "Augenklappe",
               "Meuterei"
-            ]
-          }
-        ],
-        "rewardPerCorrect": 1
-      }
-    },
-    {
-      "de": "Buttern: Fitnessstudio",
-      "en": "Buttern: Gym Life",
-      "drunkLevel": 3,
-      "deepness": 2,
-      "drink": true,
-      "drinking": true,
-      "payload": {
-        "type": "buttern",
-        "topicBuckets": [
-          {
-            "min": 0,
-            "max": 9,
-            "label": {
-              "de": "Fitnessstudio",
-              "en": "Gym Life"
-            },
-            "topics": [
-              "Langhantel",
-              "Cheat-Day",
-              "Fitness-Tracker",
-              "Umkleide-Small-Talk",
-              "Post-Workout-Shake"
             ]
           }
         ],
@@ -1419,35 +1274,6 @@
               "Möwenschrei",
               "Anlegestelle",
               "Sonnendeck"
-            ]
-          }
-        ],
-        "rewardPerCorrect": 1
-      }
-    },
-    {
-      "de": "Buttern: Schulzeit-Erinnerungen",
-      "en": "Buttern: School Memories",
-      "drunkLevel": 3,
-      "deepness": 2,
-      "drink": true,
-      "drinking": true,
-      "payload": {
-        "type": "buttern",
-        "topicBuckets": [
-          {
-            "min": 0,
-            "max": 9,
-            "label": {
-              "de": "Schulzeit-Erinnerungen",
-              "en": "School Memories"
-            },
-            "topics": [
-              "Klassenfahrt",
-              "Zeugnisangst",
-              "Pausenhofspiel",
-              "Schulranzen",
-              "Tafelanschrieb"
             ]
           }
         ],
