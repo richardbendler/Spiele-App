@@ -5,100 +5,35 @@
   "poolKey": "virus",
   "items": [
     {
-      "de": "Virus: Linkshänder",
-      "en": "Virus: left hand",
+      "de": "Virus: Linke Hand",
+      "en": "Virus: Left hand",
       "drunkLevel": 3,
-      "deepness": 2,
+      "deepness": 1,
       "drink": true,
       "drinking": true,
       "payload": {
         "type": "virus",
         "title": {
-          "de": "Virus: Linkshänder",
-          "en": "Virus: left hand"
+          "de": "Virus: Linke Hand",
+          "en": "Virus: Left hand"
         },
         "rule": {
-          "de": "Bis zur nächsten Karte: wer etwas mit rechts anfasst, obwohl links möglich wäre, trinkt.",
-          "en": "Until the next card: anyone caught using their right hand when they could use their left drinks."
+          "de": "Getrunken wird nur mit links.",
+          "en": "Drink with your left hand only."
+        },
+        "penalty": {
+          "de": "Wer es vergisst, trinkt einen Schluck.",
+          "en": "Whoever forgets drinks one sip."
         },
         "durationHint": {
-          "de": "Gilt bis zur nächsten Karte.",
-          "en": "Applies until the next card."
+          "de": "Gilt für die nächsten fünf Karten.",
+          "en": "Lasts for the next five cards."
         }
       }
     },
     {
-      "de": "Virus: Titelpflicht",
-      "en": "Virus: title requirement",
-      "drunkLevel": 3,
-      "deepness": 2,
-      "drink": true,
-      "drinking": true,
-      "payload": {
-        "type": "virus",
-        "title": {
-          "de": "Virus: Titelpflicht",
-          "en": "Virus: title requirement"
-        },
-        "rule": {
-          "de": "Bis zur nächsten Karte: jede Person kündigt ihren Satz mit einem selbst gewählten Titel an (\"Als Kapitän*in sage ich...\").",
-          "en": "Until the next card: everyone announces a self-chosen title before speaking (\"As Captain, I say...\")."
-        },
-        "penalty": {
-          "de": "Wer es vergisst, trinkt.",
-          "en": "Forget it and drink."
-        }
-      }
-    },
-    {
-      "de": "Virus: Emoji-Pose",
-      "en": "Virus: emoji pose",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "payload": {
-        "type": "virus",
-        "title": {
-          "de": "Virus: Emoji-Pose",
-          "en": "Virus: emoji pose"
-        },
-        "rule": {
-          "de": "Sobald jemand lacht, erstarren alle sofort in einer Emoji-Pose ihrer Wahl.",
-          "en": "Whenever someone laughs, everyone instantly freezes in an emoji pose of their choice."
-        },
-        "penalty": {
-          "de": "Letzte Person, die reagiert, trinkt.",
-          "en": "Last person to react drinks."
-        }
-      }
-    },
-    {
-      "de": "Virus: Flüster-Intro",
-      "en": "Virus: whisper intro",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "payload": {
-        "type": "virus",
-        "title": {
-          "de": "Virus: Flüster-Intro",
-          "en": "Virus: whisper intro"
-        },
-        "rule": {
-          "de": "Bis zur nächsten Karte: jede Person flüstert ihren ersten Satz, bevor sie normal weiterspricht.",
-          "en": "Until the next card: everyone whispers their first sentence before continuing normally."
-        },
-        "penalty": {
-          "de": "Wer es vergisst, trinkt.",
-          "en": "Forget it and drink."
-        }
-      }
-    },
-    {
-      "de": "Virus: Cheers Loop",
-      "en": "Virus: cheers loop",
+      "de": "Virus: Keine Namen",
+      "en": "Virus: No names",
       "drunkLevel": 3,
       "deepness": 1,
       "drink": true,
@@ -106,114 +41,26 @@
       "payload": {
         "type": "virus",
         "title": {
-          "de": "Virus: Cheers Loop",
-          "en": "Virus: cheers loop"
+          "de": "Virus: Keine Namen",
+          "en": "Virus: No names"
         },
         "rule": {
-          "de": "Sobald jemand das Glas hebt, stoßen alle anderen sofort mit an.",
-          "en": "Whenever someone raises their glass, everyone else immediately clinks in."
+          "de": "Niemand darf einen Namen aus der Runde sagen.",
+          "en": "Nobody may say the name of anyone at the table."
         },
         "penalty": {
-          "de": "Letzte Person trinkt einen Extraschluck.",
-          "en": "Last person drinks an extra sip."
+          "de": "Wer es vergisst, trinkt einen Schluck.",
+          "en": "Whoever forgets drinks one sip."
+        },
+        "durationHint": {
+          "de": "Gilt für die nächsten fünf Karten.",
+          "en": "Lasts for the next five cards."
         }
       }
     },
     {
-      "de": "Virus: Flüsterstimme",
-      "en": "Virus: whisper voice",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "payload": {
-        "type": "virus",
-        "title": {
-          "de": "Virus: Flüsterstimme",
-          "en": "Virus: whisper voice"
-        },
-        "rule": {
-          "de": "Bis zur nächsten Karte: alle sprechen nur noch im Flüsterton.",
-          "en": "Until the next card: everyone speaks only in a whisper."
-        },
-        "penalty": {
-          "de": "Wer normal spricht, trinkt.",
-          "en": "Whoever talks normally drinks."
-        }
-      }
-    },
-    {
-      "de": "Virus: Reim-Pflicht",
-      "en": "Virus: rhyme requirement",
-      "drunkLevel": 3,
-      "deepness": 2,
-      "drink": true,
-      "drinking": true,
-      "payload": {
-        "type": "virus",
-        "title": {
-          "de": "Virus: Reim-Pflicht",
-          "en": "Virus: rhyme requirement"
-        },
-        "rule": {
-          "de": "Bis zur nächsten Karte: jeder Satz muss sich reimen.",
-          "en": "Until the next card: every sentence must rhyme."
-        },
-        "penalty": {
-          "de": "Wer es vergisst, trinkt.",
-          "en": "Forget it and drink."
-        }
-      }
-    },
-    {
-      "de": "Virus: Stehplatz",
-      "en": "Virus: standing only",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "payload": {
-        "type": "virus",
-        "title": {
-          "de": "Virus: Stehplatz",
-          "en": "Virus: standing only"
-        },
-        "rule": {
-          "de": "Bis zur nächsten Karte: wer trinkt, muss dabei stehen.",
-          "en": "Until the next card: anyone drinking must stand up first."
-        },
-        "penalty": {
-          "de": "Wer sitzen bleibt, trinkt einen Extraschluck.",
-          "en": "Stay seated and drink an extra sip."
-        }
-      }
-    },
-    {
-      "de": "Virus: Namenspflicht",
-      "en": "Virus: name requirement",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "payload": {
-        "type": "virus",
-        "title": {
-          "de": "Virus: Namenspflicht",
-          "en": "Virus: name requirement"
-        },
-        "rule": {
-          "de": "Bis zur nächsten Karte: wer jemanden anspricht, muss dessen Namen zweimal sagen.",
-          "en": "Until the next card: addressing someone requires saying their name twice."
-        },
-        "penalty": {
-          "de": "Wer es vergisst, trinkt.",
-          "en": "Forget it and drink."
-        }
-      }
-    },
-    {
-      "de": "Virus: Spiegel-Geste",
-      "en": "Virus: mirror gesture",
+      "de": "Virus: Kein Handy",
+      "en": "Virus: No phones",
       "drunkLevel": 3,
       "deepness": 1,
       "drink": true,
@@ -221,45 +68,22 @@
       "payload": {
         "type": "virus",
         "title": {
-          "de": "Virus: Spiegel-Geste",
-          "en": "Virus: mirror gesture"
+          "de": "Virus: Kein Handy",
+          "en": "Virus: No phones"
         },
         "rule": {
-          "de": "Bis zur nächsten Karte: kopiert die Geste der Person, die zuletzt getrunken hat.",
-          "en": "Until the next card: copy the gesture of whoever last took a drink."
+          "de": "Wer sein eigenes Handy anfasst, trinkt zwei Schlucke. Das Spiel-Handy zählt nicht.",
+          "en": "Whoever touches their own phone drinks two sips. The game phone does not count."
         },
-        "penalty": {
-          "de": "Wer es vergisst, trinkt.",
-          "en": "Forget it and drink."
+        "durationHint": {
+          "de": "Gilt für die nächsten fünf Karten.",
+          "en": "Lasts for the next five cards."
         }
       }
     },
     {
-      "de": "Virus: Dankespflicht",
-      "en": "Virus: gratitude requirement",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "payload": {
-        "type": "virus",
-        "title": {
-          "de": "Virus: Dankespflicht",
-          "en": "Virus: gratitude requirement"
-        },
-        "rule": {
-          "de": "Bis zur nächsten Karte: jeder muss sich vor dem Trinken laut bei der Gruppe bedanken.",
-          "en": "Until the next card: everyone must thank the group out loud before drinking."
-        },
-        "penalty": {
-          "de": "Wer es vergisst, trinkt einen Extraschluck.",
-          "en": "Forget it and drink an extra sip."
-        }
-      }
-    },
-    {
-      "de": "Virus: Ein-Wort-Antworten",
-      "en": "Virus: one-word answers",
+      "de": "Virus: Kein Ja, kein Nein",
+      "en": "Virus: No yes, no no",
       "drunkLevel": 3,
       "deepness": 1,
       "drink": true,
@@ -267,131 +91,305 @@
       "payload": {
         "type": "virus",
         "title": {
-          "de": "Virus: Ein-Wort-Antworten",
-          "en": "Virus: one-word answers"
+          "de": "Virus: Kein Ja, kein Nein",
+          "en": "Virus: No yes, no no"
         },
         "rule": {
-          "de": "Bis zur nächsten Karte: alle antworten nur noch mit einem einzigen Wort.",
-          "en": "Until the next card: everyone answers with just one word."
+          "de": "Die Wörter „Ja“ und „Nein“ sind verboten.",
+          "en": "The words “yes” and “no” are banned."
         },
         "penalty": {
-          "de": "Wer mehr sagt, trinkt.",
-          "en": "Say more than that and drink."
+          "de": "Wer es vergisst, trinkt einen Schluck.",
+          "en": "Whoever forgets drinks one sip."
+        },
+        "durationHint": {
+          "de": "Gilt für die nächsten fünf Karten.",
+          "en": "Lasts for the next five cards."
         }
       }
     },
     {
-      "de": "Virus: Zeigefinger-Verbot",
-      "en": "Virus: no pointing",
-      "drunkLevel": 2,
+      "de": "Virus: Prost",
+      "en": "Virus: Cheers",
+      "drunkLevel": 3,
       "deepness": 1,
       "drink": true,
       "drinking": true,
       "payload": {
         "type": "virus",
         "title": {
-          "de": "Virus: Zeigefinger-Verbot",
-          "en": "Virus: no pointing"
+          "de": "Virus: Prost",
+          "en": "Virus: Cheers"
         },
         "rule": {
-          "de": "Bis zur nächsten Karte: Zeigen mit dem Finger ist verboten, nur mit dem Kopf nicken erlaubt.",
-          "en": "Until the next card: pointing with a finger is banned, only head nods allowed."
+          "de": "Vor jedem Schluck stößt du mit mindestens einer Person an.",
+          "en": "Before every sip, clink glasses with at least one person."
         },
         "penalty": {
-          "de": "Wer zeigt, trinkt.",
-          "en": "Point and drink."
+          "de": "Wer es vergisst, trinkt einen Schluck.",
+          "en": "Whoever forgets drinks one sip."
+        },
+        "durationHint": {
+          "de": "Gilt für die nächsten fünf Karten.",
+          "en": "Lasts for the next five cards."
         }
       }
     },
     {
-      "de": "Virus: Lob-Pflicht",
-      "en": "Virus: praise requirement",
-      "drunkLevel": 2,
+      "de": "Virus: Kein Fluchen",
+      "en": "Virus: No swearing",
+      "drunkLevel": 3,
       "deepness": 1,
       "drink": true,
       "drinking": true,
       "payload": {
         "type": "virus",
         "title": {
-          "de": "Virus: Lob-Pflicht",
-          "en": "Virus: praise requirement"
+          "de": "Virus: Kein Fluchen",
+          "en": "Virus: No swearing"
         },
         "rule": {
-          "de": "Bis zur nächsten Karte: jeder muss vor dem Trinken ein Kompliment machen.",
-          "en": "Until the next card: everyone must give a compliment before drinking."
+          "de": "Jedes Schimpfwort kostet einen Schluck.",
+          "en": "Every swear word costs a sip."
         },
-        "penalty": {
-          "de": "Wer es vergisst, trinkt einen Extraschluck.",
-          "en": "Forget it and drink an extra sip."
+        "durationHint": {
+          "de": "Gilt für die nächsten fünf Karten.",
+          "en": "Lasts for the next five cards."
         }
       }
     },
     {
-      "de": "Virus: Stumme Minute",
-      "en": "Virus: silent minute",
-      "drunkLevel": 2,
+      "de": "Virus: Siezen",
+      "en": "Virus: Formal mode",
+      "drunkLevel": 3,
       "deepness": 1,
       "drink": true,
       "drinking": true,
       "payload": {
         "type": "virus",
         "title": {
-          "de": "Virus: Stumme Minute",
-          "en": "Virus: silent minute"
+          "de": "Virus: Siezen",
+          "en": "Virus: Formal mode"
         },
         "rule": {
-          "de": "Sobald jemand niest oder hustet, müssen alle 10 Sekunden schweigen.",
-          "en": "Whenever someone sneezes or coughs, everyone must stay silent for 10 seconds."
+          "de": "Alle siezen sich.",
+          "en": "Everyone addresses each other as Mr or Ms plus surname."
         },
         "penalty": {
-          "de": "Wer zuerst spricht, trinkt.",
-          "en": "First to speak drinks."
+          "de": "Wer es vergisst, trinkt einen Schluck.",
+          "en": "Whoever forgets drinks one sip."
+        },
+        "durationHint": {
+          "de": "Gilt für die nächsten fünf Karten.",
+          "en": "Lasts for the next five cards."
         }
       }
     },
     {
-      "de": "Virus: Handshake-Pflicht",
-      "en": "Virus: handshake requirement",
-      "drunkLevel": 2,
+      "de": "Virus: Daumen",
+      "en": "Virus: Thumbs",
+      "drunkLevel": 3,
       "deepness": 1,
       "drink": true,
       "drinking": true,
       "payload": {
         "type": "virus",
         "title": {
-          "de": "Virus: Handshake-Pflicht",
-          "en": "Virus: handshake requirement"
+          "de": "Virus: Daumen",
+          "en": "Virus: Thumbs"
         },
         "rule": {
-          "de": "Bis zur nächsten Karte: wer zustimmt, muss dabei die Hand schütteln.",
-          "en": "Until the next card: agreeing requires a handshake."
+          "de": "Wer zuletzt getrunken hat, darf jederzeit den Daumen auf den Tisch legen. Wer es als Letztes nachmacht, trinkt.",
+          "en": "Whoever drank last may put their thumb on the table at any time. The last person to copy it drinks."
         },
-        "penalty": {
-          "de": "Wer es vergisst, trinkt.",
-          "en": "Forget it and drink."
+        "durationHint": {
+          "de": "Gilt für die nächsten fünf Karten.",
+          "en": "Lasts for the next five cards."
         }
       }
     },
     {
-      "de": "Virus: Ehren-Titel",
-      "en": "Virus: honorary title",
-      "drunkLevel": 2,
+      "de": "Virus: Fragenmeister",
+      "en": "Virus: Question master",
+      "drunkLevel": 3,
       "deepness": 1,
       "drink": true,
       "drinking": true,
       "payload": {
         "type": "virus",
         "title": {
-          "de": "Virus: Ehren-Titel",
-          "en": "Virus: honorary title"
+          "de": "Virus: Fragenmeister",
+          "en": "Virus: Question master"
         },
         "rule": {
-          "de": "Bis zur nächsten Karte: jeder muss die Person rechts mit einem erfundenen Titel ansprechen.",
-          "en": "Until the next card: address the person on your right with a made-up title."
+          "de": "Wer gerade das Handy hält, ist Fragenmeister. Wer dieser Person eine Frage beantwortet, trinkt.",
+          "en": "Whoever is holding the phone right now is question master. Whoever answers one of their questions drinks."
+        },
+        "durationHint": {
+          "de": "Gilt für die nächsten fünf Karten.",
+          "en": "Lasts for the next five cards."
+        }
+      }
+    },
+    {
+      "de": "Virus: Kein Zeigen",
+      "en": "Virus: No pointing",
+      "drunkLevel": 3,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "payload": {
+        "type": "virus",
+        "title": {
+          "de": "Virus: Kein Zeigen",
+          "en": "Virus: No pointing"
+        },
+        "rule": {
+          "de": "Niemand zeigt mit dem Finger auf jemanden.",
+          "en": "Nobody points at anyone with a finger."
         },
         "penalty": {
-          "de": "Wer es vergisst, trinkt.",
-          "en": "Forget it and drink."
+          "de": "Wer es vergisst, trinkt einen Schluck.",
+          "en": "Whoever forgets drinks one sip."
+        },
+        "durationHint": {
+          "de": "Gilt für die nächsten fünf Karten.",
+          "en": "Lasts for the next five cards."
+        }
+      }
+    },
+    {
+      "de": "Virus: Englisch",
+      "en": "Virus: German only",
+      "drunkLevel": 3,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "payload": {
+        "type": "virus",
+        "title": {
+          "de": "Virus: Englisch",
+          "en": "Virus: German only"
+        },
+        "rule": {
+          "de": "Es wird nur Englisch gesprochen.",
+          "en": "Only German is spoken. If you can't, say as little as possible."
+        },
+        "penalty": {
+          "de": "Wer es vergisst, trinkt einen Schluck.",
+          "en": "Whoever forgets drinks one sip."
+        },
+        "durationHint": {
+          "de": "Gilt für die nächsten fünf Karten.",
+          "en": "Lasts for the next five cards."
+        }
+      }
+    },
+    {
+      "de": "Virus: Augenkontakt",
+      "en": "Virus: Eye contact",
+      "drunkLevel": 3,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "payload": {
+        "type": "virus",
+        "title": {
+          "de": "Virus: Augenkontakt",
+          "en": "Virus: Eye contact"
+        },
+        "rule": {
+          "de": "Wer trinkt, sieht dabei einer anderen Person in die Augen.",
+          "en": "Whoever drinks looks someone else in the eye while doing it."
+        },
+        "penalty": {
+          "de": "Wer es vergisst, trinkt einen Schluck.",
+          "en": "Whoever forgets drinks one sip."
+        },
+        "durationHint": {
+          "de": "Gilt für die nächsten fünf Karten.",
+          "en": "Lasts for the next five cards."
+        }
+      }
+    },
+    {
+      "de": "Virus: Kein Wort mit Bier",
+      "en": "Virus: Don't say drink",
+      "drunkLevel": 3,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "payload": {
+        "type": "virus",
+        "title": {
+          "de": "Virus: Kein Wort mit Bier",
+          "en": "Virus: Don't say drink"
+        },
+        "rule": {
+          "de": "Das Wort „Bier“ ist verboten, auch in Wörtern wie „Biergarten“.",
+          "en": "The word “drink” is banned, also in words like “drinking”."
+        },
+        "penalty": {
+          "de": "Wer es vergisst, trinkt einen Schluck.",
+          "en": "Whoever forgets drinks one sip."
+        },
+        "durationHint": {
+          "de": "Gilt für die nächsten fünf Karten.",
+          "en": "Lasts for the next five cards."
+        }
+      }
+    },
+    {
+      "de": "Virus: Wiederholer",
+      "en": "Virus: Echo",
+      "drunkLevel": 3,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "payload": {
+        "type": "virus",
+        "title": {
+          "de": "Virus: Wiederholer",
+          "en": "Virus: Echo"
+        },
+        "rule": {
+          "de": "Wer eine Frage stellt, muss sie zweimal stellen.",
+          "en": "Whoever asks a question has to ask it twice."
+        },
+        "penalty": {
+          "de": "Wer es vergisst, trinkt einen Schluck.",
+          "en": "Whoever forgets drinks one sip."
+        },
+        "durationHint": {
+          "de": "Gilt für die nächsten fünf Karten.",
+          "en": "Lasts for the next five cards."
+        }
+      }
+    },
+    {
+      "de": "Virus: Stehen",
+      "en": "Virus: Stand up",
+      "drunkLevel": 3,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "payload": {
+        "type": "virus",
+        "title": {
+          "de": "Virus: Stehen",
+          "en": "Virus: Stand up"
+        },
+        "rule": {
+          "de": "Wer trinkt, steht dafür kurz auf.",
+          "en": "Whoever drinks stands up to do it."
+        },
+        "penalty": {
+          "de": "Wer es vergisst, trinkt einen Schluck.",
+          "en": "Whoever forgets drinks one sip."
+        },
+        "durationHint": {
+          "de": "Gilt für die nächsten fünf Karten.",
+          "en": "Lasts for the next five cards."
         }
       }
     }
