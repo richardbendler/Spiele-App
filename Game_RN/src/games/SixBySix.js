@@ -313,7 +313,7 @@ const styles = StyleSheet.create({
     paddingHorizontal: 5,
     paddingVertical: 1,
   },
-  drinkBadgeText: { fontSize: 9, fontFamily: 'Barlow_700Bold', color: '#171614' },
+  drinkBadgeText: { fontSize: 9, fontFamily: 'Barlow_700Bold', color: '#FFFFFF' },
   actionsRow: { flexDirection: 'row', justifyContent: 'center', alignItems: 'center' },
   resetButton: { paddingHorizontal: 20, paddingVertical: 12, borderRadius: 4, borderWidth: 1, borderColor: 'rgba(47,145,88,0.7)', backgroundColor: 'transparent' },
   resetButtonText: { color: '#2F9158', fontFamily: 'Barlow_700Bold', fontSize: 15 },

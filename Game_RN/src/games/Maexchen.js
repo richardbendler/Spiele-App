@@ -547,7 +547,7 @@ const styles = StyleSheet.create({
     fontSize: 14,
   },
   pickerChipValueSelected: {
-    color: '#171614',
+    color: '#FFFFFF',
   },
   buttonColumn: {
     width: '100%',

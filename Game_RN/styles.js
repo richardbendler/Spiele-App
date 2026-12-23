@@ -245,10 +245,12 @@ const buttonTextStyles = StyleSheet.create({
 
   //InGame
   gameActionButtonText: {
-    fontFamily: 'BarlowCondensed_800ExtraBold',
+    fontFamily: 'BarlowCondensed_700Bold',
     textAlign: 'center',
-    color: '#171614',
-    fontSize: 18,
+    color: '#FFFFFF',
+    fontSize: 21,
+    letterSpacing: 1.2,
+    textTransform: 'uppercase',
   },
 
   //Buttons wie Info die nur ein i enthalten

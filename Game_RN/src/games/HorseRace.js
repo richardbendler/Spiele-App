@@ -330,7 +330,7 @@ const styles = StyleSheet.create({
   autoToggle: { marginTop: 2, borderRadius: 4, paddingVertical: 10, paddingHorizontal: 18, backgroundColor: 'rgba(23,22,20,0.55)' },
   autoToggleActive: { backgroundColor: '#2F9158' },
   autoToggleText: { color: '#F3EEE3', fontSize: 13, fontFamily: 'Barlow_700Bold', textAlign: 'center' },
-  autoToggleTextActive: { color: '#171614' },
+  autoToggleTextActive: { color: '#FFFFFF' },
   winnerWrap: { flex: 1, alignItems: 'center', justifyContent: 'center', paddingHorizontal: 28 },
   winnerCard: { width: 120, height: 168, borderRadius: 4, backgroundColor: '#FFFFFF', alignItems: 'center', justifyContent: 'center', marginBottom: 24 },
   winnerSuit: { fontSize: 72 },

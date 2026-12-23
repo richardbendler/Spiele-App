@@ -385,7 +385,7 @@ const styles = StyleSheet.create({
   },
   celebrationIcon: {
     fontSize: 68,
-    color: '#171614',
+    color: '#FFFFFF',
   },
 });
 

@@ -337,7 +337,7 @@ const styles = StyleSheet.create({
     alignItems: 'center',
     justifyContent: 'center',
   },
-  nextLabel: { color: '#171614', fontFamily: 'BarlowCondensed_800ExtraBold', fontSize: 18 },
+  nextLabel: { color: '#FFFFFF', fontFamily: 'BarlowCondensed_700Bold', fontSize: 21, letterSpacing: 1.2, textTransform: 'uppercase' },
   revealHint: {
     color: '#ABA497',
     fontSize: 16,

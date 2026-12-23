@@ -52,7 +52,7 @@ const styles = StyleSheet.create({
     paddingVertical: 12,
     alignItems: 'center',
   },
-  closeLabel: { color: '#171614', fontSize: 15, fontFamily: 'Barlow_700Bold' },
+  closeLabel: { color: '#FFFFFF', fontSize: 18, fontFamily: 'BarlowCondensed_700Bold', letterSpacing: 1.2, textTransform: 'uppercase' },
 });
 
 export default InfoText;

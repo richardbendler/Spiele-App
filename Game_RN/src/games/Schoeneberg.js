@@ -544,7 +544,7 @@ const styles = StyleSheet.create({
     alignSelf: 'stretch',
   },
   guessBtn: { flex: 1, alignItems: 'center', backgroundColor: '#2F9158', paddingVertical: 14, borderRadius: 2 },
-  guessLabel: { color: '#171614', fontSize: 15, fontFamily: 'BarlowCondensed_800ExtraBold' },
+  guessLabel: { color: '#FFFFFF', fontSize: 18, fontFamily: 'BarlowCondensed_700Bold', letterSpacing: 1, textTransform: 'uppercase' },
   toast: { position: 'absolute', bottom: 24, left: 0, right: 0, alignItems: 'center' },
   toastText: {
     backgroundColor: '#2A2825',

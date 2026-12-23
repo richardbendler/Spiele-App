@@ -622,7 +622,7 @@ const styles = StyleSheet.create({
   formRow: { marginBottom: 12 },
   formInput: { borderRadius: 2, borderWidth: 1, borderColor: 'rgba(255,255,255,0.12)', color: 'white', paddingHorizontal: 12, paddingVertical: 10 },
   closeModalButton: { marginTop: 12, alignSelf: 'flex-end', backgroundColor: '#2F9158', paddingVertical: 10, paddingHorizontal: 20, borderRadius: 4 },
-  closeModalButtonText: { color: '#171614', fontFamily: 'Barlow_700Bold', fontSize: 14 },
+  closeModalButtonText: { color: '#FFFFFF', fontFamily: 'BarlowCondensed_700Bold', fontSize: 17, letterSpacing: 1, textTransform: 'uppercase' },
   // stats modal extra styles
   modalContent: { paddingBottom: 12 },
   summaryRow: { flexDirection: 'row', gap: 8, marginBottom: 12 },
