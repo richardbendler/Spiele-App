@@ -5,8 +5,8 @@
   "poolKey": "pantomime-teams",
   "items": [
     {
-      "de": "Team Charades: Festival",
-      "en": "Team charades: festival",
+      "de": "Pantomime im Team: Filme",
+      "en": "Team charades: films",
       "drunkLevel": 2,
       "deepness": 1,
       "drink": true,
@@ -14,14 +14,14 @@
       "payload": {
         "type": "teamChallenge",
         "challengeText": {
-          "de": "{{teamA}} stellt reihum Festival-Situationen dar, {{teamB}} rät. Verlierer-Team trinkt 2 Schlucke.",
-          "en": "{{teamA}} mimes festival situations in turn, {{teamB}} guesses. Losing team drinks 2 sips."
+          "de": "Pantomime, Thema Filme: Jedes Team hat eine Minute. Das andere Team flüstert einer Person einen Begriff zu, die ihn ohne Worte darstellt. Ihr ratet, so viele ihr schafft. Das Team mit weniger erratenen Begriffen trinkt zwei Schlucke.",
+          "en": "Charades, theme films: each team gets one minute. The other team whispers a word to one person, who acts it out without speaking. Guess as many as you can. The team with fewer guessed words drinks two sips."
         }
       }
     },
     {
-      "de": "Team Charades: Movie Mash",
-      "en": "Team charades: movie mash",
+      "de": "Pantomime im Team: Berufe",
+      "en": "Team charades: jobs",
       "drunkLevel": 2,
       "deepness": 1,
       "drink": true,
@@ -29,14 +29,14 @@
       "payload": {
         "type": "teamChallenge",
         "challengeText": {
-          "de": "{{teamA}} stellt zwei Filmtitel als eine verrückte Mischung dar, {{teamB}} rät beide.",
-          "en": "{{teamA}} mimes two movie titles combined into one scene, {{teamB}} guesses both."
+          "de": "Pantomime, Thema Berufe: Jedes Team hat eine Minute. Das andere Team flüstert einer Person einen Begriff zu, die ihn ohne Worte darstellt. Ihr ratet, so viele ihr schafft. Das Team mit weniger erratenen Begriffen trinkt zwei Schlucke.",
+          "en": "Charades, theme jobs: each team gets one minute. The other team whispers a word to one person, who acts it out without speaking. Guess as many as you can. The team with fewer guessed words drinks two sips."
         }
       }
     },
     {
-      "de": "Team Charades: Berufschaos",
-      "en": "Team charades: job chaos",
+      "de": "Pantomime im Team: Sportarten",
+      "en": "Team charades: sports",
       "drunkLevel": 2,
       "deepness": 1,
       "drink": true,
@@ -44,14 +44,14 @@
       "payload": {
         "type": "teamChallenge",
         "challengeText": {
-          "de": "{{teamA}} stellt einen Beruf dar, der komplett schiefläuft, {{teamB}} rät den Beruf.",
-          "en": "{{teamA}} mimes a job going completely wrong, {{teamB}} guesses the profession."
+          "de": "Pantomime, Thema Sportarten: Jedes Team hat eine Minute. Das andere Team flüstert einer Person einen Begriff zu, die ihn ohne Worte darstellt. Ihr ratet, so viele ihr schafft. Das Team mit weniger erratenen Begriffen trinkt zwei Schlucke.",
+          "en": "Charades, theme sports: each team gets one minute. The other team whispers a word to one person, who acts it out without speaking. Guess as many as you can. The team with fewer guessed words drinks two sips."
         }
       }
     },
     {
-      "de": "Team Charades: Urlaubspanne",
-      "en": "Team charades: vacation fail",
+      "de": "Pantomime im Team: Tiere",
+      "en": "Team charades: animals",
       "drunkLevel": 2,
       "deepness": 1,
       "drink": true,
@@ -59,14 +59,14 @@
       "payload": {
         "type": "teamChallenge",
         "challengeText": {
-          "de": "{{teamA}} stellt eine Urlaubskatastrophe dar, {{teamB}} rät, was passiert ist.",
-          "en": "{{teamA}} mimes a vacation disaster, {{teamB}} guesses what happened."
+          "de": "Pantomime, Thema Tiere: Jedes Team hat eine Minute. Das andere Team flüstert einer Person einen Begriff zu, die ihn ohne Worte darstellt. Ihr ratet, so viele ihr schafft. Das Team mit weniger erratenen Begriffen trinkt zwei Schlucke.",
+          "en": "Charades, theme animals: each team gets one minute. The other team whispers a word to one person, who acts it out without speaking. Guess as many as you can. The team with fewer guessed words drinks two sips."
         }
       }
     },
     {
-      "de": "Team Charades: Zukunfts-Gadget",
-      "en": "Team charades: future gadget",
+      "de": "Pantomime im Team: Lieder",
+      "en": "Team charades: songs",
       "drunkLevel": 2,
       "deepness": 1,
       "drink": true,
@@ -74,14 +74,14 @@
       "payload": {
         "type": "teamChallenge",
         "challengeText": {
-          "de": "{{teamA}} stellt ein erfundenes Zukunfts-Gerät und seine Nutzung dar, {{teamB}} rät die Funktion.",
-          "en": "{{teamA}} mimes a made-up future device and its use, {{teamB}} guesses its function."
+          "de": "Pantomime, Thema Lieder: Jedes Team hat eine Minute. Das andere Team flüstert einer Person einen Begriff zu, die ihn ohne Worte darstellt. Ihr ratet, so viele ihr schafft. Das Team mit weniger erratenen Begriffen trinkt zwei Schlucke.",
+          "en": "Charades, theme songs: each team gets one minute. The other team whispers a word to one person, who acts it out without speaking. Guess as many as you can. The team with fewer guessed words drinks two sips."
         }
       }
     },
     {
-      "de": "Team Charades: Serien-Marathon",
-      "en": "Team charades: show binge",
+      "de": "Pantomime im Team: Serien",
+      "en": "Team charades: TV series",
       "drunkLevel": 2,
       "deepness": 1,
       "drink": true,
@@ -89,14 +89,14 @@
       "payload": {
         "type": "teamChallenge",
         "challengeText": {
-          "de": "{{teamA}} stellt eine bekannte Serie dar, {{teamB}} rät den Titel.",
-          "en": "{{teamA}} mimes a well-known show, {{teamB}} guesses the title."
+          "de": "Pantomime, Thema Serien: Jedes Team hat eine Minute. Das andere Team flüstert einer Person einen Begriff zu, die ihn ohne Worte darstellt. Ihr ratet, so viele ihr schafft. Das Team mit weniger erratenen Begriffen trinkt zwei Schlucke.",
+          "en": "Charades, theme TV series: each team gets one minute. The other team whispers a word to one person, who acts it out without speaking. Guess as many as you can. The team with fewer guessed words drinks two sips."
         }
       }
     },
     {
-      "de": "Team Charades: Sportmoment",
-      "en": "Team charades: sports moment",
+      "de": "Pantomime im Team: bekannte Personen",
+      "en": "Team charades: famous people",
       "drunkLevel": 2,
       "deepness": 1,
       "drink": true,
@@ -104,14 +104,14 @@
       "payload": {
         "type": "teamChallenge",
         "challengeText": {
-          "de": "{{teamA}} stellt einen dramatischen Sportmoment dar, {{teamB}} rät die Sportart.",
-          "en": "{{teamA}} mimes a dramatic sports moment, {{teamB}} guesses the sport."
+          "de": "Pantomime, Thema bekannte Personen: Jedes Team hat eine Minute. Das andere Team flüstert einer Person einen Begriff zu, die ihn ohne Worte darstellt. Ihr ratet, so viele ihr schafft. Das Team mit weniger erratenen Begriffen trinkt zwei Schlucke.",
+          "en": "Charades, theme famous people: each team gets one minute. The other team whispers a word to one person, who acts it out without speaking. Guess as many as you can. The team with fewer guessed words drinks two sips."
         }
       }
     },
     {
-      "de": "Team Charades: Alltagschaos",
-      "en": "Team charades: everyday chaos",
+      "de": "Pantomime im Team: Sehenswürdigkeiten",
+      "en": "Team charades: famous sights",
       "drunkLevel": 2,
       "deepness": 1,
       "drink": true,
@@ -119,158 +119,8 @@
       "payload": {
         "type": "teamChallenge",
         "challengeText": {
-          "de": "{{teamA}} stellt einen Alltagsmoment dar, der komplett aus dem Ruder läuft, {{teamB}} rät, was es ist.",
-          "en": "{{teamA}} mimes an everyday moment spiraling out of control, {{teamB}} guesses what it is."
-        }
-      }
-    },
-    {
-      "de": "Team Charades: Promi-Rätsel",
-      "en": "Team charades: celebrity guess",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "payload": {
-        "type": "teamChallenge",
-        "challengeText": {
-          "de": "{{teamA}} stellt eine berühmte Person dar, {{teamB}} rät, wer es ist.",
-          "en": "{{teamA}} mimes a famous person, {{teamB}} guesses who it is."
-        }
-      }
-    },
-    {
-      "de": "Team Charades: Tier-Alltag",
-      "en": "Team charades: animal routine",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "payload": {
-        "type": "teamChallenge",
-        "challengeText": {
-          "de": "{{teamA}} stellt den Alltag eines Tieres dar, {{teamB}} rät welches Tier.",
-          "en": "{{teamA}} mimes an animal's daily routine, {{teamB}} guesses which animal."
-        }
-      }
-    },
-    {
-      "de": "Team Charades: Reisechaos",
-      "en": "Team charades: travel chaos",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "payload": {
-        "type": "teamChallenge",
-        "challengeText": {
-          "de": "{{teamA}} stellt eine Reisekatastrophe dar, {{teamB}} rät was passiert ist.",
-          "en": "{{teamA}} mimes a travel disaster, {{teamB}} guesses what happened."
-        }
-      }
-    },
-    {
-      "de": "Team Charades: Alltagsroutine",
-      "en": "Team charades: daily routine",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "payload": {
-        "type": "teamChallenge",
-        "challengeText": {
-          "de": "{{teamA}} stellt eine morgendliche Routine dar, {{teamB}} rät, um wessen Routine es geht.",
-          "en": "{{teamA}} mimes a morning routine, {{teamB}} guesses whose it is."
-        }
-      }
-    },
-    {
-      "de": "Team Charades: Reisemomente",
-      "en": "Team charades: travel moments",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "payload": {
-        "type": "teamChallenge",
-        "challengeText": {
-          "de": "{{teamA}} stellt einen typischen Reisemoment dar, {{teamB}} rät, welcher es ist.",
-          "en": "{{teamA}} mimes a typical travel moment, {{teamB}} guesses which one."
-        }
-      }
-    },
-    {
-      "de": "Team Charades: Sportlegende",
-      "en": "Team charades: sports legend",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "payload": {
-        "type": "teamChallenge",
-        "challengeText": {
-          "de": "{{teamA}} stellt eine berühmte Sportszene dar, {{teamB}} rät die Sportart.",
-          "en": "{{teamA}} mimes a famous sports scene, {{teamB}} guesses the sport."
-        }
-      }
-    },
-    {
-      "de": "Team Charades: Party-Chaos",
-      "en": "Team charades: party chaos",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "payload": {
-        "type": "teamChallenge",
-        "challengeText": {
-          "de": "{{teamA}} stellt ein Party-Missgeschick dar, {{teamB}} rät, was passiert ist.",
-          "en": "{{teamA}} mimes a party mishap, {{teamB}} guesses what happened."
-        }
-      }
-    },
-    {
-      "de": "Team Charades: Naturschauspiel",
-      "en": "Team charades: nature scene",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "payload": {
-        "type": "teamChallenge",
-        "challengeText": {
-          "de": "{{teamA}} stellt ein Naturphänomen dar, {{teamB}} rät welches.",
-          "en": "{{teamA}} mimes a natural phenomenon, {{teamB}} guesses which one."
-        }
-      }
-    },
-    {
-      "de": "Team Charades: Erfindung",
-      "en": "Team charades: invention",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "payload": {
-        "type": "teamChallenge",
-        "challengeText": {
-          "de": "{{teamA}} stellt die Erfindung eines Alltagsgegenstands dar, {{teamB}} rät den Gegenstand.",
-          "en": "{{teamA}} mimes the invention of an everyday object, {{teamB}} guesses the object."
-        }
-      }
-    },
-    {
-      "de": "Team Charades: Musikgenre",
-      "en": "Team charades: music genre",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "payload": {
-        "type": "teamChallenge",
-        "challengeText": {
-          "de": "{{teamA}} stellt ein Musikgenre pantomimisch dar, {{teamB}} rät welches.",
-          "en": "{{teamA}} mimes a music genre, {{teamB}} guesses which one."
+          "de": "Pantomime, Thema Sehenswürdigkeiten: Jedes Team hat eine Minute. Das andere Team flüstert einer Person einen Begriff zu, die ihn ohne Worte darstellt. Ihr ratet, so viele ihr schafft. Das Team mit weniger erratenen Begriffen trinkt zwei Schlucke.",
+          "en": "Charades, theme famous sights: each team gets one minute. The other team whispers a word to one person, who acts it out without speaking. Guess as many as you can. The team with fewer guessed words drinks two sips."
         }
       }
     }

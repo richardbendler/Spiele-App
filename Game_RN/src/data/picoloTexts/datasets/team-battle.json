@@ -5,8 +5,8 @@
   "poolKey": "team-battle",
   "items": [
     {
-      "de": "Teamduell: Emoji-Relay",
-      "en": "Team duel: emoji relay",
+      "de": "Teamduell: Hauptstädte",
+      "en": "Team duel: Capitals",
       "drunkLevel": 2,
       "deepness": 1,
       "drink": true,
@@ -14,74 +14,14 @@
       "payload": {
         "type": "teamChallenge",
         "challengeText": {
-          "de": "{{teamA}} stellt nacheinander Emojis pantomimisch dar, {{teamB}} rät. Verlierer-Team trinkt 2 Schlucke.",
-          "en": "{{teamA}} mimes emojis one by one, {{teamB}} guesses. Losing team drinks 2 sips."
-        }
-      }
-    },
-    {
-      "de": "Teamduell: Speed-Quiz",
-      "en": "Team duel: speed quiz",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "payload": {
-        "type": "teamChallenge",
-        "challengeText": {
-          "de": "{{teamA}} gegen {{teamB}}: beantwortet abwechselnd schnelle Fragen. Team mit weniger richtigen Antworten trinkt 3 Schlucke.",
-          "en": "{{teamA}} vs {{teamB}}: answer quick questions in turn. The team with fewer correct answers drinks 3 sips."
-        }
-      }
-    },
-    {
-      "de": "Teamduell: Meme-Pantomime",
-      "en": "Team duel: meme charades",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "payload": {
-        "type": "teamChallenge",
-        "challengeText": {
-          "de": "{{teamA}} stellt ein Meme dar, {{teamB}} rät. Langsameres Team trinkt 2 Schlucke.",
-          "en": "{{teamA}} acts out a meme, {{teamB}} guesses. Slower team drinks 2 sips."
-        }
-      }
-    },
-    {
-      "de": "Teamduell: Impro-Werbung",
-      "en": "Team duel: improv commercial",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "payload": {
-        "type": "teamChallenge",
-        "challengeText": {
-          "de": "{{teamA}} und {{teamB}} erfinden in 30 Sekunden je eine Werbung für dasselbe Fantasieprodukt. Die Runde wählt das schwächere Team, es trinkt 2 Schlucke.",
-          "en": "{{teamA}} and {{teamB}} each invent a 30-second ad for the same made-up product. The group picks the weaker team, they drink 2 sips."
-        }
-      }
-    },
-    {
-      "de": "Teamduell: Reim-Battle",
-      "en": "Team duel: rhyme battle",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "payload": {
-        "type": "teamChallenge",
-        "challengeText": {
-          "de": "{{teamA}} gegen {{teamB}}: abwechselnd Reime auf ein Wort finden, bis ein Team stockt. Verlierer-Team trinkt 2 Schlucke.",
-          "en": "{{teamA}} vs {{teamB}}: alternate finding rhymes for a word until one team stalls. Losing team drinks 2 sips."
+          "de": "Team A und Team B nennen abwechselnd Hauptstädte. Wer stockt oder etwas wiederholt, verliert. Das Verliererteam trinkt zwei Schlucke.",
+          "en": "Team A and Team B take turns naming capitals. Whoever hesitates or repeats loses. The losing team drinks two sips."
         }
       }
     },
     {
       "de": "Teamduell: Stille Post",
-      "en": "Team duel: telephone game",
+      "en": "Team duel: Telephone",
       "drunkLevel": 2,
       "deepness": 1,
       "drink": true,
@@ -89,14 +29,14 @@
       "payload": {
         "type": "teamChallenge",
         "challengeText": {
-          "de": "{{teamA}} und {{teamB}} spielen je eine Runde Stille Post. Team mit dem schlechteren Ergebnis trinkt 2 Schlucke.",
-          "en": "{{teamA}} and {{teamB}} each play a round of telephone game. The team with the worse result drinks 2 sips."
+          "de": "Jedes Team gibt dem anderen einen Satz vor, der leise durch die eigenen Reihen geflüstert wird. Wer am Ende näher am Original ist, gewinnt. Das Verliererteam trinkt zwei Schlucke.",
+          "en": "Each team gives the other a sentence to whisper down its line. Whoever ends closer to the original wins. The losing team drinks two sips."
         }
       }
     },
     {
-      "de": "Teamduell: Schätz-Battle",
-      "en": "Team duel: guess battle",
+      "de": "Teamduell: Quizrunde",
+      "en": "Team duel: Quiz round",
       "drunkLevel": 2,
       "deepness": 1,
       "drink": true,
@@ -104,14 +44,14 @@
       "payload": {
         "type": "teamChallenge",
         "challengeText": {
-          "de": "{{teamA}} gegen {{teamB}}: schätzt abwechselnd Zahlen zu einer Frage der Runde. Weiter entferntes Team trinkt 2 Schlucke.",
-          "en": "{{teamA}} vs {{teamB}}: alternate guessing numbers for a group question. The team further off drinks 2 sips."
+          "de": "Die Teams stellen sich abwechselnd eine Quizfrage, drei Runden lang. Wer weniger richtig hat, trinkt zwei Schlucke.",
+          "en": "The teams take turns asking each other a quiz question, three rounds. Whoever gets fewer right drinks two sips."
         }
       }
     },
     {
-      "de": "Teamduell: Tanz-Battle",
-      "en": "Team duel: dance battle",
+      "de": "Teamduell: Refrain",
+      "en": "Team duel: Chorus",
       "drunkLevel": 2,
       "deepness": 1,
       "drink": true,
@@ -119,14 +59,14 @@
       "payload": {
         "type": "teamChallenge",
         "challengeText": {
-          "de": "{{teamA}} und {{teamB}} zeigen je eine 10-Sekunden-Choreografie. Die Runde wählt das schwächere Team, es trinkt 2 Schlucke.",
-          "en": "{{teamA}} and {{teamB}} each perform a 10-second dance routine. The group picks the weaker team, they drink 2 sips."
+          "de": "Das andere Team nennt ein Lied, ihr singt gemeinsam den Refrain. Drei Lieder pro Team, abwechselnd. Wer öfter scheitert, trinkt zwei Schlucke.",
+          "en": "The other team names a song, you sing the chorus together. Three songs per team, taking turns. Whoever fails more often drinks two sips."
         }
       }
     },
     {
-      "de": "Teamduell: Schlagfertigkeit",
-      "en": "Team duel: quick wit",
+      "de": "Teamduell: Nach Größe",
+      "en": "Team duel: By height",
       "drunkLevel": 2,
       "deepness": 1,
       "drink": true,
@@ -134,14 +74,14 @@
       "payload": {
         "type": "teamChallenge",
         "challengeText": {
-          "de": "{{teamA}} gegen {{teamB}}: liefert abwechselnd schlagfertige Antworten auf eine Frage der Runde. Langsameres Team trinkt 2 Schlucke.",
-          "en": "{{teamA}} vs {{teamB}}: alternate quick-witted answers to a group question. Slower team drinks 2 sips."
+          "de": "Beide Teams stellen sich ohne zu sprechen nach Körpergröße auf. Das schnellere Team gewinnt. Das Verliererteam trinkt zwei Schlucke.",
+          "en": "Both teams line up by height without talking. The faster team wins. The losing team drinks two sips."
         }
       }
     },
     {
-      "de": "Teamduell: Fake-News-Battle",
-      "en": "Team duel: fake-news battle",
+      "de": "Teamduell: Cocktails",
+      "en": "Team duel: Cocktails",
       "drunkLevel": 2,
       "deepness": 1,
       "drink": true,
@@ -149,14 +89,14 @@
       "payload": {
         "type": "teamChallenge",
         "challengeText": {
-          "de": "{{teamA}} und {{teamB}} erfinden je eine absurde Schlagzeile, Runde wählt die beste. Verlierer-Team trinkt 2 Schlucke.",
-          "en": "{{teamA}} and {{teamB}} each invent an absurd headline, group picks the best. Losing team drinks 2 sips."
+          "de": "Die Teams nennen abwechselnd Cocktails. Wer stockt, verliert. Das Verliererteam trinkt zwei Schlucke.",
+          "en": "The teams take turns naming cocktails. Whoever hesitates loses. The losing team drinks two sips."
         }
       }
     },
     {
-      "de": "Teamduell: Gedächtnis-Duell",
-      "en": "Team duel: memory duel",
+      "de": "Teamduell: Gemeinsamkeiten",
+      "en": "Team duel: Things in common",
       "drunkLevel": 2,
       "deepness": 1,
       "drink": true,
@@ -164,14 +104,14 @@
       "payload": {
         "type": "teamChallenge",
         "challengeText": {
-          "de": "{{teamA}} gegen {{teamB}}: merkt euch eine Wortliste, wer sich mehr merkt gewinnt. Verlierer-Team trinkt 2 Schlucke.",
-          "en": "{{teamA}} vs {{teamB}}: memorize a word list, whoever remembers more wins. Losing team drinks 2 sips."
+          "de": "Jedes Team findet in einer Minute drei Dinge, die alle im Team gemeinsam haben. Wer es nicht schafft, trinkt zwei Schlucke.",
+          "en": "Each team has one minute to find three things everyone on the team has in common. Any team that fails drinks two sips."
         }
       }
     },
     {
-      "de": "Teamduell: Emoji-Story",
-      "en": "Team duel: emoji story",
+      "de": "Teamduell: Reimkette",
+      "en": "Team duel: Rhyme chain",
       "drunkLevel": 2,
       "deepness": 1,
       "drink": true,
@@ -179,14 +119,14 @@
       "payload": {
         "type": "teamChallenge",
         "challengeText": {
-          "de": "{{teamA}} und {{teamB}} erzählen je eine Geschichte nur mit Geräuschen und Gesten. Publikum wählt das bessere Team, Verlierer trinkt 2 Schlucke.",
-          "en": "{{teamA}} and {{teamB}} each tell a story using only sounds and gestures. Audience picks the better team, loser drinks 2 sips."
+          "de": "Team A sagt ein Wort, Team B reimt darauf, dann wieder Team A und so weiter. Wer stockt, verliert. Das Verliererteam trinkt zwei Schlucke.",
+          "en": "Team A says a word, Team B rhymes on it, then Team A again and so on. Whoever hesitates loses. The losing team drinks two sips."
         }
       }
     },
     {
-      "de": "Teamduell: Turmbau",
-      "en": "Team duel: tower building",
+      "de": "Teamduell: Daumenring-Staffel",
+      "en": "Team duel: Thumb war relay",
       "drunkLevel": 2,
       "deepness": 1,
       "drink": true,
@@ -194,53 +134,8 @@
       "payload": {
         "type": "teamChallenge",
         "challengeText": {
-          "de": "{{teamA}} gegen {{teamB}}: baut in 30 Sekunden den höheren Turm aus Gegenständen vom Tisch. Verlierer-Team trinkt 2 Schlucke.",
-          "en": "{{teamA}} vs {{teamB}}: build the taller tower from table objects in 30 seconds. Losing team drinks 2 sips."
-        }
-      }
-    },
-    {
-      "de": "Teamduell: Fun-Fact-Battle",
-      "en": "Team duel: fun fact battle",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "payload": {
-        "type": "teamChallenge",
-        "challengeText": {
-          "de": "{{teamA}} und {{teamB}} sammeln abwechselnd Fun Facts. Wer zuerst stockt, verliert. Verlierer-Team trinkt 2 Schlucke.",
-          "en": "{{teamA}} and {{teamB}} alternate sharing fun facts. Whoever stalls first loses. Losing team drinks 2 sips."
-        }
-      }
-    },
-    {
-      "de": "Teamduell: Gesichter-Battle",
-      "en": "Team duel: face-off",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "payload": {
-        "type": "teamChallenge",
-        "challengeText": {
-          "de": "{{teamA}} gegen {{teamB}}: wer bringt das andere Team zuerst zum Lachen? Verlierer-Team trinkt 2 Schlucke.",
-          "en": "{{teamA}} vs {{teamB}}: who makes the other team laugh first? Losing team drinks 2 sips."
-        }
-      }
-    },
-    {
-      "de": "Teamduell: Reise-Battle",
-      "en": "Team duel: travel battle",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "payload": {
-        "type": "teamChallenge",
-        "challengeText": {
-          "de": "{{teamA}} und {{teamB}} nennen abwechselnd Reiseziele. Wer zuerst wiederholt, verliert. Verlierer-Team trinkt 2 Schlucke.",
-          "en": "{{teamA}} and {{teamB}} alternate naming travel destinations. Whoever repeats first loses. Losing team drinks 2 sips."
+          "de": "Daumenringen: Je eine Person aus jedem Team tritt gegeneinander an, dann die nächsten. Das Team mit weniger Siegen trinkt zwei Schlucke.",
+          "en": "Thumb wars: one person from each team faces off, then the next pair. The team with fewer wins drinks two sips."
         }
       }
     }

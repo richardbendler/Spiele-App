@@ -5,8 +5,8 @@
   "poolKey": "targeted-drink",
   "items": [
     {
-      "de": "Sip Sync",
-      "en": "Sip sync",
+      "de": "Trinkpartner",
+      "en": "Drinking partner",
       "drunkLevel": 2,
       "deepness": 1,
       "drink": true,
@@ -17,14 +17,14 @@
           "mode": "single"
         },
         "template": {
-          "de": "{{target}} muss jetzt zeitgleich mit dir trinken.",
-          "en": "{{target}} has to drink at the exact same time as you now."
+          "de": "{{target}} sucht sich eine Person aus. Ihr trinkt beide einen Schluck.",
+          "en": "{{target}} picks someone. You both drink one sip."
         }
       }
     },
     {
-      "de": "Glas halb voll",
-      "en": "Glass half full",
+      "de": "Drei Schlucke, drei Leute",
+      "en": "Three sips, three people",
       "drunkLevel": 2,
       "deepness": 1,
       "drink": true,
@@ -35,14 +35,14 @@
           "mode": "single"
         },
         "template": {
-          "de": "{{target}} hat das vollste Glas und trinkt 2 Schlucke.",
-          "en": "{{target}} has the fullest glass and drinks 2 sips."
+          "de": "{{target}} verteilt drei Schlucke an drei verschiedene Personen.",
+          "en": "{{target}} hands out three sips to three different people."
         }
       }
     },
     {
-      "de": "Kalibrierung",
-      "en": "Calibration",
+      "de": "Letztes Foto",
+      "en": "Last photo",
       "drunkLevel": 2,
       "deepness": 1,
       "drink": true,
@@ -53,14 +53,14 @@
           "mode": "single"
         },
         "template": {
-          "de": "{{target}} hat zuletzt nachgefüllt und trinkt einen Schluck.",
-          "en": "{{target}} last refilled their glass and drinks one sip."
+          "de": "{{target}} trinkt zwei Schlucke oder zeigt der Runde das letzte Foto in der Galerie.",
+          "en": "{{target}} drinks two sips or shows the group the last photo in their gallery."
         }
       }
     },
     {
-      "de": "Mood Booster",
-      "en": "Mood booster",
+      "de": "Regel bestimmen",
+      "en": "Make a rule",
       "drunkLevel": 2,
       "deepness": 1,
       "drink": true,
@@ -71,14 +71,14 @@
           "mode": "single"
         },
         "template": {
-          "de": "{{target}} hat gerade die beste Laune und darf 2 Schlucke verteilen.",
-          "en": "{{target}} seems to be in the best mood right now and gets to hand out 2 sips."
+          "de": "{{target}} bestimmt eine Regel für die nächsten drei Karten. Wer sie bricht, trinkt einen Schluck.",
+          "en": "{{target}} makes a rule for the next three cards. Whoever breaks it drinks one sip."
         }
       }
     },
     {
-      "de": "Story-Tax",
-      "en": "Story tax",
+      "de": "Bestes Wochenende",
+      "en": "Best weekend",
       "drunkLevel": 2,
       "deepness": 1,
       "drink": true,
@@ -89,14 +89,14 @@
           "mode": "single"
         },
         "template": {
-          "de": "{{target}} hat zuletzt eine Geschichte erzählt und zahlt eine Schluck-Steuer.",
-          "en": "{{target}} told the last story and pays a one-sip storytelling tax."
+          "de": "{{target}} trinkt zwei Schlucke oder erzählt, was am letzten Wochenende das Beste war.",
+          "en": "{{target}} drinks two sips or tells the best thing about last weekend."
         }
       }
     },
     {
-      "de": "Handy-Steuer",
-      "en": "Phone tax",
+      "de": "Alle oder einer",
+      "en": "All or one",
       "drunkLevel": 2,
       "deepness": 1,
       "drink": true,
@@ -107,14 +107,14 @@
           "mode": "single"
         },
         "template": {
-          "de": "{{target}} hatte zuletzt das Handy in der Hand und trinkt 2 Schlucke.",
-          "en": "{{target}} last had their phone in hand and drinks 2 sips."
+          "de": "{{target}} entscheidet: Entweder trinken alle einen Schluck oder {{target}} trinkt allein drei.",
+          "en": "{{target}} decides: either everyone drinks one sip or {{target}} drinks three alone."
         }
       }
     },
     {
-      "de": "Playlist-Boss",
-      "en": "Playlist boss",
+      "de": "Am längsten bekannt",
+      "en": "Known the longest",
       "drunkLevel": 2,
       "deepness": 1,
       "drink": true,
@@ -125,14 +125,14 @@
           "mode": "single"
         },
         "template": {
-          "de": "{{target}} hat zuletzt Musik ausgesucht und trinkt einen Schluck.",
-          "en": "{{target}} last picked the music and drinks one sip."
+          "de": "{{target}} nennt die Person in der Runde, die {{target}} am längsten kennt. Beide trinken einen Schluck.",
+          "en": "{{target}} names the person here they have known the longest. Both drink one sip."
         }
       }
     },
     {
-      "de": "Später-dran",
-      "en": "Running late",
+      "de": "Trinkbuddy",
+      "en": "Drinking buddy",
       "drunkLevel": 2,
       "deepness": 1,
       "drink": true,
@@ -143,14 +143,14 @@
           "mode": "single"
         },
         "template": {
-          "de": "{{target}} ist heute als Letztes angekommen und trinkt 2 Schlucke.",
-          "en": "{{target}} arrived last today and drinks 2 sips."
+          "de": "{{target}} wählt einen Trinkbuddy. Bis zur übernächsten Karte trinkt ihr immer gemeinsam.",
+          "en": "{{target}} picks a drinking buddy. Until the card after next, you always drink together."
         }
       }
     },
     {
-      "de": "Foto-Ziel",
-      "en": "Photo target",
+      "de": "Letzte Nachricht",
+      "en": "Last message",
       "drunkLevel": 2,
       "deepness": 1,
       "drink": true,
@@ -161,14 +161,14 @@
           "mode": "single"
         },
         "template": {
-          "de": "{{target}} war auf dem letzten Gruppenfoto und darf einen Schluck verteilen.",
-          "en": "{{target}} was in the last group photo and gets to hand out a sip."
+          "de": "{{target}} trinkt zwei Schlucke oder liest die zuletzt verschickte Nachricht vor.",
+          "en": "{{target}} drinks two sips or reads out the last message they sent."
         }
       }
     },
     {
-      "de": "Wetter-Wette",
-      "en": "Weather bet",
+      "de": "Trinkspruch",
+      "en": "Toast",
       "drunkLevel": 2,
       "deepness": 1,
       "drink": true,
@@ -179,14 +179,14 @@
           "mode": "single"
         },
         "template": {
-          "de": "{{target}} schätzt das Wetter für morgen. Liegt die Person falsch, trinkt sie 2 Schlucke.",
-          "en": "{{target}} guesses tomorrow's weather. If wrong, they drink 2 sips."
+          "de": "{{target}} bringt einen kurzen Trinkspruch aus. Danach trinken alle einen Schluck.",
+          "en": "{{target}} gives a short toast. Then everyone drinks one sip."
         }
       }
     },
     {
-      "de": "Schuh-Check",
-      "en": "Shoe check",
+      "de": "Rückwärts zählen",
+      "en": "Count backwards",
       "drunkLevel": 2,
       "deepness": 1,
       "drink": true,
@@ -197,14 +197,14 @@
           "mode": "single"
         },
         "template": {
-          "de": "{{target}} hat die auffälligsten Schuhe im Raum und trinkt einen Schluck.",
-          "en": "{{target}} has the most eye-catching shoes in the room and drinks one sip."
+          "de": "{{target}} zählt von 20 in Zweierschritten rückwärts. Bei einem Fehler trinkt {{target}} zwei Schlucke, sonst verteilt {{target}} zwei.",
+          "en": "{{target}} counts backwards from 20 in steps of two. One mistake and {{target}} drinks two sips, otherwise {{target}} hands out two."
         }
       }
     },
     {
-      "de": "Zuletzt-Gelacht",
-      "en": "Last to laugh",
+      "de": "Handyblick",
+      "en": "Phone check",
       "drunkLevel": 2,
       "deepness": 1,
       "drink": true,
@@ -215,14 +215,14 @@
           "mode": "single"
         },
         "template": {
-          "de": "{{target}} hat zuletzt am lautesten gelacht und trinkt 2 Schlucke.",
-          "en": "{{target}} laughed loudest most recently and drinks 2 sips."
+          "de": "{{target}} verteilt zwei Schlucke an die Person, die zuletzt aufs eigene Handy geschaut hat.",
+          "en": "{{target}} hands out two sips to whoever last looked at their own phone."
         }
       }
     },
     {
-      "de": "Sitz-Steuer",
-      "en": "Seat tax",
+      "de": "Getanzt?",
+      "en": "Danced yet?",
       "drunkLevel": 2,
       "deepness": 1,
       "drink": true,
@@ -233,14 +233,14 @@
           "mode": "single"
         },
         "template": {
-          "de": "{{target}} sitzt am nächsten zur Tür und trinkt einen Schluck.",
-          "en": "{{target}} sits closest to the door and drinks one sip."
+          "de": "{{target}} trinkt einen Schluck. Hat {{target}} heute schon getanzt, verteilt {{target}} stattdessen drei.",
+          "en": "{{target}} drinks one sip. If {{target}} has already danced tonight, they hand out three instead."
         }
       }
     },
     {
-      "de": "Wortführer-Steuer",
-      "en": "Talker's tax",
+      "de": "Kompliment",
+      "en": "Compliment",
       "drunkLevel": 2,
       "deepness": 1,
       "drink": true,
@@ -251,314 +251,8 @@
           "mode": "single"
         },
         "template": {
-          "de": "{{target}} hat in den letzten 5 Minuten am meisten geredet und trinkt 2 Schlucke.",
-          "en": "{{target}} has talked the most in the last 5 minutes and drinks 2 sips."
-        }
-      }
-    },
-    {
-      "de": "Applaus-Steuer",
-      "en": "Applause tax",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "payload": {
-        "type": "targetedAction",
-        "target": {
-          "mode": "single"
-        },
-        "template": {
-          "de": "{{target}} hat zuletzt am lautesten applaudiert und trinkt einen Schluck.",
-          "en": "{{target}} applauded loudest most recently and drinks one sip."
-        }
-      }
-    },
-    {
-      "de": "Vorschlags-Steuer",
-      "en": "Suggestion tax",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "payload": {
-        "type": "targetedAction",
-        "target": {
-          "mode": "single"
-        },
-        "template": {
-          "de": "{{target}} hat den letzten Vorschlag gemacht und trinkt 2 Schlucke.",
-          "en": "{{target}} made the last suggestion and drinks 2 sips."
-        }
-      }
-    },
-    {
-      "de": "Wetten-Steuer",
-      "en": "Betting tax",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "payload": {
-        "type": "targetedAction",
-        "target": {
-          "mode": "single"
-        },
-        "template": {
-          "de": "{{target}} hat die letzte Wette verloren und trinkt 2 Schlucke.",
-          "en": "{{target}} lost the last bet and drinks 2 sips."
-        }
-      }
-    },
-    {
-      "de": "Gähn-Steuer",
-      "en": "Yawn tax",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "payload": {
-        "type": "targetedAction",
-        "target": {
-          "mode": "single"
-        },
-        "template": {
-          "de": "{{target}} hat zuletzt gegähnt und trinkt einen Schluck.",
-          "en": "{{target}} yawned most recently and drinks one sip."
-        }
-      }
-    },
-    {
-      "de": "Wortführer-Bonus",
-      "en": "Talker's bonus",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "payload": {
-        "type": "targetedAction",
-        "target": {
-          "mode": "single"
-        },
-        "template": {
-          "de": "{{target}} hat gerade am meisten geredet und darf 2 Schlucke verteilen.",
-          "en": "{{target}} has talked the most and gets to hand out 2 sips."
-        }
-      }
-    },
-    {
-      "de": "Erinnerungssteuer",
-      "en": "Memory tax",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "payload": {
-        "type": "targetedAction",
-        "target": {
-          "mode": "single"
-        },
-        "template": {
-          "de": "{{target}} hat sich zuletzt an etwas nicht erinnert und trinkt 2 Schlucke.",
-          "en": "{{target}} couldn't remember something recently and drinks 2 sips."
-        }
-      }
-    },
-    {
-      "de": "Kompliment-Bonus",
-      "en": "Compliment bonus",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "payload": {
-        "type": "targetedAction",
-        "target": {
-          "mode": "single"
-        },
-        "template": {
-          "de": "{{target}} hat zuletzt ein Kompliment bekommen und darf einen Schluck verteilen.",
-          "en": "{{target}} received the last compliment and gets to hand out one sip."
-        }
-      }
-    },
-    {
-      "de": "Wachtraum-Steuer",
-      "en": "Daydream tax",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "payload": {
-        "type": "targetedAction",
-        "target": {
-          "mode": "single"
-        },
-        "template": {
-          "de": "{{target}} wirkte gerade am abwesendsten und trinkt 2 Schlucke.",
-          "en": "{{target}} seemed most zoned-out just now and drinks 2 sips."
-        }
-      }
-    },
-    {
-      "de": "Schnellste-Antwort-Bonus",
-      "en": "Fastest-reply bonus",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "payload": {
-        "type": "targetedAction",
-        "target": {
-          "mode": "single"
-        },
-        "template": {
-          "de": "{{target}} hat zuletzt am schnellsten geantwortet und darf 2 Schlucke verteilen.",
-          "en": "{{target}} replied fastest most recently and gets to hand out 2 sips."
-        }
-      }
-    },
-    {
-      "de": "Stille-Steuer",
-      "en": "Silence tax",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "payload": {
-        "type": "targetedAction",
-        "target": {
-          "mode": "single"
-        },
-        "template": {
-          "de": "{{target}} hat am längsten nichts gesagt und trinkt 2 Schlucke.",
-          "en": "{{target}} has stayed quiet longest and drinks 2 sips."
-        }
-      }
-    },
-    {
-      "de": "Trend-Steuer",
-      "en": "Trend tax",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "payload": {
-        "type": "targetedAction",
-        "target": {
-          "mode": "single"
-        },
-        "template": {
-          "de": "{{target}} hat zuletzt einen Trend erwähnt und trinkt einen Schluck.",
-          "en": "{{target}} mentioned a trend most recently and drinks one sip."
-        }
-      }
-    },
-    {
-      "de": "Optimisten-Bonus",
-      "en": "Optimist bonus",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "payload": {
-        "type": "targetedAction",
-        "target": {
-          "mode": "single"
-        },
-        "template": {
-          "de": "{{target}} klang gerade am positivsten und darf 2 Schlucke verteilen.",
-          "en": "{{target}} sounded most upbeat just now and gets to hand out 2 sips."
-        }
-      }
-    },
-    {
-      "de": "Verspätungssteuer",
-      "en": "Delay tax",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "payload": {
-        "type": "targetedAction",
-        "target": {
-          "mode": "single"
-        },
-        "template": {
-          "de": "{{target}} hat die Runde zuletzt aufgehalten und trinkt 2 Schlucke.",
-          "en": "{{target}} held up the group most recently and drinks 2 sips."
-        }
-      }
-    },
-    {
-      "de": "Gedächtnis-Bonus",
-      "en": "Memory bonus",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "payload": {
-        "type": "targetedAction",
-        "target": {
-          "mode": "single"
-        },
-        "template": {
-          "de": "{{target}} hat sich zuletzt an etwas Kleines erinnert und darf einen Schluck verteilen.",
-          "en": "{{target}} remembered a small detail recently and gets to hand out one sip."
-        }
-      }
-    },
-    {
-      "de": "Frühaufsteher-Bonus",
-      "en": "Early-riser bonus",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "payload": {
-        "type": "targetedAction",
-        "target": {
-          "mode": "single"
-        },
-        "template": {
-          "de": "{{target}} war heute vermutlich als Erste*r wach und darf 2 Schlucke verteilen.",
-          "en": "{{target}} was probably awake earliest today and gets to hand out 2 sips."
-        }
-      }
-    },
-    {
-      "de": "Namensvergesser-Steuer",
-      "en": "Name-forgetter tax",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "payload": {
-        "type": "targetedAction",
-        "target": {
-          "mode": "single"
-        },
-        "template": {
-          "de": "{{target}} hat sich zuletzt einen Namen nicht merken können und trinkt 2 Schlucke.",
-          "en": "{{target}} couldn't remember a name recently and drinks 2 sips."
-        }
-      }
-    },
-    {
-      "de": "Foto-Bonus",
-      "en": "Photo bonus",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "payload": {
-        "type": "targetedAction",
-        "target": {
-          "mode": "single"
-        },
-        "template": {
-          "de": "{{target}} hat das letzte Gruppenfoto gemacht und darf einen Schluck verteilen.",
-          "en": "{{target}} took the last group photo and gets to hand out one sip."
+          "de": "{{target}} macht der Person gegenüber ein ehrliches Kompliment. Danach trinken beide einen Schluck.",
+          "en": "{{target}} gives the person opposite an honest compliment. Then both drink one sip."
         }
       }
     }

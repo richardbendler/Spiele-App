@@ -5,296 +5,208 @@
   "poolKey": "timer-counter",
   "items": [
     {
-      "de": "Counter: High-Fives",
-      "en": "Counter: high-fives",
-      "drunkLevel": 1,
-      "deepness": 1,
-      "drink": false,
-      "drinking": false,
-      "payload": {
-        "type": "timer",
-        "durationSeconds": 15,
-        "mode": "counter",
-        "text": {
-          "de": "Wie viele High-Fives schafft die Runde, bevor der Timer abläuft? Tippt bei jedem High-Five auf +1.",
-          "en": "How many high-fives can the group land before the timer runs out? Tap +1 for each one."
-        },
-        "counterHint": {
-          "de": "Jedes High-Five zählt.",
-          "en": "Every high-five counts."
-        }
-      }
-    },
-    {
-      "de": "Counter: Compliments",
-      "en": "Counter: compliments",
+      "de": "Mitzählen: Wörter mit Sch",
+      "en": "Count it: Words with Sh",
       "drunkLevel": 2,
-      "deepness": 2,
-      "drink": false,
-      "drinking": false,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "payload": {
+        "type": "timer",
+        "durationSeconds": 30,
+        "mode": "counter",
+        "targetMode": "single",
+        "text": {
+          "de": "{{target}} nennt Wörter, die mit „Sch“ anfangen. Die Runde tippt für jedes auf +1. Unter zehn trinkt {{target}} zwei Schlucke.",
+          "en": "{{target}} names words starting with “sh”. The group taps +1 for each. Fewer than ten and {{target}} drinks two sips."
+        },
+        "counterHint": {
+          "de": "Tippt für jeden Treffer auf +1.",
+          "en": "Tap +1 for every hit."
+        },
+        "successText": {
+          "de": "Zeit vorbei! Schaut auf den Zähler.",
+          "en": "Time's up! Check the counter."
+        }
+      }
+    },
+    {
+      "de": "Mitzählen: Kniebeugen",
+      "en": "Count it: Squats",
+      "drunkLevel": 2,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "payload": {
+        "type": "timer",
+        "durationSeconds": 30,
+        "mode": "counter",
+        "targetMode": "single",
+        "text": {
+          "de": "Wie viele Kniebeugen schafft {{target}}? Für jede fünfte verteilt {{target}} einen Schluck.",
+          "en": "How many squats can {{target}} do? For every fifth one, {{target}} hands out one sip."
+        },
+        "counterHint": {
+          "de": "Tippt für jeden Treffer auf +1.",
+          "en": "Tap +1 for every hit."
+        },
+        "successText": {
+          "de": "Zeit vorbei! Schaut auf den Zähler.",
+          "en": "Time's up! Check the counter."
+        }
+      }
+    },
+    {
+      "de": "Mitzählen: Reime auf Bier",
+      "en": "Count it: Rhymes on beer",
+      "drunkLevel": 2,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
       "payload": {
         "type": "timer",
         "durationSeconds": 20,
         "mode": "counter",
+        "targetMode": "single",
         "text": {
-          "de": "Wie viele echte Komplimente könnt ihr euch geben, bevor der Timer abläuft?",
-          "en": "How many genuine compliments can you give each other before the timer runs out?"
+          "de": "{{target}} reimt auf „Bier“. Die Runde tippt für jeden Reim auf +1. Unter fünf trinkt {{target}} zwei Schlucke.",
+          "en": "{{target}} rhymes on “beer”. The group taps +1 for each rhyme. Fewer than five and {{target}} drinks two sips."
         },
         "counterHint": {
-          "de": "Jedes Kompliment zählt.",
-          "en": "Every compliment counts."
+          "de": "Tippt für jeden Treffer auf +1.",
+          "en": "Tap +1 for every hit."
+        },
+        "successText": {
+          "de": "Zeit vorbei! Schaut auf den Zähler.",
+          "en": "Time's up! Check the counter."
         }
       }
     },
     {
-      "de": "Counter: Emoji-Gesichter",
-      "en": "Counter: emoji faces",
-      "drunkLevel": 1,
+      "de": "Mitzählen: Biermarken",
+      "en": "Count it: Beer brands",
+      "drunkLevel": 2,
       "deepness": 1,
-      "drink": false,
-      "drinking": false,
+      "drink": true,
+      "drinking": true,
       "payload": {
         "type": "timer",
-        "durationSeconds": 15,
+        "durationSeconds": 30,
         "mode": "counter",
+        "targetMode": "single",
         "text": {
-          "de": "Wie viele verschiedene Emoji-Gesichter kann eine Person nachmachen, bevor der Timer abläuft?",
-          "en": "How many different emoji faces can one person make before the timer runs out?"
+          "de": "{{target}} zählt Biermarken auf. Ab acht verteilt {{target}} drei Schlucke, sonst trinkt {{target}} einen.",
+          "en": "{{target}} lists beer brands. Eight or more and {{target}} hands out three sips, otherwise {{target}} drinks one."
         },
         "counterHint": {
-          "de": "Jedes neue Gesicht zählt.",
-          "en": "Every new face counts."
+          "de": "Tippt für jeden Treffer auf +1.",
+          "en": "Tap +1 for every hit."
+        },
+        "successText": {
+          "de": "Zeit vorbei! Schaut auf den Zähler.",
+          "en": "Time's up! Check the counter."
         }
       }
     },
     {
-      "de": "Counter: Story-Wörter",
-      "en": "Counter: story words",
-      "drunkLevel": 1,
+      "de": "Mitzählen: Länder reihum",
+      "en": "Count it: Countries in turn",
+      "drunkLevel": 2,
       "deepness": 1,
-      "drink": false,
-      "drinking": false,
+      "drink": true,
+      "drinking": true,
       "payload": {
         "type": "timer",
-        "durationSeconds": 20,
+        "durationSeconds": 45,
         "mode": "counter",
         "text": {
-          "de": "Wie viele Wörter kann die Gruppe zu einer gemeinsamen Geschichte beitragen, bevor der Timer abläuft?",
-          "en": "How many words can the group add to a shared story before the timer runs out?"
+          "de": "Reihum nennt jede Person ein Land. Tippt für jedes auf +1. Schafft ihr 25, verteilt jede Person einen Schluck. Sonst trinken alle einen.",
+          "en": "Take turns naming a country. Tap +1 for each. Reach 25 and everyone hands out one sip. Otherwise everyone drinks one."
         },
         "counterHint": {
-          "de": "Jedes Wort zählt.",
-          "en": "Every word counts."
+          "de": "Tippt für jeden Treffer auf +1.",
+          "en": "Tap +1 for every hit."
+        },
+        "successText": {
+          "de": "Zeit vorbei! Schaut auf den Zähler.",
+          "en": "Time's up! Check the counter."
         }
       }
     },
     {
-      "de": "Counter: Klatscher",
-      "en": "Counter: claps",
-      "drunkLevel": 1,
+      "de": "Mitzählen: Vierbeiner",
+      "en": "Count it: Four legs",
+      "drunkLevel": 2,
       "deepness": 1,
-      "drink": false,
-      "drinking": false,
+      "drink": true,
+      "drinking": true,
       "payload": {
         "type": "timer",
-        "durationSeconds": 10,
+        "durationSeconds": 30,
         "mode": "counter",
+        "targetMode": "single",
         "text": {
-          "de": "Wie viele Klatscher schafft die Runde gemeinsam, bevor der Timer abläuft?",
-          "en": "How many claps can the group land together before the timer runs out?"
+          "de": "{{target}} nennt Tiere mit vier Beinen. Unter zehn trinkt {{target}} zwei Schlucke.",
+          "en": "{{target}} names animals with four legs. Fewer than ten and {{target}} drinks two sips."
         },
         "counterHint": {
-          "de": "Jeder Klatscher zählt.",
-          "en": "Every clap counts."
+          "de": "Tippt für jeden Treffer auf +1.",
+          "en": "Tap +1 for every hit."
+        },
+        "successText": {
+          "de": "Zeit vorbei! Schaut auf den Zähler.",
+          "en": "Time's up! Check the counter."
         }
       }
     },
     {
-      "de": "Counter: Reime",
-      "en": "Counter: rhymes",
-      "drunkLevel": 1,
+      "de": "Mitzählen: Bierdeckel-Staffel",
+      "en": "Count it: Coaster relay",
+      "drunkLevel": 2,
       "deepness": 1,
-      "drink": false,
-      "drinking": false,
+      "drink": true,
+      "drinking": true,
       "payload": {
         "type": "timer",
-        "durationSeconds": 20,
+        "durationSeconds": 30,
         "mode": "counter",
         "text": {
-          "de": "Wie viele Reime auf ein Wort eurer Wahl findet ihr, bevor der Timer abläuft?",
-          "en": "How many rhymes for a word of your choice can you find before the timer runs out?"
+          "de": "Gebt einen Bierdeckel reihum weiter, nur auf dem Handrücken. Tippt bei jeder Übergabe auf +1. Unter zehn trinken alle einen Schluck.",
+          "en": "Pass a coaster around on the backs of your hands only. Tap +1 for each handover. Fewer than ten and everyone drinks one sip."
         },
         "counterHint": {
-          "de": "Jeder Reim zählt.",
-          "en": "Every rhyme counts."
+          "de": "Tippt für jeden Treffer auf +1.",
+          "en": "Tap +1 for every hit."
+        },
+        "successText": {
+          "de": "Zeit vorbei! Schaut auf den Zähler.",
+          "en": "Time's up! Check the counter."
         }
       }
     },
     {
-      "de": "Counter: Umarmungen",
-      "en": "Counter: hugs",
-      "drunkLevel": 1,
+      "de": "Mitzählen: Vornamen mit M",
+      "en": "Count it: Names with M",
+      "drunkLevel": 2,
       "deepness": 1,
-      "drink": false,
-      "drinking": false,
+      "drink": true,
+      "drinking": true,
       "payload": {
         "type": "timer",
-        "durationSeconds": 15,
+        "durationSeconds": 30,
         "mode": "counter",
+        "targetMode": "single",
         "text": {
-          "de": "Wie viele verschiedene Umarmungen könnt ihr euch geben, bevor der Timer abläuft?",
-          "en": "How many different hugs can you give each other before the timer runs out?"
+          "de": "{{target}} nennt Vornamen mit M. Ab zehn verteilt {{target}} zwei Schlucke, sonst trinkt {{target}} einen.",
+          "en": "{{target}} names first names starting with M. Ten or more and {{target}} hands out two sips, otherwise {{target}} drinks one."
         },
         "counterHint": {
-          "de": "Jede Umarmung zählt.",
-          "en": "Every hug counts."
-        }
-      }
-    },
-    {
-      "de": "Counter: Zungenbrecher",
-      "en": "Counter: tongue twisters",
-      "drunkLevel": 1,
-      "deepness": 1,
-      "drink": false,
-      "drinking": false,
-      "payload": {
-        "type": "timer",
-        "durationSeconds": 20,
-        "mode": "counter",
-        "text": {
-          "de": "Wie oft schafft eine Person einen Zungenbrecher fehlerfrei, bevor der Timer abläuft?",
-          "en": "How many times can one person say a tongue twister flawlessly before the timer runs out?"
+          "de": "Tippt für jeden Treffer auf +1.",
+          "en": "Tap +1 for every hit."
         },
-        "counterHint": {
-          "de": "Jeder fehlerfreie Versuch zählt.",
-          "en": "Every flawless attempt counts."
-        }
-      }
-    },
-    {
-      "de": "Counter: Fun Facts",
-      "en": "Counter: fun facts",
-      "drunkLevel": 1,
-      "deepness": 1,
-      "drink": false,
-      "drinking": false,
-      "payload": {
-        "type": "timer",
-        "durationSeconds": 20,
-        "mode": "counter",
-        "text": {
-          "de": "Wie viele Fun Facts kann die Runde zusammentragen, bevor der Timer abläuft?",
-          "en": "How many fun facts can the group come up with before the timer runs out?"
-        },
-        "counterHint": {
-          "de": "Jeder Fun Fact zählt.",
-          "en": "Every fun fact counts."
-        }
-      }
-    },
-    {
-      "de": "Counter: Wortpaare",
-      "en": "Counter: word pairs",
-      "drunkLevel": 1,
-      "deepness": 1,
-      "drink": false,
-      "drinking": false,
-      "payload": {
-        "type": "timer",
-        "durationSeconds": 20,
-        "mode": "counter",
-        "text": {
-          "de": "Wie viele zusammengesetzte Wörter mit einem vorgegebenen Wort findet ihr, bevor der Timer abläuft?",
-          "en": "How many compound words with a given word can you find before the timer runs out?"
-        },
-        "counterHint": {
-          "de": "Jedes Wort zählt.",
-          "en": "Every word counts."
-        }
-      }
-    },
-    {
-      "de": "Counter: Luftgitarre",
-      "en": "Counter: air guitar",
-      "drunkLevel": 1,
-      "deepness": 1,
-      "drink": false,
-      "drinking": false,
-      "payload": {
-        "type": "timer",
-        "durationSeconds": 15,
-        "mode": "counter",
-        "text": {
-          "de": "Wie viele verschiedene Luftgitarren-Posen schafft eine Person, bevor der Timer abläuft?",
-          "en": "How many different air-guitar poses can one person pull off before the timer runs out?"
-        },
-        "counterHint": {
-          "de": "Jede neue Pose zählt.",
-          "en": "Every new pose counts."
-        }
-      }
-    },
-    {
-      "de": "Counter: Sprüche",
-      "en": "Counter: catchphrases",
-      "drunkLevel": 1,
-      "deepness": 1,
-      "drink": false,
-      "drinking": false,
-      "payload": {
-        "type": "timer",
-        "durationSeconds": 20,
-        "mode": "counter",
-        "text": {
-          "de": "Wie viele bekannte Sprüche oder Zitate kann die Runde zusammentragen, bevor der Timer abläuft?",
-          "en": "How many famous sayings or quotes can the group come up with before the timer runs out?"
-        },
-        "counterHint": {
-          "de": "Jeder Spruch zählt.",
-          "en": "Every saying counts."
-        }
-      }
-    },
-    {
-      "de": "Counter: Wortassoziationen",
-      "en": "Counter: word associations",
-      "drunkLevel": 1,
-      "deepness": 1,
-      "drink": false,
-      "drinking": false,
-      "payload": {
-        "type": "timer",
-        "durationSeconds": 20,
-        "mode": "counter",
-        "text": {
-          "de": "Wie viele Wortassoziationen schafft die Runde in Folge, bevor der Timer abläuft?",
-          "en": "How many word associations can the group chain together before the timer runs out?"
-        },
-        "counterHint": {
-          "de": "Jede Assoziation zählt.",
-          "en": "Every association counts."
-        }
-      }
-    },
-    {
-      "de": "Counter: Fingerschnippen",
-      "en": "Counter: finger snaps",
-      "drunkLevel": 1,
-      "deepness": 1,
-      "drink": false,
-      "drinking": false,
-      "payload": {
-        "type": "timer",
-        "durationSeconds": 15,
-        "mode": "counter",
-        "text": {
-          "de": "Wie viele Fingerschnipser schafft eine Person, bevor der Timer abläuft?",
-          "en": "How many finger snaps can one person do before the timer runs out?"
-        },
-        "counterHint": {
-          "de": "Jeder Schnipser zählt.",
-          "en": "Every snap counts."
+        "successText": {
+          "de": "Zeit vorbei! Schaut auf den Zähler.",
+          "en": "Time's up! Check the counter."
         }
       }
     }

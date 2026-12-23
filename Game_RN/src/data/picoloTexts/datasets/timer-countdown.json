@@ -5,258 +5,19 @@
   "poolKey": "timer-countdown",
   "items": [
     {
-      "de": "Countdown: Turmbau",
-      "en": "Countdown: tower build",
+      "de": "Gegen die Zeit: Hauptstädte in Asien",
+      "en": "Against the clock: Asian capitals",
       "drunkLevel": 2,
       "deepness": 1,
-      "drink": false,
-      "drinking": false,
-      "payload": {
-        "type": "timer",
-        "durationSeconds": 20,
-        "text": {
-          "de": "Baut gemeinsam den höchsten Turm aus Gegenständen vom Tisch, bevor der Timer abläuft.",
-          "en": "Build the tallest tower from objects on the table together before the timer runs out."
-        },
-        "successText": {
-          "de": "Zeit vorbei! Wer hat den stabilsten Turm?",
-          "en": "Time's up! Whose tower is the most stable?"
-        }
-      }
-    },
-    {
-      "de": "Countdown: Meme-Nachstellung",
-      "en": "Countdown: meme recreation",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": false,
-      "drinking": false,
-      "payload": {
-        "type": "timer",
-        "durationSeconds": 20,
-        "text": {
-          "de": "Stellt ein bekanntes Meme nach, bevor der Timer abläuft. Runde rät welches.",
-          "en": "Recreate a famous meme before the timer runs out. Group guesses which one."
-        },
-        "successText": {
-          "de": "Zeit vorbei! Wer errät das Meme?",
-          "en": "Time's up! Who can guess the meme?"
-        }
-      }
-    },
-    {
-      "de": "Countdown: Emoji-Body",
-      "en": "Countdown: emoji body",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": false,
-      "drinking": false,
-      "payload": {
-        "type": "timer",
-        "durationSeconds": 15,
-        "text": {
-          "de": "Formt mit euren Körpern ein Emoji, bevor der Timer abläuft. Runde rät welches.",
-          "en": "Form an emoji with your bodies before the timer runs out. Group guesses which one."
-        },
-        "successText": {
-          "de": "Zeit vorbei!",
-          "en": "Time's up!"
-        }
-      }
-    },
-    {
-      "de": "Countdown: Song Shuffle",
-      "en": "Countdown: song shuffle",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": false,
-      "drinking": false,
-      "payload": {
-        "type": "timer",
-        "durationSeconds": 15,
-        "text": {
-          "de": "Nennt so viele Songtitel wie möglich mit dem Wort \"Liebe\" darin, bevor der Timer abläuft.",
-          "en": "Name as many song titles as possible containing the word \"love\" before the timer runs out."
-        },
-        "successText": {
-          "de": "Zeit vorbei!",
-          "en": "Time's up!"
-        }
-      }
-    },
-    {
-      "de": "Countdown: Kompliment-Stafette",
-      "en": "Countdown: compliment relay",
-      "drunkLevel": 2,
-      "deepness": 2,
-      "drink": false,
-      "drinking": false,
-      "payload": {
-        "type": "timer",
-        "durationSeconds": 20,
-        "text": {
-          "de": "Gebt euch reihum so viele echte Komplimente wie möglich, bevor der Timer abläuft.",
-          "en": "Give each other as many genuine compliments as possible before the timer runs out."
-        },
-        "successText": {
-          "de": "Zeit vorbei! Schönes Gefühl, oder?",
-          "en": "Time's up! Nice feeling, right?"
-        }
-      }
-    },
-    {
-      "de": "Countdown: Reim-Kette",
-      "en": "Countdown: rhyme chain",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": false,
-      "drinking": false,
-      "payload": {
-        "type": "timer",
-        "durationSeconds": 20,
-        "text": {
-          "de": "Findet gemeinsam so viele Reime auf ein Wort eurer Wahl wie möglich, bevor der Timer abläuft.",
-          "en": "Find as many rhymes as possible for a word of your choice before the timer runs out."
-        },
-        "successText": {
-          "de": "Zeit vorbei! Wie viele wurden es?",
-          "en": "Time's up! How many did you get?"
-        }
-      }
-    },
-    {
-      "de": "Countdown: Menschliche Skulptur",
-      "en": "Countdown: human sculpture",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": false,
-      "drinking": false,
-      "payload": {
-        "type": "timer",
-        "durationSeconds": 15,
-        "text": {
-          "de": "Formt gemeinsam eine menschliche Skulptur zu einem vorgegebenen Wort, bevor der Timer abläuft.",
-          "en": "Form a human sculpture representing a given word before the timer runs out."
-        },
-        "successText": {
-          "de": "Zeit vorbei! Erkennt die Runde das Wort?",
-          "en": "Time's up! Does the group recognize the word?"
-        }
-      }
-    },
-    {
-      "de": "Countdown: Städte-Sprint",
-      "en": "Countdown: city sprint",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": false,
-      "drinking": false,
-      "payload": {
-        "type": "timer",
-        "durationSeconds": 20,
-        "text": {
-          "de": "Nennt so viele Städte wie möglich, bevor der Timer abläuft.",
-          "en": "Name as many cities as possible before the timer runs out."
-        },
-        "successText": {
-          "de": "Zeit vorbei! Wie viele wurden es?",
-          "en": "Time's up! How many did you get?"
-        }
-      }
-    },
-    {
-      "de": "Countdown: Karten-Turm",
-      "en": "Countdown: card tower",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": false,
-      "drinking": false,
-      "payload": {
-        "type": "timer",
-        "durationSeconds": 25,
-        "text": {
-          "de": "Baut gemeinsam einen Turm aus Bierdeckeln oder Karten, bevor der Timer abläuft.",
-          "en": "Build a tower from coasters or cards together before the timer runs out."
-        },
-        "successText": {
-          "de": "Zeit vorbei! Steht der Turm noch?",
-          "en": "Time's up! Is the tower still standing?"
-        }
-      }
-    },
-    {
-      "de": "Countdown: Insider-Sammlung",
-      "en": "Countdown: inside-joke collection",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": false,
-      "drinking": false,
-      "payload": {
-        "type": "timer",
-        "durationSeconds": 20,
-        "text": {
-          "de": "Sammelt so viele gemeinsame Insider-Witze wie möglich, bevor der Timer abläuft.",
-          "en": "Collect as many shared inside jokes as possible before the timer runs out."
-        },
-        "successText": {
-          "de": "Zeit vorbei! Wie viele wurden es?",
-          "en": "Time's up! How many did you get?"
-        }
-      }
-    },
-    {
-      "de": "Countdown: Wortkette",
-      "en": "Countdown: word chain",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": false,
-      "drinking": false,
-      "payload": {
-        "type": "timer",
-        "durationSeconds": 20,
-        "text": {
-          "de": "Bildet gemeinsam eine Wortkette (letzter Buchstabe = neuer Anfang), bevor der Timer abläuft.",
-          "en": "Build a word chain together (last letter starts the next word) before the timer runs out."
-        },
-        "successText": {
-          "de": "Zeit vorbei! Wie lang wurde die Kette?",
-          "en": "Time's up! How long was the chain?"
-        }
-      }
-    },
-    {
-      "de": "Countdown: Gefühls-Charade",
-      "en": "Countdown: emotion charades",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": false,
-      "drinking": false,
-      "payload": {
-        "type": "timer",
-        "durationSeconds": 15,
-        "text": {
-          "de": "Stellt reihum ein Gefühl pantomimisch dar, bevor der Timer abläuft. Runde rät.",
-          "en": "Take turns miming an emotion before the timer runs out. Group guesses."
-        },
-        "successText": {
-          "de": "Zeit vorbei!",
-          "en": "Time's up!"
-        }
-      }
-    },
-    {
-      "de": "Countdown: Human Knot",
-      "en": "Countdown: human knot",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": false,
-      "drinking": false,
+      "drink": true,
+      "drinking": true,
       "payload": {
         "type": "timer",
         "durationSeconds": 30,
+        "targetMode": "single",
         "text": {
-          "de": "Verknotet eure Arme ineinander und versucht, euch zu entwirren, bevor der Timer abläuft.",
-          "en": "Tangle your arms together and try to untangle before the timer runs out."
+          "de": "{{target}} nennt fünf Hauptstädte in Asien, bevor die Zeit abläuft. Geschafft: {{target}} verteilt zwei Schlucke. Sonst trinkt {{target}} zwei.",
+          "en": "{{target}} names five Asian capitals before time runs out. Done: {{target}} hands out two sips. Otherwise {{target}} drinks two."
         },
         "successText": {
           "de": "Zeit vorbei! Geschafft oder nicht?",
@@ -265,82 +26,166 @@
       }
     },
     {
-      "de": "Countdown: Namensflut",
-      "en": "Countdown: name flood",
+      "de": "Gegen die Zeit: Automarken",
+      "en": "Against the clock: Car brands",
       "drunkLevel": 2,
       "deepness": 1,
-      "drink": false,
-      "drinking": false,
+      "drink": true,
+      "drinking": true,
       "payload": {
         "type": "timer",
         "durationSeconds": 20,
+        "targetMode": "single",
         "text": {
-          "de": "Nennt so viele Vornamen wie möglich, bevor der Timer abläuft.",
-          "en": "Name as many first names as possible before the timer runs out."
+          "de": "{{target}} nennt zehn Automarken, bevor die Zeit abläuft. Geschafft: {{target}} verteilt zwei Schlucke. Sonst trinkt {{target}} zwei.",
+          "en": "{{target}} names ten car brands before time runs out. Done: {{target}} hands out two sips. Otherwise {{target}} drinks two."
         },
         "successText": {
-          "de": "Zeit vorbei! Wie viele wurden es?",
-          "en": "Time's up! How many did you get?"
+          "de": "Zeit vorbei! Geschafft oder nicht?",
+          "en": "Time's up! Did you make it?"
         }
       }
     },
     {
-      "de": "Countdown: Balance-Kunst",
-      "en": "Countdown: balance art",
+      "de": "Gegen die Zeit: Turmbau",
+      "en": "Against the clock: Tower",
       "drunkLevel": 2,
       "deepness": 1,
-      "drink": false,
-      "drinking": false,
+      "drink": true,
+      "drinking": true,
       "payload": {
         "type": "timer",
-        "durationSeconds": 20,
+        "durationSeconds": 45,
         "text": {
-          "de": "Stapelt so viele Gegenstände wie möglich zu einer Skulptur, bevor der Timer abläuft.",
-          "en": "Stack as many objects as possible into a sculpture before the timer runs out."
+          "de": "Baut gemeinsam einen Turm aus allem, was auf dem Tisch liegt. Steht er, wenn die Zeit abläuft, verteilt jede Person einen Schluck. Fällt er, trinken alle einen.",
+          "en": "Build a tower together from everything on the table. If it is standing when time runs out, everyone hands out one sip. If it falls, everyone drinks one."
         },
         "successText": {
-          "de": "Zeit vorbei! Steht die Skulptur noch?",
-          "en": "Time's up! Is the sculpture still standing?"
+          "de": "Zeit vorbei! Geschafft oder nicht?",
+          "en": "Time's up! Did you make it?"
         }
       }
     },
     {
-      "de": "Countdown: Menschliches Alphabet",
-      "en": "Countdown: human alphabet",
+      "de": "Gegen die Zeit: Gemeinsamkeit",
+      "en": "Against the clock: Common ground",
       "drunkLevel": 2,
       "deepness": 1,
-      "drink": false,
-      "drinking": false,
+      "drink": true,
+      "drinking": true,
       "payload": {
         "type": "timer",
-        "durationSeconds": 20,
+        "durationSeconds": 60,
         "text": {
-          "de": "Formt mit euren Körpern so viele Buchstaben wie möglich, bevor der Timer abläuft.",
-          "en": "Form as many letters as possible with your bodies before the timer runs out."
+          "de": "Findet etwas, das alle in der Runde gemeinsam haben, außer dass ihr hier sitzt. Schafft ihr es rechtzeitig, verteilt jede Person einen Schluck. Sonst trinken alle einen.",
+          "en": "Find something everyone here has in common, apart from sitting here. If you manage it in time, everyone hands out one sip. Otherwise everyone drinks one."
         },
         "successText": {
-          "de": "Zeit vorbei! Wie viele wurden es?",
-          "en": "Time's up! How many did you get?"
+          "de": "Zeit vorbei! Geschafft oder nicht?",
+          "en": "Time's up! Did you make it?"
         }
       }
     },
     {
-      "de": "Countdown: Stille-Post-Sprint",
-      "en": "Countdown: telephone sprint",
+      "de": "Gegen die Zeit: Begriff erklären",
+      "en": "Against the clock: Explain a word",
       "drunkLevel": 2,
       "deepness": 1,
-      "drink": false,
-      "drinking": false,
+      "drink": true,
+      "drinking": true,
+      "payload": {
+        "type": "timer",
+        "durationSeconds": 30,
+        "targetMode": "single",
+        "text": {
+          "de": "Die Runde gibt {{target}} leise einen Begriff vor. {{target}} erklärt ihn, ohne ihn zu nennen. Errät ihn jemand rechtzeitig, verteilen beide einen Schluck. Sonst trinkt {{target}} einen.",
+          "en": "The group quietly gives {{target}} a word. {{target}} explains it without saying it. If someone guesses it in time, both hand out one sip. Otherwise {{target}} drinks one."
+        },
+        "successText": {
+          "de": "Zeit vorbei! Geschafft oder nicht?",
+          "en": "Time's up! Did you make it?"
+        }
+      }
+    },
+    {
+      "de": "Gegen die Zeit: Dreierschritte",
+      "en": "Against the clock: Steps of three",
+      "drunkLevel": 2,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
       "payload": {
         "type": "timer",
         "durationSeconds": 20,
+        "targetMode": "single",
         "text": {
-          "de": "Gebt einen Satz per Flüstern durch die ganze Runde, so oft es geht, bevor der Timer abläuft.",
-          "en": "Pass a sentence by whisper around the group as many times as possible before the timer runs out."
+          "de": "{{target}} zählt von 100 in Dreierschritten rückwärts. Bei einem Fehler oder wenn die Zeit abläuft, trinkt {{target}} zwei Schlucke.",
+          "en": "{{target}} counts backwards from 100 in steps of three. A mistake or running out of time costs {{target}} two sips."
         },
         "successText": {
-          "de": "Zeit vorbei! Was kam am Ende an?",
-          "en": "Time's up! What made it to the end?"
+          "de": "Zeit vorbei! Geschafft oder nicht?",
+          "en": "Time's up! Did you make it?"
+        }
+      }
+    },
+    {
+      "de": "Gegen die Zeit: Geburtstagsreihe",
+      "en": "Against the clock: Birthday line",
+      "drunkLevel": 2,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "payload": {
+        "type": "timer",
+        "durationSeconds": 45,
+        "text": {
+          "de": "Stellt euch ohne zu sprechen in einer Reihe auf, sortiert nach Geburtstag im Jahr. Steht ihr richtig, bevor die Zeit abläuft, verteilt jede Person einen Schluck. Sonst trinken alle einen.",
+          "en": "Line up without talking, sorted by birthday in the year. If you are in the right order before time runs out, everyone hands out one sip. Otherwise everyone drinks one."
+        },
+        "successText": {
+          "de": "Zeit vorbei! Geschafft oder nicht?",
+          "en": "Time's up! Did you make it?"
+        }
+      }
+    },
+    {
+      "de": "Gegen die Zeit: Tier-Alphabet",
+      "en": "Against the clock: Animal alphabet",
+      "drunkLevel": 2,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "payload": {
+        "type": "timer",
+        "durationSeconds": 30,
+        "targetMode": "single",
+        "text": {
+          "de": "{{target}} nennt zu jedem Buchstaben von A bis J ein Tier. Geschafft: {{target}} verteilt zwei Schlucke. Sonst trinkt {{target}} zwei.",
+          "en": "{{target}} names an animal for every letter from A to J. Done: {{target}} hands out two sips. Otherwise {{target}} drinks two."
+        },
+        "successText": {
+          "de": "Zeit vorbei! Geschafft oder nicht?",
+          "en": "Time's up! Did you make it?"
+        }
+      }
+    },
+    {
+      "de": "Gegen die Zeit: Europa",
+      "en": "Against the clock: Europe",
+      "drunkLevel": 2,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "payload": {
+        "type": "timer",
+        "durationSeconds": 45,
+        "text": {
+          "de": "Nennt gemeinsam 20 Länder in Europa, bevor die Zeit abläuft. Sonst trinken alle einen Schluck.",
+          "en": "Name 20 European countries together before time runs out. Otherwise everyone drinks one sip."
+        },
+        "successText": {
+          "de": "Zeit vorbei! Geschafft oder nicht?",
+          "en": "Time's up! Did you make it?"
         }
       }
     }

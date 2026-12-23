@@ -5,416 +5,218 @@
   "poolKey": "neighbor-action",
   "items": [
     {
-      "de": "Nachbarschaftsduo: Spiegeln",
-      "en": "Neighbor duo: mirror",
+      "de": "Nachbarn: Auf die Mitte",
+      "en": "Neighbours: To the middle",
       "drunkLevel": 2,
       "deepness": 1,
-      "drink": false,
-      "drinking": false,
+      "drink": true,
+      "drinking": true,
       "payload": {
         "type": "targetedAction",
         "target": {
           "mode": "neighbor"
         },
         "template": {
-          "de": "{{left}} ahmt 10 Sekunden lang jede Bewegung von {{anchor}} nach.",
-          "en": "{{left}} mimics every move of {{anchor}} for 10 seconds."
+          "de": "{{left}} und {{right}} trinken einen Schluck auf {{anchor}}.",
+          "en": "{{left}} and {{right}} drink one sip to {{anchor}}."
         }
       }
     },
     {
-      "de": "Nachbarschaftsduo: Geheimnis",
-      "en": "Neighbor duo: secret",
-      "drunkLevel": 3,
-      "deepness": 3,
-      "drink": false,
-      "drinking": false,
-      "payload": {
-        "type": "targetedAction",
-        "target": {
-          "mode": "neighbor"
-        },
-        "template": {
-          "de": "{{anchor}} flüstert {{right}} ein harmloses Geheimnis zu.",
-          "en": "{{anchor}} whispers {{right}} a harmless secret."
-        }
-      }
-    },
-    {
-      "de": "Nachbarschaftsduo: Story-Tag",
-      "en": "Neighbor duo: story tag",
+      "de": "Nachbarn: Ehrlich gemeint?",
+      "en": "Neighbours: Honestly?",
       "drunkLevel": 2,
       "deepness": 1,
-      "drink": false,
-      "drinking": false,
+      "drink": true,
+      "drinking": true,
       "payload": {
         "type": "targetedAction",
         "target": {
           "mode": "neighbor"
         },
         "template": {
-          "de": "{{anchor}} und {{right}} erzählen abwechselnd Satz für Satz eine Geschichte.",
-          "en": "{{anchor}} and {{right}} take turns building a story sentence by sentence."
+          "de": "{{anchor}} sagt {{left}} etwas Nettes. {{right}} entscheidet, ob es ehrlich klang. Wenn nicht, trinkt {{anchor}} einen Schluck.",
+          "en": "{{anchor}} says something nice to {{left}}. {{right}} decides if it sounded honest. If not, {{anchor}} drinks one sip."
         }
       }
     },
     {
-      "de": "Nachbarschaftsduo: Flüstertelefon",
-      "en": "Neighbor duo: telephone game",
-      "drunkLevel": 1,
-      "deepness": 1,
-      "drink": false,
-      "drinking": false,
-      "payload": {
-        "type": "targetedAction",
-        "target": {
-          "mode": "neighbor"
-        },
-        "template": {
-          "de": "{{anchor}} flüstert {{left}} einen Satz zu, der einmal um die Runde weitergegeben wird.",
-          "en": "{{anchor}} whispers a sentence to {{left}} to pass around the group."
-        }
-      }
-    },
-    {
-      "de": "Nachbarschaftsduo: Impro-Remix",
-      "en": "Neighbor duo: impro remix",
+      "de": "Nachbarn: Platztausch",
+      "en": "Neighbours: Swap seats",
       "drunkLevel": 2,
       "deepness": 1,
-      "drink": false,
-      "drinking": false,
+      "drink": true,
+      "drinking": true,
       "payload": {
         "type": "targetedAction",
         "target": {
           "mode": "neighbor"
         },
         "template": {
-          "de": "{{anchor}} und {{right}} improvisieren eine 10-Sekunden-Werbung für ein Fantasieprodukt.",
-          "en": "{{anchor}} and {{right}} improvise a 10-second commercial for a made-up product."
+          "de": "{{anchor}} und {{right}} tauschen für die nächsten drei Karten die Plätze.",
+          "en": "{{anchor}} and {{right}} swap seats for the next three cards."
         }
       }
     },
     {
-      "de": "Nachbarschaftsduo: Kompliment-Duell",
-      "en": "Neighbor duo: compliment duel",
+      "de": "Nachbarn: Frühstück",
+      "en": "Neighbours: Breakfast",
       "drunkLevel": 2,
       "deepness": 1,
-      "drink": false,
-      "drinking": false,
+      "drink": true,
+      "drinking": true,
       "payload": {
         "type": "targetedAction",
         "target": {
           "mode": "neighbor"
         },
         "template": {
-          "de": "{{anchor}} und {{right}} machen sich abwechselnd Komplimente, bis einer nichts mehr einfällt.",
-          "en": "{{anchor}} and {{right}} take turns giving compliments until one runs out of ideas."
+          "de": "{{left}} rät, was {{anchor}} heute gefrühstückt hat. Falsch geraten: {{left}} trinkt einen Schluck. Richtig: {{anchor}} trinkt einen.",
+          "en": "{{left}} guesses what {{anchor}} had for breakfast today. Wrong: {{left}} drinks one sip. Right: {{anchor}} drinks one."
         }
       }
     },
     {
-      "de": "Nachbarschaftsduo: Synchron-Sprung",
-      "en": "Neighbor duo: sync jump",
-      "drunkLevel": 1,
-      "deepness": 1,
-      "drink": false,
-      "drinking": false,
-      "payload": {
-        "type": "targetedAction",
-        "target": {
-          "mode": "neighbor"
-        },
-        "template": {
-          "de": "{{anchor}} und {{left}} springen dreimal gleichzeitig, ohne sich abzusprechen.",
-          "en": "{{anchor}} and {{left}} jump three times simultaneously without coordinating beforehand."
-        }
-      }
-    },
-    {
-      "de": "Nachbarschaftsduo: Wortkette",
-      "en": "Neighbor duo: word chain",
+      "de": "Nachbarn: Schnick, Schnack, Schnuck",
+      "en": "Neighbours: Rock, paper, scissors",
       "drunkLevel": 2,
       "deepness": 1,
-      "drink": false,
-      "drinking": false,
+      "drink": true,
+      "drinking": true,
       "payload": {
         "type": "targetedAction",
         "target": {
           "mode": "neighbor"
         },
         "template": {
-          "de": "{{anchor}} und {{right}} bilden abwechselnd eine Wortkette, bis jemand stockt.",
-          "en": "{{anchor}} and {{right}} build a word chain in turn until someone stalls."
+          "de": "{{anchor}} und {{left}} spielen Schnick, Schnack, Schnuck. Wer verliert, trinkt einen Schluck.",
+          "en": "{{anchor}} and {{left}} play rock, paper, scissors. The loser drinks one sip."
         }
       }
     },
     {
-      "de": "Nachbarschaftsduo: Rücken-an-Rücken",
-      "en": "Neighbor duo: back to back",
-      "drunkLevel": 2,
-      "deepness": 2,
-      "drink": false,
-      "drinking": false,
-      "payload": {
-        "type": "targetedAction",
-        "target": {
-          "mode": "neighbor"
-        },
-        "template": {
-          "de": "{{anchor}} und {{left}} setzen sich Rücken an Rücken und beschreiben abwechselnd ihren Tag.",
-          "en": "{{anchor}} and {{left}} sit back to back and describe their day in turn."
-        }
-      }
-    },
-    {
-      "de": "Nachbarschaftsduo: Gemeinsamer Toast",
-      "en": "Neighbor duo: shared toast",
+      "de": "Nachbarn: Ehrliche Frage",
+      "en": "Neighbours: Honest question",
       "drunkLevel": 2,
       "deepness": 1,
-      "drink": false,
-      "drinking": false,
+      "drink": true,
+      "drinking": true,
       "payload": {
         "type": "targetedAction",
         "target": {
           "mode": "neighbor"
         },
         "template": {
-          "de": "{{anchor}} und {{right}} erfinden gemeinsam einen kurzen Trinkspruch und stoßen an.",
-          "en": "{{anchor}} and {{right}} invent a short toast together and clink glasses."
+          "de": "{{right}} stellt {{anchor}} eine Frage, die ehrlich beantwortet wird. Wer kneift, trinkt zwei Schlucke.",
+          "en": "{{right}} asks {{anchor}} a question that must be answered honestly. Chickening out costs two sips."
         }
       }
     },
     {
-      "de": "Nachbarschaftsduo: Blick-Battle",
-      "en": "Neighbor duo: staring battle",
+      "de": "Nachbarn: Zu dritt",
+      "en": "Neighbours: The three of you",
       "drunkLevel": 2,
       "deepness": 1,
-      "drink": false,
-      "drinking": false,
+      "drink": true,
+      "drinking": true,
       "payload": {
         "type": "targetedAction",
         "target": {
           "mode": "neighbor"
         },
         "template": {
-          "de": "{{anchor}} und {{left}} schauen sich 10 Sekunden in die Augen, ohne zu lachen.",
-          "en": "{{anchor}} and {{left}} hold eye contact for 10 seconds without laughing."
+          "de": "{{left}}, {{anchor}} und {{right}} stoßen zusammen an und trinken einen Schluck.",
+          "en": "{{left}}, {{anchor}} and {{right}} clink glasses and drink one sip."
         }
       }
     },
     {
-      "de": "Nachbarschaftsduo: Gemeinsamer Song",
-      "en": "Neighbor duo: shared song",
-      "drunkLevel": 1,
-      "deepness": 1,
-      "drink": false,
-      "drinking": false,
-      "payload": {
-        "type": "targetedAction",
-        "target": {
-          "mode": "neighbor"
-        },
-        "template": {
-          "de": "{{anchor}} und {{right}} einigen sich in 5 Sekunden auf einen Lieblingssong und summen ihn gemeinsam.",
-          "en": "{{anchor}} and {{right}} agree on a favorite song in 5 seconds and hum it together."
-        }
-      }
-    },
-    {
-      "de": "Nachbarschaftsduo: Blitzinterview",
-      "en": "Neighbor duo: lightning interview",
+      "de": "Nachbarn: Mittrinken",
+      "en": "Neighbours: Drink along",
       "drunkLevel": 2,
       "deepness": 1,
-      "drink": false,
-      "drinking": false,
+      "drink": true,
+      "drinking": true,
       "payload": {
         "type": "targetedAction",
         "target": {
           "mode": "neighbor"
         },
         "template": {
-          "de": "{{anchor}} interviewt {{left}} 15 Sekunden lang zu einem lustigen Thema.",
-          "en": "{{anchor}} interviews {{left}} for 15 seconds on a funny topic."
+          "de": "Bis zur übernächsten Karte trinkt {{anchor}} immer mit, wenn {{left}} trinkt.",
+          "en": "Until the card after next, {{anchor}} drinks whenever {{left}} drinks."
         }
       }
     },
     {
-      "de": "Nachbarschaftsduo: Reim-Duo",
-      "en": "Neighbor duo: rhyme duo",
+      "de": "Nachbarn: Lieblingsband",
+      "en": "Neighbours: Favourite band",
       "drunkLevel": 2,
       "deepness": 1,
-      "drink": false,
-      "drinking": false,
+      "drink": true,
+      "drinking": true,
       "payload": {
         "type": "targetedAction",
         "target": {
           "mode": "neighbor"
         },
         "template": {
-          "de": "{{anchor}} und {{right}} finden gemeinsam drei Reime auf ein Wort eurer Wahl.",
-          "en": "{{anchor}} and {{right}} find three rhymes together for a word of your choice."
+          "de": "{{right}} rät die Lieblingsband von {{anchor}}. Liegt {{right}} daneben, trinkt {{right}} einen Schluck.",
+          "en": "{{right}} guesses {{anchor}}'s favourite band. If wrong, {{right}} drinks one sip."
         }
       }
     },
     {
-      "de": "Nachbarschaftsduo: Doppel-Tanz",
-      "en": "Neighbor duo: double dance",
+      "de": "Nachbarn: Woher kennt ihr euch?",
+      "en": "Neighbours: How do you know each other?",
       "drunkLevel": 2,
       "deepness": 1,
-      "drink": false,
-      "drinking": false,
+      "drink": true,
+      "drinking": true,
       "payload": {
         "type": "targetedAction",
         "target": {
           "mode": "neighbor"
         },
         "template": {
-          "de": "{{anchor}} und {{left}} tanzen 15 Sekunden synchron zu einem Lied eurer Wahl.",
-          "en": "{{anchor}} and {{left}} dance in sync to a song of your choice for 15 seconds."
+          "de": "{{anchor}} erzählt in einem Satz, wie {{anchor}} und {{left}} sich kennengelernt haben. Widerspricht {{left}}, trinkt {{anchor}} einen Schluck.",
+          "en": "{{anchor}} tells in one sentence how {{anchor}} and {{left}} met. If {{left}} disagrees, {{anchor}} drinks one sip."
         }
       }
     },
     {
-      "de": "Nachbarschaftsduo: Erinnerungsaustausch",
-      "en": "Neighbor duo: memory swap",
-      "drunkLevel": 2,
-      "deepness": 2,
-      "drink": false,
-      "drinking": false,
-      "payload": {
-        "type": "targetedAction",
-        "target": {
-          "mode": "neighbor"
-        },
-        "template": {
-          "de": "{{anchor}} und {{right}} erzählen sich je eine Kindheitserinnerung.",
-          "en": "{{anchor}} and {{right}} share one childhood memory each."
-        }
-      }
-    },
-    {
-      "de": "Nachbarschaftsduo: Fake-Interview",
-      "en": "Neighbor duo: fake interview",
+      "de": "Nachbarn: Daumenringen",
+      "en": "Neighbours: Thumb war",
       "drunkLevel": 2,
       "deepness": 1,
-      "drink": false,
-      "drinking": false,
+      "drink": true,
+      "drinking": true,
       "payload": {
         "type": "targetedAction",
         "target": {
           "mode": "neighbor"
         },
         "template": {
-          "de": "{{anchor}} interviewt {{left}} als wäre er/sie berühmt.",
-          "en": "{{anchor}} interviews {{left}} as if they were famous."
+          "de": "Daumenringen: {{left}} gegen {{right}}, {{anchor}} ist Schiedsrichter. Wer verliert, trinkt einen Schluck.",
+          "en": "Thumb war: {{left}} vs. {{right}}, {{anchor}} referees. The loser drinks one sip."
         }
       }
     },
     {
-      "de": "Nachbarschaftsduo: Gemeinsamer Reim",
-      "en": "Neighbor duo: shared rhyme",
+      "de": "Nachbarn: Länder geschätzt",
+      "en": "Neighbours: Countries guessed",
       "drunkLevel": 2,
       "deepness": 1,
-      "drink": false,
-      "drinking": false,
+      "drink": true,
+      "drinking": true,
       "payload": {
         "type": "targetedAction",
         "target": {
           "mode": "neighbor"
         },
         "template": {
-          "de": "{{anchor}} und {{right}} erfinden gemeinsam einen Zweizeiler über den heutigen Abend.",
-          "en": "{{anchor}} and {{right}} invent a two-line rhyme about tonight together."
-        }
-      }
-    },
-    {
-      "de": "Nachbarschaftsduo: Blindes Vertrauen",
-      "en": "Neighbor duo: blind trust",
-      "drunkLevel": 3,
-      "deepness": 2,
-      "drink": false,
-      "drinking": false,
-      "payload": {
-        "type": "targetedAction",
-        "target": {
-          "mode": "neighbor"
-        },
-        "template": {
-          "de": "{{anchor}} führt {{left}} mit geschlossenen Augen 10 Sekunden durch den Raum.",
-          "en": "{{anchor}} guides {{left}} through the room for 10 seconds with eyes closed."
-        }
-      }
-    },
-    {
-      "de": "Nachbarschaftsduo: Kompliment-Kette",
-      "en": "Neighbor duo: compliment chain",
-      "drunkLevel": 2,
-      "deepness": 2,
-      "drink": false,
-      "drinking": false,
-      "payload": {
-        "type": "targetedAction",
-        "target": {
-          "mode": "neighbor"
-        },
-        "template": {
-          "de": "{{anchor}} und {{right}} machen sich abwechselnd drei Komplimente.",
-          "en": "{{anchor}} and {{right}} give each other three compliments in turn."
-        }
-      }
-    },
-    {
-      "de": "Nachbarschaftsduo: Vorhersage",
-      "en": "Neighbor duo: prediction",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": false,
-      "drinking": false,
-      "payload": {
-        "type": "targetedAction",
-        "target": {
-          "mode": "neighbor"
-        },
-        "template": {
-          "de": "{{anchor}} sagt voraus, was {{left}} als Nächstes tun wird.",
-          "en": "{{anchor}} predicts what {{left}} will do next."
-        }
-      }
-    },
-    {
-      "de": "Nachbarschaftsduo: Rücken-Zeichnung",
-      "en": "Neighbor duo: back drawing",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": false,
-      "drinking": false,
-      "payload": {
-        "type": "targetedAction",
-        "target": {
-          "mode": "neighbor"
-        },
-        "template": {
-          "de": "{{anchor}} zeichnet {{right}} mit dem Finger ein Symbol auf den Rücken, {{right}} rät.",
-          "en": "{{anchor}} draws a symbol on {{right}}'s back with a finger, {{right}} guesses."
-        }
-      }
-    },
-    {
-      "de": "Nachbarschaftsduo: Gemeinsames Motto",
-      "en": "Neighbor duo: shared motto",
-      "drunkLevel": 2,
-      "deepness": 1,
-      "drink": false,
-      "drinking": false,
-      "payload": {
-        "type": "targetedAction",
-        "target": {
-          "mode": "neighbor"
-        },
-        "template": {
-          "de": "{{anchor}} und {{left}} einigen sich in 10 Sekunden auf ein gemeinsames Motto für den Abend.",
-          "en": "{{anchor}} and {{left}} agree on a shared motto for tonight within 10 seconds."
+          "de": "{{left}} und {{right}} schätzen, in wie vielen Ländern {{anchor}} schon war. Wer weiter danebenliegt, trinkt einen Schluck.",
+          "en": "{{left}} and {{right}} guess how many countries {{anchor}} has been to. Whoever is further off drinks one sip."
         }
       }
     }
