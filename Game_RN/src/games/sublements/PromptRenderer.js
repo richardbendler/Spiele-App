@@ -425,7 +425,6 @@ const ButternCard = ({
     [players, language, promptId, requireDrinkingPlayers],
   );
 
-  const reward = payload.rewardPerCorrect || 1;
 
   return (
     <View style={styles.cardContainer}>
@@ -438,8 +437,8 @@ const ButternCard = ({
       <Text android_hyphenationFrequency="normal" style={styles.highlightText}>{topic || '—'}</Text>
       <Text style={styles.helperText}>
         {language === 'de'
-          ? `Zähl in 30 Sekunden so viele Begriffe zu diesem Thema auf, wie dir einfallen. Für jeden passenden Begriff darfst du ${reward} ${reward === 1 ? 'Schluck' : 'Schlucke'} verteilen. Die Runde zählt mit.`
-          : `Name as many things on this topic as you can in 30 seconds. For every valid one you hand out ${reward} ${reward === 1 ? 'sip' : 'sips'}. The group keeps count.`}
+          ? 'Zähl in 30 Sekunden so viele auf, wie du kannst. Die Runde zählt mit. Schaffst du zehn, verteilst du drei Schlucke. Sonst trinkst du einen.'
+          : 'Name as many as you can in 30 seconds. The group keeps count. Reach ten and you hand out three sips. Otherwise you drink one.'}
       </Text>
     </View>
   );

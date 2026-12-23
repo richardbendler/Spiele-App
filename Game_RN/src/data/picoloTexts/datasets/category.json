@@ -5,8 +5,8 @@
   "poolKey": "category",
   "items": [
     {
-      "de": "Kategorie: Biersorten. Reihum nennt jede Person etwas. Wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: types of beer. Go round, everyone names one. Whoever hesitates or repeats takes a sip.",
+      "de": "Kategorie: Nennt reihum Biersorten. Wer stockt oder etwas wiederholt, trinkt einen Schluck.",
+      "en": "Category: Take turns naming types of beer. Whoever hesitates or repeats takes a sip.",
       "drunkLevel": 3,
       "deepness": 1,
       "drink": true,
@@ -14,8 +14,8 @@
       "manual_approval": 0
     },
     {
-      "de": "Kategorie: Cocktails. Reihum nennt jede Person etwas. Wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: cocktails. Go round, everyone names one. Whoever hesitates or repeats takes a sip.",
+      "de": "Kategorie: Nennt reihum Cocktails. Wer stockt oder etwas wiederholt, trinkt einen Schluck.",
+      "en": "Category: Take turns naming cocktails. Whoever hesitates or repeats takes a sip.",
       "drunkLevel": 3,
       "deepness": 1,
       "drink": true,
@@ -23,8 +23,8 @@
       "manual_approval": 0
     },
     {
-      "de": "Kategorie: Dinge, die man in einer Kneipe findet. Reihum nennt jede Person etwas. Wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: things you find in a pub. Go round, everyone names one. Whoever hesitates or repeats takes a sip.",
+      "de": "Kategorie: Nennt reihum Dinge, die man in einer Kneipe findet. Wer stockt oder etwas wiederholt, trinkt einen Schluck.",
+      "en": "Category: Take turns naming things you find in a pub. Whoever hesitates or repeats takes a sip.",
       "drunkLevel": 3,
       "deepness": 1,
       "drink": true,
@@ -32,8 +32,8 @@
       "manual_approval": 0
     },
     {
-      "de": "Kategorie: Brettspiele. Reihum nennt jede Person etwas. Wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: board games. Go round, everyone names one. Whoever hesitates or repeats takes a sip.",
+      "de": "Kategorie: Nennt reihum Brettspiele. Wer stockt oder etwas wiederholt, trinkt einen Schluck.",
+      "en": "Category: Take turns naming board games. Whoever hesitates or repeats takes a sip.",
       "drunkLevel": 3,
       "deepness": 1,
       "drink": true,
@@ -41,8 +41,8 @@
       "manual_approval": 0
     },
     {
-      "de": "Kategorie: Kartenspiele. Reihum nennt jede Person etwas. Wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: card games. Go round, everyone names one. Whoever hesitates or repeats takes a sip.",
+      "de": "Kategorie: Nennt reihum Kartenspiele. Wer stockt oder etwas wiederholt, trinkt einen Schluck.",
+      "en": "Category: Take turns naming card games. Whoever hesitates or repeats takes a sip.",
       "drunkLevel": 3,
       "deepness": 1,
       "drink": true,
@@ -50,8 +50,8 @@
       "manual_approval": 0
     },
     {
-      "de": "Kategorie: Hauptstädte in Europa. Reihum nennt jede Person etwas. Wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: European capitals. Go round, everyone names one. Whoever hesitates or repeats takes a sip.",
+      "de": "Kategorie: Nennt reihum Hauptstädte in Europa. Wer stockt oder etwas wiederholt, trinkt einen Schluck.",
+      "en": "Category: Take turns naming European capitals. Whoever hesitates or repeats takes a sip.",
       "drunkLevel": 3,
       "deepness": 1,
       "drink": true,
@@ -59,8 +59,8 @@
       "manual_approval": 0
     },
     {
-      "de": "Kategorie: Automarken. Reihum nennt jede Person etwas. Wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: car brands. Go round, everyone names one. Whoever hesitates or repeats takes a sip.",
+      "de": "Kategorie: Nennt reihum Automarken. Wer stockt oder etwas wiederholt, trinkt einen Schluck.",
+      "en": "Category: Take turns naming car brands. Whoever hesitates or repeats takes a sip.",
       "drunkLevel": 3,
       "deepness": 1,
       "drink": true,
@@ -68,8 +68,8 @@
       "manual_approval": 0
     },
     {
-      "de": "Kategorie: Pizzabeläge. Reihum nennt jede Person etwas. Wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: pizza toppings. Go round, everyone names one. Whoever hesitates or repeats takes a sip.",
+      "de": "Kategorie: Nennt reihum Pizzabeläge. Wer stockt oder etwas wiederholt, trinkt einen Schluck.",
+      "en": "Category: Take turns naming pizza toppings. Whoever hesitates or repeats takes a sip.",
       "drunkLevel": 3,
       "deepness": 1,
       "drink": true,
@@ -77,8 +77,8 @@
       "manual_approval": 0
     },
     {
-      "de": "Kategorie: Käsesorten. Reihum nennt jede Person etwas. Wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: types of cheese. Go round, everyone names one. Whoever hesitates or repeats takes a sip.",
+      "de": "Kategorie: Nennt reihum Käsesorten. Wer stockt oder etwas wiederholt, trinkt einen Schluck.",
+      "en": "Category: Take turns naming types of cheese. Whoever hesitates or repeats takes a sip.",
       "drunkLevel": 3,
       "deepness": 1,
       "drink": true,
@@ -86,8 +86,8 @@
       "manual_approval": 0
     },
     {
-      "de": "Kategorie: Gewürze. Reihum nennt jede Person etwas. Wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: spices. Go round, everyone names one. Whoever hesitates or repeats takes a sip.",
+      "de": "Kategorie: Nennt reihum Gewürze. Wer stockt oder etwas wiederholt, trinkt einen Schluck.",
+      "en": "Category: Take turns naming spices. Whoever hesitates or repeats takes a sip.",
       "drunkLevel": 3,
       "deepness": 1,
       "drink": true,
@@ -95,8 +95,8 @@
       "manual_approval": 0
     },
     {
-      "de": "Kategorie: Obstsorten. Reihum nennt jede Person etwas. Wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: fruits. Go round, everyone names one. Whoever hesitates or repeats takes a sip.",
+      "de": "Kategorie: Nennt reihum Obstsorten. Wer stockt oder etwas wiederholt, trinkt einen Schluck.",
+      "en": "Category: Take turns naming fruits. Whoever hesitates or repeats takes a sip.",
       "drunkLevel": 3,
       "deepness": 1,
       "drink": true,
@@ -104,8 +104,8 @@
       "manual_approval": 0
     },
     {
-      "de": "Kategorie: Gemüsesorten. Reihum nennt jede Person etwas. Wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: vegetables. Go round, everyone names one. Whoever hesitates or repeats takes a sip.",
+      "de": "Kategorie: Nennt reihum Gemüsesorten. Wer stockt oder etwas wiederholt, trinkt einen Schluck.",
+      "en": "Category: Take turns naming vegetables. Whoever hesitates or repeats takes a sip.",
       "drunkLevel": 3,
       "deepness": 1,
       "drink": true,
@@ -113,8 +113,8 @@
       "manual_approval": 0
     },
     {
-      "de": "Kategorie: Dinge im Kühlschrank. Reihum nennt jede Person etwas. Wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: things in a fridge. Go round, everyone names one. Whoever hesitates or repeats takes a sip.",
+      "de": "Kategorie: Nennt reihum Dinge im Kühlschrank. Wer stockt oder etwas wiederholt, trinkt einen Schluck.",
+      "en": "Category: Take turns naming things in a fridge. Whoever hesitates or repeats takes a sip.",
       "drunkLevel": 3,
       "deepness": 1,
       "drink": true,
@@ -122,8 +122,8 @@
       "manual_approval": 0
     },
     {
-      "de": "Kategorie: Sportarten mit Ball. Reihum nennt jede Person etwas. Wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: sports with a ball. Go round, everyone names one. Whoever hesitates or repeats takes a sip.",
+      "de": "Kategorie: Nennt reihum Sportarten mit Ball. Wer stockt oder etwas wiederholt, trinkt einen Schluck.",
+      "en": "Category: Take turns naming sports with a ball. Whoever hesitates or repeats takes a sip.",
       "drunkLevel": 3,
       "deepness": 1,
       "drink": true,
@@ -131,8 +131,8 @@
       "manual_approval": 0
     },
     {
-      "de": "Kategorie: Fußballvereine. Reihum nennt jede Person etwas. Wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: football clubs. Go round, everyone names one. Whoever hesitates or repeats takes a sip.",
+      "de": "Kategorie: Nennt reihum Fußballvereine. Wer stockt oder etwas wiederholt, trinkt einen Schluck.",
+      "en": "Category: Take turns naming football clubs. Whoever hesitates or repeats takes a sip.",
       "drunkLevel": 3,
       "deepness": 1,
       "drink": true,
@@ -140,8 +140,8 @@
       "manual_approval": 0
     },
     {
-      "de": "Kategorie: Bands. Reihum nennt jede Person etwas. Wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: bands. Go round, everyone names one. Whoever hesitates or repeats takes a sip.",
+      "de": "Kategorie: Nennt reihum Bands. Wer stockt oder etwas wiederholt, trinkt einen Schluck.",
+      "en": "Category: Take turns naming bands. Whoever hesitates or repeats takes a sip.",
       "drunkLevel": 3,
       "deepness": 1,
       "drink": true,
@@ -149,8 +149,8 @@
       "manual_approval": 0
     },
     {
-      "de": "Kategorie: Disney-Filme. Reihum nennt jede Person etwas. Wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: Disney films. Go round, everyone names one. Whoever hesitates or repeats takes a sip.",
+      "de": "Kategorie: Nennt reihum Disney-Filme. Wer stockt oder etwas wiederholt, trinkt einen Schluck.",
+      "en": "Category: Take turns naming Disney films. Whoever hesitates or repeats takes a sip.",
       "drunkLevel": 3,
       "deepness": 1,
       "drink": true,
@@ -158,8 +158,8 @@
       "manual_approval": 0
     },
     {
-      "de": "Kategorie: Sitcoms. Reihum nennt jede Person etwas. Wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: sitcoms. Go round, everyone names one. Whoever hesitates or repeats takes a sip.",
+      "de": "Kategorie: Nennt reihum Sitcoms. Wer stockt oder etwas wiederholt, trinkt einen Schluck.",
+      "en": "Category: Take turns naming sitcoms. Whoever hesitates or repeats takes a sip.",
       "drunkLevel": 3,
       "deepness": 1,
       "drink": true,
@@ -167,8 +167,8 @@
       "manual_approval": 0
     },
     {
-      "de": "Kategorie: Superhelden. Reihum nennt jede Person etwas. Wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: superheroes. Go round, everyone names one. Whoever hesitates or repeats takes a sip.",
+      "de": "Kategorie: Nennt reihum Superhelden. Wer stockt oder etwas wiederholt, trinkt einen Schluck.",
+      "en": "Category: Take turns naming superheroes. Whoever hesitates or repeats takes a sip.",
       "drunkLevel": 3,
       "deepness": 1,
       "drink": true,
@@ -176,8 +176,8 @@
       "manual_approval": 0
     },
     {
-      "de": "Kategorie: Bundesländer. Reihum nennt jede Person etwas. Wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: German federal states. Go round, everyone names one. Whoever hesitates or repeats takes a sip.",
+      "de": "Kategorie: Nennt reihum Bundesländer. Wer stockt oder etwas wiederholt, trinkt einen Schluck.",
+      "en": "Category: Take turns naming German federal states. Whoever hesitates or repeats takes a sip.",
       "drunkLevel": 3,
       "deepness": 1,
       "drink": true,
@@ -185,8 +185,8 @@
       "manual_approval": 0
     },
     {
-      "de": "Kategorie: Inseln. Reihum nennt jede Person etwas. Wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: islands. Go round, everyone names one. Whoever hesitates or repeats takes a sip.",
+      "de": "Kategorie: Nennt reihum Inseln. Wer stockt oder etwas wiederholt, trinkt einen Schluck.",
+      "en": "Category: Take turns naming islands. Whoever hesitates or repeats takes a sip.",
       "drunkLevel": 3,
       "deepness": 1,
       "drink": true,
@@ -194,8 +194,8 @@
       "manual_approval": 0
     },
     {
-      "de": "Kategorie: Länder in Afrika. Reihum nennt jede Person etwas. Wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: African countries. Go round, everyone names one. Whoever hesitates or repeats takes a sip.",
+      "de": "Kategorie: Nennt reihum Länder in Afrika. Wer stockt oder etwas wiederholt, trinkt einen Schluck.",
+      "en": "Category: Take turns naming African countries. Whoever hesitates or repeats takes a sip.",
       "drunkLevel": 3,
       "deepness": 1,
       "drink": true,
@@ -203,8 +203,8 @@
       "manual_approval": 0
     },
     {
-      "de": "Kategorie: Länder in Südamerika. Reihum nennt jede Person etwas. Wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: South American countries. Go round, everyone names one. Whoever hesitates or repeats takes a sip.",
+      "de": "Kategorie: Nennt reihum Länder in Südamerika. Wer stockt oder etwas wiederholt, trinkt einen Schluck.",
+      "en": "Category: Take turns naming South American countries. Whoever hesitates or repeats takes a sip.",
       "drunkLevel": 3,
       "deepness": 1,
       "drink": true,
@@ -212,8 +212,8 @@
       "manual_approval": 0
     },
     {
-      "de": "Kategorie: Musikinstrumente. Reihum nennt jede Person etwas. Wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: musical instruments. Go round, everyone names one. Whoever hesitates or repeats takes a sip.",
+      "de": "Kategorie: Nennt reihum Musikinstrumente. Wer stockt oder etwas wiederholt, trinkt einen Schluck.",
+      "en": "Category: Take turns naming musical instruments. Whoever hesitates or repeats takes a sip.",
       "drunkLevel": 3,
       "deepness": 1,
       "drink": true,
@@ -221,8 +221,8 @@
       "manual_approval": 0
     },
     {
-      "de": "Kategorie: Tiere im Zoo. Reihum nennt jede Person etwas. Wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: zoo animals. Go round, everyone names one. Whoever hesitates or repeats takes a sip.",
+      "de": "Kategorie: Nennt reihum Tiere im Zoo. Wer stockt oder etwas wiederholt, trinkt einen Schluck.",
+      "en": "Category: Take turns naming zoo animals. Whoever hesitates or repeats takes a sip.",
       "drunkLevel": 3,
       "deepness": 1,
       "drink": true,
@@ -230,8 +230,8 @@
       "manual_approval": 0
     },
     {
-      "de": "Kategorie: Hunderassen. Reihum nennt jede Person etwas. Wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: dog breeds. Go round, everyone names one. Whoever hesitates or repeats takes a sip.",
+      "de": "Kategorie: Nennt reihum Hunderassen. Wer stockt oder etwas wiederholt, trinkt einen Schluck.",
+      "en": "Category: Take turns naming dog breeds. Whoever hesitates or repeats takes a sip.",
       "drunkLevel": 3,
       "deepness": 1,
       "drink": true,
@@ -239,8 +239,8 @@
       "manual_approval": 0
     },
     {
-      "de": "Kategorie: Dinge am Strand. Reihum nennt jede Person etwas. Wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: things at the beach. Go round, everyone names one. Whoever hesitates or repeats takes a sip.",
+      "de": "Kategorie: Nennt reihum Dinge am Strand. Wer stockt oder etwas wiederholt, trinkt einen Schluck.",
+      "en": "Category: Take turns naming things at the beach. Whoever hesitates or repeats takes a sip.",
       "drunkLevel": 3,
       "deepness": 1,
       "drink": true,
@@ -248,8 +248,8 @@
       "manual_approval": 0
     },
     {
-      "de": "Kategorie: Dinge im Badezimmer. Reihum nennt jede Person etwas. Wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: things in a bathroom. Go round, everyone names one. Whoever hesitates or repeats takes a sip.",
+      "de": "Kategorie: Nennt reihum Dinge im Badezimmer. Wer stockt oder etwas wiederholt, trinkt einen Schluck.",
+      "en": "Category: Take turns naming things in a bathroom. Whoever hesitates or repeats takes a sip.",
       "drunkLevel": 3,
       "deepness": 1,
       "drink": true,
@@ -257,8 +257,8 @@
       "manual_approval": 0
     },
     {
-      "de": "Kategorie: Werkzeuge. Reihum nennt jede Person etwas. Wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: tools. Go round, everyone names one. Whoever hesitates or repeats takes a sip.",
+      "de": "Kategorie: Nennt reihum Werkzeuge. Wer stockt oder etwas wiederholt, trinkt einen Schluck.",
+      "en": "Category: Take turns naming tools. Whoever hesitates or repeats takes a sip.",
       "drunkLevel": 3,
       "deepness": 1,
       "drink": true,
@@ -266,8 +266,8 @@
       "manual_approval": 0
     },
     {
-      "de": "Kategorie: Süßigkeiten. Reihum nennt jede Person etwas. Wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: sweets. Go round, everyone names one. Whoever hesitates or repeats takes a sip.",
+      "de": "Kategorie: Nennt reihum Süßigkeiten. Wer stockt oder etwas wiederholt, trinkt einen Schluck.",
+      "en": "Category: Take turns naming sweets. Whoever hesitates or repeats takes a sip.",
       "drunkLevel": 3,
       "deepness": 1,
       "drink": true,
@@ -275,8 +275,8 @@
       "manual_approval": 0
     },
     {
-      "de": "Kategorie: Frühstücksdinge. Reihum nennt jede Person etwas. Wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: breakfast foods. Go round, everyone names one. Whoever hesitates or repeats takes a sip.",
+      "de": "Kategorie: Nennt reihum Frühstücksdinge. Wer stockt oder etwas wiederholt, trinkt einen Schluck.",
+      "en": "Category: Take turns naming breakfast foods. Whoever hesitates or repeats takes a sip.",
       "drunkLevel": 3,
       "deepness": 1,
       "drink": true,
@@ -284,8 +284,8 @@
       "manual_approval": 0
     },
     {
-      "de": "Kategorie: Schuhmarken. Reihum nennt jede Person etwas. Wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: shoe brands. Go round, everyone names one. Whoever hesitates or repeats takes a sip.",
+      "de": "Kategorie: Nennt reihum Schuhmarken. Wer stockt oder etwas wiederholt, trinkt einen Schluck.",
+      "en": "Category: Take turns naming shoe brands. Whoever hesitates or repeats takes a sip.",
       "drunkLevel": 3,
       "deepness": 1,
       "drink": true,
@@ -293,8 +293,8 @@
       "manual_approval": 0
     },
     {
-      "de": "Kategorie: Social-Media-Apps. Reihum nennt jede Person etwas. Wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: social media apps. Go round, everyone names one. Whoever hesitates or repeats takes a sip.",
+      "de": "Kategorie: Nennt reihum Social-Media-Apps. Wer stockt oder etwas wiederholt, trinkt einen Schluck.",
+      "en": "Category: Take turns naming social media apps. Whoever hesitates or repeats takes a sip.",
       "drunkLevel": 3,
       "deepness": 1,
       "drink": true,
@@ -302,8 +302,8 @@
       "manual_approval": 0
     },
     {
-      "de": "Kategorie: Farben. Reihum nennt jede Person etwas. Wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: colours. Go round, everyone names one. Whoever hesitates or repeats takes a sip.",
+      "de": "Kategorie: Nennt reihum Farben. Wer stockt oder etwas wiederholt, trinkt einen Schluck.",
+      "en": "Category: Take turns naming colours. Whoever hesitates or repeats takes a sip.",
       "drunkLevel": 3,
       "deepness": 1,
       "drink": true,
@@ -311,8 +311,8 @@
       "manual_approval": 0
     },
     {
-      "de": "Kategorie: Berufe. Reihum nennt jede Person etwas. Wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: jobs. Go round, everyone names one. Whoever hesitates or repeats takes a sip.",
+      "de": "Kategorie: Nennt reihum Berufe. Wer stockt oder etwas wiederholt, trinkt einen Schluck.",
+      "en": "Category: Take turns naming jobs. Whoever hesitates or repeats takes a sip.",
       "drunkLevel": 3,
       "deepness": 1,
       "drink": true,
@@ -320,8 +320,8 @@
       "manual_approval": 0
     },
     {
-      "de": "Kategorie: Kleidungsstücke. Reihum nennt jede Person etwas. Wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: items of clothing. Go round, everyone names one. Whoever hesitates or repeats takes a sip.",
+      "de": "Kategorie: Nennt reihum Kleidungsstücke. Wer stockt oder etwas wiederholt, trinkt einen Schluck.",
+      "en": "Category: Take turns naming items of clothing. Whoever hesitates or repeats takes a sip.",
       "drunkLevel": 3,
       "deepness": 1,
       "drink": true,
@@ -329,8 +329,8 @@
       "manual_approval": 0
     },
     {
-      "de": "Kategorie: Sportarten im Winter. Reihum nennt jede Person etwas. Wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: winter sports. Go round, everyone names one. Whoever hesitates or repeats takes a sip.",
+      "de": "Kategorie: Nennt reihum Sportarten im Winter. Wer stockt oder etwas wiederholt, trinkt einen Schluck.",
+      "en": "Category: Take turns naming winter sports. Whoever hesitates or repeats takes a sip.",
       "drunkLevel": 3,
       "deepness": 1,
       "drink": true,
@@ -338,8 +338,8 @@
       "manual_approval": 0
     },
     {
-      "de": "Kategorie: Olympische Disziplinen. Reihum nennt jede Person etwas. Wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: Olympic events. Go round, everyone names one. Whoever hesitates or repeats takes a sip.",
+      "de": "Kategorie: Nennt reihum Olympische Disziplinen. Wer stockt oder etwas wiederholt, trinkt einen Schluck.",
+      "en": "Category: Take turns naming Olympic events. Whoever hesitates or repeats takes a sip.",
       "drunkLevel": 3,
       "deepness": 1,
       "drink": true,
@@ -347,8 +347,8 @@
       "manual_approval": 0
     },
     {
-      "de": "Kategorie: Märchen. Reihum nennt jede Person etwas. Wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: fairy tales. Go round, everyone names one. Whoever hesitates or repeats takes a sip.",
+      "de": "Kategorie: Nennt reihum Märchen. Wer stockt oder etwas wiederholt, trinkt einen Schluck.",
+      "en": "Category: Take turns naming fairy tales. Whoever hesitates or repeats takes a sip.",
       "drunkLevel": 3,
       "deepness": 1,
       "drink": true,
@@ -356,8 +356,8 @@
       "manual_approval": 0
     },
     {
-      "de": "Kategorie: Kinderspiele. Reihum nennt jede Person etwas. Wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: children's games. Go round, everyone names one. Whoever hesitates or repeats takes a sip.",
+      "de": "Kategorie: Nennt reihum Kinderspiele. Wer stockt oder etwas wiederholt, trinkt einen Schluck.",
+      "en": "Category: Take turns naming children's games. Whoever hesitates or repeats takes a sip.",
       "drunkLevel": 3,
       "deepness": 1,
       "drink": true,
@@ -365,8 +365,8 @@
       "manual_approval": 0
     },
     {
-      "de": "Kategorie: Haushaltsgeräte. Reihum nennt jede Person etwas. Wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: household appliances. Go round, everyone names one. Whoever hesitates or repeats takes a sip.",
+      "de": "Kategorie: Nennt reihum Haushaltsgeräte. Wer stockt oder etwas wiederholt, trinkt einen Schluck.",
+      "en": "Category: Take turns naming household appliances. Whoever hesitates or repeats takes a sip.",
       "drunkLevel": 3,
       "deepness": 1,
       "drink": true,
@@ -374,8 +374,8 @@
       "manual_approval": 0
     },
     {
-      "de": "Kategorie: Fahrzeuge. Reihum nennt jede Person etwas. Wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: vehicles. Go round, everyone names one. Whoever hesitates or repeats takes a sip.",
+      "de": "Kategorie: Nennt reihum Fahrzeuge. Wer stockt oder etwas wiederholt, trinkt einen Schluck.",
+      "en": "Category: Take turns naming vehicles. Whoever hesitates or repeats takes a sip.",
       "drunkLevel": 3,
       "deepness": 1,
       "drink": true,
@@ -383,8 +383,8 @@
       "manual_approval": 0
     },
     {
-      "de": "Kategorie: Wörter, die mit „Bier“ anfangen. Reihum nennt jede Person etwas. Wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: words that start with \"beer\". Go round, everyone names one. Whoever hesitates or repeats takes a sip.",
+      "de": "Kategorie: Nennt reihum Wörter, die mit „Bier“ anfangen. Wer stockt oder etwas wiederholt, trinkt einen Schluck.",
+      "en": "Category: Take turns naming words that start with \"beer\". Whoever hesitates or repeats takes a sip.",
       "drunkLevel": 3,
       "deepness": 1,
       "drink": true,
@@ -392,8 +392,8 @@
       "manual_approval": 0
     },
     {
-      "de": "Kategorie: Dinge, die man auf einer Hochzeit sieht. Reihum nennt jede Person etwas. Wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: things you see at a wedding. Go round, everyone names one. Whoever hesitates or repeats takes a sip.",
+      "de": "Kategorie: Nennt reihum Dinge, die man auf einer Hochzeit sieht. Wer stockt oder etwas wiederholt, trinkt einen Schluck.",
+      "en": "Category: Take turns naming things you see at a wedding. Whoever hesitates or repeats takes a sip.",
       "drunkLevel": 3,
       "deepness": 1,
       "drink": true,
@@ -401,8 +401,8 @@
       "manual_approval": 0
     },
     {
-      "de": "Kategorie: Gründe, zu spät zu kommen. Reihum nennt jede Person etwas. Wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: reasons for being late. Go round, everyone names one. Whoever hesitates or repeats takes a sip.",
+      "de": "Kategorie: Nennt reihum Gründe, zu spät zu kommen. Wer stockt oder etwas wiederholt, trinkt einen Schluck.",
+      "en": "Category: Take turns naming reasons for being late. Whoever hesitates or repeats takes a sip.",
       "drunkLevel": 3,
       "deepness": 1,
       "drink": true,
@@ -410,8 +410,8 @@
       "manual_approval": 0
     },
     {
-      "de": "Kategorie: Dinge, die man am Flughafen hört. Reihum nennt jede Person etwas. Wer stockt oder etwas wiederholt, trinkt einen Schluck.",
-      "en": "Category: things you hear at an airport. Go round, everyone names one. Whoever hesitates or repeats takes a sip.",
+      "de": "Kategorie: Nennt reihum Dinge, die man am Flughafen hört. Wer stockt oder etwas wiederholt, trinkt einen Schluck.",
+      "en": "Category: Take turns naming things you hear at an airport. Whoever hesitates or repeats takes a sip.",
       "drunkLevel": 3,
       "deepness": 1,
       "drink": true,
@@ -419,8 +419,8 @@
       "manual_approval": 0
     },
     {
-      "de": "Kategorie: Rapperinnen und Rapper aus Deutschland. Reihum nennt jede Person etwas. Wer stockt oder etwas wiederholt, trinkt zwei Schlucke.",
-      "en": "Category: German rappers. Go round, everyone names one. Whoever hesitates or repeats takes two sips.",
+      "de": "Kategorie: Nennt reihum Rapperinnen und Rapper aus Deutschland. Wer stockt oder etwas wiederholt, trinkt zwei Schlucke.",
+      "en": "Category: Take turns naming German rappers. Whoever hesitates or repeats takes two sips.",
       "drunkLevel": 4,
       "deepness": 1,
       "drink": true,
@@ -428,8 +428,8 @@
       "manual_approval": 0
     },
     {
-      "de": "Kategorie: Schauspielerinnen und Schauspieler mit Oscar. Reihum nennt jede Person etwas. Wer stockt oder etwas wiederholt, trinkt zwei Schlucke.",
-      "en": "Category: Oscar-winning actors. Go round, everyone names one. Whoever hesitates or repeats takes two sips.",
+      "de": "Kategorie: Nennt reihum Schauspielerinnen und Schauspieler mit Oscar. Wer stockt oder etwas wiederholt, trinkt zwei Schlucke.",
+      "en": "Category: Take turns naming Oscar-winning actors. Whoever hesitates or repeats takes two sips.",
       "drunkLevel": 4,
       "deepness": 1,
       "drink": true,
@@ -437,8 +437,8 @@
       "manual_approval": 0
     },
     {
-      "de": "Kategorie: Filme mit Zahlen im Titel. Reihum nennt jede Person etwas. Wer stockt oder etwas wiederholt, trinkt zwei Schlucke.",
-      "en": "Category: films with numbers in the title. Go round, everyone names one. Whoever hesitates or repeats takes two sips.",
+      "de": "Kategorie: Nennt reihum Filme mit Zahlen im Titel. Wer stockt oder etwas wiederholt, trinkt zwei Schlucke.",
+      "en": "Category: Take turns naming films with numbers in the title. Whoever hesitates or repeats takes two sips.",
       "drunkLevel": 4,
       "deepness": 1,
       "drink": true,
@@ -446,8 +446,8 @@
       "manual_approval": 0
     },
     {
-      "de": "Kategorie: Lieder mit Farben im Titel. Reihum nennt jede Person etwas. Wer stockt oder etwas wiederholt, trinkt zwei Schlucke.",
-      "en": "Category: songs with colours in the title. Go round, everyone names one. Whoever hesitates or repeats takes two sips.",
+      "de": "Kategorie: Nennt reihum Lieder mit Farben im Titel. Wer stockt oder etwas wiederholt, trinkt zwei Schlucke.",
+      "en": "Category: Take turns naming songs with colours in the title. Whoever hesitates or repeats takes two sips.",
       "drunkLevel": 4,
       "deepness": 1,
       "drink": true,
@@ -455,8 +455,8 @@
       "manual_approval": 0
     },
     {
-      "de": "Kategorie: Lieder mit einem Namen im Titel. Reihum nennt jede Person etwas. Wer stockt oder etwas wiederholt, trinkt zwei Schlucke.",
-      "en": "Category: songs with a name in the title. Go round, everyone names one. Whoever hesitates or repeats takes two sips.",
+      "de": "Kategorie: Nennt reihum Lieder mit einem Namen im Titel. Wer stockt oder etwas wiederholt, trinkt zwei Schlucke.",
+      "en": "Category: Take turns naming songs with a name in the title. Whoever hesitates or repeats takes two sips.",
       "drunkLevel": 4,
       "deepness": 1,
       "drink": true,
@@ -464,8 +464,8 @@
       "manual_approval": 0
     },
     {
-      "de": "Kategorie: Weltwunder und berühmte Bauwerke. Reihum nennt jede Person etwas. Wer stockt oder etwas wiederholt, trinkt zwei Schlucke.",
-      "en": "Category: wonders of the world and famous buildings. Go round, everyone names one. Whoever hesitates or repeats takes two sips.",
+      "de": "Kategorie: Nennt reihum Weltwunder und berühmte Bauwerke. Wer stockt oder etwas wiederholt, trinkt zwei Schlucke.",
+      "en": "Category: Take turns naming wonders of the world and famous buildings. Whoever hesitates or repeats takes two sips.",
       "drunkLevel": 4,
       "deepness": 1,
       "drink": true,
@@ -473,8 +473,8 @@
       "manual_approval": 0
     },
     {
-      "de": "Kategorie: Dinge, die man nach drei Bier für eine gute Idee hält. Reihum nennt jede Person etwas. Wer stockt oder etwas wiederholt, trinkt zwei Schlucke.",
-      "en": "Category: things that seem like a good idea after three beers. Go round, everyone names one. Whoever hesitates or repeats takes two sips.",
+      "de": "Kategorie: Nennt reihum Dinge, die man nach drei Bier für eine gute Idee hält. Wer stockt oder etwas wiederholt, trinkt zwei Schlucke.",
+      "en": "Category: Take turns naming things that seem like a good idea after three beers. Whoever hesitates or repeats takes two sips.",
       "drunkLevel": 4,
       "deepness": 1,
       "drink": true,
@@ -482,8 +482,8 @@
       "manual_approval": 0
     },
     {
-      "de": "Kategorie: Ausreden, um früher zu gehen. Reihum nennt jede Person etwas. Wer stockt oder etwas wiederholt, trinkt zwei Schlucke.",
-      "en": "Category: excuses to leave early. Go round, everyone names one. Whoever hesitates or repeats takes two sips.",
+      "de": "Kategorie: Nennt reihum Ausreden, um früher zu gehen. Wer stockt oder etwas wiederholt, trinkt zwei Schlucke.",
+      "en": "Category: Take turns naming excuses to leave early. Whoever hesitates or repeats takes two sips.",
       "drunkLevel": 4,
       "deepness": 1,
       "drink": true,
@@ -491,8 +491,8 @@
       "manual_approval": 0
     },
     {
-      "de": "Kategorie: Dinge, die man im Urlaub vergisst einzupacken. Reihum nennt jede Person etwas. Wer stockt oder etwas wiederholt, trinkt zwei Schlucke.",
-      "en": "Category: things you forget to pack on holiday. Go round, everyone names one. Whoever hesitates or repeats takes two sips.",
+      "de": "Kategorie: Nennt reihum Dinge, die man im Urlaub vergisst einzupacken. Wer stockt oder etwas wiederholt, trinkt zwei Schlucke.",
+      "en": "Category: Take turns naming things you forget to pack on holiday. Whoever hesitates or repeats takes two sips.",
       "drunkLevel": 4,
       "deepness": 1,
       "drink": true,
@@ -500,8 +500,8 @@
       "manual_approval": 0
     },
     {
-      "de": "Kategorie: Sätze, die Eltern immer sagen. Reihum nennt jede Person etwas. Wer stockt oder etwas wiederholt, trinkt zwei Schlucke.",
-      "en": "Category: things parents always say. Go round, everyone names one. Whoever hesitates or repeats takes two sips.",
+      "de": "Kategorie: Nennt reihum Sätze, die Eltern immer sagen. Wer stockt oder etwas wiederholt, trinkt zwei Schlucke.",
+      "en": "Category: Take turns naming things parents always say. Whoever hesitates or repeats takes two sips.",
       "drunkLevel": 4,
       "deepness": 1,
       "drink": true,
@@ -509,8 +509,8 @@
       "manual_approval": 0
     },
     {
-      "de": "Kategorie: Dinge, die man im Büro hört. Reihum nennt jede Person etwas. Wer stockt oder etwas wiederholt, trinkt zwei Schlucke.",
-      "en": "Category: things you hear in an office. Go round, everyone names one. Whoever hesitates or repeats takes two sips.",
+      "de": "Kategorie: Nennt reihum Dinge, die man im Büro hört. Wer stockt oder etwas wiederholt, trinkt zwei Schlucke.",
+      "en": "Category: Take turns naming things you hear in an office. Whoever hesitates or repeats takes two sips.",
       "drunkLevel": 4,
       "deepness": 1,
       "drink": true,
@@ -518,8 +518,8 @@
       "manual_approval": 0
     },
     {
-      "de": "Kategorie: Gerichte aus Italien. Reihum nennt jede Person etwas. Wer stockt oder etwas wiederholt, trinkt zwei Schlucke.",
-      "en": "Category: Italian dishes. Go round, everyone names one. Whoever hesitates or repeats takes two sips.",
+      "de": "Kategorie: Nennt reihum Gerichte aus Italien. Wer stockt oder etwas wiederholt, trinkt zwei Schlucke.",
+      "en": "Category: Take turns naming Italian dishes. Whoever hesitates or repeats takes two sips.",
       "drunkLevel": 4,
       "deepness": 1,
       "drink": true,
@@ -527,8 +527,8 @@
       "manual_approval": 0
     },
     {
-      "de": "Kategorie: Gerichte aus Asien. Reihum nennt jede Person etwas. Wer stockt oder etwas wiederholt, trinkt zwei Schlucke.",
-      "en": "Category: Asian dishes. Go round, everyone names one. Whoever hesitates or repeats takes two sips.",
+      "de": "Kategorie: Nennt reihum Gerichte aus Asien. Wer stockt oder etwas wiederholt, trinkt zwei Schlucke.",
+      "en": "Category: Take turns naming Asian dishes. Whoever hesitates or repeats takes two sips.",
       "drunkLevel": 4,
       "deepness": 1,
       "drink": true,
@@ -536,8 +536,8 @@
       "manual_approval": 0
     },
     {
-      "de": "Kategorie: Weinsorten und Rebsorten. Reihum nennt jede Person etwas. Wer stockt oder etwas wiederholt, trinkt zwei Schlucke.",
-      "en": "Category: wine and grape varieties. Go round, everyone names one. Whoever hesitates or repeats takes two sips.",
+      "de": "Kategorie: Nennt reihum Weinsorten und Rebsorten. Wer stockt oder etwas wiederholt, trinkt zwei Schlucke.",
+      "en": "Category: Take turns naming wine and grape varieties. Whoever hesitates or repeats takes two sips.",
       "drunkLevel": 4,
       "deepness": 1,
       "drink": true,
@@ -545,8 +545,8 @@
       "manual_approval": 0
     },
     {
-      "de": "Kategorie: Spirituosen. Reihum nennt jede Person etwas. Wer stockt oder etwas wiederholt, trinkt zwei Schlucke.",
-      "en": "Category: spirits. Go round, everyone names one. Whoever hesitates or repeats takes two sips.",
+      "de": "Kategorie: Nennt reihum Spirituosen. Wer stockt oder etwas wiederholt, trinkt zwei Schlucke.",
+      "en": "Category: Take turns naming spirits. Whoever hesitates or repeats takes two sips.",
       "drunkLevel": 4,
       "deepness": 1,
       "drink": true,
@@ -554,8 +554,8 @@
       "manual_approval": 0
     },
     {
-      "de": "Kategorie: Biermarken. Reihum nennt jede Person etwas. Wer stockt oder etwas wiederholt, trinkt zwei Schlucke.",
-      "en": "Category: beer brands. Go round, everyone names one. Whoever hesitates or repeats takes two sips.",
+      "de": "Kategorie: Nennt reihum Biermarken. Wer stockt oder etwas wiederholt, trinkt zwei Schlucke.",
+      "en": "Category: Take turns naming beer brands. Whoever hesitates or repeats takes two sips.",
       "drunkLevel": 4,
       "deepness": 1,
       "drink": true,
@@ -563,8 +563,8 @@
       "manual_approval": 0
     },
     {
-      "de": "Kategorie: Dinge, die man auf Kleinanzeigen kaufen kann. Reihum nennt jede Person etwas. Wer stockt oder etwas wiederholt, trinkt zwei Schlucke.",
-      "en": "Category: things you can buy on classifieds apps. Go round, everyone names one. Whoever hesitates or repeats takes two sips.",
+      "de": "Kategorie: Nennt reihum Dinge, die man auf Kleinanzeigen kaufen kann. Wer stockt oder etwas wiederholt, trinkt zwei Schlucke.",
+      "en": "Category: Take turns naming things you can buy on classifieds apps. Whoever hesitates or repeats takes two sips.",
       "drunkLevel": 4,
       "deepness": 1,
       "drink": true,
@@ -572,8 +572,8 @@
       "manual_approval": 0
     },
     {
-      "de": "Kategorie: Netflix-Serien. Reihum nennt jede Person etwas. Wer stockt oder etwas wiederholt, trinkt zwei Schlucke.",
-      "en": "Category: streaming series. Go round, everyone names one. Whoever hesitates or repeats takes two sips.",
+      "de": "Kategorie: Nennt reihum Netflix-Serien. Wer stockt oder etwas wiederholt, trinkt zwei Schlucke.",
+      "en": "Category: Take turns naming streaming series. Whoever hesitates or repeats takes two sips.",
       "drunkLevel": 4,
       "deepness": 1,
       "drink": true,
@@ -581,8 +581,8 @@
       "manual_approval": 0
     },
     {
-      "de": "Kategorie: Videospiele. Reihum nennt jede Person etwas. Wer stockt oder etwas wiederholt, trinkt zwei Schlucke.",
-      "en": "Category: video games. Go round, everyone names one. Whoever hesitates or repeats takes two sips.",
+      "de": "Kategorie: Nennt reihum Videospiele. Wer stockt oder etwas wiederholt, trinkt zwei Schlucke.",
+      "en": "Category: Take turns naming video games. Whoever hesitates or repeats takes two sips.",
       "drunkLevel": 4,
       "deepness": 1,
       "drink": true,
@@ -590,8 +590,8 @@
       "manual_approval": 0
     },
     {
-      "de": "Kategorie: Romane, die verfilmt wurden. Reihum nennt jede Person etwas. Wer stockt oder etwas wiederholt, trinkt zwei Schlucke.",
-      "en": "Category: novels that became films. Go round, everyone names one. Whoever hesitates or repeats takes two sips.",
+      "de": "Kategorie: Nennt reihum Romane, die verfilmt wurden. Wer stockt oder etwas wiederholt, trinkt zwei Schlucke.",
+      "en": "Category: Take turns naming novels that became films. Whoever hesitates or repeats takes two sips.",
       "drunkLevel": 4,
       "deepness": 1,
       "drink": true,
@@ -599,8 +599,8 @@
       "manual_approval": 0
     },
     {
-      "de": "Kategorie: Deutsche Städte über 100.000 Einwohner. Reihum nennt jede Person etwas. Wer stockt oder etwas wiederholt, trinkt zwei Schlucke.",
-      "en": "Category: German cities with over 100,000 people. Go round, everyone names one. Whoever hesitates or repeats takes two sips.",
+      "de": "Kategorie: Nennt reihum Deutsche Städte über 100.000 Einwohner. Wer stockt oder etwas wiederholt, trinkt zwei Schlucke.",
+      "en": "Category: Take turns naming German cities with over 100,000 people. Whoever hesitates or repeats takes two sips.",
       "drunkLevel": 4,
       "deepness": 1,
       "drink": true,
@@ -608,8 +608,8 @@
       "manual_approval": 0
     },
     {
-      "de": "Kategorie: Flüsse. Reihum nennt jede Person etwas. Wer stockt oder etwas wiederholt, trinkt zwei Schlucke.",
-      "en": "Category: rivers. Go round, everyone names one. Whoever hesitates or repeats takes two sips.",
+      "de": "Kategorie: Nennt reihum Flüsse. Wer stockt oder etwas wiederholt, trinkt zwei Schlucke.",
+      "en": "Category: Take turns naming rivers. Whoever hesitates or repeats takes two sips.",
       "drunkLevel": 4,
       "deepness": 1,
       "drink": true,
@@ -617,8 +617,8 @@
       "manual_approval": 0
     },
     {
-      "de": "Kategorie: Berge. Reihum nennt jede Person etwas. Wer stockt oder etwas wiederholt, trinkt zwei Schlucke.",
-      "en": "Category: mountains. Go round, everyone names one. Whoever hesitates or repeats takes two sips.",
+      "de": "Kategorie: Nennt reihum Berge. Wer stockt oder etwas wiederholt, trinkt zwei Schlucke.",
+      "en": "Category: Take turns naming mountains. Whoever hesitates or repeats takes two sips.",
       "drunkLevel": 4,
       "deepness": 1,
       "drink": true,
@@ -626,8 +626,8 @@
       "manual_approval": 0
     },
     {
-      "de": "Kategorie: Dinge, die in einer Handtasche sein könnten. Reihum nennt jede Person etwas. Wer stockt oder etwas wiederholt, trinkt zwei Schlucke.",
-      "en": "Category: things that might be in a handbag. Go round, everyone names one. Whoever hesitates or repeats takes two sips.",
+      "de": "Kategorie: Nennt reihum Dinge, die in einer Handtasche sein könnten. Wer stockt oder etwas wiederholt, trinkt zwei Schlucke.",
+      "en": "Category: Take turns naming things that might be in a handbag. Whoever hesitates or repeats takes two sips.",
       "drunkLevel": 4,
       "deepness": 1,
       "drink": true,
@@ -635,8 +635,8 @@
       "manual_approval": 0
     },
     {
-      "de": "Kategorie: Wörter mit drei gleichen Buchstaben. Reihum nennt jede Person etwas. Wer stockt oder etwas wiederholt, trinkt zwei Schlucke.",
-      "en": "Category: words with three of the same letter. Go round, everyone names one. Whoever hesitates or repeats takes two sips.",
+      "de": "Kategorie: Nennt reihum Wörter mit drei gleichen Buchstaben. Wer stockt oder etwas wiederholt, trinkt zwei Schlucke.",
+      "en": "Category: Take turns naming words with three of the same letter. Whoever hesitates or repeats takes two sips.",
       "drunkLevel": 4,
       "deepness": 1,
       "drink": true,
@@ -644,8 +644,8 @@
       "manual_approval": 0
     },
     {
-      "de": "Kategorie: Dinge, die man um drei Uhr nachts isst. Reihum nennt jede Person etwas. Wer stockt oder etwas wiederholt, trinkt zwei Schlucke.",
-      "en": "Category: things you eat at 3 am. Go round, everyone names one. Whoever hesitates or repeats takes two sips.",
+      "de": "Kategorie: Nennt reihum Dinge, die man um drei Uhr nachts isst. Wer stockt oder etwas wiederholt, trinkt zwei Schlucke.",
+      "en": "Category: Take turns naming things you eat at 3 am. Whoever hesitates or repeats takes two sips.",
       "drunkLevel": 4,
       "deepness": 1,
       "drink": true,
@@ -653,8 +653,8 @@
       "manual_approval": 0
     },
     {
-      "de": "Kategorie: Gründe, eine Beziehung zu beenden. Reihum nennt jede Person etwas. Wer stockt oder etwas wiederholt, trinkt zwei Schlucke.",
-      "en": "Category: reasons to end a relationship. Go round, everyone names one. Whoever hesitates or repeats takes two sips.",
+      "de": "Kategorie: Nennt reihum Gründe, eine Beziehung zu beenden. Wer stockt oder etwas wiederholt, trinkt zwei Schlucke.",
+      "en": "Category: Take turns naming reasons to end a relationship. Whoever hesitates or repeats takes two sips.",
       "drunkLevel": 4,
       "deepness": 1,
       "drink": true,
@@ -662,8 +662,8 @@
       "manual_approval": 0
     },
     {
-      "de": "Kategorie: Dinge, die man auf einem ersten Date nicht sagen sollte. Reihum nennt jede Person etwas. Wer stockt oder etwas wiederholt, trinkt zwei Schlucke.",
-      "en": "Category: things you shouldn't say on a first date. Go round, everyone names one. Whoever hesitates or repeats takes two sips.",
+      "de": "Kategorie: Nennt reihum Dinge, die man auf einem ersten Date nicht sagen sollte. Wer stockt oder etwas wiederholt, trinkt zwei Schlucke.",
+      "en": "Category: Take turns naming things you shouldn't say on a first date. Whoever hesitates or repeats takes two sips.",
       "drunkLevel": 4,
       "deepness": 1,
       "drink": true,
@@ -671,8 +671,8 @@
       "manual_approval": 0
     },
     {
-      "de": "Kategorie: Berühmte Duos. Reihum nennt jede Person etwas. Wer stockt oder etwas wiederholt, trinkt zwei Schlucke.",
-      "en": "Category: famous duos. Go round, everyone names one. Whoever hesitates or repeats takes two sips.",
+      "de": "Kategorie: Nennt reihum Berühmte Duos. Wer stockt oder etwas wiederholt, trinkt zwei Schlucke.",
+      "en": "Category: Take turns naming famous duos. Whoever hesitates or repeats takes two sips.",
       "drunkLevel": 4,
       "deepness": 1,
       "drink": true,
@@ -680,8 +680,8 @@
       "manual_approval": 0
     },
     {
-      "de": "Kategorie: Figuren aus Harry Potter. Reihum nennt jede Person etwas. Wer stockt oder etwas wiederholt, trinkt zwei Schlucke.",
-      "en": "Category: Harry Potter characters. Go round, everyone names one. Whoever hesitates or repeats takes two sips.",
+      "de": "Kategorie: Nennt reihum Figuren aus Harry Potter. Wer stockt oder etwas wiederholt, trinkt zwei Schlucke.",
+      "en": "Category: Take turns naming Harry Potter characters. Whoever hesitates or repeats takes two sips.",
       "drunkLevel": 4,
       "deepness": 1,
       "drink": true,
@@ -689,8 +689,8 @@
       "manual_approval": 0
     },
     {
-      "de": "Kategorie: Bösewichte aus Filmen. Reihum nennt jede Person etwas. Wer stockt oder etwas wiederholt, trinkt zwei Schlucke.",
-      "en": "Category: film villains. Go round, everyone names one. Whoever hesitates or repeats takes two sips.",
+      "de": "Kategorie: Nennt reihum Bösewichte aus Filmen. Wer stockt oder etwas wiederholt, trinkt zwei Schlucke.",
+      "en": "Category: Take turns naming film villains. Whoever hesitates or repeats takes two sips.",
       "drunkLevel": 4,
       "deepness": 1,
       "drink": true,
@@ -698,8 +698,8 @@
       "manual_approval": 0
     },
     {
-      "de": "Kategorie: Tanzstile. Reihum nennt jede Person etwas. Wer stockt oder etwas wiederholt, trinkt zwei Schlucke.",
-      "en": "Category: dance styles. Go round, everyone names one. Whoever hesitates or repeats takes two sips.",
+      "de": "Kategorie: Nennt reihum Tanzstile. Wer stockt oder etwas wiederholt, trinkt zwei Schlucke.",
+      "en": "Category: Take turns naming dance styles. Whoever hesitates or repeats takes two sips.",
       "drunkLevel": 4,
       "deepness": 1,
       "drink": true,
@@ -707,8 +707,8 @@
       "manual_approval": 0
     },
     {
-      "de": "Kategorie: Dinge, die man im Baumarkt kaufen kann. Reihum nennt jede Person etwas. Wer stockt oder etwas wiederholt, trinkt zwei Schlucke.",
-      "en": "Category: things you can buy at a hardware store. Go round, everyone names one. Whoever hesitates or repeats takes two sips.",
+      "de": "Kategorie: Nennt reihum Dinge, die man im Baumarkt kaufen kann. Wer stockt oder etwas wiederholt, trinkt zwei Schlucke.",
+      "en": "Category: Take turns naming things you can buy at a hardware store. Whoever hesitates or repeats takes two sips.",
       "drunkLevel": 4,
       "deepness": 1,
       "drink": true,
@@ -716,8 +716,8 @@
       "manual_approval": 0
     },
     {
-      "de": "Kategorie: Wörter, die sich auf „Bar“ reimen. Reihum nennt jede Person etwas. Wer stockt oder etwas wiederholt, trinkt zwei Schlucke.",
-      "en": "Category: words that rhyme with \"bar\". Go round, everyone names one. Whoever hesitates or repeats takes two sips.",
+      "de": "Kategorie: Nennt reihum Wörter, die sich auf „Bar“ reimen. Wer stockt oder etwas wiederholt, trinkt zwei Schlucke.",
+      "en": "Category: Take turns naming words that rhyme with \"bar\". Whoever hesitates or repeats takes two sips.",
       "drunkLevel": 4,
       "deepness": 1,
       "drink": true,
@@ -725,8 +725,8 @@
       "manual_approval": 0
     },
     {
-      "de": "Kategorie: Dinge, die man in der Bahn erlebt. Reihum nennt jede Person etwas. Wer stockt oder etwas wiederholt, trinkt zwei Schlucke.",
-      "en": "Category: things that happen on trains. Go round, everyone names one. Whoever hesitates or repeats takes two sips.",
+      "de": "Kategorie: Nennt reihum Dinge, die man in der Bahn erlebt. Wer stockt oder etwas wiederholt, trinkt zwei Schlucke.",
+      "en": "Category: Take turns naming things that happen on trains. Whoever hesitates or repeats takes two sips.",
       "drunkLevel": 4,
       "deepness": 1,
       "drink": true,
@@ -734,8 +734,8 @@
       "manual_approval": 0
     },
     {
-      "de": "Kategorie: Biergartengerichte. Reihum nennt jede Person etwas. Wer stockt oder etwas wiederholt, trinkt zwei Schlucke.",
-      "en": "Category: beer garden dishes. Go round, everyone names one. Whoever hesitates or repeats takes two sips.",
+      "de": "Kategorie: Nennt reihum Biergartengerichte. Wer stockt oder etwas wiederholt, trinkt zwei Schlucke.",
+      "en": "Category: Take turns naming beer garden dishes. Whoever hesitates or repeats takes two sips.",
       "drunkLevel": 4,
       "deepness": 1,
       "drink": true,
@@ -743,8 +743,8 @@
       "manual_approval": 0
     },
     {
-      "de": "Kategorie: Dinge, die man bereut, sobald man sie getan hat. Reihum nennt jede Person etwas. Wer stockt oder etwas wiederholt, trinkt zwei Schlucke.",
-      "en": "Category: things you regret as soon as you've done them. Go round, everyone names one. Whoever hesitates or repeats takes two sips.",
+      "de": "Kategorie: Nennt reihum Dinge, die man bereut, sobald man sie getan hat. Wer stockt oder etwas wiederholt, trinkt zwei Schlucke.",
+      "en": "Category: Take turns naming things you regret as soon as you've done them. Whoever hesitates or repeats takes two sips.",
       "drunkLevel": 4,
       "deepness": 1,
       "drink": true,
@@ -752,8 +752,8 @@
       "manual_approval": 0
     },
     {
-      "de": "Kategorie: Länder, die mit A anfangen. Reihum nennt jede Person etwas. Wer stockt oder etwas wiederholt, trinkt zwei Schlucke.",
-      "en": "Category: countries starting with A. Go round, everyone names one. Whoever hesitates or repeats takes two sips.",
+      "de": "Kategorie: Nennt reihum Länder, die mit A anfangen. Wer stockt oder etwas wiederholt, trinkt zwei Schlucke.",
+      "en": "Category: Take turns naming countries starting with A. Whoever hesitates or repeats takes two sips.",
       "drunkLevel": 5,
       "deepness": 1,
       "drink": true,
@@ -761,8 +761,8 @@
       "manual_approval": 0
     },
     {
-      "de": "Kategorie: Wörter mit „ei“ in der Mitte. Reihum nennt jede Person etwas. Wer stockt oder etwas wiederholt, trinkt zwei Schlucke.",
-      "en": "Category: words with \"ei\" in the middle. Go round, everyone names one. Whoever hesitates or repeats takes two sips.",
+      "de": "Kategorie: Nennt reihum Wörter mit „ei“ in der Mitte. Wer stockt oder etwas wiederholt, trinkt zwei Schlucke.",
+      "en": "Category: Take turns naming words with \"ei\" in the middle. Whoever hesitates or repeats takes two sips.",
       "drunkLevel": 5,
       "deepness": 1,
       "drink": true,
@@ -770,8 +770,8 @@
       "manual_approval": 0
     },
     {
-      "de": "Kategorie: Lieder von ABBA. Reihum nennt jede Person etwas. Wer stockt oder etwas wiederholt, trinkt zwei Schlucke.",
-      "en": "Category: ABBA songs. Go round, everyone names one. Whoever hesitates or repeats takes two sips.",
+      "de": "Kategorie: Nennt reihum Lieder von ABBA. Wer stockt oder etwas wiederholt, trinkt zwei Schlucke.",
+      "en": "Category: Take turns naming ABBA songs. Whoever hesitates or repeats takes two sips.",
       "drunkLevel": 5,
       "deepness": 1,
       "drink": true,
@@ -779,8 +779,8 @@
       "manual_approval": 0
     },
     {
-      "de": "Kategorie: Lieder der Beatles. Reihum nennt jede Person etwas. Wer stockt oder etwas wiederholt, trinkt zwei Schlucke.",
-      "en": "Category: Beatles songs. Go round, everyone names one. Whoever hesitates or repeats takes two sips.",
+      "de": "Kategorie: Nennt reihum Lieder der Beatles. Wer stockt oder etwas wiederholt, trinkt zwei Schlucke.",
+      "en": "Category: Take turns naming Beatles songs. Whoever hesitates or repeats takes two sips.",
       "drunkLevel": 5,
       "deepness": 1,
       "drink": true,
@@ -788,8 +788,8 @@
       "manual_approval": 0
     },
     {
-      "de": "Kategorie: Filme von Quentin Tarantino. Reihum nennt jede Person etwas. Wer stockt oder etwas wiederholt, trinkt zwei Schlucke.",
-      "en": "Category: Quentin Tarantino films. Go round, everyone names one. Whoever hesitates or repeats takes two sips.",
+      "de": "Kategorie: Nennt reihum Filme von Quentin Tarantino. Wer stockt oder etwas wiederholt, trinkt zwei Schlucke.",
+      "en": "Category: Take turns naming Quentin Tarantino films. Whoever hesitates or repeats takes two sips.",
       "drunkLevel": 5,
       "deepness": 1,
       "drink": true,
@@ -797,8 +797,8 @@
       "manual_approval": 0
     },
     {
-      "de": "Kategorie: Bundeskanzlerinnen und Bundeskanzler. Reihum nennt jede Person etwas. Wer stockt oder etwas wiederholt, trinkt zwei Schlucke.",
-      "en": "Category: German chancellors. Go round, everyone names one. Whoever hesitates or repeats takes two sips.",
+      "de": "Kategorie: Nennt reihum Bundeskanzlerinnen und Bundeskanzler. Wer stockt oder etwas wiederholt, trinkt zwei Schlucke.",
+      "en": "Category: Take turns naming German chancellors. Whoever hesitates or repeats takes two sips.",
       "drunkLevel": 5,
       "deepness": 1,
       "drink": true,
@@ -806,8 +806,8 @@
       "manual_approval": 0
     },
     {
-      "de": "Kategorie: Chemische Elemente. Reihum nennt jede Person etwas. Wer stockt oder etwas wiederholt, trinkt zwei Schlucke.",
-      "en": "Category: chemical elements. Go round, everyone names one. Whoever hesitates or repeats takes two sips.",
+      "de": "Kategorie: Nennt reihum Chemische Elemente. Wer stockt oder etwas wiederholt, trinkt zwei Schlucke.",
+      "en": "Category: Take turns naming chemical elements. Whoever hesitates or repeats takes two sips.",
       "drunkLevel": 5,
       "deepness": 1,
       "drink": true,
@@ -815,8 +815,8 @@
       "manual_approval": 0
     },
     {
-      "de": "Kategorie: Sternbilder. Reihum nennt jede Person etwas. Wer stockt oder etwas wiederholt, trinkt zwei Schlucke.",
-      "en": "Category: constellations. Go round, everyone names one. Whoever hesitates or repeats takes two sips.",
+      "de": "Kategorie: Nennt reihum Sternbilder. Wer stockt oder etwas wiederholt, trinkt zwei Schlucke.",
+      "en": "Category: Take turns naming constellations. Whoever hesitates or repeats takes two sips.",
       "drunkLevel": 5,
       "deepness": 1,
       "drink": true,
@@ -824,8 +824,8 @@
       "manual_approval": 0
     },
     {
-      "de": "Kategorie: Tiere, die mit S anfangen. Reihum nennt jede Person etwas. Wer stockt oder etwas wiederholt, trinkt zwei Schlucke.",
-      "en": "Category: animals starting with S. Go round, everyone names one. Whoever hesitates or repeats takes two sips.",
+      "de": "Kategorie: Nennt reihum Tiere, die mit S anfangen. Wer stockt oder etwas wiederholt, trinkt zwei Schlucke.",
+      "en": "Category: Take turns naming animals starting with S. Whoever hesitates or repeats takes two sips.",
       "drunkLevel": 5,
       "deepness": 1,
       "drink": true,
@@ -833,8 +833,8 @@
       "manual_approval": 0
     },
     {
-      "de": "Kategorie: Romane mit einer Stadt im Titel. Reihum nennt jede Person etwas. Wer stockt oder etwas wiederholt, trinkt zwei Schlucke.",
-      "en": "Category: novels with a city in the title. Go round, everyone names one. Whoever hesitates or repeats takes two sips.",
+      "de": "Kategorie: Nennt reihum Romane mit einer Stadt im Titel. Wer stockt oder etwas wiederholt, trinkt zwei Schlucke.",
+      "en": "Category: Take turns naming novels with a city in the title. Whoever hesitates or repeats takes two sips.",
       "drunkLevel": 5,
       "deepness": 1,
       "drink": true,
@@ -842,8 +842,8 @@
       "manual_approval": 0
     },
     {
-      "de": "Kategorie: Wörter, die auf „-ung“ enden. Reihum nennt jede Person etwas. Wer stockt oder etwas wiederholt, trinkt zwei Schlucke.",
-      "en": "Category: words ending in \"-tion\". Go round, everyone names one. Whoever hesitates or repeats takes two sips.",
+      "de": "Kategorie: Nennt reihum Wörter, die auf „-ung“ enden. Wer stockt oder etwas wiederholt, trinkt zwei Schlucke.",
+      "en": "Category: Take turns naming words ending in \"-tion\". Whoever hesitates or repeats takes two sips.",
       "drunkLevel": 5,
       "deepness": 1,
       "drink": true,
@@ -851,8 +851,8 @@
       "manual_approval": 0
     },
     {
-      "de": "Kategorie: Dinge, die man in einem Museum nicht darf. Reihum nennt jede Person etwas. Wer stockt oder etwas wiederholt, trinkt zwei Schlucke.",
-      "en": "Category: things you're not allowed to do in a museum. Go round, everyone names one. Whoever hesitates or repeats takes two sips.",
+      "de": "Kategorie: Nennt reihum Dinge, die man in einem Museum nicht darf. Wer stockt oder etwas wiederholt, trinkt zwei Schlucke.",
+      "en": "Category: Take turns naming things you're not allowed to do in a museum. Whoever hesitates or repeats takes two sips.",
       "drunkLevel": 5,
       "deepness": 1,
       "drink": true,
@@ -860,8 +860,8 @@
       "manual_approval": 0
     },
     {
-      "de": "Kategorie: Fußballweltmeister. Reihum nennt jede Person etwas. Wer stockt oder etwas wiederholt, trinkt zwei Schlucke.",
-      "en": "Category: World Cup winning countries. Go round, everyone names one. Whoever hesitates or repeats takes two sips.",
+      "de": "Kategorie: Nennt reihum Fußballweltmeister. Wer stockt oder etwas wiederholt, trinkt zwei Schlucke.",
+      "en": "Category: Take turns naming World Cup winning countries. Whoever hesitates or repeats takes two sips.",
       "drunkLevel": 5,
       "deepness": 1,
       "drink": true,
@@ -869,8 +869,8 @@
       "manual_approval": 0
     },
     {
-      "de": "Kategorie: Formel-1-Fahrer. Reihum nennt jede Person etwas. Wer stockt oder etwas wiederholt, trinkt zwei Schlucke.",
-      "en": "Category: Formula 1 drivers. Go round, everyone names one. Whoever hesitates or repeats takes two sips.",
+      "de": "Kategorie: Nennt reihum Formel-1-Fahrer. Wer stockt oder etwas wiederholt, trinkt zwei Schlucke.",
+      "en": "Category: Take turns naming Formula 1 drivers. Whoever hesitates or repeats takes two sips.",
       "drunkLevel": 5,
       "deepness": 1,
       "drink": true,
@@ -878,8 +878,8 @@
       "manual_approval": 0
     },
     {
-      "de": "Kategorie: Programmiersprachen. Reihum nennt jede Person etwas. Wer stockt oder etwas wiederholt, trinkt zwei Schlucke.",
-      "en": "Category: programming languages. Go round, everyone names one. Whoever hesitates or repeats takes two sips.",
+      "de": "Kategorie: Nennt reihum Programmiersprachen. Wer stockt oder etwas wiederholt, trinkt zwei Schlucke.",
+      "en": "Category: Take turns naming programming languages. Whoever hesitates or repeats takes two sips.",
       "drunkLevel": 5,
       "deepness": 1,
       "drink": true,
@@ -887,8 +887,8 @@
       "manual_approval": 0
     },
     {
-      "de": "Kategorie: Fremdwörter aus dem Französischen. Reihum nennt jede Person etwas. Wer stockt oder etwas wiederholt, trinkt zwei Schlucke.",
-      "en": "Category: French loanwords. Go round, everyone names one. Whoever hesitates or repeats takes two sips.",
+      "de": "Kategorie: Nennt reihum Fremdwörter aus dem Französischen. Wer stockt oder etwas wiederholt, trinkt zwei Schlucke.",
+      "en": "Category: Take turns naming French loanwords. Whoever hesitates or repeats takes two sips.",
       "drunkLevel": 5,
       "deepness": 1,
       "drink": true,
@@ -896,8 +896,8 @@
       "manual_approval": 0
     },
     {
-      "de": "Kategorie: Wörter mit nur einem Vokal. Reihum nennt jede Person etwas. Wer stockt oder etwas wiederholt, trinkt zwei Schlucke.",
-      "en": "Category: words with only one vowel. Go round, everyone names one. Whoever hesitates or repeats takes two sips.",
+      "de": "Kategorie: Nennt reihum Wörter mit nur einem Vokal. Wer stockt oder etwas wiederholt, trinkt zwei Schlucke.",
+      "en": "Category: Take turns naming words with only one vowel. Whoever hesitates or repeats takes two sips.",
       "drunkLevel": 5,
       "deepness": 1,
       "drink": true,
@@ -905,8 +905,8 @@
       "manual_approval": 0
     },
     {
-      "de": "Kategorie: Biere aus Belgien. Reihum nennt jede Person etwas. Wer stockt oder etwas wiederholt, trinkt zwei Schlucke.",
-      "en": "Category: Belgian beers. Go round, everyone names one. Whoever hesitates or repeats takes two sips.",
+      "de": "Kategorie: Nennt reihum Biere aus Belgien. Wer stockt oder etwas wiederholt, trinkt zwei Schlucke.",
+      "en": "Category: Take turns naming Belgian beers. Whoever hesitates or repeats takes two sips.",
       "drunkLevel": 5,
       "deepness": 1,
       "drink": true,
@@ -914,8 +914,8 @@
       "manual_approval": 0
     },
     {
-      "de": "Kategorie: Cocktails mit Rum. Reihum nennt jede Person etwas. Wer stockt oder etwas wiederholt, trinkt zwei Schlucke.",
-      "en": "Category: rum cocktails. Go round, everyone names one. Whoever hesitates or repeats takes two sips.",
+      "de": "Kategorie: Nennt reihum Cocktails mit Rum. Wer stockt oder etwas wiederholt, trinkt zwei Schlucke.",
+      "en": "Category: Take turns naming rum cocktails. Whoever hesitates or repeats takes two sips.",
       "drunkLevel": 5,
       "deepness": 1,
       "drink": true,
@@ -923,8 +923,8 @@
       "manual_approval": 0
     },
     {
-      "de": "Kategorie: Stadtteile dieser Stadt. Reihum nennt jede Person etwas. Wer stockt oder etwas wiederholt, trinkt zwei Schlucke.",
-      "en": "Category: neighbourhoods of this city. Go round, everyone names one. Whoever hesitates or repeats takes two sips.",
+      "de": "Kategorie: Nennt reihum Stadtteile dieser Stadt. Wer stockt oder etwas wiederholt, trinkt zwei Schlucke.",
+      "en": "Category: Take turns naming neighbourhoods of this city. Whoever hesitates or repeats takes two sips.",
       "drunkLevel": 5,
       "deepness": 1,
       "drink": true,

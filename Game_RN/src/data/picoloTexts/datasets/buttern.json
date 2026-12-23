@@ -5,10 +5,10 @@
   "poolKey": "buttern",
   "items": [
     {
-      "de": "Buttern: Nerd-Runden",
-      "en": "Buttern: Nerd Corner",
+      "de": "Buttern: Am Tresen",
+      "en": "Buttern: At the bar",
       "drunkLevel": 3,
-      "deepness": 2,
+      "deepness": 1,
       "drink": true,
       "drinking": true,
       "payload": {
@@ -16,28 +16,46 @@
         "topicBuckets": [
           {
             "min": 0,
-            "max": 9,
+            "max": 10,
             "label": {
-              "de": "Nerd-Runden",
-              "en": "Nerd Corner"
+              "de": "Am Tresen",
+              "en": "At the bar"
             },
             "topics": [
-              "Star Wars",
-              "Herr der Ringe",
-              "Marvel",
-              "Anime",
-              "Videospiel-Klassiker"
+              {
+                "de": "Biermarken",
+                "en": "Beer brands"
+              },
+              {
+                "de": "Cocktails",
+                "en": "Cocktails"
+              },
+              {
+                "de": "Schnapssorten",
+                "en": "Kinds of spirits"
+              },
+              {
+                "de": "Dinge, die man an einer Bar bestellen kann",
+                "en": "Things you can order at a bar"
+              },
+              {
+                "de": "Weinsorten",
+                "en": "Wine varieties"
+              },
+              {
+                "de": "Trinkspiele",
+                "en": "Drinking games"
+              }
             ]
           }
-        ],
-        "rewardPerCorrect": 1
+        ]
       }
     },
     {
-      "de": "Buttern: Party-Themen",
-      "en": "Buttern: Party Talk",
+      "de": "Buttern: Berlin",
+      "en": "Buttern: Berlin",
       "drunkLevel": 3,
-      "deepness": 2,
+      "deepness": 1,
       "drink": true,
       "drinking": true,
       "payload": {
@@ -45,28 +63,46 @@
         "topicBuckets": [
           {
             "min": 0,
-            "max": 9,
+            "max": 10,
             "label": {
-              "de": "Party-Themen",
-              "en": "Party Talk"
+              "de": "Berlin",
+              "en": "Berlin"
             },
             "topics": [
-              "Konfetti",
-              "Playlist",
-              "Gastgeschenk",
-              "Dresscode",
-              "Aftershow"
+              {
+                "de": "Berliner Bezirke und Kieze",
+                "en": "Berlin districts and neighbourhoods"
+              },
+              {
+                "de": "U-Bahnhöfe in Berlin",
+                "en": "Berlin U-Bahn stations"
+              },
+              {
+                "de": "Sehenswürdigkeiten in Berlin",
+                "en": "Berlin sights"
+              },
+              {
+                "de": "Berliner Clubs und Bars",
+                "en": "Berlin clubs and bars"
+              },
+              {
+                "de": "Seen in und um Berlin",
+                "en": "Lakes in and around Berlin"
+              },
+              {
+                "de": "Straßen in Berlin",
+                "en": "Streets in Berlin"
+              }
             ]
           }
-        ],
-        "rewardPerCorrect": 1
+        ]
       }
     },
     {
-      "de": "Buttern: Popkultur",
-      "en": "Buttern: Pop Culture",
+      "de": "Buttern: Unterwegs",
+      "en": "Buttern: Travel",
       "drunkLevel": 3,
-      "deepness": 2,
+      "deepness": 1,
       "drink": true,
       "drinking": true,
       "payload": {
@@ -74,28 +110,46 @@
         "topicBuckets": [
           {
             "min": 0,
-            "max": 9,
+            "max": 10,
             "label": {
-              "de": "Popkultur",
-              "en": "Pop Culture"
+              "de": "Unterwegs",
+              "en": "Travel"
             },
             "topics": [
-              "Reality-TV-Stars",
-              "Chart-Hits",
-              "Meme-Formate",
-              "Influencer",
-              "Award-Shows"
+              {
+                "de": "Hauptstädte in Europa",
+                "en": "European capitals"
+              },
+              {
+                "de": "Länder in Afrika",
+                "en": "Countries in Africa"
+              },
+              {
+                "de": "Länder in Asien",
+                "en": "Countries in Asia"
+              },
+              {
+                "de": "Inseln",
+                "en": "Islands"
+              },
+              {
+                "de": "Städte in Deutschland",
+                "en": "Cities in Germany"
+              },
+              {
+                "de": "Fluggesellschaften",
+                "en": "Airlines"
+              }
             ]
           }
-        ],
-        "rewardPerCorrect": 1
+        ]
       }
     },
     {
-      "de": "Buttern: Reise-Träume",
-      "en": "Buttern: Travel Dreams",
+      "de": "Buttern: Musik",
+      "en": "Buttern: Music",
       "drunkLevel": 3,
-      "deepness": 2,
+      "deepness": 1,
       "drink": true,
       "drinking": true,
       "payload": {
@@ -103,28 +157,46 @@
         "topicBuckets": [
           {
             "min": 0,
-            "max": 9,
+            "max": 10,
             "label": {
-              "de": "Reise-Träume",
-              "en": "Travel Dreams"
+              "de": "Musik",
+              "en": "Music"
             },
             "topics": [
-              "Fernweh-Ziel",
-              "Roadtrip",
-              "Strandurlaub",
-              "Städtetrip",
-              "Backpacking"
+              {
+                "de": "Bands",
+                "en": "Bands"
+              },
+              {
+                "de": "Rapperinnen und Rapper",
+                "en": "Rappers"
+              },
+              {
+                "de": "Musikinstrumente",
+                "en": "Musical instruments"
+              },
+              {
+                "de": "Lieder mit einem Namen im Titel",
+                "en": "Songs with a name in the title"
+              },
+              {
+                "de": "Musikrichtungen",
+                "en": "Music genres"
+              },
+              {
+                "de": "Musikfestivals",
+                "en": "Music festivals"
+              }
             ]
           }
-        ],
-        "rewardPerCorrect": 1
+        ]
       }
     },
     {
-      "de": "Buttern: Chaos-WG",
-      "en": "Buttern: Roommate Chaos",
+      "de": "Buttern: Film und Serie",
+      "en": "Buttern: Film and TV",
       "drunkLevel": 3,
-      "deepness": 2,
+      "deepness": 1,
       "drink": true,
       "drinking": true,
       "payload": {
@@ -132,28 +204,46 @@
         "topicBuckets": [
           {
             "min": 0,
-            "max": 9,
+            "max": 10,
             "label": {
-              "de": "Chaos-WG",
-              "en": "Roommate Chaos"
+              "de": "Film und Serie",
+              "en": "Film and TV"
             },
             "topics": [
-              "Abwasch-Streit",
-              "Putzplan",
-              "Untermieter-Drama",
-              "Partynacht",
-              "Kühlschrank-Klau"
+              {
+                "de": "Serien mit mehr als drei Staffeln",
+                "en": "Series with more than three seasons"
+              },
+              {
+                "de": "Disney-Filme",
+                "en": "Disney films"
+              },
+              {
+                "de": "Superhelden",
+                "en": "Superheroes"
+              },
+              {
+                "de": "Schauspielerinnen und Schauspieler",
+                "en": "Actors"
+              },
+              {
+                "de": "Filme mit einer Zahl im Titel",
+                "en": "Films with a number in the title"
+              },
+              {
+                "de": "Streamingdienste und Sender",
+                "en": "Streaming services and TV channels"
+              }
             ]
           }
-        ],
-        "rewardPerCorrect": 1
+        ]
       }
     },
     {
       "de": "Buttern: Essen",
       "en": "Buttern: Food",
       "drunkLevel": 3,
-      "deepness": 2,
+      "deepness": 1,
       "drink": true,
       "drinking": true,
       "payload": {
@@ -161,28 +251,46 @@
         "topicBuckets": [
           {
             "min": 0,
-            "max": 9,
+            "max": 10,
             "label": {
               "de": "Essen",
               "en": "Food"
             },
             "topics": [
-              "Street Food",
-              "Dessert-Klassiker",
-              "Fast-Food-Kette",
-              "Hausmannskost",
-              "Guilty-Pleasure-Snack"
+              {
+                "de": "Käsesorten",
+                "en": "Kinds of cheese"
+              },
+              {
+                "de": "Nudelsorten",
+                "en": "Types of pasta"
+              },
+              {
+                "de": "Gewürze",
+                "en": "Spices"
+              },
+              {
+                "de": "Obstsorten",
+                "en": "Fruits"
+              },
+              {
+                "de": "Gerichte aus Italien",
+                "en": "Italian dishes"
+              },
+              {
+                "de": "Süßigkeiten",
+                "en": "Sweets"
+              }
             ]
           }
-        ],
-        "rewardPerCorrect": 1
+        ]
       }
     },
     {
-      "de": "Buttern: Serien-Cliffhanger",
-      "en": "Buttern: Show Cliffhangers",
+      "de": "Buttern: Sport",
+      "en": "Buttern: Sport",
       "drunkLevel": 3,
-      "deepness": 2,
+      "deepness": 1,
       "drink": true,
       "drinking": true,
       "payload": {
@@ -190,28 +298,46 @@
         "topicBuckets": [
           {
             "min": 0,
-            "max": 9,
+            "max": 10,
             "label": {
-              "de": "Serien-Cliffhanger",
-              "en": "Show Cliffhangers"
+              "de": "Sport",
+              "en": "Sport"
             },
             "topics": [
-              "Serienfinale",
-              "Plot-Twist",
-              "Lieblingscharakter",
-              "Serien-Marathon",
-              "Cliffhanger-Szene"
+              {
+                "de": "Sportarten mit Ball",
+                "en": "Sports with a ball"
+              },
+              {
+                "de": "Fußballvereine",
+                "en": "Football clubs"
+              },
+              {
+                "de": "Olympische Sportarten",
+                "en": "Olympic sports"
+              },
+              {
+                "de": "Sportlerinnen und Sportler",
+                "en": "Athletes"
+              },
+              {
+                "de": "Dinge im Fitnessstudio",
+                "en": "Things in a gym"
+              },
+              {
+                "de": "Brettspiele",
+                "en": "Board games"
+              }
             ]
           }
-        ],
-        "rewardPerCorrect": 1
+        ]
       }
     },
     {
-      "de": "Buttern: Ausreden",
-      "en": "Buttern: Excuses",
+      "de": "Buttern: Marken",
+      "en": "Buttern: Brands",
       "drunkLevel": 3,
-      "deepness": 2,
+      "deepness": 1,
       "drink": true,
       "drinking": true,
       "payload": {
@@ -219,28 +345,46 @@
         "topicBuckets": [
           {
             "min": 0,
-            "max": 9,
+            "max": 10,
             "label": {
-              "de": "Ausreden",
-              "en": "Excuses"
+              "de": "Marken",
+              "en": "Brands"
             },
             "topics": [
-              "Zu-spät-Ausrede",
-              "Verpasster-Termin-Ausrede",
-              "Schul-Ausrede",
-              "Arbeits-Ausrede",
-              "Date-Absage"
+              {
+                "de": "Automarken",
+                "en": "Car brands"
+              },
+              {
+                "de": "Modemarken",
+                "en": "Fashion brands"
+              },
+              {
+                "de": "Apps auf deinem Handy",
+                "en": "Apps on your phone"
+              },
+              {
+                "de": "Supermarktketten",
+                "en": "Supermarket chains"
+              },
+              {
+                "de": "Fast-Food-Ketten",
+                "en": "Fast food chains"
+              },
+              {
+                "de": "Technikmarken",
+                "en": "Tech brands"
+              }
             ]
           }
-        ],
-        "rewardPerCorrect": 1
+        ]
       }
     },
     {
-      "de": "Buttern: Sport-Fans",
-      "en": "Buttern: Sports Fans",
+      "de": "Buttern: Natur",
+      "en": "Buttern: Nature",
       "drunkLevel": 3,
-      "deepness": 2,
+      "deepness": 1,
       "drink": true,
       "drinking": true,
       "payload": {
@@ -248,28 +392,46 @@
         "topicBuckets": [
           {
             "min": 0,
-            "max": 9,
+            "max": 10,
             "label": {
-              "de": "Sport-Fans",
-              "en": "Sports Fans"
+              "de": "Natur",
+              "en": "Nature"
             },
             "topics": [
-              "Derbytag",
-              "Trikot-Tausch",
-              "Stadion-Gesang",
-              "Nachspielzeit",
-              "Elfmeterschießen"
+              {
+                "de": "Tiere im Wald",
+                "en": "Forest animals"
+              },
+              {
+                "de": "Hunderassen",
+                "en": "Dog breeds"
+              },
+              {
+                "de": "Vogelarten",
+                "en": "Birds"
+              },
+              {
+                "de": "Blumen",
+                "en": "Flowers"
+              },
+              {
+                "de": "Baumarten",
+                "en": "Trees"
+              },
+              {
+                "de": "Tiere im Meer",
+                "en": "Sea creatures"
+              }
             ]
           }
-        ],
-        "rewardPerCorrect": 1
+        ]
       }
     },
     {
-      "de": "Buttern: Musik-Festival",
-      "en": "Buttern: Music Festival",
+      "de": "Buttern: Alltag",
+      "en": "Buttern: Everyday life",
       "drunkLevel": 3,
-      "deepness": 2,
+      "deepness": 1,
       "drink": true,
       "drinking": true,
       "payload": {
@@ -277,28 +439,46 @@
         "topicBuckets": [
           {
             "min": 0,
-            "max": 9,
+            "max": 10,
             "label": {
-              "de": "Musik-Festival",
-              "en": "Music Festival"
+              "de": "Alltag",
+              "en": "Everyday life"
             },
             "topics": [
-              "Hauptbühne",
-              "Camping-Chaos",
-              "Merch-Stand",
-              "Vorprogramm",
-              "Zugabe"
+              {
+                "de": "Dinge in einer Küche",
+                "en": "Things in a kitchen"
+              },
+              {
+                "de": "Berufe",
+                "en": "Jobs"
+              },
+              {
+                "de": "Dinge in einer Handtasche oder einem Rucksack",
+                "en": "Things in a bag"
+              },
+              {
+                "de": "Kleidungsstücke",
+                "en": "Items of clothing"
+              },
+              {
+                "de": "Werkzeuge",
+                "en": "Tools"
+              },
+              {
+                "de": "Möbelstücke",
+                "en": "Furniture"
+              }
             ]
           }
-        ],
-        "rewardPerCorrect": 1
+        ]
       }
     },
     {
-      "de": "Buttern: Home Office",
-      "en": "Buttern: Home Office",
+      "de": "Buttern: Wissen",
+      "en": "Buttern: Knowledge",
       "drunkLevel": 3,
-      "deepness": 2,
+      "deepness": 1,
       "drink": true,
       "drinking": true,
       "payload": {
@@ -306,28 +486,46 @@
         "topicBuckets": [
           {
             "min": 0,
-            "max": 9,
+            "max": 10,
             "label": {
-              "de": "Home Office",
-              "en": "Home Office"
+              "de": "Wissen",
+              "en": "Knowledge"
             },
             "topics": [
-              "Kamera-aus-Moment",
-              "Kaffeepause",
-              "Stumm-geschaltet",
-              "Bildschirm-Freigabe",
-              "Feierabend-Klick"
+              {
+                "de": "Chemische Elemente",
+                "en": "Chemical elements"
+              },
+              {
+                "de": "Planeten und Monde",
+                "en": "Planets and moons"
+              },
+              {
+                "de": "Sprachen",
+                "en": "Languages"
+              },
+              {
+                "de": "Erfindungen",
+                "en": "Inventions"
+              },
+              {
+                "de": "Philosophinnen und Philosophen",
+                "en": "Philosophers"
+              },
+              {
+                "de": "Malerinnen und Maler",
+                "en": "Painters"
+              }
             ]
           }
-        ],
-        "rewardPerCorrect": 1
+        ]
       }
     },
     {
-      "de": "Buttern: Dating-App",
-      "en": "Buttern: Dating App",
+      "de": "Buttern: Kindheit",
+      "en": "Buttern: Childhood",
       "drunkLevel": 3,
-      "deepness": 2,
+      "deepness": 1,
       "drink": true,
       "drinking": true,
       "payload": {
@@ -335,949 +533,39 @@
         "topicBuckets": [
           {
             "min": 0,
-            "max": 9,
+            "max": 10,
             "label": {
-              "de": "Dating-App",
-              "en": "Dating App"
+              "de": "Kindheit",
+              "en": "Childhood"
             },
             "topics": [
-              "Match",
-              "Erstes-Date-Angst",
-              "Ghosting",
-              "Profilbild-Wahl",
-              "Bio-Spruch"
+              {
+                "de": "Zeichentrickserien",
+                "en": "Cartoons"
+              },
+              {
+                "de": "Pokémon",
+                "en": "Pokémon"
+              },
+              {
+                "de": "Spielplatzspiele",
+                "en": "Playground games"
+              },
+              {
+                "de": "Märchen",
+                "en": "Fairy tales"
+              },
+              {
+                "de": "Videospielfiguren",
+                "en": "Video game characters"
+              },
+              {
+                "de": "Spielzeug",
+                "en": "Toys"
+              }
             ]
           }
-        ],
-        "rewardPerCorrect": 1
-      }
-    },
-    {
-      "de": "Buttern: Fitness-Studio",
-      "en": "Buttern: Gym Life",
-      "drunkLevel": 3,
-      "deepness": 2,
-      "drink": true,
-      "drinking": true,
-      "payload": {
-        "type": "buttern",
-        "topicBuckets": [
-          {
-            "min": 0,
-            "max": 9,
-            "label": {
-              "de": "Fitness-Studio",
-              "en": "Gym Life"
-            },
-            "topics": [
-              "Muskelkater",
-              "Neujahrsvorsatz",
-              "Spiegel-Selfie",
-              "Cheat-Day",
-              "Bankdrücken"
-            ]
-          }
-        ],
-        "rewardPerCorrect": 1
-      }
-    },
-    {
-      "de": "Buttern: Kindheitserinnerungen",
-      "en": "Buttern: Childhood Memories",
-      "drunkLevel": 3,
-      "deepness": 2,
-      "drink": true,
-      "drinking": true,
-      "payload": {
-        "type": "buttern",
-        "topicBuckets": [
-          {
-            "min": 0,
-            "max": 9,
-            "label": {
-              "de": "Kindheitserinnerungen",
-              "en": "Childhood Memories"
-            },
-            "topics": [
-              "Schulhof-Spiel",
-              "Pausenbrot",
-              "Klassenfahrt",
-              "Sandkasten",
-              "Sommerferien"
-            ]
-          }
-        ],
-        "rewardPerCorrect": 1
-      }
-    },
-    {
-      "de": "Buttern: Online-Shopping",
-      "en": "Buttern: Online Shopping",
-      "drunkLevel": 3,
-      "deepness": 2,
-      "drink": true,
-      "drinking": true,
-      "payload": {
-        "type": "buttern",
-        "topicBuckets": [
-          {
-            "min": 0,
-            "max": 9,
-            "label": {
-              "de": "Online-Shopping",
-              "en": "Online Shopping"
-            },
-            "topics": [
-              "Warenkorb-Vergessen",
-              "Retoure",
-              "Rabattcode",
-              "Lieferverzug",
-              "Impulskauf"
-            ]
-          }
-        ],
-        "rewardPerCorrect": 1
-      }
-    },
-    {
-      "de": "Buttern: Haustier-Leben",
-      "en": "Buttern: Pet Life",
-      "drunkLevel": 3,
-      "deepness": 2,
-      "drink": true,
-      "drinking": true,
-      "payload": {
-        "type": "buttern",
-        "topicBuckets": [
-          {
-            "min": 0,
-            "max": 9,
-            "label": {
-              "de": "Haustier-Leben",
-              "en": "Pet Life"
-            },
-            "topics": [
-              "Tierarztbesuch",
-              "Gassi-Runde",
-              "Katzenklo",
-              "Leckerli",
-              "Kuschelzeit"
-            ]
-          }
-        ],
-        "rewardPerCorrect": 1
-      }
-    },
-    {
-      "de": "Buttern: Grillmeister",
-      "en": "Buttern: BBQ Masters",
-      "drunkLevel": 3,
-      "deepness": 2,
-      "drink": true,
-      "drinking": true,
-      "payload": {
-        "type": "buttern",
-        "topicBuckets": [
-          {
-            "min": 0,
-            "max": 9,
-            "label": {
-              "de": "Grillmeister",
-              "en": "BBQ Masters"
-            },
-            "topics": [
-              "Marinade",
-              "Kohle-Anzünden",
-              "Grillzange",
-              "Steak-Grad",
-              "Beilagensalat"
-            ]
-          }
-        ],
-        "rewardPerCorrect": 1
-      }
-    },
-    {
-      "de": "Buttern: Wellness",
-      "en": "Buttern: Wellness",
-      "drunkLevel": 3,
-      "deepness": 2,
-      "drink": true,
-      "drinking": true,
-      "payload": {
-        "type": "buttern",
-        "topicBuckets": [
-          {
-            "min": 0,
-            "max": 9,
-            "label": {
-              "de": "Wellness",
-              "en": "Wellness"
-            },
-            "topics": [
-              "Sauna",
-              "Massage",
-              "Duftkerze",
-              "Yogamatte",
-              "Tiefenentspannung"
-            ]
-          }
-        ],
-        "rewardPerCorrect": 1
-      }
-    },
-    {
-      "de": "Buttern: Handwerk",
-      "en": "Buttern: DIY Crafts",
-      "drunkLevel": 3,
-      "deepness": 2,
-      "drink": true,
-      "drinking": true,
-      "payload": {
-        "type": "buttern",
-        "topicBuckets": [
-          {
-            "min": 0,
-            "max": 9,
-            "label": {
-              "de": "Handwerk",
-              "en": "DIY Crafts"
-            },
-            "topics": [
-              "Bohrmaschine",
-              "Schraubenzieher",
-              "Dübel",
-              "Bauanleitung",
-              "Ikea-Möbel"
-            ]
-          }
-        ],
-        "rewardPerCorrect": 1
-      }
-    },
-    {
-      "de": "Buttern: Kino-Erlebnis",
-      "en": "Buttern: Cinema Experience",
-      "drunkLevel": 3,
-      "deepness": 2,
-      "drink": true,
-      "drinking": true,
-      "payload": {
-        "type": "buttern",
-        "topicBuckets": [
-          {
-            "min": 0,
-            "max": 9,
-            "label": {
-              "de": "Kino-Erlebnis",
-              "en": "Cinema Experience"
-            },
-            "topics": [
-              "Popcorn",
-              "Werbeblock",
-              "Sitzreihe",
-              "3D-Brille",
-              "Abspann"
-            ]
-          }
-        ],
-        "rewardPerCorrect": 1
-      }
-    },
-    {
-      "de": "Buttern: Karnevalszeit",
-      "en": "Buttern: Carnival Season",
-      "drunkLevel": 3,
-      "deepness": 2,
-      "drink": true,
-      "drinking": true,
-      "payload": {
-        "type": "buttern",
-        "topicBuckets": [
-          {
-            "min": 0,
-            "max": 9,
-            "label": {
-              "de": "Karnevalszeit",
-              "en": "Carnival Season"
-            },
-            "topics": [
-              "Kostümwahl",
-              "Konfettiregen",
-              "Faschingsumzug",
-              "Büttenrede",
-              "Kamelle"
-            ]
-          }
-        ],
-        "rewardPerCorrect": 1
-      }
-    },
-    {
-      "de": "Buttern: Frühjahrsputz",
-      "en": "Buttern: Spring Cleaning",
-      "drunkLevel": 3,
-      "deepness": 2,
-      "drink": true,
-      "drinking": true,
-      "payload": {
-        "type": "buttern",
-        "topicBuckets": [
-          {
-            "min": 0,
-            "max": 9,
-            "label": {
-              "de": "Frühjahrsputz",
-              "en": "Spring Cleaning"
-            },
-            "topics": [
-              "Ausmisten",
-              "Staubwedel",
-              "Second-Hand",
-              "Fensterputzen",
-              "Kellerfund"
-            ]
-          }
-        ],
-        "rewardPerCorrect": 1
-      }
-    },
-    {
-      "de": "Buttern: Konzertreisen",
-      "en": "Buttern: Concert Trips",
-      "drunkLevel": 3,
-      "deepness": 2,
-      "drink": true,
-      "drinking": true,
-      "payload": {
-        "type": "buttern",
-        "topicBuckets": [
-          {
-            "min": 0,
-            "max": 9,
-            "label": {
-              "de": "Konzertreisen",
-              "en": "Concert Trips"
-            },
-            "topics": [
-              "Vorband",
-              "Ticketkauf",
-              "Merch-Stand",
-              "Anreise",
-              "Zugabe"
-            ]
-          }
-        ],
-        "rewardPerCorrect": 1
-      }
-    },
-    {
-      "de": "Buttern: Sportarten",
-      "en": "Buttern: Sports",
-      "drunkLevel": 3,
-      "deepness": 2,
-      "drink": true,
-      "drinking": true,
-      "payload": {
-        "type": "buttern",
-        "topicBuckets": [
-          {
-            "min": 0,
-            "max": 9,
-            "label": {
-              "de": "Sportarten",
-              "en": "Sports"
-            },
-            "topics": [
-              "Handball",
-              "Tischtennis",
-              "Klettern",
-              "Segeln",
-              "Bogenschießen"
-            ]
-          }
-        ],
-        "rewardPerCorrect": 1
-      }
-    },
-    {
-      "de": "Buttern: Feierabendbier",
-      "en": "Buttern: After-Work Beer",
-      "drunkLevel": 3,
-      "deepness": 2,
-      "drink": true,
-      "drinking": true,
-      "payload": {
-        "type": "buttern",
-        "topicBuckets": [
-          {
-            "min": 0,
-            "max": 9,
-            "label": {
-              "de": "Feierabendbier",
-              "en": "After-Work Beer"
-            },
-            "topics": [
-              "Terrassenbier",
-              "Runde geben",
-              "Kneipenbekanntschaft",
-              "Feierabendquatsch",
-              "Anstoßen"
-            ]
-          }
-        ],
-        "rewardPerCorrect": 1
-      }
-    },
-    {
-      "de": "Buttern: Studentenleben",
-      "en": "Buttern: Student Life",
-      "drunkLevel": 3,
-      "deepness": 2,
-      "drink": true,
-      "drinking": true,
-      "payload": {
-        "type": "buttern",
-        "topicBuckets": [
-          {
-            "min": 0,
-            "max": 9,
-            "label": {
-              "de": "Studentenleben",
-              "en": "Student Life"
-            },
-            "topics": [
-              "WG-Küche",
-              "Semesterferien",
-              "Bibliotheks-Panik",
-              "Mensaessen",
-              "Nachtschicht-Lernen"
-            ]
-          }
-        ],
-        "rewardPerCorrect": 1
-      }
-    },
-    {
-      "de": "Buttern: Gaming-Abend",
-      "en": "Buttern: Gaming Night",
-      "drunkLevel": 3,
-      "deepness": 2,
-      "drink": true,
-      "drinking": true,
-      "payload": {
-        "type": "buttern",
-        "topicBuckets": [
-          {
-            "min": 0,
-            "max": 9,
-            "label": {
-              "de": "Gaming-Abend",
-              "en": "Gaming Night"
-            },
-            "topics": [
-              "Highscore",
-              "Ladebildschirm",
-              "Team-Voice",
-              "Controller-Streit",
-              "Speedrun"
-            ]
-          }
-        ],
-        "rewardPerCorrect": 1
-      }
-    },
-    {
-      "de": "Buttern: Nachbarschaftshilfe",
-      "en": "Buttern: Neighborhood Help",
-      "drunkLevel": 3,
-      "deepness": 2,
-      "drink": true,
-      "drinking": true,
-      "payload": {
-        "type": "buttern",
-        "topicBuckets": [
-          {
-            "min": 0,
-            "max": 9,
-            "label": {
-              "de": "Nachbarschaftshilfe",
-              "en": "Neighborhood Help"
-            },
-            "topics": [
-              "Blumengießen",
-              "Paketannahme",
-              "Werkzeugleihe",
-              "Grillfest",
-              "Treppenhausklatsch"
-            ]
-          }
-        ],
-        "rewardPerCorrect": 1
-      }
-    },
-    {
-      "de": "Buttern: Retro-Trends",
-      "en": "Buttern: Retro Trends",
-      "drunkLevel": 3,
-      "deepness": 2,
-      "drink": true,
-      "drinking": true,
-      "payload": {
-        "type": "buttern",
-        "topicBuckets": [
-          {
-            "min": 0,
-            "max": 9,
-            "label": {
-              "de": "Retro-Trends",
-              "en": "Retro Trends"
-            },
-            "topics": [
-              "Vinyl",
-              "Polaroid",
-              "Neonfarben",
-              "Walkman",
-              "Discokugel"
-            ]
-          }
-        ],
-        "rewardPerCorrect": 1
-      }
-    },
-    {
-      "de": "Buttern: Sommerfest",
-      "en": "Buttern: Summer Party",
-      "drunkLevel": 3,
-      "deepness": 2,
-      "drink": true,
-      "drinking": true,
-      "payload": {
-        "type": "buttern",
-        "topicBuckets": [
-          {
-            "min": 0,
-            "max": 9,
-            "label": {
-              "de": "Sommerfest",
-              "en": "Summer Party"
-            },
-            "topics": [
-              "Wasserschlacht",
-              "Sonnenbrand",
-              "Grillduft",
-              "Lichterkette",
-              "Barfußlaufen"
-            ]
-          }
-        ],
-        "rewardPerCorrect": 1
-      }
-    },
-    {
-      "de": "Buttern: Weltraum",
-      "en": "Buttern: Outer Space",
-      "drunkLevel": 3,
-      "deepness": 2,
-      "drink": true,
-      "drinking": true,
-      "payload": {
-        "type": "buttern",
-        "topicBuckets": [
-          {
-            "min": 0,
-            "max": 9,
-            "label": {
-              "de": "Weltraum",
-              "en": "Outer Space"
-            },
-            "topics": [
-              "Rakete",
-              "Astronaut",
-              "Schwerelosigkeit",
-              "Sternschnuppe",
-              "Marslandung"
-            ]
-          }
-        ],
-        "rewardPerCorrect": 1
-      }
-    },
-    {
-      "de": "Buttern: Detektivarbeit",
-      "en": "Buttern: Detective Work",
-      "drunkLevel": 3,
-      "deepness": 2,
-      "drink": true,
-      "drinking": true,
-      "payload": {
-        "type": "buttern",
-        "topicBuckets": [
-          {
-            "min": 0,
-            "max": 9,
-            "label": {
-              "de": "Detektivarbeit",
-              "en": "Detective Work"
-            },
-            "topics": [
-              "Fingerabdruck",
-              "Alibi",
-              "Lupenglas",
-              "Verhörzimmer",
-              "Indizienkette"
-            ]
-          }
-        ],
-        "rewardPerCorrect": 1
-      }
-    },
-    {
-      "de": "Buttern: Mittelalter",
-      "en": "Buttern: Medieval Times",
-      "drunkLevel": 3,
-      "deepness": 2,
-      "drink": true,
-      "drinking": true,
-      "payload": {
-        "type": "buttern",
-        "topicBuckets": [
-          {
-            "min": 0,
-            "max": 9,
-            "label": {
-              "de": "Mittelalter",
-              "en": "Medieval Times"
-            },
-            "topics": [
-              "Ritterturnier",
-              "Burggraben",
-              "Drachenmythos",
-              "Minnesang",
-              "Wappenkunde"
-            ]
-          }
-        ],
-        "rewardPerCorrect": 1
-      }
-    },
-    {
-      "de": "Buttern: Backstube",
-      "en": "Buttern: Bakery Life",
-      "drunkLevel": 3,
-      "deepness": 2,
-      "drink": true,
-      "drinking": true,
-      "payload": {
-        "type": "buttern",
-        "topicBuckets": [
-          {
-            "min": 0,
-            "max": 9,
-            "label": {
-              "de": "Backstube",
-              "en": "Bakery Life"
-            },
-            "topics": [
-              "Sauerteig",
-              "Zuckerguss",
-              "Ofenwärme",
-              "Rezeptbuch",
-              "Bleche"
-            ]
-          }
-        ],
-        "rewardPerCorrect": 1
-      }
-    },
-    {
-      "de": "Buttern: Großstadtleben",
-      "en": "Buttern: City Life",
-      "drunkLevel": 3,
-      "deepness": 2,
-      "drink": true,
-      "drinking": true,
-      "payload": {
-        "type": "buttern",
-        "topicBuckets": [
-          {
-            "min": 0,
-            "max": 9,
-            "label": {
-              "de": "Großstadtleben",
-              "en": "City Life"
-            },
-            "topics": [
-              "U-Bahn-Stau",
-              "Rooftop-Bar",
-              "Foodtruck",
-              "Wolkenkratzer",
-              "Streetart"
-            ]
-          }
-        ],
-        "rewardPerCorrect": 1
-      }
-    },
-    {
-      "de": "Buttern: Wintersport",
-      "en": "Buttern: Winter Sports",
-      "drunkLevel": 3,
-      "deepness": 2,
-      "drink": true,
-      "drinking": true,
-      "payload": {
-        "type": "buttern",
-        "topicBuckets": [
-          {
-            "min": 0,
-            "max": 9,
-            "label": {
-              "de": "Wintersport",
-              "en": "Winter Sports"
-            },
-            "topics": [
-              "Skipiste",
-              "Schneeballschlacht",
-              "Glühwein",
-              "Rodelbahn",
-              "Eiszapfen"
-            ]
-          }
-        ],
-        "rewardPerCorrect": 1
-      }
-    },
-    {
-      "de": "Buttern: Zirkuswelt",
-      "en": "Buttern: Circus World",
-      "drunkLevel": 3,
-      "deepness": 2,
-      "drink": true,
-      "drinking": true,
-      "payload": {
-        "type": "buttern",
-        "topicBuckets": [
-          {
-            "min": 0,
-            "max": 9,
-            "label": {
-              "de": "Zirkuswelt",
-              "en": "Circus World"
-            },
-            "topics": [
-              "Trapezkünstler",
-              "Feuerschlucker",
-              "Seiltanz",
-              "Clownsnase",
-              "Manege"
-            ]
-          }
-        ],
-        "rewardPerCorrect": 1
-      }
-    },
-    {
-      "de": "Buttern: Piratenleben",
-      "en": "Buttern: Pirate Life",
-      "drunkLevel": 3,
-      "deepness": 2,
-      "drink": true,
-      "drinking": true,
-      "payload": {
-        "type": "buttern",
-        "topicBuckets": [
-          {
-            "min": 0,
-            "max": 9,
-            "label": {
-              "de": "Piratenleben",
-              "en": "Pirate Life"
-            },
-            "topics": [
-              "Schatzkarte",
-              "Papagei",
-              "Kanonenkugel",
-              "Augenklappe",
-              "Meuterei"
-            ]
-          }
-        ],
-        "rewardPerCorrect": 1
-      }
-    },
-    {
-      "de": "Buttern: Bahnfahrten",
-      "en": "Buttern: Train Rides",
-      "drunkLevel": 3,
-      "deepness": 2,
-      "drink": true,
-      "drinking": true,
-      "payload": {
-        "type": "buttern",
-        "topicBuckets": [
-          {
-            "min": 0,
-            "max": 9,
-            "label": {
-              "de": "Bahnfahrten",
-              "en": "Train Rides"
-            },
-            "topics": [
-              "Verspätungsansage",
-              "Bordbistro",
-              "Reservierungsschild",
-              "Gepäckablage",
-              "Fahrplanwechsel"
-            ]
-          }
-        ],
-        "rewardPerCorrect": 1
-      }
-    },
-    {
-      "de": "Buttern: Escape Rooms",
-      "en": "Buttern: Escape Rooms",
-      "drunkLevel": 3,
-      "deepness": 2,
-      "drink": true,
-      "drinking": true,
-      "payload": {
-        "type": "buttern",
-        "topicBuckets": [
-          {
-            "min": 0,
-            "max": 9,
-            "label": {
-              "de": "Escape Rooms",
-              "en": "Escape Rooms"
-            },
-            "topics": [
-              "Zahlenschloss",
-              "Countdown",
-              "Geheimtür",
-              "Hinweiskarte",
-              "Teamgeist"
-            ]
-          }
-        ],
-        "rewardPerCorrect": 1
-      }
-    },
-    {
-      "de": "Buttern: Nachtleben",
-      "en": "Buttern: Nightlife",
-      "drunkLevel": 3,
-      "deepness": 2,
-      "drink": true,
-      "drinking": true,
-      "payload": {
-        "type": "buttern",
-        "topicBuckets": [
-          {
-            "min": 0,
-            "max": 9,
-            "label": {
-              "de": "Nachtleben",
-              "en": "Nightlife"
-            },
-            "topics": [
-              "Türsteher",
-              "Cocktailkarte",
-              "Tanzfläche",
-              "Garderobenmarke",
-              "Afterhour"
-            ]
-          }
-        ],
-        "rewardPerCorrect": 1
-      }
-    },
-    {
-      "de": "Buttern: Camping",
-      "en": "Buttern: Camping",
-      "drunkLevel": 3,
-      "deepness": 2,
-      "drink": true,
-      "drinking": true,
-      "payload": {
-        "type": "buttern",
-        "topicBuckets": [
-          {
-            "min": 0,
-            "max": 9,
-            "label": {
-              "de": "Camping",
-              "en": "Camping"
-            },
-            "topics": [
-              "Lagerfeuer",
-              "Schlafsack",
-              "Zeltplane",
-              "Mückenschutz",
-              "Campingkocher"
-            ]
-          }
-        ],
-        "rewardPerCorrect": 1
-      }
-    },
-    {
-      "de": "Buttern: Handwerksmarkt",
-      "en": "Buttern: Craft Market",
-      "drunkLevel": 3,
-      "deepness": 2,
-      "drink": true,
-      "drinking": true,
-      "payload": {
-        "type": "buttern",
-        "topicBuckets": [
-          {
-            "min": 0,
-            "max": 9,
-            "label": {
-              "de": "Handwerksmarkt",
-              "en": "Craft Market"
-            },
-            "topics": [
-              "Töpferware",
-              "Seifenstand",
-              "Handgestrickt",
-              "Marmeladenglas",
-              "Kerzenzieher"
-            ]
-          }
-        ],
-        "rewardPerCorrect": 1
-      }
-    },
-    {
-      "de": "Buttern: Bootstour",
-      "en": "Buttern: Boat Tour",
-      "drunkLevel": 3,
-      "deepness": 2,
-      "drink": true,
-      "drinking": true,
-      "payload": {
-        "type": "buttern",
-        "topicBuckets": [
-          {
-            "min": 0,
-            "max": 9,
-            "label": {
-              "de": "Bootstour",
-              "en": "Boat Tour"
-            },
-            "topics": [
-              "Rettungsweste",
-              "Steuerrad",
-              "Möwenschrei",
-              "Anlegestelle",
-              "Sonnendeck"
-            ]
-          }
-        ],
-        "rewardPerCorrect": 1
+        ]
       }
     }
   ]

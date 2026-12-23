@@ -5,8 +5,8 @@
   "poolKey": "vote-minority",
   "items": [
     {
-      "de": "Abstimmung: Strand oder Berge? Auf drei zeigen alle gleichzeitig. Die Minderheit trinkt 3 Schlucke.",
-      "en": "Vote: beach or mountains? On three, everyone shows their choice. The minority drinks 3 sips.",
+      "de": "Abstimmung: Strand oder Berge? Auf drei: Daumen hoch für das Erste, Daumen runter für das Zweite. Die Minderheit trinkt 3 Schlucke.",
+      "en": "Vote: beach or mountains? On three: thumbs up for the first, thumbs down for the second. The minority drinks 3 sips.",
       "drunkLevel": 3,
       "deepness": 2,
       "drink": true,
@@ -14,8 +14,8 @@
       "manual_approval": 0
     },
     {
-      "de": "Abstimmung: Frühaufsteher oder Nachteule? Auf drei zeigen alle gleichzeitig. Die Minderheit trinkt 2 Schlucke.",
-      "en": "Vote: early bird or night owl? On three, everyone shows their choice. The minority drinks 2 sips.",
+      "de": "Abstimmung: Frühaufsteher oder Nachteule? Auf drei: Daumen hoch für das Erste, Daumen runter für das Zweite. Die Minderheit trinkt 2 Schlucke.",
+      "en": "Vote: early bird or night owl? On three: thumbs up for the first, thumbs down for the second. The minority drinks 2 sips.",
       "drunkLevel": 2,
       "deepness": 2,
       "drink": true,
@@ -23,8 +23,8 @@
       "manual_approval": 0
     },
     {
-      "de": "Abstimmung: Pizza oder Döner nach dem Ausgehen? Auf drei zeigen alle gleichzeitig. Die Minderheit trinkt 2 Schlucke.",
-      "en": "Vote: pizza or kebab after a night out? On three, everyone shows their choice. The minority drinks 2 sips.",
+      "de": "Abstimmung: Pizza oder Döner nach dem Ausgehen? Auf drei: Daumen hoch für das Erste, Daumen runter für das Zweite. Die Minderheit trinkt 2 Schlucke.",
+      "en": "Vote: pizza or kebab after a night out? On three: thumbs up for the first, thumbs down for the second. The minority drinks 2 sips.",
       "drunkLevel": 2,
       "deepness": 2,
       "drink": true,
@@ -32,8 +32,8 @@
       "manual_approval": 0
     },
     {
-      "de": "Abstimmung: Bier oder Wein? Auf drei zeigen alle gleichzeitig. Die Minderheit trinkt 3 Schlucke.",
-      "en": "Vote: beer or wine? On three, everyone shows their choice. The minority drinks 3 sips.",
+      "de": "Abstimmung: Bier oder Wein? Auf drei: Daumen hoch für das Erste, Daumen runter für das Zweite. Die Minderheit trinkt 3 Schlucke.",
+      "en": "Vote: beer or wine? On three: thumbs up for the first, thumbs down for the second. The minority drinks 3 sips.",
       "drunkLevel": 3,
       "deepness": 2,
       "drink": true,
@@ -41,8 +41,8 @@
       "manual_approval": 0
     },
     {
-      "de": "Abstimmung: Hund oder Katze? Auf drei zeigen alle gleichzeitig. Die Minderheit trinkt 2 Schlucke.",
-      "en": "Vote: dog or cat? On three, everyone shows their choice. The minority drinks 2 sips.",
+      "de": "Abstimmung: Hund oder Katze? Auf drei: Daumen hoch für das Erste, Daumen runter für das Zweite. Die Minderheit trinkt 2 Schlucke.",
+      "en": "Vote: dog or cat? On three: thumbs up for the first, thumbs down for the second. The minority drinks 2 sips.",
       "drunkLevel": 2,
       "deepness": 2,
       "drink": true,
@@ -50,8 +50,8 @@
       "manual_approval": 0
     },
     {
-      "de": "Abstimmung: Stadt oder Land, fürs ganze Leben? Auf drei zeigen alle gleichzeitig. Die Minderheit trinkt 2 Schlucke.",
-      "en": "Vote: city or countryside, for life? On three, everyone shows their choice. The minority drinks 2 sips.",
+      "de": "Abstimmung: Stadt oder Land, fürs ganze Leben? Auf drei: Daumen hoch für das Erste, Daumen runter für das Zweite. Die Minderheit trinkt 2 Schlucke.",
+      "en": "Vote: city or countryside, for life? On three: thumbs up for the first, thumbs down for the second. The minority drinks 2 sips.",
       "drunkLevel": 2,
       "deepness": 2,
       "drink": true,
@@ -59,8 +59,8 @@
       "manual_approval": 0
     },
     {
-      "de": "Abstimmung: Serie am Stück oder eine Folge pro Woche? Auf drei zeigen alle gleichzeitig. Die Minderheit trinkt 3 Schlucke.",
-      "en": "Vote: binge a series or one episode a week? On three, everyone shows their choice. The minority drinks 3 sips.",
+      "de": "Abstimmung: Serie am Stück oder eine Folge pro Woche? Auf drei: Daumen hoch für das Erste, Daumen runter für das Zweite. Die Minderheit trinkt 3 Schlucke.",
+      "en": "Vote: binge a series or one episode a week? On three: thumbs up for the first, thumbs down for the second. The minority drinks 3 sips.",
       "drunkLevel": 3,
       "deepness": 2,
       "drink": true,
@@ -68,8 +68,8 @@
       "manual_approval": 0
     },
     {
-      "de": "Abstimmung: Pünktlich oder fünf Minuten zu spät, mit Stil? Auf drei zeigen alle gleichzeitig. Die Minderheit trinkt 2 Schlucke.",
-      "en": "Vote: on time or five minutes late, with style? On three, everyone shows their choice. The minority drinks 2 sips.",
+      "de": "Abstimmung: Pünktlich oder fünf Minuten zu spät, mit Stil? Auf drei: Daumen hoch für das Erste, Daumen runter für das Zweite. Die Minderheit trinkt 2 Schlucke.",
+      "en": "Vote: on time or five minutes late, with style? On three: thumbs up for the first, thumbs down for the second. The minority drinks 2 sips.",
       "drunkLevel": 2,
       "deepness": 2,
       "drink": true,
@@ -77,8 +77,8 @@
       "manual_approval": 0
     },
     {
-      "de": "Abstimmung: Sprachnachricht oder Text? Auf drei zeigen alle gleichzeitig. Die Minderheit trinkt 2 Schlucke.",
-      "en": "Vote: voice message or text? On three, everyone shows their choice. The minority drinks 2 sips.",
+      "de": "Abstimmung: Sprachnachricht oder Text? Auf drei: Daumen hoch für das Erste, Daumen runter für das Zweite. Die Minderheit trinkt 2 Schlucke.",
+      "en": "Vote: voice message or text? On three: thumbs up for the first, thumbs down for the second. The minority drinks 2 sips.",
       "drunkLevel": 2,
       "deepness": 2,
       "drink": true,
@@ -86,8 +86,8 @@
       "manual_approval": 0
     },
     {
-      "de": "Abstimmung: Kino oder Couch? Auf drei zeigen alle gleichzeitig. Die Minderheit trinkt 3 Schlucke.",
-      "en": "Vote: cinema or couch? On three, everyone shows their choice. The minority drinks 3 sips.",
+      "de": "Abstimmung: Kino oder Couch? Auf drei: Daumen hoch für das Erste, Daumen runter für das Zweite. Die Minderheit trinkt 3 Schlucke.",
+      "en": "Vote: cinema or couch? On three: thumbs up for the first, thumbs down for the second. The minority drinks 3 sips.",
       "drunkLevel": 3,
       "deepness": 2,
       "drink": true,
@@ -95,8 +95,8 @@
       "manual_approval": 0
     },
     {
-      "de": "Abstimmung: Camping oder Hotel? Auf drei zeigen alle gleichzeitig. Die Minderheit trinkt 2 Schlucke.",
-      "en": "Vote: camping or hotel? On three, everyone shows their choice. The minority drinks 2 sips.",
+      "de": "Abstimmung: Camping oder Hotel? Auf drei: Daumen hoch für das Erste, Daumen runter für das Zweite. Die Minderheit trinkt 2 Schlucke.",
+      "en": "Vote: camping or hotel? On three: thumbs up for the first, thumbs down for the second. The minority drinks 2 sips.",
       "drunkLevel": 2,
       "deepness": 2,
       "drink": true,
@@ -104,8 +104,8 @@
       "manual_approval": 0
     },
     {
-      "de": "Abstimmung: Zu früh am Flughafen oder auf den letzten Drücker? Auf drei zeigen alle gleichzeitig. Die Minderheit trinkt 2 Schlucke.",
-      "en": "Vote: early at the airport or last minute? On three, everyone shows their choice. The minority drinks 2 sips.",
+      "de": "Abstimmung: Zu früh am Flughafen oder auf den letzten Drücker? Auf drei: Daumen hoch für das Erste, Daumen runter für das Zweite. Die Minderheit trinkt 2 Schlucke.",
+      "en": "Vote: early at the airport or last minute? On three: thumbs up for the first, thumbs down for the second. The minority drinks 2 sips.",
       "drunkLevel": 2,
       "deepness": 2,
       "drink": true,
@@ -113,8 +113,8 @@
       "manual_approval": 0
     },
     {
-      "de": "Abstimmung: Süß oder salzig? Auf drei zeigen alle gleichzeitig. Die Minderheit trinkt 3 Schlucke.",
-      "en": "Vote: sweet or savoury? On three, everyone shows their choice. The minority drinks 3 sips.",
+      "de": "Abstimmung: Süß oder salzig? Auf drei: Daumen hoch für das Erste, Daumen runter für das Zweite. Die Minderheit trinkt 3 Schlucke.",
+      "en": "Vote: sweet or savoury? On three: thumbs up for the first, thumbs down for the second. The minority drinks 3 sips.",
       "drunkLevel": 3,
       "deepness": 2,
       "drink": true,
@@ -122,8 +122,8 @@
       "manual_approval": 0
     },
     {
-      "de": "Abstimmung: Konzert oder Festival? Auf drei zeigen alle gleichzeitig. Die Minderheit trinkt 2 Schlucke.",
-      "en": "Vote: gig or festival? On three, everyone shows their choice. The minority drinks 2 sips.",
+      "de": "Abstimmung: Konzert oder Festival? Auf drei: Daumen hoch für das Erste, Daumen runter für das Zweite. Die Minderheit trinkt 2 Schlucke.",
+      "en": "Vote: gig or festival? On three: thumbs up for the first, thumbs down for the second. The minority drinks 2 sips.",
       "drunkLevel": 2,
       "deepness": 2,
       "drink": true,
@@ -131,8 +131,8 @@
       "manual_approval": 0
     },
     {
-      "de": "Abstimmung: Brettspiel oder Kartenspiel? Auf drei zeigen alle gleichzeitig. Die Minderheit trinkt 2 Schlucke.",
-      "en": "Vote: board game or card game? On three, everyone shows their choice. The minority drinks 2 sips.",
+      "de": "Abstimmung: Brettspiel oder Kartenspiel? Auf drei: Daumen hoch für das Erste, Daumen runter für das Zweite. Die Minderheit trinkt 2 Schlucke.",
+      "en": "Vote: board game or card game? On three: thumbs up for the first, thumbs down for the second. The minority drinks 2 sips.",
       "drunkLevel": 2,
       "deepness": 2,
       "drink": true,
@@ -140,8 +140,8 @@
       "manual_approval": 0
     },
     {
-      "de": "Abstimmung: Kaffee oder Tee? Auf drei zeigen alle gleichzeitig. Die Minderheit trinkt 3 Schlucke.",
-      "en": "Vote: coffee or tea? On three, everyone shows their choice. The minority drinks 3 sips.",
+      "de": "Abstimmung: Kaffee oder Tee? Auf drei: Daumen hoch für das Erste, Daumen runter für das Zweite. Die Minderheit trinkt 3 Schlucke.",
+      "en": "Vote: coffee or tea? On three: thumbs up for the first, thumbs down for the second. The minority drinks 3 sips.",
       "drunkLevel": 3,
       "deepness": 2,
       "drink": true,
@@ -149,8 +149,8 @@
       "manual_approval": 0
     },
     {
-      "de": "Abstimmung: Sommer oder Winter? Auf drei zeigen alle gleichzeitig. Die Minderheit trinkt 2 Schlucke.",
-      "en": "Vote: summer or winter? On three, everyone shows their choice. The minority drinks 2 sips.",
+      "de": "Abstimmung: Sommer oder Winter? Auf drei: Daumen hoch für das Erste, Daumen runter für das Zweite. Die Minderheit trinkt 2 Schlucke.",
+      "en": "Vote: summer or winter? On three: thumbs up for the first, thumbs down for the second. The minority drinks 2 sips.",
       "drunkLevel": 2,
       "deepness": 2,
       "drink": true,
@@ -158,8 +158,8 @@
       "manual_approval": 0
     },
     {
-      "de": "Abstimmung: Kneipe oder Club? Auf drei zeigen alle gleichzeitig. Die Minderheit trinkt 2 Schlucke.",
-      "en": "Vote: pub or club? On three, everyone shows their choice. The minority drinks 2 sips.",
+      "de": "Abstimmung: Kneipe oder Club? Auf drei: Daumen hoch für das Erste, Daumen runter für das Zweite. Die Minderheit trinkt 2 Schlucke.",
+      "en": "Vote: pub or club? On three: thumbs up for the first, thumbs down for the second. The minority drinks 2 sips.",
       "drunkLevel": 2,
       "deepness": 2,
       "drink": true,
@@ -167,8 +167,8 @@
       "manual_approval": 0
     },
     {
-      "de": "Abstimmung: Erst die gute oder erst die schlechte Nachricht? Auf drei zeigen alle gleichzeitig. Die Minderheit trinkt 3 Schlucke.",
-      "en": "Vote: the good news or the bad news first? On three, everyone shows their choice. The minority drinks 3 sips.",
+      "de": "Abstimmung: Erst die gute oder erst die schlechte Nachricht? Auf drei: Daumen hoch für das Erste, Daumen runter für das Zweite. Die Minderheit trinkt 3 Schlucke.",
+      "en": "Vote: the good news or the bad news first? On three: thumbs up for the first, thumbs down for the second. The minority drinks 3 sips.",
       "drunkLevel": 3,
       "deepness": 2,
       "drink": true,
@@ -176,8 +176,8 @@
       "manual_approval": 0
     },
     {
-      "de": "Abstimmung: Hochzeit groß oder klein? Auf drei zeigen alle gleichzeitig. Die Minderheit trinkt 2 Schlucke.",
-      "en": "Vote: big wedding or small wedding? On three, everyone shows their choice. The minority drinks 2 sips.",
+      "de": "Abstimmung: Hochzeit groß oder klein? Auf drei: Daumen hoch für das Erste, Daumen runter für das Zweite. Die Minderheit trinkt 2 Schlucke.",
+      "en": "Vote: big wedding or small wedding? On three: thumbs up for the first, thumbs down for the second. The minority drinks 2 sips.",
       "drunkLevel": 2,
       "deepness": 2,
       "drink": true,
@@ -185,8 +185,8 @@
       "manual_approval": 0
     },
     {
-      "de": "Abstimmung: Kinder: ja oder nein? Auf drei zeigen alle gleichzeitig. Die Minderheit trinkt 2 Schlucke.",
-      "en": "Vote: kids: yes or no? On three, everyone shows their choice. The minority drinks 2 sips.",
+      "de": "Abstimmung: Kinder: ja oder nein? Auf drei: Daumen hoch für das Erste, Daumen runter für das Zweite. Die Minderheit trinkt 2 Schlucke.",
+      "en": "Vote: kids: yes or no? On three: thumbs up for the first, thumbs down for the second. The minority drinks 2 sips.",
       "drunkLevel": 2,
       "deepness": 2,
       "drink": true,
@@ -194,8 +194,8 @@
       "manual_approval": 0
     },
     {
-      "de": "Abstimmung: Einmal Weltraum oder einmal Tiefsee? Auf drei zeigen alle gleichzeitig. Die Minderheit trinkt 3 Schlucke.",
-      "en": "Vote: once to space or once to the deep sea? On three, everyone shows their choice. The minority drinks 3 sips.",
+      "de": "Abstimmung: Einmal Weltraum oder einmal Tiefsee? Auf drei: Daumen hoch für das Erste, Daumen runter für das Zweite. Die Minderheit trinkt 3 Schlucke.",
+      "en": "Vote: once to space or once to the deep sea? On three: thumbs up for the first, thumbs down for the second. The minority drinks 3 sips.",
       "drunkLevel": 3,
       "deepness": 2,
       "drink": true,
@@ -203,8 +203,8 @@
       "manual_approval": 0
     },
     {
-      "de": "Abstimmung: Zeitreise in die Vergangenheit oder in die Zukunft? Auf drei zeigen alle gleichzeitig. Die Minderheit trinkt 2 Schlucke.",
-      "en": "Vote: time travel to the past or the future? On three, everyone shows their choice. The minority drinks 2 sips.",
+      "de": "Abstimmung: Zeitreise in die Vergangenheit oder in die Zukunft? Auf drei: Daumen hoch für das Erste, Daumen runter für das Zweite. Die Minderheit trinkt 2 Schlucke.",
+      "en": "Vote: time travel to the past or the future? On three: thumbs up for the first, thumbs down for the second. The minority drinks 2 sips.",
       "drunkLevel": 2,
       "deepness": 2,
       "drink": true,
@@ -212,8 +212,8 @@
       "manual_approval": 0
     },
     {
-      "de": "Abstimmung: Gedanken lesen oder unsichtbar sein? Auf drei zeigen alle gleichzeitig. Die Minderheit trinkt 2 Schlucke.",
-      "en": "Vote: read minds or be invisible? On three, everyone shows their choice. The minority drinks 2 sips.",
+      "de": "Abstimmung: Gedanken lesen oder unsichtbar sein? Auf drei: Daumen hoch für das Erste, Daumen runter für das Zweite. Die Minderheit trinkt 2 Schlucke.",
+      "en": "Vote: read minds or be invisible? On three: thumbs up for the first, thumbs down for the second. The minority drinks 2 sips.",
       "drunkLevel": 2,
       "deepness": 2,
       "drink": true,
@@ -221,8 +221,8 @@
       "manual_approval": 0
     },
     {
-      "de": "Abstimmung: Nie wieder Musik oder nie wieder Filme? Auf drei zeigen alle gleichzeitig. Die Minderheit trinkt 3 Schlucke.",
-      "en": "Vote: no more music ever or no more films ever? On three, everyone shows their choice. The minority drinks 3 sips.",
+      "de": "Abstimmung: Nie wieder Musik oder nie wieder Filme? Auf drei: Daumen hoch für das Erste, Daumen runter für das Zweite. Die Minderheit trinkt 3 Schlucke.",
+      "en": "Vote: no more music ever or no more films ever? On three: thumbs up for the first, thumbs down for the second. The minority drinks 3 sips.",
       "drunkLevel": 3,
       "deepness": 2,
       "drink": true,
@@ -230,8 +230,8 @@
       "manual_approval": 0
     },
     {
-      "de": "Abstimmung: Immer zu warm oder immer zu kalt? Auf drei zeigen alle gleichzeitig. Die Minderheit trinkt 2 Schlucke.",
-      "en": "Vote: always too hot or always too cold? On three, everyone shows their choice. The minority drinks 2 sips.",
+      "de": "Abstimmung: Immer zu warm oder immer zu kalt? Auf drei: Daumen hoch für das Erste, Daumen runter für das Zweite. Die Minderheit trinkt 2 Schlucke.",
+      "en": "Vote: always too hot or always too cold? On three: thumbs up for the first, thumbs down for the second. The minority drinks 2 sips.",
       "drunkLevel": 2,
       "deepness": 2,
       "drink": true,
@@ -239,8 +239,8 @@
       "manual_approval": 0
     },
     {
-      "de": "Abstimmung: Ein Jahr ohne Handy oder ein Jahr ohne Alkohol? Auf drei zeigen alle gleichzeitig. Die Minderheit trinkt 2 Schlucke.",
-      "en": "Vote: a year without your phone or a year without alcohol? On three, everyone shows their choice. The minority drinks 2 sips.",
+      "de": "Abstimmung: Ein Jahr ohne Handy oder ein Jahr ohne Alkohol? Auf drei: Daumen hoch für das Erste, Daumen runter für das Zweite. Die Minderheit trinkt 2 Schlucke.",
+      "en": "Vote: a year without your phone or a year without alcohol? On three: thumbs up for the first, thumbs down for the second. The minority drinks 2 sips.",
       "drunkLevel": 2,
       "deepness": 2,
       "drink": true,
@@ -248,8 +248,8 @@
       "manual_approval": 0
     },
     {
-      "de": "Abstimmung: Mit 25 Millionär oder mit 50 glücklich? Auf drei zeigen alle gleichzeitig. Die Minderheit trinkt 3 Schlucke.",
-      "en": "Vote: a millionaire at 25 or happy at 50? On three, everyone shows their choice. The minority drinks 3 sips.",
+      "de": "Abstimmung: Mit 25 Millionär oder mit 50 glücklich? Auf drei: Daumen hoch für das Erste, Daumen runter für das Zweite. Die Minderheit trinkt 3 Schlucke.",
+      "en": "Vote: a millionaire at 25 or happy at 50? On three: thumbs up for the first, thumbs down for the second. The minority drinks 3 sips.",
       "drunkLevel": 3,
       "deepness": 2,
       "drink": true,
@@ -257,8 +257,8 @@
       "manual_approval": 0
     },
     {
-      "de": "Abstimmung: Altbau oder Neubau? Auf drei zeigen alle gleichzeitig. Die Minderheit trinkt 2 Schlucke.",
-      "en": "Vote: old building or new build? On three, everyone shows their choice. The minority drinks 2 sips.",
+      "de": "Abstimmung: Altbau oder Neubau? Auf drei: Daumen hoch für das Erste, Daumen runter für das Zweite. Die Minderheit trinkt 2 Schlucke.",
+      "en": "Vote: old building or new build? On three: thumbs up for the first, thumbs down for the second. The minority drinks 2 sips.",
       "drunkLevel": 2,
       "deepness": 2,
       "drink": true,
@@ -266,8 +266,8 @@
       "manual_approval": 0
     },
     {
-      "de": "Abstimmung: Fahrrad oder Bahn? Auf drei zeigen alle gleichzeitig. Die Minderheit trinkt 2 Schlucke.",
-      "en": "Vote: bike or train? On three, everyone shows their choice. The minority drinks 2 sips.",
+      "de": "Abstimmung: Fahrrad oder Bahn? Auf drei: Daumen hoch für das Erste, Daumen runter für das Zweite. Die Minderheit trinkt 2 Schlucke.",
+      "en": "Vote: bike or train? On three: thumbs up for the first, thumbs down for the second. The minority drinks 2 sips.",
       "drunkLevel": 2,
       "deepness": 2,
       "drink": true,
@@ -275,8 +275,8 @@
       "manual_approval": 0
     },
     {
-      "de": "Abstimmung: Ketchup oder Mayo? Auf drei zeigen alle gleichzeitig. Die Minderheit trinkt 3 Schlucke.",
-      "en": "Vote: ketchup or mayo? On three, everyone shows their choice. The minority drinks 3 sips.",
+      "de": "Abstimmung: Ketchup oder Mayo? Auf drei: Daumen hoch für das Erste, Daumen runter für das Zweite. Die Minderheit trinkt 3 Schlucke.",
+      "en": "Vote: ketchup or mayo? On three: thumbs up for the first, thumbs down for the second. The minority drinks 3 sips.",
       "drunkLevel": 3,
       "deepness": 2,
       "drink": true,
@@ -284,8 +284,8 @@
       "manual_approval": 0
     },
     {
-      "de": "Abstimmung: Pommes rot-weiß oder pur? Auf drei zeigen alle gleichzeitig. Die Minderheit trinkt 2 Schlucke.",
-      "en": "Vote: chips with ketchup and mayo or plain? On three, everyone shows their choice. The minority drinks 2 sips.",
+      "de": "Abstimmung: Pommes rot-weiß oder pur? Auf drei: Daumen hoch für das Erste, Daumen runter für das Zweite. Die Minderheit trinkt 2 Schlucke.",
+      "en": "Vote: chips with ketchup and mayo or plain? On three: thumbs up for the first, thumbs down for the second. The minority drinks 2 sips.",
       "drunkLevel": 2,
       "deepness": 2,
       "drink": true,
@@ -293,8 +293,8 @@
       "manual_approval": 0
     },
     {
-      "de": "Abstimmung: Frühstück im Bett oder Brunch draußen? Auf drei zeigen alle gleichzeitig. Die Minderheit trinkt 2 Schlucke.",
-      "en": "Vote: breakfast in bed or brunch out? On three, everyone shows their choice. The minority drinks 2 sips.",
+      "de": "Abstimmung: Frühstück im Bett oder Brunch draußen? Auf drei: Daumen hoch für das Erste, Daumen runter für das Zweite. Die Minderheit trinkt 2 Schlucke.",
+      "en": "Vote: breakfast in bed or brunch out? On three: thumbs up for the first, thumbs down for the second. The minority drinks 2 sips.",
       "drunkLevel": 2,
       "deepness": 2,
       "drink": true,
@@ -302,8 +302,8 @@
       "manual_approval": 0
     },
     {
-      "de": "Abstimmung: Spontan verreisen oder alles durchplanen? Auf drei zeigen alle gleichzeitig. Die Minderheit trinkt 3 Schlucke.",
-      "en": "Vote: travel spontaneously or plan everything? On three, everyone shows their choice. The minority drinks 3 sips.",
+      "de": "Abstimmung: Spontan verreisen oder alles durchplanen? Auf drei: Daumen hoch für das Erste, Daumen runter für das Zweite. Die Minderheit trinkt 3 Schlucke.",
+      "en": "Vote: travel spontaneously or plan everything? On three: thumbs up for the first, thumbs down for the second. The minority drinks 3 sips.",
       "drunkLevel": 3,
       "deepness": 2,
       "drink": true,
@@ -311,8 +311,8 @@
       "manual_approval": 0
     },
     {
-      "de": "Abstimmung: Tanzen oder an der Bar stehen? Auf drei zeigen alle gleichzeitig. Die Minderheit trinkt 2 Schlucke.",
-      "en": "Vote: dance or stand at the bar? On three, everyone shows their choice. The minority drinks 2 sips.",
+      "de": "Abstimmung: Tanzen oder an der Bar stehen? Auf drei: Daumen hoch für das Erste, Daumen runter für das Zweite. Die Minderheit trinkt 2 Schlucke.",
+      "en": "Vote: dance or stand at the bar? On three: thumbs up for the first, thumbs down for the second. The minority drinks 2 sips.",
       "drunkLevel": 2,
       "deepness": 2,
       "drink": true,
@@ -320,8 +320,8 @@
       "manual_approval": 0
     },
     {
-      "de": "Abstimmung: Karaoke: Ballade oder Partyhit? Auf drei zeigen alle gleichzeitig. Die Minderheit trinkt 2 Schlucke.",
-      "en": "Vote: karaoke: ballad or party anthem? On three, everyone shows their choice. The minority drinks 2 sips.",
+      "de": "Abstimmung: Karaoke: Ballade oder Partyhit? Auf drei: Daumen hoch für das Erste, Daumen runter für das Zweite. Die Minderheit trinkt 2 Schlucke.",
+      "en": "Vote: karaoke: ballad or party anthem? On three: thumbs up for the first, thumbs down for the second. The minority drinks 2 sips.",
       "drunkLevel": 2,
       "deepness": 2,
       "drink": true,
@@ -329,8 +329,8 @@
       "manual_approval": 0
     },
     {
-      "de": "Abstimmung: Dusche morgens oder abends? Auf drei zeigen alle gleichzeitig. Die Minderheit trinkt 3 Schlucke.",
-      "en": "Vote: shower in the morning or at night? On three, everyone shows their choice. The minority drinks 3 sips.",
+      "de": "Abstimmung: Dusche morgens oder abends? Auf drei: Daumen hoch für das Erste, Daumen runter für das Zweite. Die Minderheit trinkt 3 Schlucke.",
+      "en": "Vote: shower in the morning or at night? On three: thumbs up for the first, thumbs down for the second. The minority drinks 3 sips.",
       "drunkLevel": 3,
       "deepness": 2,
       "drink": true,
@@ -338,8 +338,8 @@
       "manual_approval": 0
     },
     {
-      "de": "Abstimmung: Erster Kuss beim ersten Date: ja oder nein? Auf drei zeigen alle gleichzeitig. Die Minderheit trinkt 2 Schlucke.",
-      "en": "Vote: first kiss on the first date: yes or no? On three, everyone shows their choice. The minority drinks 2 sips.",
+      "de": "Abstimmung: Erster Kuss beim ersten Date: ja oder nein? Auf drei: Daumen hoch für das Erste, Daumen runter für das Zweite. Die Minderheit trinkt 2 Schlucke.",
+      "en": "Vote: first kiss on the first date: yes or no? On three: thumbs up for the first, thumbs down for the second. The minority drinks 2 sips.",
       "drunkLevel": 2,
       "deepness": 2,
       "drink": true,
@@ -347,8 +347,8 @@
       "manual_approval": 0
     },
     {
-      "de": "Abstimmung: Ex-Partner im Freundeskreis: geht oder geht nicht? Auf drei zeigen alle gleichzeitig. Die Minderheit trinkt 2 Schlucke.",
-      "en": "Vote: an ex in the friend group: fine or not fine? On three, everyone shows their choice. The minority drinks 2 sips.",
+      "de": "Abstimmung: Ex-Partner im Freundeskreis: geht oder geht nicht? Auf drei: Daumen hoch für das Erste, Daumen runter für das Zweite. Die Minderheit trinkt 2 Schlucke.",
+      "en": "Vote: an ex in the friend group: fine or not fine? On three: thumbs up for the first, thumbs down for the second. The minority drinks 2 sips.",
       "drunkLevel": 2,
       "deepness": 2,
       "drink": true,
@@ -356,8 +356,8 @@
       "manual_approval": 0
     },
     {
-      "de": "Abstimmung: Handy beim Essen auf dem Tisch: okay oder nicht okay? Auf drei zeigen alle gleichzeitig. Die Minderheit trinkt 3 Schlucke.",
-      "en": "Vote: phone on the table at dinner: okay or not? On three, everyone shows their choice. The minority drinks 3 sips.",
+      "de": "Abstimmung: Handy beim Essen auf dem Tisch: okay oder nicht okay? Auf drei: Daumen hoch für das Erste, Daumen runter für das Zweite. Die Minderheit trinkt 3 Schlucke.",
+      "en": "Vote: phone on the table at dinner: okay or not? On three: thumbs up for the first, thumbs down for the second. The minority drinks 3 sips.",
       "drunkLevel": 3,
       "deepness": 2,
       "drink": true,
@@ -365,8 +365,8 @@
       "manual_approval": 0
     },
     {
-      "de": "Abstimmung: Socken im Bett: ja oder nein? Auf drei zeigen alle gleichzeitig. Die Minderheit trinkt 2 Schlucke.",
-      "en": "Vote: socks in bed: yes or no? On three, everyone shows their choice. The minority drinks 2 sips.",
+      "de": "Abstimmung: Socken im Bett: ja oder nein? Auf drei: Daumen hoch für das Erste, Daumen runter für das Zweite. Die Minderheit trinkt 2 Schlucke.",
+      "en": "Vote: socks in bed: yes or no? On three: thumbs up for the first, thumbs down for the second. The minority drinks 2 sips.",
       "drunkLevel": 2,
       "deepness": 2,
       "drink": true,
@@ -374,8 +374,8 @@
       "manual_approval": 0
     },
     {
-      "de": "Abstimmung: Ananas auf Pizza: ja oder nein? Auf drei zeigen alle gleichzeitig. Die Minderheit trinkt 2 Schlucke.",
-      "en": "Vote: pineapple on pizza: yes or no? On three, everyone shows their choice. The minority drinks 2 sips.",
+      "de": "Abstimmung: Ananas auf Pizza: ja oder nein? Auf drei: Daumen hoch für das Erste, Daumen runter für das Zweite. Die Minderheit trinkt 2 Schlucke.",
+      "en": "Vote: pineapple on pizza: yes or no? On three: thumbs up for the first, thumbs down for the second. The minority drinks 2 sips.",
       "drunkLevel": 2,
       "deepness": 2,
       "drink": true,
@@ -383,8 +383,8 @@
       "manual_approval": 0
     },
     {
-      "de": "Abstimmung: Weihnachten bei der Familie oder mit Freunden? Auf drei zeigen alle gleichzeitig. Die Minderheit trinkt 3 Schlucke.",
-      "en": "Vote: Christmas with family or with friends? On three, everyone shows their choice. The minority drinks 3 sips.",
+      "de": "Abstimmung: Weihnachten bei der Familie oder mit Freunden? Auf drei: Daumen hoch für das Erste, Daumen runter für das Zweite. Die Minderheit trinkt 3 Schlucke.",
+      "en": "Vote: Christmas with family or with friends? On three: thumbs up for the first, thumbs down for the second. The minority drinks 3 sips.",
       "drunkLevel": 3,
       "deepness": 2,
       "drink": true,
@@ -392,8 +392,8 @@
       "manual_approval": 0
     },
     {
-      "de": "Abstimmung: Geburtstag groß feiern oder still verbringen? Auf drei zeigen alle gleichzeitig. Die Minderheit trinkt 2 Schlucke.",
-      "en": "Vote: big birthday party or quiet birthday? On three, everyone shows their choice. The minority drinks 2 sips.",
+      "de": "Abstimmung: Geburtstag groß feiern oder still verbringen? Auf drei: Daumen hoch für das Erste, Daumen runter für das Zweite. Die Minderheit trinkt 2 Schlucke.",
+      "en": "Vote: big birthday party or quiet birthday? On three: thumbs up for the first, thumbs down for the second. The minority drinks 2 sips.",
       "drunkLevel": 2,
       "deepness": 2,
       "drink": true,
@@ -401,8 +401,8 @@
       "manual_approval": 0
     },
     {
-      "de": "Abstimmung: WG oder allein wohnen? Auf drei zeigen alle gleichzeitig. Die Minderheit trinkt 2 Schlucke.",
-      "en": "Vote: flatshare or living alone? On three, everyone shows their choice. The minority drinks 2 sips.",
+      "de": "Abstimmung: WG oder allein wohnen? Auf drei: Daumen hoch für das Erste, Daumen runter für das Zweite. Die Minderheit trinkt 2 Schlucke.",
+      "en": "Vote: flatshare or living alone? On three: thumbs up for the first, thumbs down for the second. The minority drinks 2 sips.",
       "drunkLevel": 2,
       "deepness": 2,
       "drink": true,
@@ -410,8 +410,8 @@
       "manual_approval": 0
     },
     {
-      "de": "Abstimmung: Hausarbeit: Spülen oder Bad putzen? Auf drei zeigen alle gleichzeitig. Die Minderheit trinkt 3 Schlucke.",
-      "en": "Vote: chores: washing up or cleaning the bathroom? On three, everyone shows their choice. The minority drinks 3 sips.",
+      "de": "Abstimmung: Hausarbeit: Spülen oder Bad putzen? Auf drei: Daumen hoch für das Erste, Daumen runter für das Zweite. Die Minderheit trinkt 3 Schlucke.",
+      "en": "Vote: chores: washing up or cleaning the bathroom? On three: thumbs up for the first, thumbs down for the second. The minority drinks 3 sips.",
       "drunkLevel": 3,
       "deepness": 2,
       "drink": true,
@@ -419,8 +419,8 @@
       "manual_approval": 0
     },
     {
-      "de": "Abstimmung: Rotwein oder Weißwein? Auf drei zeigen alle gleichzeitig. Die Minderheit trinkt 2 Schlucke.",
-      "en": "Vote: red wine or white wine? On three, everyone shows their choice. The minority drinks 2 sips.",
+      "de": "Abstimmung: Rotwein oder Weißwein? Auf drei: Daumen hoch für das Erste, Daumen runter für das Zweite. Die Minderheit trinkt 2 Schlucke.",
+      "en": "Vote: red wine or white wine? On three: thumbs up for the first, thumbs down for the second. The minority drinks 2 sips.",
       "drunkLevel": 2,
       "deepness": 2,
       "drink": true,
@@ -428,8 +428,8 @@
       "manual_approval": 0
     },
     {
-      "de": "Abstimmung: Gin Tonic oder Aperol? Auf drei zeigen alle gleichzeitig. Die Minderheit trinkt 2 Schlucke.",
-      "en": "Vote: gin and tonic or spritz? On three, everyone shows their choice. The minority drinks 2 sips.",
+      "de": "Abstimmung: Gin Tonic oder Aperol? Auf drei: Daumen hoch für das Erste, Daumen runter für das Zweite. Die Minderheit trinkt 2 Schlucke.",
+      "en": "Vote: gin and tonic or spritz? On three: thumbs up for the first, thumbs down for the second. The minority drinks 2 sips.",
       "drunkLevel": 2,
       "deepness": 2,
       "drink": true,
@@ -437,8 +437,8 @@
       "manual_approval": 0
     },
     {
-      "de": "Abstimmung: Schnaps nach dem Essen: ja oder nein? Auf drei zeigen alle gleichzeitig. Die Minderheit trinkt 3 Schlucke.",
-      "en": "Vote: schnapps after dinner: yes or no? On three, everyone shows their choice. The minority drinks 3 sips.",
+      "de": "Abstimmung: Schnaps nach dem Essen: ja oder nein? Auf drei: Daumen hoch für das Erste, Daumen runter für das Zweite. Die Minderheit trinkt 3 Schlucke.",
+      "en": "Vote: schnapps after dinner: yes or no? On three: thumbs up for the first, thumbs down for the second. The minority drinks 3 sips.",
       "drunkLevel": 3,
       "deepness": 2,
       "drink": true,
@@ -446,8 +446,8 @@
       "manual_approval": 0
     },
     {
-      "de": "Abstimmung: Die Rechnung teilen oder abwechselnd zahlen? Auf drei zeigen alle gleichzeitig. Die Minderheit trinkt 2 Schlucke.",
-      "en": "Vote: split the bill or take turns paying? On three, everyone shows their choice. The minority drinks 2 sips.",
+      "de": "Abstimmung: Die Rechnung teilen oder abwechselnd zahlen? Auf drei: Daumen hoch für das Erste, Daumen runter für das Zweite. Die Minderheit trinkt 2 Schlucke.",
+      "en": "Vote: split the bill or take turns paying? On three: thumbs up for the first, thumbs down for the second. The minority drinks 2 sips.",
       "drunkLevel": 2,
       "deepness": 2,
       "drink": true,
@@ -455,8 +455,8 @@
       "manual_approval": 0
     },
     {
-      "de": "Abstimmung: Liebe auf den ersten Blick: gibt es oder gibt es nicht? Auf drei zeigen alle gleichzeitig. Die Minderheit trinkt 2 Schlucke.",
-      "en": "Vote: love at first sight: real or not? On three, everyone shows their choice. The minority drinks 2 sips.",
+      "de": "Abstimmung: Liebe auf den ersten Blick: gibt es oder gibt es nicht? Auf drei: Daumen hoch für das Erste, Daumen runter für das Zweite. Die Minderheit trinkt 2 Schlucke.",
+      "en": "Vote: love at first sight: real or not? On three: thumbs up for the first, thumbs down for the second. The minority drinks 2 sips.",
       "drunkLevel": 2,
       "deepness": 2,
       "drink": true,
@@ -464,8 +464,8 @@
       "manual_approval": 0
     },
     {
-      "de": "Abstimmung: Lieber zehn Minuten Ruhm oder zehn Jahre Ruhe? Auf drei zeigen alle gleichzeitig. Die Minderheit trinkt 3 Schlucke.",
-      "en": "Vote: ten minutes of fame or ten years of peace? On three, everyone shows their choice. The minority drinks 3 sips.",
+      "de": "Abstimmung: Lieber zehn Minuten Ruhm oder zehn Jahre Ruhe? Auf drei: Daumen hoch für das Erste, Daumen runter für das Zweite. Die Minderheit trinkt 3 Schlucke.",
+      "en": "Vote: ten minutes of fame or ten years of peace? On three: thumbs up for the first, thumbs down for the second. The minority drinks 3 sips.",
       "drunkLevel": 3,
       "deepness": 2,
       "drink": true,
@@ -473,8 +473,8 @@
       "manual_approval": 0
     },
     {
-      "de": "Abstimmung: Immer die Wahrheit hören oder manchmal geschont werden? Auf drei zeigen alle gleichzeitig. Die Minderheit trinkt 2 Schlucke.",
-      "en": "Vote: always hear the truth or be spared sometimes? On three, everyone shows their choice. The minority drinks 2 sips.",
+      "de": "Abstimmung: Immer die Wahrheit hören oder manchmal geschont werden? Auf drei: Daumen hoch für das Erste, Daumen runter für das Zweite. Die Minderheit trinkt 2 Schlucke.",
+      "en": "Vote: always hear the truth or be spared sometimes? On three: thumbs up for the first, thumbs down for the second. The minority drinks 2 sips.",
       "drunkLevel": 2,
       "deepness": 2,
       "drink": true,
@@ -482,8 +482,8 @@
       "manual_approval": 0
     },
     {
-      "de": "Abstimmung: Drei Monate Weltreise oder ein Haus mit Garten? Auf drei zeigen alle gleichzeitig. Die Minderheit trinkt 2 Schlucke.",
-      "en": "Vote: three months travelling or a house with a garden? On three, everyone shows their choice. The minority drinks 2 sips.",
+      "de": "Abstimmung: Drei Monate Weltreise oder ein Haus mit Garten? Auf drei: Daumen hoch für das Erste, Daumen runter für das Zweite. Die Minderheit trinkt 2 Schlucke.",
+      "en": "Vote: three months travelling or a house with a garden? On three: thumbs up for the first, thumbs down for the second. The minority drinks 2 sips.",
       "drunkLevel": 2,
       "deepness": 2,
       "drink": true,
@@ -491,8 +491,8 @@
       "manual_approval": 0
     },
     {
-      "de": "Abstimmung: Mit 80 Fallschirmspringen oder mit 80 Marathon? Auf drei zeigen alle gleichzeitig. Die Minderheit trinkt 3 Schlucke.",
-      "en": "Vote: skydiving at 80 or a marathon at 80? On three, everyone shows their choice. The minority drinks 3 sips.",
+      "de": "Abstimmung: Mit 80 Fallschirmspringen oder mit 80 Marathon? Auf drei: Daumen hoch für das Erste, Daumen runter für das Zweite. Die Minderheit trinkt 3 Schlucke.",
+      "en": "Vote: skydiving at 80 or a marathon at 80? On three: thumbs up for the first, thumbs down for the second. The minority drinks 3 sips.",
       "drunkLevel": 3,
       "deepness": 2,
       "drink": true,
@@ -500,8 +500,8 @@
       "manual_approval": 0
     },
     {
-      "de": "Abstimmung: Das letzte Stück Kuchen nehmen oder anbieten? Auf drei zeigen alle gleichzeitig. Die Minderheit trinkt 2 Schlucke.",
-      "en": "Vote: take the last slice of cake or offer it? On three, everyone shows their choice. The minority drinks 2 sips.",
+      "de": "Abstimmung: Das letzte Stück Kuchen nehmen oder anbieten? Auf drei: Daumen hoch für das Erste, Daumen runter für das Zweite. Die Minderheit trinkt 2 Schlucke.",
+      "en": "Vote: take the last slice of cake or offer it? On three: thumbs up for the first, thumbs down for the second. The minority drinks 2 sips.",
       "drunkLevel": 2,
       "deepness": 2,
       "drink": true,
@@ -509,8 +509,8 @@
       "manual_approval": 0
     },
     {
-      "de": "Abstimmung: Film im Original oder synchronisiert? Auf drei zeigen alle gleichzeitig. Die Minderheit trinkt 2 Schlucke.",
-      "en": "Vote: films in the original language or dubbed? On three, everyone shows their choice. The minority drinks 2 sips.",
+      "de": "Abstimmung: Film im Original oder synchronisiert? Auf drei: Daumen hoch für das Erste, Daumen runter für das Zweite. Die Minderheit trinkt 2 Schlucke.",
+      "en": "Vote: films in the original language or dubbed? On three: thumbs up for the first, thumbs down for the second. The minority drinks 2 sips.",
       "drunkLevel": 2,
       "deepness": 2,
       "drink": true,
@@ -518,8 +518,8 @@
       "manual_approval": 0
     },
     {
-      "de": "Abstimmung: Krimi oder Komödie? Auf drei zeigen alle gleichzeitig. Die Minderheit trinkt 3 Schlucke.",
-      "en": "Vote: crime or comedy? On three, everyone shows their choice. The minority drinks 3 sips.",
+      "de": "Abstimmung: Krimi oder Komödie? Auf drei: Daumen hoch für das Erste, Daumen runter für das Zweite. Die Minderheit trinkt 3 Schlucke.",
+      "en": "Vote: crime or comedy? On three: thumbs up for the first, thumbs down for the second. The minority drinks 3 sips.",
       "drunkLevel": 3,
       "deepness": 2,
       "drink": true,
@@ -527,8 +527,8 @@
       "manual_approval": 0
     },
     {
-      "de": "Abstimmung: Vinyl oder Streaming? Auf drei zeigen alle gleichzeitig. Die Minderheit trinkt 2 Schlucke.",
-      "en": "Vote: vinyl or streaming? On three, everyone shows their choice. The minority drinks 2 sips.",
+      "de": "Abstimmung: Vinyl oder Streaming? Auf drei: Daumen hoch für das Erste, Daumen runter für das Zweite. Die Minderheit trinkt 2 Schlucke.",
+      "en": "Vote: vinyl or streaming? On three: thumbs up for the first, thumbs down for the second. The minority drinks 2 sips.",
       "drunkLevel": 2,
       "deepness": 2,
       "drink": true,
@@ -536,8 +536,8 @@
       "manual_approval": 0
     },
     {
-      "de": "Abstimmung: Taxi oder Nachtbus? Auf drei zeigen alle gleichzeitig. Die Minderheit trinkt 2 Schlucke.",
-      "en": "Vote: taxi or night bus? On three, everyone shows their choice. The minority drinks 2 sips.",
+      "de": "Abstimmung: Taxi oder Nachtbus? Auf drei: Daumen hoch für das Erste, Daumen runter für das Zweite. Die Minderheit trinkt 2 Schlucke.",
+      "en": "Vote: taxi or night bus? On three: thumbs up for the first, thumbs down for the second. The minority drinks 2 sips.",
       "drunkLevel": 2,
       "deepness": 2,
       "drink": true,
@@ -545,8 +545,8 @@
       "manual_approval": 0
     },
     {
-      "de": "Abstimmung: Ausschlafen oder den Tag nutzen? Auf drei zeigen alle gleichzeitig. Die Minderheit trinkt 3 Schlucke.",
-      "en": "Vote: sleep in or make the most of the day? On three, everyone shows their choice. The minority drinks 3 sips.",
+      "de": "Abstimmung: Ausschlafen oder den Tag nutzen? Auf drei: Daumen hoch für das Erste, Daumen runter für das Zweite. Die Minderheit trinkt 3 Schlucke.",
+      "en": "Vote: sleep in or make the most of the day? On three: thumbs up for the first, thumbs down for the second. The minority drinks 3 sips.",
       "drunkLevel": 3,
       "deepness": 2,
       "drink": true,
@@ -554,8 +554,8 @@
       "manual_approval": 0
     },
     {
-      "de": "Abstimmung: Kater: Fettiges Frühstück oder gar nichts? Auf drei zeigen alle gleichzeitig. Die Minderheit trinkt 2 Schlucke.",
-      "en": "Vote: hangover: greasy breakfast or nothing? On three, everyone shows their choice. The minority drinks 2 sips.",
+      "de": "Abstimmung: Kater: Fettiges Frühstück oder gar nichts? Auf drei: Daumen hoch für das Erste, Daumen runter für das Zweite. Die Minderheit trinkt 2 Schlucke.",
+      "en": "Vote: hangover: greasy breakfast or nothing? On three: thumbs up for the first, thumbs down for the second. The minority drinks 2 sips.",
       "drunkLevel": 2,
       "deepness": 2,
       "drink": true,
@@ -563,8 +563,8 @@
       "manual_approval": 0
     },
     {
-      "de": "Abstimmung: Hochzeit ohne Handy oder mit allen Fotos? Auf drei zeigen alle gleichzeitig. Die Minderheit trinkt 2 Schlucke.",
-      "en": "Vote: a phone-free wedding or every photo allowed? On three, everyone shows their choice. The minority drinks 2 sips.",
+      "de": "Abstimmung: Hochzeit ohne Handy oder mit allen Fotos? Auf drei: Daumen hoch für das Erste, Daumen runter für das Zweite. Die Minderheit trinkt 2 Schlucke.",
+      "en": "Vote: a phone-free wedding or every photo allowed? On three: thumbs up for the first, thumbs down for the second. The minority drinks 2 sips.",
       "drunkLevel": 2,
       "deepness": 2,
       "drink": true,
@@ -572,8 +572,8 @@
       "manual_approval": 0
     },
     {
-      "de": "Abstimmung: Am Wochenende arbeiten für doppeltes Gehalt: ja oder nein? Auf drei zeigen alle gleichzeitig. Die Minderheit trinkt 3 Schlucke.",
-      "en": "Vote: work weekends for double pay: yes or no? On three, everyone shows their choice. The minority drinks 3 sips.",
+      "de": "Abstimmung: Am Wochenende arbeiten für doppeltes Gehalt: ja oder nein? Auf drei: Daumen hoch für das Erste, Daumen runter für das Zweite. Die Minderheit trinkt 3 Schlucke.",
+      "en": "Vote: work weekends for double pay: yes or no? On three: thumbs up for the first, thumbs down for the second. The minority drinks 3 sips.",
       "drunkLevel": 3,
       "deepness": 2,
       "drink": true,
@@ -581,8 +581,8 @@
       "manual_approval": 0
     },
     {
-      "de": "Abstimmung: Bücher: Papier oder E-Reader? Auf drei zeigen alle gleichzeitig. Die Minderheit trinkt 2 Schlucke.",
-      "en": "Vote: books: paper or e-reader? On three, everyone shows their choice. The minority drinks 2 sips.",
+      "de": "Abstimmung: Bücher: Papier oder E-Reader? Auf drei: Daumen hoch für das Erste, Daumen runter für das Zweite. Die Minderheit trinkt 2 Schlucke.",
+      "en": "Vote: books: paper or e-reader? On three: thumbs up for the first, thumbs down for the second. The minority drinks 2 sips.",
       "drunkLevel": 2,
       "deepness": 2,
       "drink": true,
@@ -590,8 +590,8 @@
       "manual_approval": 0
     },
     {
-      "de": "Abstimmung: Sauna: nackt oder lieber nicht? Auf drei zeigen alle gleichzeitig. Die Minderheit trinkt 2 Schlucke.",
-      "en": "Vote: sauna: naked or rather not? On three, everyone shows their choice. The minority drinks 2 sips.",
+      "de": "Abstimmung: Sauna: nackt oder lieber nicht? Auf drei: Daumen hoch für das Erste, Daumen runter für das Zweite. Die Minderheit trinkt 2 Schlucke.",
+      "en": "Vote: sauna: naked or rather not? On three: thumbs up for the first, thumbs down for the second. The minority drinks 2 sips.",
       "drunkLevel": 2,
       "deepness": 2,
       "drink": true,
@@ -599,8 +599,8 @@
       "manual_approval": 0
     },
     {
-      "de": "Abstimmung: Zelten im Regen oder Hotel ohne Fenster? Auf drei zeigen alle gleichzeitig. Die Minderheit trinkt 3 Schlucke.",
-      "en": "Vote: camping in the rain or a hotel room with no window? On three, everyone shows their choice. The minority drinks 3 sips.",
+      "de": "Abstimmung: Zelten im Regen oder Hotel ohne Fenster? Auf drei: Daumen hoch für das Erste, Daumen runter für das Zweite. Die Minderheit trinkt 3 Schlucke.",
+      "en": "Vote: camping in the rain or a hotel room with no window? On three: thumbs up for the first, thumbs down for the second. The minority drinks 3 sips.",
       "drunkLevel": 3,
       "deepness": 2,
       "drink": true,
@@ -608,8 +608,8 @@
       "manual_approval": 0
     },
     {
-      "de": "Abstimmung: Mit der Ex befreundet bleiben: geht oder geht nicht? Auf drei zeigen alle gleichzeitig. Die Minderheit trinkt 2 Schlucke.",
-      "en": "Vote: staying friends with an ex: possible or not? On three, everyone shows their choice. The minority drinks 2 sips.",
+      "de": "Abstimmung: Mit der Ex befreundet bleiben: geht oder geht nicht? Auf drei: Daumen hoch für das Erste, Daumen runter für das Zweite. Die Minderheit trinkt 2 Schlucke.",
+      "en": "Vote: staying friends with an ex: possible or not? On three: thumbs up for the first, thumbs down for the second. The minority drinks 2 sips.",
       "drunkLevel": 2,
       "deepness": 2,
       "drink": true,
@@ -617,8 +617,8 @@
       "manual_approval": 0
     },
     {
-      "de": "Abstimmung: Erst Vorspeise oder gleich Dessert? Auf drei zeigen alle gleichzeitig. Die Minderheit trinkt 2 Schlucke.",
-      "en": "Vote: starter first or straight to dessert? On three, everyone shows their choice. The minority drinks 2 sips.",
+      "de": "Abstimmung: Erst Vorspeise oder gleich Dessert? Auf drei: Daumen hoch für das Erste, Daumen runter für das Zweite. Die Minderheit trinkt 2 Schlucke.",
+      "en": "Vote: starter first or straight to dessert? On three: thumbs up for the first, thumbs down for the second. The minority drinks 2 sips.",
       "drunkLevel": 2,
       "deepness": 2,
       "drink": true,
@@ -626,8 +626,8 @@
       "manual_approval": 0
     },
     {
-      "de": "Abstimmung: Lieber Superkraft fliegen oder teleportieren? Auf drei zeigen alle gleichzeitig. Die Minderheit trinkt 3 Schlucke.",
-      "en": "Vote: superpower: flying or teleporting? On three, everyone shows their choice. The minority drinks 3 sips.",
+      "de": "Abstimmung: Lieber Superkraft fliegen oder teleportieren? Auf drei: Daumen hoch für das Erste, Daumen runter für das Zweite. Die Minderheit trinkt 3 Schlucke.",
+      "en": "Vote: superpower: flying or teleporting? On three: thumbs up for the first, thumbs down for the second. The minority drinks 3 sips.",
       "drunkLevel": 3,
       "deepness": 2,
       "drink": true,

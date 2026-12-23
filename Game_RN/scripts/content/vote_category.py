@@ -135,8 +135,8 @@ def votes():
     out = []
     for i, (de, en) in enumerate(VOTES):
         n = 2 if i % 3 else 3
-        out.append({"de": f"Abstimmung: {de}? Auf drei zeigen alle gleichzeitig. Die Minderheit trinkt {n} Schlucke.",
-                    "en": f"Vote: {en}? On three, everyone shows their choice. The minority drinks {n} sips.",
+        out.append({"de": f"Abstimmung: {de}? Auf drei: Daumen hoch für das Erste, Daumen runter für das Zweite. Die Minderheit trinkt {n} Schlucke.",
+                    "en": f"Vote: {en}? On three: thumbs up for the first, thumbs down for the second. The minority drinks {n} sips.",
                     "drunkLevel": 3 if n == 3 else 2, "deepness": 2, "drink": True, "drinking": True, "manual_approval": 0})
     return out
 
@@ -144,8 +144,8 @@ def votes():
 def cats():
     out = []
     for de, en, lvl in CATS:
-        out.append({"de": f"Kategorie: {de}. Reihum nennt jede Person etwas. Wer stockt oder etwas wiederholt, {DRINK_DE[lvl]}.",
-                    "en": f"Category: {en}. Go round, everyone names one. Whoever hesitates or repeats {DRINK_EN[lvl]}.",
+        out.append({"de": f"Kategorie: Nennt reihum {de}. Wer stockt oder etwas wiederholt, {DRINK_DE[lvl]}.",
+                    "en": f"Category: Take turns naming {en}. Whoever hesitates or repeats {DRINK_EN[lvl]}.",
                     "drunkLevel": 2 + lvl, "deepness": 1, "drink": True, "drinking": True, "manual_approval": 0})
     return out
 
