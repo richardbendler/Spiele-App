@@ -75,7 +75,7 @@ const StartMenu = ({ navigation }) => {
       <View style={[styles.content, { paddingBottom: SAFE.bottom + 20 }]}>
         <Text style={styles.title}>{de ? 'Barspiele' : 'Bar Games'}</Text>
         <Text style={styles.subtitle}>
-          {de ? 'Zwölf Spiele für eure Runde. Ein Handy reicht, ohne Konto und ohne Werbung.' : 'Twelve games for your group. One phone is enough, no account, no ads.'}
+          {de ? 'Zwölf Spiele für eure Runde. Ein Handy reicht, kein Konto nötig, keine Werbung.' : 'Twelve games for your group. One phone is enough, no account needed, no ads.'}
         </Text>
 
         <TouchableOpacity onPress={() => navigation.navigate('MainMenu')} style={styles.primary} activeOpacity={0.88}>
@@ -91,9 +91,14 @@ const StartMenu = ({ navigation }) => {
             {de ? 'Ab 18. Trink verantwortungsvoll und kenn deine Grenzen. ' : '18+. Drink responsibly and know your limits. '}
             <Text style={styles.footerLink} onPress={() => Linking.openURL(LIMIT_URL)}>kenn-dein-limit.de</Text>
           </Text>
-          <TouchableOpacity onPress={() => Linking.openURL(STORE_URL)} activeOpacity={0.7} style={styles.rateRow}>
-            <Text style={styles.rateLabel}>{rateLabel(language)}</Text>
-          </TouchableOpacity>
+          <View style={styles.footerLinks}>
+            <TouchableOpacity onPress={() => Linking.openURL(STORE_URL)} activeOpacity={0.7} style={styles.rateRow}>
+              <Text style={styles.rateLabel}>{rateLabel(language)}</Text>
+            </TouchableOpacity>
+            <TouchableOpacity onPress={() => navigation.navigate('Account')} activeOpacity={0.7} style={styles.rateRow}>
+              <Text style={styles.rateLabel}>{de ? 'Pubology-Konto (freiwillig)' : 'Pubology account (optional)'}</Text>
+            </TouchableOpacity>
+          </View>
         </View>
       </View>
 
@@ -179,6 +184,7 @@ const styles = StyleSheet.create({
   langActive: { color: colors.onAccent, backgroundColor: colors.accent },
   footerText: { color: colors.faint, fontFamily: fonts.medium, fontSize: 12.5, lineHeight: 18 },
   footerLink: { color: colors.muted, textDecorationLine: 'underline' },
+  footerLinks: { flexDirection: 'row', flexWrap: 'wrap', justifyContent: 'space-between', gap: 8 },
   rateRow: { flexDirection: 'row', alignItems: 'center', gap: 6, alignSelf: 'flex-start', paddingVertical: 4 },
   rateLabel: { color: colors.muted, fontFamily: fonts.semibold, fontSize: 13 },
 

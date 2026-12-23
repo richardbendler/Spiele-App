@@ -7,6 +7,8 @@ import InfoText from './sublements/InfoText';
 import InfoHint from './sublements/InfoHint';
 import TutorialOverlay from './sublements/TutorialOverlay';
 import { useTranslation } from '../i18n';
+import { useNavigation, useIsFocused } from '@react-navigation/native';
+import { scheduleBackup, shouldShowAccountHint, dismissAccountHint } from '../utils/backup';
 
 // Grobe BAC-Schätzung nach der Widmark-Formel: Promille = (Alkoholmasse / (Körperwasseranteil * Körpergewicht)) - (Abbau über Zeit).
 // Nur ein Richtwert für die App, kein medizinisch verlässlicher Messwert.
@@ -53,6 +55,15 @@ const DrinkCounter = () => {
   const [statsVisible, setStatsVisible] = useState(false);
   const [manageExpanded, setManageExpanded] = useState(false);
   const [form, setForm] = useState({ name: '', abv: '5', volume: '500', icon: '' });
+  // Ohne Konto ab und zu daran erinnern, dass eine Sicherung möglich ist (nie Pflicht)
+  const navigation = useNavigation();
+  const focused = useIsFocused();
+  const [accountHint, setAccountHint] = useState(false);
+  const entryCount = (drinkLog || []).length;
+  useEffect(() => {
+    if (!focused) return;
+    shouldShowAccountHint(entryCount).then(setAccountHint).catch(() => {});
+  }, [focused, entryCount > 0]);
 
   // Load profile at start
   useEffect(() => {
@@ -83,6 +94,7 @@ const DrinkCounter = () => {
     setWeightInputText(String(safeWeight));
     await AsyncStorage.setItem('drinkCounter_userName', safeName);
     await AsyncStorage.setItem('drinkCounter_bodyWeightKg', String(safeWeight));
+    scheduleBackup();
     setProfileVisible(false);
   }, [userName, weightInputText]);
 
@@ -90,10 +102,12 @@ const DrinkCounter = () => {
   const persistCatalog = useCallback(async (catalog) => {
     setDrinkCatalog(catalog);
     try { await AsyncStorage.setItem('drinkCounter_catalog', JSON.stringify(catalog)); } catch {}
+    scheduleBackup();
   }, [setDrinkCatalog]);
   const persistLog = useCallback(async (log) => {
     setDrinkLog(log);
     try { await AsyncStorage.setItem('drinkCounter_log', JSON.stringify(log)); } catch {}
+    scheduleBackup();
   }, [setDrinkLog]);
 
   // Quick drinks: all visible
@@ -302,6 +316,26 @@ const DrinkCounter = () => {
             </View>
           </View>
         </View>
+
+        {accountHint && (
+          <View style={styles.accountHint}>
+            <Text style={styles.accountHintTitle}>{t('Deine Einträge sichern?', 'Back up your entries?')}</Text>
+            <Text style={styles.accountHintText}>
+              {t(
+                'Dein Getränkezähler liegt nur auf diesem Handy. Mit einem kostenlosen Pubology-Konto ist er gesichert, falls das Handy verloren geht. Freiwillig, du kannst auch ohne weitermachen.',
+                'Your drink counter only lives on this phone. A free Pubology account backs it up in case you lose your phone. Optional, you can carry on without one.'
+              )}
+            </Text>
+            <View style={styles.accountHintRow}>
+              <TouchableOpacity onPress={() => { dismissAccountHint(); setAccountHint(false); }} style={styles.accountHintLater}>
+                <Text style={styles.accountHintLaterLabel}>{t('Später', 'Later')}</Text>
+              </TouchableOpacity>
+              <TouchableOpacity onPress={() => { dismissAccountHint(); setAccountHint(false); navigation.navigate('Account'); }} style={styles.accountHintGo}>
+                <Text style={styles.accountHintGoLabel}>{t('Konto anlegen', 'Create account')}</Text>
+              </TouchableOpacity>
+            </View>
+          </View>
+        )}
 
         <View style={styles.bacCard}>
           <View style={styles.bacHeaderRow}>
@@ -536,6 +570,14 @@ const DrinkCounter = () => {
 };
 
 const styles = StyleSheet.create({
+  accountHint: { backgroundColor: '#1C3326', borderWidth: 1.5, borderColor: '#2F9158', borderRadius: 2, padding: 16, marginBottom: 14 },
+  accountHintTitle: { color: '#F3EEE3', fontFamily: 'BarlowCondensed_700Bold', fontSize: 20, textTransform: 'uppercase', letterSpacing: 0.6 },
+  accountHintText: { color: '#ABA497', fontFamily: 'Barlow_500Medium', fontSize: 14, lineHeight: 20, marginTop: 6 },
+  accountHintRow: { flexDirection: 'row', justifyContent: 'flex-end', gap: 10, marginTop: 12 },
+  accountHintLater: { paddingHorizontal: 14, paddingVertical: 10, borderRadius: 2, borderWidth: 1.5, borderColor: '#3A3732' },
+  accountHintLaterLabel: { color: '#F3EEE3', fontFamily: 'BarlowCondensed_700Bold', fontSize: 16, textTransform: 'uppercase', letterSpacing: 1 },
+  accountHintGo: { paddingHorizontal: 14, paddingVertical: 10, borderRadius: 2, backgroundColor: '#2F9158' },
+  accountHintGoLabel: { color: '#FFFFFF', fontFamily: 'BarlowCondensed_700Bold', fontSize: 16, textTransform: 'uppercase', letterSpacing: 1 },
   background: { flex: 1 },
   overlay: { ...StyleSheet.absoluteFillObject },
   scrollContent: { paddingHorizontal: 24, paddingTop: 84, paddingBottom: 120 },

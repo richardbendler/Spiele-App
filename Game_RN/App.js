@@ -21,6 +21,7 @@ import { ensureContentMemoryLoaded, orderBySeenPriority } from "./src/utils/cont
 
 //Import der Menus
 import StartMenu from "./src/menus/StartMenu";
+import Account from './src/menus/Account';
 import MainMenu from "./src/menus/MainMenu";
 import AddPlayer from "./src/menus/AddPlayer";
 import PreGameSettings from "./src/menus/PreGameSettings";
@@ -487,6 +488,7 @@ export default function App() {
           >
             <Stack.Screen name="StartMenu" component={StartMenu} options={{ cardStyle: {} }} />
             <Stack.Screen name="MainMenu" component={MainMenu} options={{ cardStyle: {} }} />
+            <Stack.Screen name="Account" component={Account} options={{ cardStyle: {} }} />
             <Stack.Screen name="AddPlayer" component={AddPlayer} options={{ cardStyle: {} }} />
             <Stack.Screen name="PreGameSettings" component={PreGameSettings} options={{ cardStyle: {} }} />
             <Stack.Screen name="PicoloGame" component={G.PicoloGame} initialParams={{ theOneData: approvedTheOnePrompts }} />

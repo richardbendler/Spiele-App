@@ -3,7 +3,7 @@
     "name": "PubologyGames",
     "slug": "Trinkspiel_RN",
     "scheme": "theone",
-    "version": "1.3.0",
+    "version": "1.4.0",
     "orientation": "portrait",
     "icon": "./assets/images/logo/pubology_games_icon.png",
     "userInterfaceStyle": "light",
@@ -46,6 +46,9 @@
         "projectId": "4d547569-94ac-4d42-9c81-ce22f29f0460"
       }
     },
-    "backgroundColor": "#171614"
+    "backgroundColor": "#171614",
+    "plugins": [
+      "expo-secure-store"
+    ]
   }
 }
