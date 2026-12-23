@@ -434,7 +434,7 @@ const ButternCard = ({
       {selectedBucket?.label ? (
         <Text style={styles.helperText}>{localize(selectedBucket.label, language)}</Text>
       ) : null}
-      <Text android_hyphenationFrequency="normal" style={styles.highlightText}>{topic || '—'}</Text>
+      <Text android_hyphenationFrequency="normal" style={styles.highlightText}>{topic || '-'}</Text>
       <Text style={styles.helperText}>
         {language === 'de'
           ? 'Zähl in 30 Sekunden so viele auf, wie du kannst. Die Runde zählt mit. Schaffst du zehn, verteilst du drei Schlucke. Sonst trinkst du einen.'

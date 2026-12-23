@@ -171,7 +171,7 @@ if __name__ == "__main__":
     save("competition", "Wettkampf für die ganze Runde. Neu am 23.12.2026",
          [item(f"Challenge: {de}", f"Challenge: {en}", l) for de, en, l in COMPETITION])
     save("quiz", "Quiz mit geprüften Antworten. Neu am 23.12.2026",
-         [item(f"Quiz: {cat} – {q} (Antwort: {a}) Wer falsch liegt, trinkt.", f"Quiz: {q} (Answer: {ae}) Wrong answers drink.", 2)
+         [item(f"Quiz: {q} (Antwort: {a}) Wer falsch liegt, trinkt.", f"Quiz: {q} (Answer: {ae}) Wrong answers drink.", 2)
           for cat, q, a, qe, ae in QUIZ])
     save("duel", "Duell zu zweit. Neu am 23.12.2026",
          [item(f"1v1: {de}", f"1v1: {en}", l) for de, en, l in DUEL])

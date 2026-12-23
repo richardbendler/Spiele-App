@@ -61,8 +61,8 @@ export const askForRatingIfEligible = async (language = 'de') => {
 
   const title = language === 'de' ? 'Dir gefällt die App?' : 'Enjoying the app?';
   const message = language === 'de'
-    ? `Bewerte uns im ${STORE_NAME} – das hilft uns sehr!`
-    : `Please rate us on the ${STORE_NAME} — it really helps!`;
+    ? `Bewerte uns im ${STORE_NAME}, das hilft uns sehr!`
+    : `Please rate us on the ${STORE_NAME}, it really helps!`;
 
   return new Promise((resolve) => {
     Alert.alert(

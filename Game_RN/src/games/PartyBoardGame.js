@@ -730,7 +730,7 @@ const PartyBoardGame = ({ navigation }) => {
           <ModalCard note={rollNote}>
             <Text style={styles.overlayTitle}>{copy.legend.entries.theOne.title}</Text>
             <Text style={styles.overlaySubtitle}>{playerName(p.playerIndex)}</Text>
-            <Text style={styles.overlayBody}>{promptText(p.entry, "—")}</Text>
+            <Text style={styles.overlayBody}>{promptText(p.entry, "-")}</Text>
             <Text style={styles.overlayFootnote}>{copy.events.theOneReward}</Text>
             <TouchableOpacity style={styles.overlayButton} onPress={resolveTheOne}>
               <Text style={styles.overlayButtonText}>{copy.events.done}</Text>
@@ -759,7 +759,7 @@ const PartyBoardGame = ({ navigation }) => {
           <ModalCard note={rollNote}>
             <Text style={styles.overlayTitle}>{p.kind === "truth" ? copy.events.truthOrDareTruth : copy.events.truthOrDareDare}</Text>
             <Text style={styles.overlaySubtitle}>{playerName(p.playerIndex)}</Text>
-            <Text style={styles.overlayBody}>{promptText(p.entry, "—")}</Text>
+            <Text style={styles.overlayBody}>{promptText(p.entry, "-")}</Text>
             <Text style={styles.overlayFootnote}>{copy.events.truthOrDareReward}</Text>
             <TouchableOpacity style={styles.overlayButton} onPress={resolveTruthOrDare}>
               <Text style={styles.overlayButtonText}>{copy.events.done}</Text>
@@ -771,7 +771,7 @@ const PartyBoardGame = ({ navigation }) => {
         return (
           <ModalCard note={rollNote}>
             <Text style={styles.overlayTitle}>{formatTemplate(copy.events.duelPrompt, { player: playerName(p.playerIndex), opponent: playerName(p.opponentIndex) })}</Text>
-            <Text style={styles.overlayBody}>{promptText(p.challenge, "—")}</Text>
+            <Text style={styles.overlayBody}>{promptText(p.challenge, "-")}</Text>
             <Text style={styles.overlayFootnote}>{formatTemplate(copy.events.duelReward, { opponent: playerName(p.opponentIndex) })}</Text>
             <Text style={[styles.overlayBody, { marginTop: 12 }]}>{copy.events.duelQuestion}</Text>
             <View style={styles.playerButtonWrap}>

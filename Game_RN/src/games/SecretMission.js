@@ -153,7 +153,7 @@ const SecretMission = () => {
           </TouchableOpacity>
         ) : (
           <TouchableOpacity onPress={onHide} style={[styles.button, styles.ghostButton]}>
-            <Text style={styles.ghostButtonText}>{de ? 'Gemerkt – verdecken und weitergeben' : 'Got it – hide and pass on'}</Text>
+            <Text style={styles.ghostButtonText}>{de ? 'Gemerkt, verdecken und weitergeben' : 'Got it, hide and pass on'}</Text>
           </TouchableOpacity>
         )}
       </View>

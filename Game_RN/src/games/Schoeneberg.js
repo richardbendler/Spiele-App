@@ -144,7 +144,7 @@ const Schoeneberg = () => {
       info:
         copy.rules ||
         (language === 'de'
-          ? 'Lege Karten links oder rechts an. Vor jedem Zug tippst du: höher, niedriger oder gleich im Vergleich zur Randkarte. Drei richtige in Folge – dann ist die nächste Person dran. Bei einem Fehler wird die komplette Reihe geleert; du trinkst so viele Schlucke wie Karten entfernt wurden. Danach wird eine neue Startkarte für die Reihe aufgedeckt.'
+          ? 'Lege Karten links oder rechts an. Vor jedem Zug tippst du: höher, niedriger oder gleich im Vergleich zur Randkarte. Drei richtige in Folge, dann ist die nächste Person dran. Bei einem Fehler wird die komplette Reihe geleert; du trinkst so viele Schlucke wie Karten entfernt wurden. Danach wird eine neue Startkarte für die Reihe aufgedeckt.'
           : "Place a card on the left or right. Before drawing, guess higher, lower, or equal compared to the edge card. Three correct guesses in a row and then it is the next player's turn. On a mistake, the whole row is cleared; drink as many sips as cards removed. Then a new start card is revealed for that row."),
       higher: language === 'de' ? 'Höher' : 'Higher',
       lower: language === 'de' ? 'Niedriger' : 'Lower',

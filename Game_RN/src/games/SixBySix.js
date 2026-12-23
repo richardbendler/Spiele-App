@@ -116,11 +116,11 @@ const SixBySixGame = () => {
     const cardLabel = `${formatRankLabel(cell.rank)} ${SUIT_SYMBOL[cell.suit]}`;
     const isRed = SUIT_COLOR[cell.suit] === 'red';
     const turnText = isRed
-      ? (language === 'en' ? 'Red — go again!' : 'Rot — du bist nochmal dran!')
-      : (language === 'en' ? 'Black — pass the phone on.' : 'Schwarz — gib weiter.');
+      ? (language === 'en' ? 'Red: go again!' : 'Rot: du bist nochmal dran!')
+      : (language === 'en' ? 'Black: pass the phone on.' : 'Schwarz: gib weiter.');
     const outcomeText = cell.type === 'drink'
       ? (language === 'en' ? `Drink! ${formatDrinkText(cell.value)}` : `Trinken! ${formatDrinkText(cell.value)}`)
-      : (language === 'en' ? 'Safe — nothing happens.' : 'Frei — nichts passiert.');
+      : (language === 'en' ? 'Safe: nothing happens.' : 'Frei: nichts passiert.');
     return { coord, cardLabel, outcomeText, turnText, isDrink: cell.type === 'drink' };
   };
 
@@ -142,8 +142,8 @@ const SixBySixGame = () => {
             <Text style={styles.title}>Six by Six</Text>
             <Text style={styles.miniRule}>
               {language === 'en'
-                ? 'Flip a card each turn — drink card? Drink up. Then: Red = go again, Black = pass on.'
-                : 'Deckt reihum eine Karte auf — Trinkkarte? Dann trinken. Danach: Rot = nochmal, Schwarz = weitergeben.'}
+                ? 'Flip a card each turn. Drink card? Drink up. Then: Red = go again, Black = pass on.'
+                : 'Deckt reihum eine Karte auf. Trinkkarte? Dann trinken. Danach: Rot = nochmal, Schwarz = weitergeben.'}
             </Text>
             <Text style={styles.subtitle}>
               {language === 'en' ? `${revealedCount}/36 cards revealed` : `${revealedCount}/36 Karten aufgedeckt`}
@@ -218,7 +218,7 @@ const SixBySixGame = () => {
             { text: language === 'de' ? 'Tippt eine beliebige verdeckte Karte an.' : 'Tap any face-down card.', placement: 'top' },
             { text: language === 'de' ? 'Ein Hinweis unten zeigt, was passiert ist.' : 'A hint at the bottom shows what happened.', placement: 'bottom' },
             { text: language === 'de' ? 'Rot = nochmal dran, Schwarz = weitergeben.' : 'Red = go again, Black = pass the turn.', placement: 'bottom' },
-            { text: language === 'de' ? 'Viel Spaß und eskaliert nicht zu doll.' : "Have fun — and don't overdo it.", placement: 'bottom' },
+            { text: language === 'de' ? 'Viel Spaß und eskaliert nicht zu doll.' : "Have fun and don't overdo it.", placement: 'bottom' },
           ]}
           stepIndex={tutorialStep}
           onNext={() => setTutorialStep((s) => Math.min(3, s + 1))}

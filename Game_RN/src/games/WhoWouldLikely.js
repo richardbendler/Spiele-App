@@ -104,7 +104,7 @@ const WhoWouldLikelyGame = () => {
           steps={[
             { text: language === 'de' ? 'Hier steht die aktuelle Aussage. Laut vorlesen, dann gemeinsam zeigen.' : 'This is the current prompt. Read it aloud, then point.' , placement: 'top' },
             { text: language === 'de' ? 'Tippe hier für die nächste Karte.' : 'Tap here for the next card.', placement: 'bottom' },
-            { text: language === 'de' ? 'Viel Spaß und eskaliert nicht zu doll.' : 'Have fun — and don’t overdo it.', placement: 'bottom' },
+            { text: language === 'de' ? 'Viel Spaß und eskaliert nicht zu doll.' : 'Have fun and don’t overdo it.', placement: 'bottom' },
           ]}
           stepIndex={tutorialStep}
           onNext={() => setTutorialStep((s) => Math.min(2, s + 1))}

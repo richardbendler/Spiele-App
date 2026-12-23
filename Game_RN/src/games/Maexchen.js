@@ -66,17 +66,17 @@ const buildCopy = (language) => {
         },
         hidden: {
           headline: 'Trust or challenge?',
-          body: 'Announced: {{announced}}. Believe it and roll onward – or challenge and see the real dice.',
+          body: 'Announced: {{announced}}. Believe it and roll onward or challenge and see the real dice.',
         },
         revealed: {
           headline: 'Revealed!',
-          body: 'The real roll was {{combination}} — announced was {{announced}}.',
+          body: 'The real roll was {{combination}}, announced was {{announced}}.',
         },
       },
       buttons: {
         roll: 'Roll dice',
         hide: 'Cover & pass on',
-        trust: 'I believe you – I roll',
+        trust: 'I believe you, I roll',
         reveal: 'Challenge & reveal',
         restart: 'Start a new round',
       },
@@ -92,21 +92,21 @@ const buildCopy = (language) => {
         default: '',
       },
       pickerTitle: 'What do you announce?',
-      pickerHintFirst: 'This is the first call of the round — anything goes.',
+      pickerHintFirst: 'This is the first call of the round, anything goes.',
       pickerHintBeat: 'Must be higher than: {{value}}',
-      pickerHintForced: "Your real roll isn't high enough — you have to bluff.",
-      maxAnnounced: 'Mäxchen was announced — nothing can beat that. Challenge to see if it is true!',
+      pickerHintForced: "Your real roll isn't high enough. You have to bluff.",
+      maxAnnounced: 'Mäxchen was announced. Nothing can beat that. Challenge to see if it is true!',
       verdictHonest: 'Told the truth (or better)! Whoever doubted was wrong and drinks.',
       verdictBluff: 'Busted bluffing! The announcer drinks.',
       infoTitle: 'Mäxchen!',
       rules:
-        'Roll in turn while keeping the result to yourself. Pick an announcement from the list below the dice, cover the dice, and pass the phone on. Your announcement must beat the one you were told – either because you rolled higher or by bluffing.\n\nDice results are read as two-digit numbers with the higher digit first. Doubles beat normal numbers. The highest result is Mäxchen (2 and 1). If you challenge and the announcer lied, they drink; if they told the truth (or better), you drink instead.',
+        'Roll in turn while keeping the result to yourself. Pick an announcement from the list below the dice, cover the dice, and pass the phone on. Your announcement must beat the one you were told, either because you rolled higher or by bluffing.\n\nDice results are read as two-digit numbers with the higher digit first. Doubles beat normal numbers. The highest result is Mäxchen (2 and 1). If you challenge and the announcer lied, they drink; if they told the truth (or better), you drink instead.',
     };
   }
 
   return {
     title: 'Mäxchen',
-    tagline: 'Blufft, glaubt – und zweifelt, wenn ihr mutig seid.',
+    tagline: 'Blufft, glaubt und zweifelt, wenn ihr mutig seid.',
     phases: {
       ready: {
         headline: 'Bereit zum Würfeln',
@@ -118,17 +118,17 @@ const buildCopy = (language) => {
       },
       hidden: {
         headline: 'Glauben oder zweifeln?',
-        body: 'Angesagt: {{announced}}. Glaubst du es, würfle weiter – oder zweifle an und deck die echten Würfel auf.',
+        body: 'Angesagt: {{announced}}. Glaubst du es, würfle weiter oder zweifle an und deck die echten Würfel auf.',
       },
       revealed: {
         headline: 'Aufgedeckt!',
-        body: 'Es wurde tatsächlich {{combination}} gewürfelt – angesagt war {{announced}}.',
+        body: 'Es wurde tatsächlich {{combination}} gewürfelt, angesagt war {{announced}}.',
       },
     },
     buttons: {
       roll: 'Würfeln',
       hide: 'Verdecken & weitergeben',
-      trust: 'Ich glaube dir – ich würfle',
+      trust: 'Ich glaube dir, ich würfle',
       reveal: 'Anzweifeln & aufdecken',
       restart: 'Neue Runde starten',
     },
@@ -144,15 +144,15 @@ const buildCopy = (language) => {
       default: '',
     },
     pickerTitle: 'Was sagst du an?',
-    pickerHintFirst: 'Das ist die erste Ansage der Runde – alles ist erlaubt.',
+    pickerHintFirst: 'Das ist die erste Ansage der Runde, alles ist erlaubt.',
     pickerHintBeat: 'Muss höher sein als: {{value}}',
-    pickerHintForced: 'Dein echter Wurf reicht nicht – du musst bluffen.',
-    maxAnnounced: 'Mäxchen wurde angesagt – das kann niemand mehr toppen. Nur noch Anzweifeln möglich!',
+    pickerHintForced: 'Dein echter Wurf reicht nicht. Du musst bluffen.',
+    maxAnnounced: 'Mäxchen wurde angesagt. Das kann niemand mehr toppen. Nur noch Anzweifeln möglich!',
     verdictHonest: 'Ehrlich angesagt (oder sogar tiefgestapelt)! Die zweifelnde Person lag falsch und trinkt.',
     verdictBluff: 'Beim Bluffen erwischt! Die ansagende Person trinkt.',
     infoTitle: 'Mäxchen!',
     rules:
-      'Würfelt reihum so, dass nur ihr selbst das Ergebnis seht. Wählt aus der Liste unter den Würfeln eure Ansage, verdeckt die Würfel und gebt das Handy weiter. Eure Ansage muss die zuletzt gehörte übertreffen – entweder weil ihr wirklich höher liegt oder indem ihr blufft.\n\nWürfelergebnisse werden immer zur zweistelligen Zahl mit der höheren Ziffer vorne gelesen. Pasche schlagen normale Zahlen. Das höchste Ergebnis ist Mäxchen (2 und 1). Wird angezweifelt und die Ansage war gelogen, trinkt die ansagende Person. War sie ehrlich (oder untertrieben), trinkt die zweifelnde Person.',
+      'Würfelt reihum so, dass nur ihr selbst das Ergebnis seht. Wählt aus der Liste unter den Würfeln eure Ansage, verdeckt die Würfel und gebt das Handy weiter. Eure Ansage muss die zuletzt gehörte übertreffen, entweder weil ihr wirklich höher liegt oder indem ihr blufft.\n\nWürfelergebnisse werden immer zur zweistelligen Zahl mit der höheren Ziffer vorne gelesen. Pasche schlagen normale Zahlen. Das höchste Ergebnis ist Mäxchen (2 und 1). Wird angezweifelt und die Ansage war gelogen, trinkt die ansagende Person. War sie ehrlich (oder untertrieben), trinkt die zweifelnde Person.',
   };
 };
 

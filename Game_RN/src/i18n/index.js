@@ -125,7 +125,7 @@ const translations = {
           title: 'Top 10',
           parameters: 'Trinklevel: ★★☆☆☆ (2/5)\\nKennenlernen: ★★★☆☆ (3/5)',
           description:
-            'Sortiert euch nach abgefahrenen Kategorien – aber eine Person kennt die richtige Reihenfolge bereits.',
+            'Sortiert euch nach abgefahrenen Kategorien. Aber eine Person kennt die richtige Reihenfolge bereits.',
         },
         whoWould: {
           title: 'Wer würde am ehesten?',
@@ -148,7 +148,7 @@ const translations = {
           title: 'Activity',
           parameters: 'Trinklevel: ★☆☆☆☆ (1/5)\\nKennenlernen: ★★☆☆☆ (2/5)',
           description:
-            'Erklären, zeichnen, Pantomime – Activity für eure Runde, ganz ohne Kartenstapel.',
+            'Erklären, zeichnen, Pantomime: Activity für eure Runde, ganz ohne Kartenstapel.',
         },
         horseRace: {
           title: 'Pferderennen',
@@ -181,7 +181,7 @@ const translations = {
       initialPrompt: 'Handy in die Mitte legen und die Flasche drehen. Wischen oder einfach antippen.',
       infoHeader: 'Flaschendrehen!',
       rules:
-        'Legt das Handy in die Mitte des Tisches und setzt euch im Kreis drumherum. Wer dran ist, dreht die Flasche – wischen oder einfach antippen. Auf wen der Flaschenhals zeigt, macht die Aufgabe, die unten erscheint: Schlucke trinken, eine Wahrheitsfrage ehrlich beantworten oder eine Pflichtaufgabe erledigen. Wer kneift, trinkt zwei Schlucke. Danach dreht die Person, auf die die Flasche gezeigt hat.',
+        'Legt das Handy in die Mitte des Tisches und setzt euch im Kreis drumherum. Wer dran ist, dreht die Flasche, mit Wischen oder einfach Antippen. Auf wen der Flaschenhals zeigt, macht die Aufgabe, die unten erscheint: Schlucke trinken, eine Wahrheitsfrage ehrlich beantworten oder eine Pflichtaufgabe erledigen. Wer kneift, trinkt zwei Schlucke. Danach dreht die Person, auf die die Flasche gezeigt hat.',
       sipsLabel: 'Schlucke!',
       truthLabel: 'Wahrheit!',
       dareLabel: 'Pflicht!',
@@ -345,7 +345,7 @@ const translations = {
           title: 'Top 10',
           parameters: 'Drink level: ★☆☆☆☆ (1/5)\nGetting to know each other: ★★★☆☆ (3/5)',
           description:
-            'Line up according to outrageous categories – but one person already knows the right order.',
+            'Line up according to outrageous categories, but one person already knows the right order.',
         },
         whoWould: {
           title: 'Who Would Most Likely?',
@@ -363,7 +363,7 @@ const translations = {
           title: 'Activity',
           parameters: 'Drink level: ★☆☆☆☆ (1/5)\nGetting to know each other: ★★☆☆☆ (2/5)',
           description:
-            'Explain, draw, mime – Activity for your crew, no physical cards needed.',
+            'Explain, draw, mime: Activity for your crew, no physical cards needed.',
         },
         horseRace: {
           title: 'Horse Race',
@@ -401,7 +401,7 @@ const translations = {
       initialPrompt: 'Put the phone in the middle and spin the bottle. Swipe or just tap.',
       infoHeader: 'Spin the Bottle!',
       rules:
-        'Put the phone in the middle of the table and sit around it. Whoever is up spins the bottle – swipe or just tap. Whoever the neck points to does the task shown below: drink sips, answer a truth question honestly or complete a dare. Chickening out costs two sips. Then the person the bottle pointed to spins next.',
+        'Put the phone in the middle of the table and sit around it. Whoever is up spins the bottle by swiping or just tapping. Whoever the neck points to does the task shown below: drink sips, answer a truth question honestly or complete a dare. Chickening out costs two sips. Then the person the bottle pointed to spins next.',
       sipsLabel: 'Sips!',
       truthLabel: 'Truth!',
       dareLabel: 'Dare!',

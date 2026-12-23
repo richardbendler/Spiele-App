@@ -5,7 +5,7 @@
   "poolKey": "quiz",
   "items": [
     {
-      "de": "Quiz: Geografie – Welcher Fluss fließt durch Wien, Budapest und Belgrad? (Antwort: Donau) Wer falsch liegt, trinkt.",
+      "de": "Quiz: Welcher Fluss fließt durch Wien, Budapest und Belgrad? (Antwort: Donau) Wer falsch liegt, trinkt.",
       "en": "Quiz: Welcher Fluss fließt durch Wien, Budapest und Belgrad? (Answer: The Danube) Wrong answers drink.",
       "drunkLevel": 2,
       "deepness": 1,
@@ -14,7 +14,7 @@
       "manual_approval": 0
     },
     {
-      "de": "Quiz: Geografie – Was ist die Hauptstadt von Australien? (Antwort: Canberra) Wer falsch liegt, trinkt.",
+      "de": "Quiz: Was ist die Hauptstadt von Australien? (Antwort: Canberra) Wer falsch liegt, trinkt.",
       "en": "Quiz: Was ist die Hauptstadt von Australien? (Answer: Canberra) Wrong answers drink.",
       "drunkLevel": 2,
       "deepness": 1,
@@ -23,7 +23,7 @@
       "manual_approval": 0
     },
     {
-      "de": "Quiz: Geografie – Welches Land hat die meisten Zeitzonen, Überseegebiete eingerechnet? (Antwort: Frankreich) Wer falsch liegt, trinkt.",
+      "de": "Quiz: Welches Land hat die meisten Zeitzonen, Überseegebiete eingerechnet? (Antwort: Frankreich) Wer falsch liegt, trinkt.",
       "en": "Quiz: Welches Land hat die meisten Zeitzonen, Überseegebiete eingerechnet? (Answer: France) Wrong answers drink.",
       "drunkLevel": 2,
       "deepness": 1,
@@ -32,7 +32,7 @@
       "manual_approval": 0
     },
     {
-      "de": "Quiz: Geografie – Welcher ist der längste Fluss Deutschlands, gemessen am Lauf in Deutschland? (Antwort: Rhein) Wer falsch liegt, trinkt.",
+      "de": "Quiz: Welcher ist der längste Fluss Deutschlands, gemessen am Lauf in Deutschland? (Antwort: Rhein) Wer falsch liegt, trinkt.",
       "en": "Quiz: Welcher ist der längste Fluss Deutschlands, gemessen am Lauf in Deutschland? (Answer: The Rhine) Wrong answers drink.",
       "drunkLevel": 2,
       "deepness": 1,
@@ -41,7 +41,7 @@
       "manual_approval": 0
     },
     {
-      "de": "Quiz: Geografie – Was ist die Hauptstadt von Kanada? (Antwort: Ottawa) Wer falsch liegt, trinkt.",
+      "de": "Quiz: Was ist die Hauptstadt von Kanada? (Antwort: Ottawa) Wer falsch liegt, trinkt.",
       "en": "Quiz: Was ist die Hauptstadt von Kanada? (Answer: Ottawa) Wrong answers drink.",
       "drunkLevel": 2,
       "deepness": 1,
@@ -50,7 +50,7 @@
       "manual_approval": 0
     },
     {
-      "de": "Quiz: Geografie – In welchem Land liegt Timbuktu? (Antwort: Mali) Wer falsch liegt, trinkt.",
+      "de": "Quiz: In welchem Land liegt Timbuktu? (Antwort: Mali) Wer falsch liegt, trinkt.",
       "en": "Quiz: In welchem Land liegt Timbuktu? (Answer: Mali) Wrong answers drink.",
       "drunkLevel": 2,
       "deepness": 1,
@@ -59,7 +59,7 @@
       "manual_approval": 0
     },
     {
-      "de": "Quiz: Geografie – Wie heißt der höchste Berg Afrikas? (Antwort: Kilimandscharo) Wer falsch liegt, trinkt.",
+      "de": "Quiz: Wie heißt der höchste Berg Afrikas? (Antwort: Kilimandscharo) Wer falsch liegt, trinkt.",
       "en": "Quiz: Wie heißt der höchste Berg Afrikas? (Answer: Kilimanjaro) Wrong answers drink.",
       "drunkLevel": 2,
       "deepness": 1,
@@ -68,7 +68,7 @@
       "manual_approval": 0
     },
     {
-      "de": "Quiz: Geschichte – In welchem Jahr wurde die Bundesrepublik Deutschland gegründet? (Antwort: 1949) Wer falsch liegt, trinkt.",
+      "de": "Quiz: In welchem Jahr wurde die Bundesrepublik Deutschland gegründet? (Antwort: 1949) Wer falsch liegt, trinkt.",
       "en": "Quiz: In welchem Jahr wurde die Bundesrepublik Deutschland gegründet? (Answer: 1949) Wrong answers drink.",
       "drunkLevel": 2,
       "deepness": 1,
@@ -77,7 +77,7 @@
       "manual_approval": 0
     },
     {
-      "de": "Quiz: Geschichte – Wer war die erste Frau, die einen Nobelpreis bekam? (Antwort: Marie Curie) Wer falsch liegt, trinkt.",
+      "de": "Quiz: Wer war die erste Frau, die einen Nobelpreis bekam? (Antwort: Marie Curie) Wer falsch liegt, trinkt.",
       "en": "Quiz: Wer war die erste Frau, die einen Nobelpreis bekam? (Answer: Marie Curie) Wrong answers drink.",
       "drunkLevel": 2,
       "deepness": 1,
@@ -86,7 +86,7 @@
       "manual_approval": 0
     },
     {
-      "de": "Quiz: Geschichte – In welcher Stadt wurde Mozart geboren? (Antwort: Salzburg) Wer falsch liegt, trinkt.",
+      "de": "Quiz: In welcher Stadt wurde Mozart geboren? (Antwort: Salzburg) Wer falsch liegt, trinkt.",
       "en": "Quiz: In welcher Stadt wurde Mozart geboren? (Answer: Salzburg) Wrong answers drink.",
       "drunkLevel": 2,
       "deepness": 1,
@@ -95,7 +95,7 @@
       "manual_approval": 0
     },
     {
-      "de": "Quiz: Geschichte – In welchem Jahr sank die Titanic? (Antwort: 1912) Wer falsch liegt, trinkt.",
+      "de": "Quiz: In welchem Jahr sank die Titanic? (Antwort: 1912) Wer falsch liegt, trinkt.",
       "en": "Quiz: In welchem Jahr sank die Titanic? (Answer: 1912) Wrong answers drink.",
       "drunkLevel": 2,
       "deepness": 1,
@@ -104,7 +104,7 @@
       "manual_approval": 0
     },
     {
-      "de": "Quiz: Geschichte – Welches Land schenkte den USA die Freiheitsstatue? (Antwort: Frankreich) Wer falsch liegt, trinkt.",
+      "de": "Quiz: Welches Land schenkte den USA die Freiheitsstatue? (Antwort: Frankreich) Wer falsch liegt, trinkt.",
       "en": "Quiz: Welches Land schenkte den USA die Freiheitsstatue? (Answer: France) Wrong answers drink.",
       "drunkLevel": 2,
       "deepness": 1,
@@ -113,7 +113,7 @@
       "manual_approval": 0
     },
     {
-      "de": "Quiz: Geschichte – Wie hieß der erste Bundeskanzler der Bundesrepublik? (Antwort: Konrad Adenauer) Wer falsch liegt, trinkt.",
+      "de": "Quiz: Wie hieß der erste Bundeskanzler der Bundesrepublik? (Antwort: Konrad Adenauer) Wer falsch liegt, trinkt.",
       "en": "Quiz: Wie hieß der erste Bundeskanzler der Bundesrepublik? (Answer: Konrad Adenauer) Wrong answers drink.",
       "drunkLevel": 2,
       "deepness": 1,
@@ -122,7 +122,7 @@
       "manual_approval": 0
     },
     {
-      "de": "Quiz: Wissenschaft – Welches Element hat das chemische Symbol Au? (Antwort: Gold) Wer falsch liegt, trinkt.",
+      "de": "Quiz: Welches Element hat das chemische Symbol Au? (Antwort: Gold) Wer falsch liegt, trinkt.",
       "en": "Quiz: Welches Element hat das chemische Symbol Au? (Answer: Gold) Wrong answers drink.",
       "drunkLevel": 2,
       "deepness": 1,
@@ -131,7 +131,7 @@
       "manual_approval": 0
     },
     {
-      "de": "Quiz: Wissenschaft – Welcher Planet ist der Sonne am nächsten? (Antwort: Merkur) Wer falsch liegt, trinkt.",
+      "de": "Quiz: Welcher Planet ist der Sonne am nächsten? (Antwort: Merkur) Wer falsch liegt, trinkt.",
       "en": "Quiz: Welcher Planet ist der Sonne am nächsten? (Answer: Mercury) Wrong answers drink.",
       "drunkLevel": 2,
       "deepness": 1,
@@ -140,7 +140,7 @@
       "manual_approval": 0
     },
     {
-      "de": "Quiz: Wissenschaft – Welches ist das größte Organ des menschlichen Körpers? (Antwort: Die Haut) Wer falsch liegt, trinkt.",
+      "de": "Quiz: Welches ist das größte Organ des menschlichen Körpers? (Antwort: Die Haut) Wer falsch liegt, trinkt.",
       "en": "Quiz: Welches ist das größte Organ des menschlichen Körpers? (Answer: The skin) Wrong answers drink.",
       "drunkLevel": 2,
       "deepness": 1,
@@ -149,7 +149,7 @@
       "manual_approval": 0
     },
     {
-      "de": "Quiz: Wissenschaft – Welches Gas atmen Pflanzen bei der Photosynthese hauptsächlich ein? (Antwort: Kohlendioxid) Wer falsch liegt, trinkt.",
+      "de": "Quiz: Welches Gas atmen Pflanzen bei der Photosynthese hauptsächlich ein? (Antwort: Kohlendioxid) Wer falsch liegt, trinkt.",
       "en": "Quiz: Welches Gas atmen Pflanzen bei der Photosynthese hauptsächlich ein? (Answer: Carbon dioxide) Wrong answers drink.",
       "drunkLevel": 2,
       "deepness": 1,
@@ -158,7 +158,7 @@
       "manual_approval": 0
     },
     {
-      "de": "Quiz: Wissenschaft – Wie heißt der größte Mond des Saturn? (Antwort: Titan) Wer falsch liegt, trinkt.",
+      "de": "Quiz: Wie heißt der größte Mond des Saturn? (Antwort: Titan) Wer falsch liegt, trinkt.",
       "en": "Quiz: Wie heißt der größte Mond des Saturn? (Answer: Titan) Wrong answers drink.",
       "drunkLevel": 2,
       "deepness": 1,
@@ -167,7 +167,7 @@
       "manual_approval": 0
     },
     {
-      "de": "Quiz: Essen und Trinken – Aus welcher Pflanze wird Tequila gemacht? (Antwort: Agave) Wer falsch liegt, trinkt.",
+      "de": "Quiz: Aus welcher Pflanze wird Tequila gemacht? (Antwort: Agave) Wer falsch liegt, trinkt.",
       "en": "Quiz: Aus welcher Pflanze wird Tequila gemacht? (Answer: Agave) Wrong answers drink.",
       "drunkLevel": 2,
       "deepness": 1,
@@ -176,7 +176,7 @@
       "manual_approval": 0
     },
     {
-      "de": "Quiz: Essen und Trinken – Was ist die Grundzutat von Hummus? (Antwort: Kichererbsen) Wer falsch liegt, trinkt.",
+      "de": "Quiz: Was ist die Grundzutat von Hummus? (Antwort: Kichererbsen) Wer falsch liegt, trinkt.",
       "en": "Quiz: Was ist die Grundzutat von Hummus? (Answer: Chickpeas) Wrong answers drink.",
       "drunkLevel": 2,
       "deepness": 1,
@@ -185,7 +185,7 @@
       "manual_approval": 0
     },
     {
-      "de": "Quiz: Essen und Trinken – Welcher Käse gehört traditionell auf eine Pizza Margherita? (Antwort: Mozzarella) Wer falsch liegt, trinkt.",
+      "de": "Quiz: Welcher Käse gehört traditionell auf eine Pizza Margherita? (Antwort: Mozzarella) Wer falsch liegt, trinkt.",
       "en": "Quiz: Welcher Käse gehört traditionell auf eine Pizza Margherita? (Answer: Mozzarella) Wrong answers drink.",
       "drunkLevel": 2,
       "deepness": 1,
@@ -194,7 +194,7 @@
       "manual_approval": 0
     },
     {
-      "de": "Quiz: Essen und Trinken – Nach welcher Stadt ist das Pils benannt? (Antwort: Pilsen (Plzeň) in Tschechien) Wer falsch liegt, trinkt.",
+      "de": "Quiz: Nach welcher Stadt ist das Pils benannt? (Antwort: Pilsen (Plzeň) in Tschechien) Wer falsch liegt, trinkt.",
       "en": "Quiz: Nach welcher Stadt ist das Pils benannt? (Answer: Pilsen (Plzeň), Czech Republic) Wrong answers drink.",
       "drunkLevel": 2,
       "deepness": 1,
@@ -203,7 +203,7 @@
       "manual_approval": 0
     },
     {
-      "de": "Quiz: Essen und Trinken – Welche Spirituose ist die Basis für einen Mojito? (Antwort: Rum) Wer falsch liegt, trinkt.",
+      "de": "Quiz: Welche Spirituose ist die Basis für einen Mojito? (Antwort: Rum) Wer falsch liegt, trinkt.",
       "en": "Quiz: Welche Spirituose ist die Basis für einen Mojito? (Answer: Rum) Wrong answers drink.",
       "drunkLevel": 2,
       "deepness": 1,
@@ -212,7 +212,7 @@
       "manual_approval": 0
     },
     {
-      "de": "Quiz: Essen und Trinken – Aus welcher Frucht wird Calvados gebrannt? (Antwort: Äpfel) Wer falsch liegt, trinkt.",
+      "de": "Quiz: Aus welcher Frucht wird Calvados gebrannt? (Antwort: Äpfel) Wer falsch liegt, trinkt.",
       "en": "Quiz: Aus welcher Frucht wird Calvados gebrannt? (Answer: Apples) Wrong answers drink.",
       "drunkLevel": 2,
       "deepness": 1,
@@ -221,7 +221,7 @@
       "manual_approval": 0
     },
     {
-      "de": "Quiz: Musik – Wie hieß die Band von Freddie Mercury? (Antwort: Queen) Wer falsch liegt, trinkt.",
+      "de": "Quiz: Wie hieß die Band von Freddie Mercury? (Antwort: Queen) Wer falsch liegt, trinkt.",
       "en": "Quiz: Wie hieß die Band von Freddie Mercury? (Answer: Queen) Wrong answers drink.",
       "drunkLevel": 2,
       "deepness": 1,
@@ -230,7 +230,7 @@
       "manual_approval": 0
     },
     {
-      "de": "Quiz: Musik – Aus welchem Land kommt ABBA? (Antwort: Schweden) Wer falsch liegt, trinkt.",
+      "de": "Quiz: Aus welchem Land kommt ABBA? (Antwort: Schweden) Wer falsch liegt, trinkt.",
       "en": "Quiz: Aus welchem Land kommt ABBA? (Answer: Sweden) Wrong answers drink.",
       "drunkLevel": 2,
       "deepness": 1,
@@ -239,7 +239,7 @@
       "manual_approval": 0
     },
     {
-      "de": "Quiz: Musik – Wie viele Saiten hat eine normale Gitarre? (Antwort: Sechs) Wer falsch liegt, trinkt.",
+      "de": "Quiz: Wie viele Saiten hat eine normale Gitarre? (Antwort: Sechs) Wer falsch liegt, trinkt.",
       "en": "Quiz: Wie viele Saiten hat eine normale Gitarre? (Answer: Six) Wrong answers drink.",
       "drunkLevel": 2,
       "deepness": 1,
@@ -248,7 +248,7 @@
       "manual_approval": 0
     },
     {
-      "de": "Quiz: Musik – Welcher Komponist schrieb die „Ode an die Freude“ in seiner 9. Sinfonie? (Antwort: Beethoven) Wer falsch liegt, trinkt.",
+      "de": "Quiz: Welcher Komponist schrieb die „Ode an die Freude“ in seiner 9. Sinfonie? (Antwort: Beethoven) Wer falsch liegt, trinkt.",
       "en": "Quiz: Welcher Komponist schrieb die „Ode an die Freude“ in seiner 9. Sinfonie? (Answer: Beethoven) Wrong answers drink.",
       "drunkLevel": 2,
       "deepness": 1,
@@ -257,7 +257,7 @@
       "manual_approval": 0
     },
     {
-      "de": "Quiz: Musik – Aus welcher Stadt stammen die Beatles? (Antwort: Liverpool) Wer falsch liegt, trinkt.",
+      "de": "Quiz: Aus welcher Stadt stammen die Beatles? (Antwort: Liverpool) Wer falsch liegt, trinkt.",
       "en": "Quiz: Aus welcher Stadt stammen die Beatles? (Answer: Liverpool) Wrong answers drink.",
       "drunkLevel": 2,
       "deepness": 1,
@@ -266,7 +266,7 @@
       "manual_approval": 0
     },
     {
-      "de": "Quiz: Film und Serie – Wie heißt der Kaffeeladen, in dem die Clique in „Friends“ sitzt? (Antwort: Central Perk) Wer falsch liegt, trinkt.",
+      "de": "Quiz: Wie heißt der Kaffeeladen, in dem die Clique in „Friends“ sitzt? (Antwort: Central Perk) Wer falsch liegt, trinkt.",
       "en": "Quiz: Wie heißt der Kaffeeladen, in dem die Clique in „Friends“ sitzt? (Answer: Central Perk) Wrong answers drink.",
       "drunkLevel": 2,
       "deepness": 1,
@@ -275,7 +275,7 @@
       "manual_approval": 0
     },
     {
-      "de": "Quiz: Film und Serie – Wie heißt der Zauberer-Lehrer mit dem langen weißen Bart in Harry Potter? (Antwort: Albus Dumbledore) Wer falsch liegt, trinkt.",
+      "de": "Quiz: Wie heißt der Zauberer-Lehrer mit dem langen weißen Bart in Harry Potter? (Antwort: Albus Dumbledore) Wer falsch liegt, trinkt.",
       "en": "Quiz: Wie heißt der Zauberer-Lehrer mit dem langen weißen Bart in Harry Potter? (Answer: Albus Dumbledore) Wrong answers drink.",
       "drunkLevel": 2,
       "deepness": 1,
@@ -284,7 +284,7 @@
       "manual_approval": 0
     },
     {
-      "de": "Quiz: Film und Serie – Welcher Film gewann 2020 als erster nicht englischsprachiger Film den Oscar als bester Film? (Antwort: Parasite) Wer falsch liegt, trinkt.",
+      "de": "Quiz: Welcher Film gewann 2020 als erster nicht englischsprachiger Film den Oscar als bester Film? (Antwort: Parasite) Wer falsch liegt, trinkt.",
       "en": "Quiz: Welcher Film gewann 2020 als erster nicht englischsprachiger Film den Oscar als bester Film? (Answer: Parasite) Wrong answers drink.",
       "drunkLevel": 2,
       "deepness": 1,
@@ -293,7 +293,7 @@
       "manual_approval": 0
     },
     {
-      "de": "Quiz: Film und Serie – In welcher Stadt spielt die Serie „Breaking Bad“? (Antwort: Albuquerque) Wer falsch liegt, trinkt.",
+      "de": "Quiz: In welcher Stadt spielt die Serie „Breaking Bad“? (Antwort: Albuquerque) Wer falsch liegt, trinkt.",
       "en": "Quiz: In welcher Stadt spielt die Serie „Breaking Bad“? (Answer: Albuquerque) Wrong answers drink.",
       "drunkLevel": 2,
       "deepness": 1,
@@ -302,7 +302,7 @@
       "manual_approval": 0
     },
     {
-      "de": "Quiz: Film und Serie – Wie heißt das Schiff in „Fluch der Karibik“, das Jack Sparrow segelt? (Antwort: Black Pearl) Wer falsch liegt, trinkt.",
+      "de": "Quiz: Wie heißt das Schiff in „Fluch der Karibik“, das Jack Sparrow segelt? (Antwort: Black Pearl) Wer falsch liegt, trinkt.",
       "en": "Quiz: Wie heißt das Schiff in „Fluch der Karibik“, das Jack Sparrow segelt? (Answer: The Black Pearl) Wrong answers drink.",
       "drunkLevel": 2,
       "deepness": 1,
@@ -311,7 +311,7 @@
       "manual_approval": 0
     },
     {
-      "de": "Quiz: Sport – Wie viele Ringe hat das olympische Symbol? (Antwort: Fünf) Wer falsch liegt, trinkt.",
+      "de": "Quiz: Wie viele Ringe hat das olympische Symbol? (Antwort: Fünf) Wer falsch liegt, trinkt.",
       "en": "Quiz: Wie viele Ringe hat das olympische Symbol? (Answer: Five) Wrong answers drink.",
       "drunkLevel": 2,
       "deepness": 1,
@@ -320,7 +320,7 @@
       "manual_approval": 0
     },
     {
-      "de": "Quiz: Sport – Wie oft wurde Deutschland bei den Männern Fußballweltmeister? (Antwort: Viermal) Wer falsch liegt, trinkt.",
+      "de": "Quiz: Wie oft wurde Deutschland bei den Männern Fußballweltmeister? (Antwort: Viermal) Wer falsch liegt, trinkt.",
       "en": "Quiz: Wie oft wurde Deutschland bei den Männern Fußballweltmeister? (Answer: Four) Wrong answers drink.",
       "drunkLevel": 2,
       "deepness": 1,
@@ -329,7 +329,7 @@
       "manual_approval": 0
     },
     {
-      "de": "Quiz: Sport – In welcher Sportart gibt es einen „Albatros“? (Antwort: Golf) Wer falsch liegt, trinkt.",
+      "de": "Quiz: In welcher Sportart gibt es einen „Albatros“? (Antwort: Golf) Wer falsch liegt, trinkt.",
       "en": "Quiz: In welcher Sportart gibt es einen „Albatros“? (Answer: Golf) Wrong answers drink.",
       "drunkLevel": 2,
       "deepness": 1,
@@ -338,7 +338,7 @@
       "manual_approval": 0
     },
     {
-      "de": "Quiz: Sport – Wie viele Punkte gibt ein Touchdown im American Football? (Antwort: Sechs) Wer falsch liegt, trinkt.",
+      "de": "Quiz: Wie viele Punkte gibt ein Touchdown im American Football? (Antwort: Sechs) Wer falsch liegt, trinkt.",
       "en": "Quiz: Wie viele Punkte gibt ein Touchdown im American Football? (Answer: Six) Wrong answers drink.",
       "drunkLevel": 2,
       "deepness": 1,
@@ -347,7 +347,7 @@
       "manual_approval": 0
     },
     {
-      "de": "Quiz: Sport – In welcher Stadt finden jedes Jahr die Wimbledon-Championships statt? (Antwort: London) Wer falsch liegt, trinkt.",
+      "de": "Quiz: In welcher Stadt finden jedes Jahr die Wimbledon-Championships statt? (Antwort: London) Wer falsch liegt, trinkt.",
       "en": "Quiz: In welcher Stadt finden jedes Jahr die Wimbledon-Championships statt? (Answer: London) Wrong answers drink.",
       "drunkLevel": 2,
       "deepness": 1,
@@ -356,7 +356,7 @@
       "manual_approval": 0
     },
     {
-      "de": "Quiz: Sprache – Wie viele Buchstaben hat das Wort „Donaudampfschifffahrt“? (Antwort: 21) Wer falsch liegt, trinkt.",
+      "de": "Quiz: Wie viele Buchstaben hat das Wort „Donaudampfschifffahrt“? (Antwort: 21) Wer falsch liegt, trinkt.",
       "en": "Quiz: Wie viele Buchstaben hat das Wort „Donaudampfschifffahrt“? (Answer: 21) Wrong answers drink.",
       "drunkLevel": 2,
       "deepness": 1,
@@ -365,7 +365,7 @@
       "manual_approval": 0
     },
     {
-      "de": "Quiz: Sprache – In welcher Sprache sagt man „Skål“ zum Anstoßen? (Antwort: In den skandinavischen Sprachen) Wer falsch liegt, trinkt.",
+      "de": "Quiz: In welcher Sprache sagt man „Skål“ zum Anstoßen? (Antwort: In den skandinavischen Sprachen) Wer falsch liegt, trinkt.",
       "en": "Quiz: In welcher Sprache sagt man „Skål“ zum Anstoßen? (Answer: The Scandinavian languages) Wrong answers drink.",
       "drunkLevel": 2,
       "deepness": 1,
@@ -374,7 +374,7 @@
       "manual_approval": 0
     },
     {
-      "de": "Quiz: Sprache – Was heißt „Prost“ auf Japanisch? (Antwort: Kanpai) Wer falsch liegt, trinkt.",
+      "de": "Quiz: Was heißt „Prost“ auf Japanisch? (Antwort: Kanpai) Wer falsch liegt, trinkt.",
       "en": "Quiz: Was heißt „Prost“ auf Japanisch? (Answer: Kanpai) Wrong answers drink.",
       "drunkLevel": 2,
       "deepness": 1,
@@ -383,7 +383,7 @@
       "manual_approval": 0
     },
     {
-      "de": "Quiz: Kneipe – Wie viel Liter sind in einem typischen Kölsch-Glas, der Stange? (Antwort: 0,2 Liter) Wer falsch liegt, trinkt.",
+      "de": "Quiz: Wie viel Liter sind in einem typischen Kölsch-Glas, der Stange? (Antwort: 0,2 Liter) Wer falsch liegt, trinkt.",
       "en": "Quiz: Wie viel Liter sind in einem typischen Kölsch-Glas, der Stange? (Answer: 0.2 litres) Wrong answers drink.",
       "drunkLevel": 2,
       "deepness": 1,
@@ -392,7 +392,7 @@
       "manual_approval": 0
     },
     {
-      "de": "Quiz: Kneipe – In welchem Jahr wurde das bayerische Reinheitsgebot erlassen? (Antwort: 1516) Wer falsch liegt, trinkt.",
+      "de": "Quiz: In welchem Jahr wurde das bayerische Reinheitsgebot erlassen? (Antwort: 1516) Wer falsch liegt, trinkt.",
       "en": "Quiz: In welchem Jahr wurde das bayerische Reinheitsgebot erlassen? (Answer: 1516) Wrong answers drink.",
       "drunkLevel": 2,
       "deepness": 1,
@@ -401,7 +401,7 @@
       "manual_approval": 0
     },
     {
-      "de": "Quiz: Kneipe – Welche drei Zutaten erlaubte das ursprüngliche Reinheitsgebot? (Antwort: Gerste, Hopfen, Wasser) Wer falsch liegt, trinkt.",
+      "de": "Quiz: Welche drei Zutaten erlaubte das ursprüngliche Reinheitsgebot? (Antwort: Gerste, Hopfen, Wasser) Wer falsch liegt, trinkt.",
       "en": "Quiz: Welche drei Zutaten erlaubte das ursprüngliche Reinheitsgebot? (Answer: Barley, hops, water) Wrong answers drink.",
       "drunkLevel": 2,
       "deepness": 1,

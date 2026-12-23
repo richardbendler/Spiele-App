@@ -1,4 +1,5 @@
 import { orderBySeenPriorityForPopFromEnd } from '../../utils/contentMemory';
+import { stripRedundantPrefix } from '../../utils/promptText';
 
 // Der ganze restliche Deck-Aufbau unten (Buckets nach Betrunkenheitsstufe, Pool-Balance,
 // Gating) bleibt unveraendert - nur die beiden Stellen, an denen bisher rein zufaellig
@@ -109,16 +110,16 @@ const formatNames = (list, language) => {
 
 // Teamduelle, nach Intensität sortiert
 const TEAM_CHALLENGE_TEMPLATES = [
-  { intensity: 1, de: (A, B) => `Teamduell: ${A} gegen ${B} — Nennt abwechselnd Städte, Team für Team. Wer stockt oder eine Stadt doppelt nennt, verliert. Das Verliererteam trinkt 1 Schluck.`, en: (A, B) => `Team duel: ${A} vs. ${B} — Take turns naming cities, team by team. Whoever hesitates or repeats a city loses. The losing team drinks 1 sip.` },
-  { intensity: 1, de: (A, B) => `Teamduell: ${A} gegen ${B} — Jedes Team schickt eine Person vor. Wer länger auf einem Bein steht, gewinnt. Das Verliererteam trinkt 1 Schluck.`, en: (A, B) => `Team duel: ${A} vs. ${B} — Each team sends one person. Whoever stands on one leg longer wins. The losing team drinks 1 sip.` },
-  { intensity: 2, de: (A, B) => `Teamduell: ${A} gegen ${B} — Jedes Team hat 30 Sekunden und zählt so viele Biermarken auf wie möglich. Mehr gewinnt. Das Verliererteam trinkt 2 Schlucke.`, en: (A, B) => `Team duel: ${A} vs. ${B} — Each team gets 30 seconds to name as many beer brands as possible. Most wins. The losing team drinks 2 sips.` },
-  { intensity: 2, de: (A, B) => `Teamduell: ${A} gegen ${B} — Einigt euch auf einen Zungenbrecher. Jede Person sagt ihn einmal. Das Team mit weniger Versprechern gewinnt. Das Verliererteam trinkt 2 Schlucke.`, en: (A, B) => `Team duel: ${A} vs. ${B} — Agree on a tongue twister. Everyone says it once. The team with fewer slip-ups wins. The losing team drinks 2 sips.` },
-  { intensity: 3, de: (A, B) => `Teamduell: ${A} gegen ${B} — Pantomime! Jedes Team hat eine Minute, das andere Team gibt die Begriffe vor. Mehr erratene Begriffe gewinnt. Das Verliererteam trinkt 2 Schlucke.`, en: (A, B) => `Team duel: ${A} vs. ${B} — Charades! Each team gets one minute, the other team picks the words. Most guessed words wins. The losing team drinks 2 sips.` },
-  { intensity: 3, de: (A, B) => `Teamduell: ${A} gegen ${B} — Nennt abwechselnd ein Lied mit einer Farbe im Titel. Wem nichts mehr einfällt, verliert. Das Verliererteam trinkt 2 Schlucke.`, en: (A, B) => `Team duel: ${A} vs. ${B} — Take turns naming a song with a colour in the title. Whoever runs out loses. The losing team drinks 2 sips.` },
-  { intensity: 4, de: (A, B) => `Teamduell: ${A} gegen ${B} — Sagt das Alphabet rückwärts auf, reihum ein Buchstabe pro Person. Das schnellere Team gewinnt. Das Verliererteam trinkt 3 Schlucke.`, en: (A, B) => `Team duel: ${A} vs. ${B} — Say the alphabet backwards, one letter per person in turn. The faster team wins. The losing team drinks 3 sips.` },
-  { intensity: 4, de: (A, B) => `Teamduell: ${A} gegen ${B} — Jedes Team baut in einer Minute einen Turm aus Dingen auf dem Tisch. Der höhere Turm gewinnt. Das Verliererteam trinkt 3 Schlucke.`, en: (A, B) => `Team duel: ${A} vs. ${B} — Each team gets one minute to build a tower from things on the table. The taller tower wins. The losing team drinks 3 sips.` },
-  { intensity: 5, de: (A, B) => `Teamduell: ${A} gegen ${B} — Summt abwechselnd ein Lied, das andere Team rät. Wer zuerst zwei Lieder nicht errät, verliert. Das Verliererteam trinkt 3 Schlucke.`, en: (A, B) => `Team duel: ${A} vs. ${B} — Take turns humming a song for the other team to guess. The first team to miss two songs loses. The losing team drinks 3 sips.` },
-  { intensity: 5, de: (A, B) => `Teamduell: ${A} gegen ${B} — Reimduell! Das andere Team gibt ein Wort vor, ihr reimt abwechselnd darauf. Wer stockt, verliert. Das Verliererteam trinkt 3 Schlucke.`, en: (A, B) => `Team duel: ${A} vs. ${B} — Rhyme duel! The other team picks a word and you take turns rhyming on it. Whoever hesitates loses. The losing team drinks 3 sips.` },
+  { intensity: 1, de: (A, B) => `Teamduell! ${A} gegen ${B}. Nennt abwechselnd Städte, Team für Team. Wer stockt oder eine Stadt doppelt nennt, verliert. Das Verliererteam trinkt 1 Schluck.`, en: (A, B) => `Team duel! ${A} vs. ${B}. Take turns naming cities, team by team. Whoever hesitates or repeats a city loses. The losing team drinks 1 sip.` },
+  { intensity: 1, de: (A, B) => `Teamduell! ${A} gegen ${B}. Jedes Team schickt eine Person vor. Wer länger auf einem Bein steht, gewinnt. Das Verliererteam trinkt 1 Schluck.`, en: (A, B) => `Team duel! ${A} vs. ${B}. Each team sends one person. Whoever stands on one leg longer wins. The losing team drinks 1 sip.` },
+  { intensity: 2, de: (A, B) => `Teamduell! ${A} gegen ${B}. Jedes Team hat 30 Sekunden und zählt so viele Biermarken auf wie möglich. Mehr gewinnt. Das Verliererteam trinkt 2 Schlucke.`, en: (A, B) => `Team duel! ${A} vs. ${B}. Each team gets 30 seconds to name as many beer brands as possible. Most wins. The losing team drinks 2 sips.` },
+  { intensity: 2, de: (A, B) => `Teamduell! ${A} gegen ${B}. Einigt euch auf einen Zungenbrecher. Jede Person sagt ihn einmal. Das Team mit weniger Versprechern gewinnt. Das Verliererteam trinkt 2 Schlucke.`, en: (A, B) => `Team duel! ${A} vs. ${B}. Agree on a tongue twister. Everyone says it once. The team with fewer slip-ups wins. The losing team drinks 2 sips.` },
+  { intensity: 3, de: (A, B) => `Teamduell! ${A} gegen ${B}. Pantomime! Jedes Team hat eine Minute, das andere Team gibt die Begriffe vor. Mehr erratene Begriffe gewinnt. Das Verliererteam trinkt 2 Schlucke.`, en: (A, B) => `Team duel! ${A} vs. ${B}. Charades! Each team gets one minute, the other team picks the words. Most guessed words wins. The losing team drinks 2 sips.` },
+  { intensity: 3, de: (A, B) => `Teamduell! ${A} gegen ${B}. Nennt abwechselnd ein Lied mit einer Farbe im Titel. Wem nichts mehr einfällt, verliert. Das Verliererteam trinkt 2 Schlucke.`, en: (A, B) => `Team duel! ${A} vs. ${B}. Take turns naming a song with a colour in the title. Whoever runs out loses. The losing team drinks 2 sips.` },
+  { intensity: 4, de: (A, B) => `Teamduell! ${A} gegen ${B}. Sagt das Alphabet rückwärts auf, reihum ein Buchstabe pro Person. Das schnellere Team gewinnt. Das Verliererteam trinkt 3 Schlucke.`, en: (A, B) => `Team duel! ${A} vs. ${B}. Say the alphabet backwards, one letter per person in turn. The faster team wins. The losing team drinks 3 sips.` },
+  { intensity: 4, de: (A, B) => `Teamduell! ${A} gegen ${B}. Jedes Team baut in einer Minute einen Turm aus Dingen auf dem Tisch. Der höhere Turm gewinnt. Das Verliererteam trinkt 3 Schlucke.`, en: (A, B) => `Team duel! ${A} vs. ${B}. Each team gets one minute to build a tower from things on the table. The taller tower wins. The losing team drinks 3 sips.` },
+  { intensity: 5, de: (A, B) => `Teamduell! ${A} gegen ${B}. Summt abwechselnd ein Lied, das andere Team rät. Wer zuerst zwei Lieder nicht errät, verliert. Das Verliererteam trinkt 3 Schlucke.`, en: (A, B) => `Team duel! ${A} vs. ${B}. Take turns humming a song for the other team to guess. The first team to miss two songs loses. The losing team drinks 3 sips.` },
+  { intensity: 5, de: (A, B) => `Teamduell! ${A} gegen ${B}. Reimduell! Das andere Team gibt ein Wort vor, ihr reimt abwechselnd darauf. Wer stockt, verliert. Das Verliererteam trinkt 3 Schlucke.`, en: (A, B) => `Team duel! ${A} vs. ${B}. Rhyme duel! The other team picks a word and you take turns rhyming on it. Whoever hesitates loses. The losing team drinks 3 sips.` },
 ];
 
 const makeTeamChallenges = (players, language) => {
@@ -177,10 +178,10 @@ const enrichDuelIfNeeded = (entry, players, language) => {
     const [p1, p2] = pair;
     const name1 = p1?.name || (language === 'de' ? 'Person A' : 'Player A');
     const name2 = p2?.name || (language === 'de' ? 'Person B' : 'Player B');
-    const prefixDe = `Duell: ${name1} gegen ${name2} — `;
-    const prefixEn = `Duel: ${name1} vs. ${name2} — `;
-    const newDe = prefixDe + (entry.content || '');
-    const newEn = prefixEn + (entry.content_en || entry.content || '');
+    const prefixDe = `${name1} gegen ${name2}. `;
+    const prefixEn = `${name1} vs. ${name2}. `;
+    const newDe = prefixDe + stripRedundantPrefix(entry.content || '');
+    const newEn = prefixEn + stripRedundantPrefix(entry.content_en || entry.content || '');
     return { ...entry, content: newDe, content_en: newEn };
   } catch {
     return entry;

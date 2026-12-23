@@ -270,7 +270,7 @@ const DrinkCounter = () => {
     const palette = ['#F5C26B','#D26B6B','#8BC6B9','#A37ACC','#F7A0AE','#6CD0C7','#F3CE8B','#88C9F9','#B6E0CE','#EAC77B'];
     const entries = Object.entries(counts).map(([drinkId, count], idx) => {
       const dc = (drinkCatalog || []).find((d) => d.id === drinkId);
-      return { id: drinkId, name: dc?.name || '—', color: dc?.color || palette[idx % palette.length], count };
+      return { id: drinkId, name: dc?.name || '-', color: dc?.color || palette[idx % palette.length], count };
     }).sort((a,b)=>b.count-a.count);
     return entries;
   }, [drinkLog, drinkCatalog]);
@@ -324,7 +324,7 @@ const DrinkCounter = () => {
                 {t('Grobe Promille-Schätzung', 'Rough BAC estimate')}: {t('ca.', 'approx.')} {estimatedPromille.toFixed(1).replace('.', language === 'en' ? '.' : ',')} ‰ ({bodyWeightKg} kg)
               </Text>
               <Text style={styles.disclaimer}>{DISCLAIMER(t)}</Text>
-              <Text style={styles.bacDetailsLine}>{t('Letzter Drink', 'Last drink')}: {(recentDrinks[0] && formatAgo(recentDrinks[0].timestamp)) || '—'}</Text>
+              <Text style={styles.bacDetailsLine}>{t('Letzter Drink', 'Last drink')}: {(recentDrinks[0] && formatAgo(recentDrinks[0].timestamp)) || '-'}</Text>
               <Text style={styles.bacDetailsLine}>{t('Einträge gesamt', 'Total entries')}: {(drinkLog || []).length}</Text>
             </View>
           )}
@@ -459,7 +459,7 @@ const DrinkCounter = () => {
         visible={!!tutorialEnabled}
         steps={[
           { text: t('Tippe Drinks in der Schnellauswahl, um sie zu protokollieren.', 'Tap drinks in quick picks to log them.'), placement: 'top' },
-          { text: t('Verwalte Drinks unten — ausblenden oder eigene hinzufügen.', 'Manage drinks below — hide or add your own.'), placement: 'bottom' },
+          { text: t('Verwalte Drinks unten: ausblenden oder eigene hinzufügen.', 'Manage drinks below: hide or add your own.'), placement: 'bottom' },
           { text: t('Statistiken zeigen Verlauf und Wochenübersicht.', 'Stats show trend and weekly overview.'), placement: 'bottom' },
         ]}
         stepIndex={0}

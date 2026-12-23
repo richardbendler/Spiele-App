@@ -4,9 +4,6 @@ export const REDUNDANT_PREFIX = /^(Regel|Rule|Abstimmung|Vote|Kategorie|Category
 
 export const stripRedundantPrefix = (text) => {
   if (typeof text !== 'string') return '';
-  const stripped = text
-    .replace(REDUNDANT_PREFIX, '')
-    // Duellkarten bekommen „Duell: A gegen B — “ vorangestellt, danach steht oft noch ein Vorspann
-    .replace(/(—\s*)(Mini-[Cc]ompetition|1v1|Challenge|Battle|High Stakes|Spicy Match|Herausforderung)\s*:\s*/, '$1');
+  const stripped = text.replace(REDUNDANT_PREFIX, '');
   return stripped.length > 0 ? stripped.charAt(0).toUpperCase() + stripped.slice(1) : text;
 };
