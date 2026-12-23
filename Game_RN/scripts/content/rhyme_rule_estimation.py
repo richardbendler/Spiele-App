@@ -40,7 +40,7 @@ RULES = [
     ("Bis zur nächsten Regel: Wer „Bier“ sagt, trinkt. Bestellen ist erlaubt, wenn man es umschreibt.", "Until the next rule: say \"beer\" and you drink. Ordering is fine if you describe it.", 2),
     ("Bis zur nächsten Regel: Alle Sätze beginnen mit „Mit Verlaub“.", "Until the next rule: every sentence starts with \"With all due respect\".", 3),
     ("Bis zur nächsten Regel: Wer eine Frage stellt, trinkt einen Schluck.", "Until the next rule: ask a question and take a sip.", 3),
-    ("Bis zur nächsten Regel: Wer sein Glas abstellt, muss es auf einen Bierdeckel stellen. Sonst ein Schluck.", "Until the next rule: put your glass down on a coaster only. Otherwise, a sip.", 2),
+    ("Bis zur nächsten Regel: Wer das eigene Glas abstellt, muss es auf einen Bierdeckel stellen. Sonst ein Schluck.", "Until the next rule: put your glass down on a coaster only. Otherwise, a sip.", 2),
     ("Bis zur nächsten Regel: Die Person, die diese Karte vorliest, darf sich einen Spitznamen geben. Wer ihn nicht benutzt, trinkt.", "Until the next rule: whoever reads this picks a nickname for themselves. Anyone who doesn't use it drinks.", 2),
     ("Bis zur nächsten Regel: Wer sich an die Nase fasst, trinkt.", "Until the next rule: touch your nose and you drink.", 2),
     ("Bis zur nächsten Regel: Alle reden in der dritten Person über sich selbst.", "Until the next rule: everyone talks about themselves in the third person.", 3),

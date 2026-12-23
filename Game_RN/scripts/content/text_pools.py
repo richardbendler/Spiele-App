@@ -121,7 +121,7 @@ POOLS = {
          "Challenge: challenge anyone you like to say the alphabet faster than you. The loser drinks two sips.", 2, 1),
         ("Herausforderung: Fordere eine Person deiner Wahl heraus: Wer weiß mehr über die andere Person? Ihr stellt euch abwechselnd drei Fragen. Wer weniger richtig hat, trinkt zwei Schlucke.",
          "Challenge: challenge anyone you like: who knows more about the other? Ask each other three questions in turn. Whoever gets fewer right drinks two sips.", 3, 2),
-        ("Herausforderung: Fordere eine Person deiner Wahl zu einem Wettrennen heraus: Wer sein Glas zuerst einmal um den Tisch getragen hat, ohne zu kleckern, gewinnt. Wer verliert, trinkt zwei Schlucke.",
+        ("Herausforderung: Fordere eine Person deiner Wahl zu einem Wettrennen heraus: Wer das eigene Glas zuerst einmal um den Tisch getragen hat, ohne zu kleckern, gewinnt. Wer verliert, trinkt zwei Schlucke.",
          "Challenge: challenge anyone you like to a race: first to carry their glass once around the table without spilling wins. The loser drinks two sips.", 2, 1),
         ("Herausforderung: Fordere eine Person deiner Wahl heraus, den Text eines Liedes deiner Wahl weiter mitzusingen als du. Wer zuerst nicht weiterweiß, trinkt zwei Schlucke.",
          "Challenge: challenge anyone you like to sing along to a song of your choice for longer than you. Whoever runs out of lyrics first drinks two sips.", 2, 1),
