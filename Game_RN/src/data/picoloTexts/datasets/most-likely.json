@@ -1,61 +1,75 @@
 {
   "_meta": {
-    "description": "Wer würde… Prompts"
+    "description": "Wer würde am ehesten …? Neu geschrieben am 23.12.2026"
   },
   "poolKey": "most-likely",
   "items": [
     {
-      "de": "Wer würde am ehesten einen Song über diese Runde schreiben? Person trinkt 2 Schlucke.",
-      "en": "Who is most likely to write a song about this group? That person drinks 2 sips.",
-      "drunkLevel": 2,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Wer würde am ehesten ein geheimes Doppelleben führen? Die Mehrheit bestimmt 2 Schlucke.",
-      "en": "Who is most likely living a secret double life? Majority decides who drinks 2 sips.",
-      "drunkLevel": 2,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Wer würde am ehesten im Urlaub jemanden spontan heiraten? Genannte Person trinkt 3 Schlucke.",
-      "en": "Who is most likely to spontaneously get married on vacation? Named person drinks 3 sips.",
-      "drunkLevel": 2,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Wer würde am ehesten einen Podcast starten und nach zwei Folgen vergessen? Person trinkt 2 Schlucke.",
-      "en": "Who is most likely to start a podcast and forget about it after two episodes? That person drinks 2 sips.",
-      "drunkLevel": 3,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Wer würde am ehesten allen gegen Mitternacht Deep-Talk-Nachrichten schicken? Genannte Person trinkt 2 Schlucke.",
-      "en": "Who is most likely to send everyone deep-talk texts at midnight? Named person drinks 2 sips.",
-      "drunkLevel": 3,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Wer würde am ehesten einen Podcast über diese Runde starten? Person trinkt 2 Schlucke.",
-      "en": "Who's most likely to start a podcast about this group? That person drinks 2 sips.",
+      "de": "Wer würde am ehesten seine Steuererklärung am letzten Tag um 23:58 abschicken? Wer die meisten Stimmen hat, trinkt 2 Schlucke.",
+      "en": "Who is most likely to file their tax return at 11:58 pm on the last day? Whoever gets the most votes drinks 2 sips.",
       "drunkLevel": 2,
       "deepness": 1,
       "drink": true,
-      "drinking": false,
+      "drinking": true,
       "manual_approval": 0
     },
     {
-      "de": "Wer würde am ehesten noch heute sein Passwort vergessen? Person trinkt 3 Schlucke.",
-      "en": "Who's most likely to forget their password today? That person drinks 3 sips.",
+      "de": "Wer würde am ehesten aus Versehen bei der Arbeit „Hab dich lieb“ unter eine Mail schreiben? Wer die meisten Stimmen hat, trinkt 2 Schlucke.",
+      "en": "Who is most likely to accidentally sign off a work email with \"love you\"? Whoever gets the most votes drinks 2 sips.",
+      "drunkLevel": 2,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Wer würde am ehesten in einem Meeting nicken, obwohl er oder sie seit zehn Minuten nicht zugehört hat? Wer die meisten Stimmen hat, trinkt 2 Schlucke.",
+      "en": "Who is most likely to nod along in a meeting after not listening for ten minutes? Whoever gets the most votes drinks 2 sips.",
+      "drunkLevel": 2,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Wer würde am ehesten seinen Job kündigen, um eine Bar aufzumachen? Wer die meisten Stimmen hat, trinkt 2 Schlucke.",
+      "en": "Who is most likely to quit their job to open a bar? Whoever gets the most votes drinks 2 sips.",
+      "drunkLevel": 3,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Wer würde am ehesten mit 40 noch in einer WG wohnen und es lieben? Wer die meisten Stimmen hat, trinkt 2 Schlucke.",
+      "en": "Who is most likely to still live in a shared flat at 40 and love it? Whoever gets the most votes drinks 2 sips.",
+      "drunkLevel": 2,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Wer würde am ehesten einen Sauerteig-Starter haben, der einen Namen hat? Wer die meisten Stimmen hat, trinkt 2 Schlucke.",
+      "en": "Who is most likely to own a sourdough starter that has a name? Whoever gets the most votes drinks 2 sips.",
+      "drunkLevel": 2,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Wer würde am ehesten eine Excel-Tabelle für den Gruppenurlaub anlegen, ungefragt? Wer die meisten Stimmen hat, trinkt 2 Schlucke.",
+      "en": "Who is most likely to make a spreadsheet for the group holiday, unprompted? Whoever gets the most votes drinks 2 sips.",
+      "drunkLevel": 2,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Wer würde am ehesten die Kündigung schon geschrieben im Entwürfe-Ordner liegen haben? Wer die meisten Stimmen hat, trinkt 2 Schlucke.",
+      "en": "Who is most likely to have a resignation letter sitting in their drafts folder? Whoever gets the most votes drinks 2 sips.",
       "drunkLevel": 3,
       "deepness": 2,
       "drink": true,
@@ -63,71 +77,323 @@
       "manual_approval": 0
     },
     {
-      "de": "Wer würde am ehesten einen Karaoke-Abend gewinnen? Person trinkt 4 Schlucke.",
-      "en": "Who's most likely to win a karaoke night? That person drinks 4 sips.",
+      "de": "Wer würde am ehesten im Baumarkt die Zeit vergessen? Wer die meisten Stimmen hat, trinkt 2 Schlucke.",
+      "en": "Who is most likely to lose track of time in a hardware store? Whoever gets the most votes drinks 2 sips.",
+      "drunkLevel": 2,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Wer würde am ehesten das Ladekabel aller anderen haben, aber nie das eigene? Wer die meisten Stimmen hat, trinkt 2 Schlucke.",
+      "en": "Who is most likely to have everyone's charger except their own? Whoever gets the most votes drinks 2 sips.",
+      "drunkLevel": 2,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Wer würde am ehesten eine Pflanze nach drei Tagen umbringen und eine neue kaufen, ohne es jemandem zu sagen? Wer die meisten Stimmen hat, trinkt 2 Schlucke.",
+      "en": "Who is most likely to kill a plant in three days and secretly replace it? Whoever gets the most votes drinks 2 sips.",
+      "drunkLevel": 2,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Wer würde am ehesten am Wochenende um 7 Uhr freiwillig joggen gehen? Wer die meisten Stimmen hat, trinkt 2 Schlucke.",
+      "en": "Who is most likely to go for a run at 7 am on a weekend, voluntarily? Whoever gets the most votes drinks 2 sips.",
+      "drunkLevel": 2,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Wer würde am ehesten auf einer Hochzeit die Rede halten, die alle zum Weinen bringt? Wer die meisten Stimmen hat, trinkt 2 Schlucke.",
+      "en": "Who is most likely to give the wedding speech that makes everyone cry? Whoever gets the most votes drinks 2 sips.",
+      "drunkLevel": 2,
+      "deepness": 2,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Wer würde am ehesten auf einer Hochzeit die Rede halten, nach der niemand mehr etwas sagt? Wer die meisten Stimmen hat, trinkt 2 Schlucke.",
+      "en": "Who is most likely to give the wedding speech that leaves the room in silence? Whoever gets the most votes drinks 2 sips.",
+      "drunkLevel": 3,
+      "deepness": 2,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Wer würde am ehesten die eigene Lieblingsbar wechseln, weil der Barkeeper gewechselt hat? Wer die meisten Stimmen hat, trinkt 2 Schlucke.",
+      "en": "Who is most likely to switch their favourite bar because the bartender left? Whoever gets the most votes drinks 2 sips.",
+      "drunkLevel": 2,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Wer würde am ehesten sich für einen Kurs anmelden und nach der zweiten Stunde nie wieder hingehen? Wer die meisten Stimmen hat, trinkt 2 Schlucke.",
+      "en": "Who is most likely to sign up for a course and never go back after week two? Whoever gets the most votes drinks 2 sips.",
+      "drunkLevel": 2,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Wer würde am ehesten den Kaffee so trinken, dass der Barista Fragen stellt? Wer die meisten Stimmen hat, trinkt 2 Schlucke.",
+      "en": "Who is most likely to order coffee so complicated the barista asks follow-up questions? Whoever gets the most votes drinks 2 sips.",
+      "drunkLevel": 2,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Wer würde am ehesten sich ein Hobby anschaffen, das vor allem aus teurer Ausrüstung besteht? Wer die meisten Stimmen hat, trinkt 2 Schlucke.",
+      "en": "Who is most likely to pick up a hobby that's mostly expensive gear? Whoever gets the most votes drinks 2 sips.",
+      "drunkLevel": 2,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Wer würde am ehesten eine Woche lang ohne Handy leben und allen davon erzählen? Wer die meisten Stimmen hat, trinkt 2 Schlucke.",
+      "en": "Who is most likely to spend a week without a phone and tell everyone about it? Whoever gets the most votes drinks 2 sips.",
+      "drunkLevel": 2,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Wer würde am ehesten im Urlaub schon am zweiten Tag Mails checken? Wer die meisten Stimmen hat, trinkt 2 Schlucke.",
+      "en": "Who is most likely to check work emails on day two of a holiday? Whoever gets the most votes drinks 2 sips.",
+      "drunkLevel": 2,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Wer würde am ehesten zu einem Vorstellungsgespräch zu spät kommen und trotzdem genommen werden? Wer die meisten Stimmen hat, trinkt 2 Schlucke.",
+      "en": "Who is most likely to show up late to a job interview and still get the job? Whoever gets the most votes drinks 2 sips.",
+      "drunkLevel": 2,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Wer würde am ehesten jemanden um Rat fragen und dann genau das Gegenteil machen? Wer die meisten Stimmen hat, trinkt 2 Schlucke.",
+      "en": "Who is most likely to ask for advice and then do the exact opposite? Whoever gets the most votes drinks 2 sips.",
+      "drunkLevel": 2,
+      "deepness": 2,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Wer würde am ehesten die Wohnung nur aufräumen, wenn Besuch kommt? Wer die meisten Stimmen hat, trinkt 2 Schlucke.",
+      "en": "Who is most likely to only tidy their place when guests are coming? Whoever gets the most votes drinks 2 sips.",
+      "drunkLevel": 2,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Wer würde am ehesten mit dem Vermieter befreundet sein? Wer die meisten Stimmen hat, trinkt 2 Schlucke.",
+      "en": "Who is most likely to end up friends with their landlord? Whoever gets the most votes drinks 2 sips.",
+      "drunkLevel": 2,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Wer würde am ehesten einen Streit mit einem Lieferdienst gewinnen? Wer die meisten Stimmen hat, trinkt 2 Schlucke.",
+      "en": "Who is most likely to win an argument with a delivery service? Whoever gets the most votes drinks 2 sips.",
+      "drunkLevel": 2,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Wer würde am ehesten auf Kleinanzeigen mehr verhandeln als nötig, aus Prinzip? Wer die meisten Stimmen hat, trinkt 2 Schlucke.",
+      "en": "Who is most likely to haggle on a classifieds app far more than needed, on principle? Whoever gets the most votes drinks 2 sips.",
+      "drunkLevel": 2,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Wer würde am ehesten eine Rentenversicherung abschließen und sich darüber freuen? Wer die meisten Stimmen hat, trinkt 2 Schlucke.",
+      "en": "Who is most likely to sign up for a pension plan and be genuinely excited? Whoever gets the most votes drinks 2 sips.",
+      "drunkLevel": 2,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Wer würde am ehesten einen Fünfjahresplan haben, der funktioniert? Wer die meisten Stimmen hat, trinkt 2 Schlucke.",
+      "en": "Who is most likely to have a five-year plan that actually works out? Whoever gets the most votes drinks 2 sips.",
+      "drunkLevel": 2,
+      "deepness": 2,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Wer würde am ehesten ein Schild für den Briefkasten selbst designen? Wer die meisten Stimmen hat, trinkt 2 Schlucke.",
+      "en": "Who is most likely to design their own nameplate for the letterbox? Whoever gets the most votes drinks 2 sips.",
+      "drunkLevel": 2,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Wer würde am ehesten die Nachbarn mit Namen kennen, und zwar alle? Wer die meisten Stimmen hat, trinkt 2 Schlucke.",
+      "en": "Who is most likely to know every single neighbour by name? Whoever gets the most votes drinks 2 sips.",
+      "drunkLevel": 2,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Wer würde am ehesten „nur auf eins“ sagen und als Letztes gehen? Wer die meisten Stimmen hat, trinkt 2 Schlucke.",
+      "en": "Who is most likely to say \"just one drink\" and be the last to leave? Whoever gets the most votes drinks 2 sips.",
+      "drunkLevel": 3,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Wer würde am ehesten beim Barkeeper schon mit Vornamen bekannt sein? Wer die meisten Stimmen hat, trinkt 2 Schlucke.",
+      "en": "Who is most likely to be on first-name terms with the bartender? Whoever gets the most votes drinks 2 sips.",
+      "drunkLevel": 3,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Wer würde am ehesten die Rechnung so lange auseinanderrechnen, bis es auf den Cent stimmt? Wer die meisten Stimmen hat, trinkt 2 Schlucke.",
+      "en": "Who is most likely to split the bill down to the last cent? Whoever gets the most votes drinks 2 sips.",
+      "drunkLevel": 2,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Wer würde am ehesten um 2 Uhr nachts noch einen Döner organisieren, für alle? Wer die meisten Stimmen hat, trinkt 2 Schlucke.",
+      "en": "Who is most likely to organise kebabs for everyone at 2 am? Whoever gets the most votes drinks 2 sips.",
+      "drunkLevel": 3,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Wer würde am ehesten in einer Karaoke-Bar „Bohemian Rhapsody“ alleine durchziehen? Wer die meisten Stimmen hat, trinkt 2 Schlucke.",
+      "en": "Who is most likely to do the whole of Bohemian Rhapsody solo at karaoke? Whoever gets the most votes drinks 2 sips.",
+      "drunkLevel": 3,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Wer würde am ehesten beim Pub-Quiz eine Frage mit völliger Überzeugung falsch beantworten? Wer die meisten Stimmen hat, trinkt 2 Schlucke.",
+      "en": "Who is most likely to answer a pub quiz question wrong with total confidence? Whoever gets the most votes drinks 2 sips.",
+      "drunkLevel": 2,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Wer würde am ehesten eine fremde Geburtstagsfeier in der Bar mitfeiern? Wer die meisten Stimmen hat, trinkt 2 Schlucke.",
+      "en": "Who is most likely to end up celebrating a stranger's birthday at the bar? Whoever gets the most votes drinks 2 sips.",
+      "drunkLevel": 3,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Wer würde am ehesten den Türsteher in ein Gespräch über sein Leben verwickeln? Wer die meisten Stimmen hat, trinkt 2 Schlucke.",
+      "en": "Who is most likely to get the bouncer talking about their life story? Whoever gets the most votes drinks 2 sips.",
+      "drunkLevel": 3,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Wer würde am ehesten die Runde zu einem Ortswechsel überreden, der sich als Fehler herausstellt? Wer die meisten Stimmen hat, trinkt 2 Schlucke.",
+      "en": "Who is most likely to talk the group into moving to a place that turns out to be a mistake? Whoever gets the most votes drinks 2 sips.",
+      "drunkLevel": 3,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Wer würde am ehesten die eigene Jacke in einer Bar vergessen und nie wieder abholen? Wer die meisten Stimmen hat, trinkt 2 Schlucke.",
+      "en": "Who is most likely to leave their jacket at a bar and never pick it up? Whoever gets the most votes drinks 2 sips.",
+      "drunkLevel": 3,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Wer würde am ehesten um Mitternacht anfangen, über Philosophie zu reden? Wer die meisten Stimmen hat, trinkt 2 Schlucke.",
+      "en": "Who is most likely to start talking philosophy at midnight? Whoever gets the most votes drinks 2 sips.",
+      "drunkLevel": 3,
+      "deepness": 2,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Wer würde am ehesten als Erstes auf der Tanzfläche stehen, ganz nüchtern? Wer die meisten Stimmen hat, trinkt 2 Schlucke.",
+      "en": "Who is most likely to be first on the dance floor, completely sober? Whoever gets the most votes drinks 2 sips.",
+      "drunkLevel": 2,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Wer würde am ehesten eine Runde Kurze bestellen, die niemand wollte? Wer die meisten Stimmen hat, trinkt 3 Schlucke.",
+      "en": "Who is most likely to order a round of shots nobody asked for? Whoever gets the most votes drinks 3 sips.",
       "drunkLevel": 4,
-      "deepness": 3,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Wer würde am ehesten das längste Dankes-Meme schreiben? Person trinkt 5 Schlucke.",
-      "en": "Who's most likely to write the longest thank-you meme? That person drinks 5 sips.",
-      "drunkLevel": 5,
-      "deepness": 4,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Wer würde am ehesten einen Ghosting-Marathon hinlegen? Person trinkt 2 Schlucke.",
-      "en": "Who's most likely to go on a ghosting marathon? That person drinks 2 sips.",
-      "drunkLevel": 6,
       "deepness": 1,
       "drink": true,
       "drinking": true,
       "manual_approval": 0
     },
     {
-      "de": "Wer würde am ehesten als Erstes Urlaub machen? Person trinkt 3 Schlucke.",
-      "en": "Who's most likely to go on vacation first? That person drinks 3 sips.",
-      "drunkLevel": 7,
-      "deepness": 2,
-      "drink": true,
-      "drinking": false,
-      "manual_approval": 0
-    },
-    {
-      "de": "Wer würde am ehesten in eine WG mit allen hier ziehen? Person trinkt 4 Schlucke.",
-      "en": "Who's most likely to move into a shared flat with everyone here? That person drinks 4 sips.",
-      "drunkLevel": 8,
-      "deepness": 3,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Wer würde am ehesten Food-Blogger*in werden? Person trinkt 5 Schlucke.",
-      "en": "Who's most likely to become a food blogger? That person drinks 5 sips.",
-      "drunkLevel": 2,
-      "deepness": 4,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Wer würde am ehesten den besten Lifehack-Thread liefern? Person trinkt 2 Schlucke.",
-      "en": "Who's most likely to deliver the best life-hack thread? That person drinks 2 sips.",
-      "drunkLevel": 3,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Wer würde am ehesten einen DIY-Kanal anfangen? Person trinkt 3 Schlucke.",
-      "en": "Who's most likely to start a DIY channel? That person drinks 3 sips.",
+      "de": "Wer würde am ehesten am nächsten Morgen die Bilder sehen und sich an nichts erinnern? Wer die meisten Stimmen hat, trinkt 3 Schlucke.",
+      "en": "Who is most likely to see the photos the next morning and remember none of it? Whoever gets the most votes drinks 3 sips.",
       "drunkLevel": 4,
       "deepness": 2,
       "drink": true,
@@ -135,62 +401,8 @@
       "manual_approval": 0
     },
     {
-      "de": "Wer würde am ehesten bei einem Werbespot heulen? Person trinkt 4 Schlucke.",
-      "en": "Who's most likely to cry at a commercial? That person drinks 4 sips.",
-      "drunkLevel": 5,
-      "deepness": 3,
-      "drink": true,
-      "drinking": false,
-      "manual_approval": 0
-    },
-    {
-      "de": "Wer würde am ehesten eine Haustier-Cam starten? Person trinkt 5 Schlucke.",
-      "en": "Who's most likely to start a pet cam? That person drinks 5 sips.",
-      "drunkLevel": 6,
-      "deepness": 4,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Wer würde am ehesten alles auf Kleinanzeigen verkaufen? Person trinkt 2 Schlucke.",
-      "en": "Who's most likely to sell everything on a marketplace app? That person drinks 2 sips.",
-      "drunkLevel": 7,
-      "deepness": 1,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Wer würde am ehesten in einem Trend-Video landen? Person trinkt 3 Schlucke.",
-      "en": "Who's most likely to end up in a viral video? That person drinks 3 sips.",
-      "drunkLevel": 8,
-      "deepness": 2,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Wer würde am ehesten Sport-Coach werden? Person trinkt 4 Schlucke.",
-      "en": "Who's most likely to become a sports coach? That person drinks 4 sips.",
-      "drunkLevel": 2,
-      "deepness": 3,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Wer würde am ehesten als Erstes einen Detox machen? Person trinkt 5 Schlucke.",
-      "en": "Who's most likely to do a detox first? That person drinks 5 sips.",
-      "drunkLevel": 3,
-      "deepness": 4,
-      "drink": true,
-      "drinking": false,
-      "manual_approval": 0
-    },
-    {
-      "de": "Wer würde am ehesten als Erster Autogramme sammeln? Person trinkt 2 Schlucke.",
-      "en": "Who's most likely to collect autographs first? That person drinks 2 sips.",
+      "de": "Wer würde am ehesten um 4 Uhr früh vorschlagen, noch irgendwo hinzugehen? Wer die meisten Stimmen hat, trinkt 3 Schlucke.",
+      "en": "Who is most likely to suggest going somewhere else at 4 am? Whoever gets the most votes drinks 3 sips.",
       "drunkLevel": 4,
       "deepness": 1,
       "drink": true,
@@ -198,53 +410,53 @@
       "manual_approval": 0
     },
     {
-      "de": "Wer würde am ehesten einen Song über Snacks schreiben? Person trinkt 3 Schlucke.",
-      "en": "Who's most likely to write a song about snacks? That person drinks 3 sips.",
-      "drunkLevel": 5,
-      "deepness": 2,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Wer würde am ehesten Escape-Room-Profi werden? Person trinkt 4 Schlucke.",
-      "en": "Who's most likely to become an escape-room pro? That person drinks 4 sips.",
-      "drunkLevel": 6,
-      "deepness": 3,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Wer würde am ehesten Sticker von der Runde drucken lassen? Person trinkt 5 Schlucke.",
-      "en": "Who's most likely to print stickers of the group? That person drinks 5 sips.",
-      "drunkLevel": 7,
-      "deepness": 4,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Wer würde am ehesten heute Nacht am längsten streamen? Person trinkt 2 Schlucke.",
-      "en": "Who's most likely to stream the longest tonight? That person drinks 2 sips.",
-      "drunkLevel": 8,
+      "de": "Wer würde am ehesten beim Weggehen „Ich bleib heute nicht lang“ sagen und es tatsächlich durchziehen? Wer die meisten Stimmen hat, trinkt 2 Schlucke.",
+      "en": "Who is most likely to say \"I won't stay long\" and actually mean it? Whoever gets the most votes drinks 2 sips.",
+      "drunkLevel": 2,
       "deepness": 1,
       "drink": true,
-      "drinking": false,
+      "drinking": true,
       "manual_approval": 0
     },
     {
-      "de": "Wer würde am ehesten morgen den Wecker vergessen? Person trinkt 3 Schlucke.",
-      "en": "Who's most likely to forget their alarm tomorrow? That person drinks 3 sips.",
-      "drunkLevel": 2,
-      "deepness": 2,
+      "de": "Wer würde am ehesten den Taxifahrer am Ende besser kennen als die eigenen Kollegen? Wer die meisten Stimmen hat, trinkt 2 Schlucke.",
+      "en": "Who is most likely to know the taxi driver better than their colleagues by the end of the ride? Whoever gets the most votes drinks 2 sips.",
+      "drunkLevel": 3,
+      "deepness": 1,
       "drink": true,
       "drinking": true,
       "manual_approval": 0
     },
     {
-      "de": "Wer würde am ehesten der beste Trauzeuge werden? Person trinkt 4 Schlucke.",
-      "en": "Who's most likely to become the best best man or maid of honor? That person drinks 4 sips.",
+      "de": "Wer würde am ehesten mit dem DJ über die Musik diskutieren? Wer die meisten Stimmen hat, trinkt 2 Schlucke.",
+      "en": "Who is most likely to argue with the DJ about the music? Whoever gets the most votes drinks 2 sips.",
+      "drunkLevel": 3,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Wer würde am ehesten eine Bar nur wegen der Toiletten weiterempfehlen? Wer die meisten Stimmen hat, trinkt 2 Schlucke.",
+      "en": "Who is most likely to recommend a bar purely because of its bathrooms? Whoever gets the most votes drinks 2 sips.",
+      "drunkLevel": 2,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Wer würde am ehesten beim Anstoßen allen fest in die Augen schauen, ausnahmslos? Wer die meisten Stimmen hat, trinkt 2 Schlucke.",
+      "en": "Who is most likely to make eye contact with every single person when clinking glasses? Whoever gets the most votes drinks 2 sips.",
+      "drunkLevel": 2,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Wer würde am ehesten jemanden aus einer Dating-App heiraten? Wer die meisten Stimmen hat, trinkt 2 Schlucke.",
+      "en": "Who is most likely to marry someone they met on a dating app? Whoever gets the most votes drinks 2 sips.",
       "drunkLevel": 3,
       "deepness": 3,
       "drink": true,
@@ -252,1803 +464,802 @@
       "manual_approval": 0
     },
     {
-      "de": "Wer würde am ehesten einen Club starten? Person trinkt 5 Schlucke.",
-      "en": "Who's most likely to start a club? That person drinks 5 sips.",
-      "drunkLevel": 4,
-      "deepness": 4,
+      "de": "Wer würde am ehesten nach einem Date eine detaillierte Bewertung in den Gruppenchat schreiben? Wer die meisten Stimmen hat, trinkt 2 Schlucke.",
+      "en": "Who is most likely to post a detailed review of a date in the group chat? Whoever gets the most votes drinks 2 sips.",
+      "drunkLevel": 3,
+      "deepness": 3,
       "drink": true,
       "drinking": true,
       "manual_approval": 0
     },
     {
-      "de": "Wer würde am ehesten den besten Serien-Recap schreiben? Person trinkt 2 Schlucke.",
-      "en": "Who's most likely to write the best show recap? That person drinks 2 sips.",
-      "drunkLevel": 5,
+      "de": "Wer würde am ehesten mit dem oder der Ex befreundet bleiben, und zwar richtig? Wer die meisten Stimmen hat, trinkt 2 Schlucke.",
+      "en": "Who is most likely to actually stay good friends with an ex? Whoever gets the most votes drinks 2 sips.",
+      "drunkLevel": 3,
+      "deepness": 3,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Wer würde am ehesten beim ersten Date über die eigene Steuer reden? Wer die meisten Stimmen hat, trinkt 2 Schlucke.",
+      "en": "Who is most likely to talk about their taxes on a first date? Whoever gets the most votes drinks 2 sips.",
+      "drunkLevel": 2,
+      "deepness": 2,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Wer würde am ehesten eine Beziehung über drei Zeitzonen hinweg führen? Wer die meisten Stimmen hat, trinkt 2 Schlucke.",
+      "en": "Who is most likely to make a relationship work across three time zones? Whoever gets the most votes drinks 2 sips.",
+      "drunkLevel": 3,
+      "deepness": 3,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Wer würde am ehesten sich auf einer Hochzeit verlieben? Wer die meisten Stimmen hat, trinkt 2 Schlucke.",
+      "en": "Who is most likely to fall in love at someone else's wedding? Whoever gets the most votes drinks 2 sips.",
+      "drunkLevel": 3,
+      "deepness": 3,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Wer würde am ehesten bei einem Date die Rechnung schon heimlich bezahlt haben? Wer die meisten Stimmen hat, trinkt 2 Schlucke.",
+      "en": "Who is most likely to have secretly paid the bill before the date even ends? Whoever gets the most votes drinks 2 sips.",
+      "drunkLevel": 2,
+      "deepness": 2,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Wer würde am ehesten ein Profilbild verwenden, das fünf Jahre alt ist? Wer die meisten Stimmen hat, trinkt 2 Schlucke.",
+      "en": "Who is most likely to use a profile picture that's five years old? Whoever gets the most votes drinks 2 sips.",
+      "drunkLevel": 3,
+      "deepness": 2,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Wer würde am ehesten für jemanden aus dem Freundeskreis den Partner fürs Leben finden? Wer die meisten Stimmen hat, trinkt 2 Schlucke.",
+      "en": "Who is most likely to find someone in the friend group their life partner? Whoever gets the most votes drinks 2 sips.",
+      "drunkLevel": 2,
+      "deepness": 2,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Wer würde am ehesten eine Freundschaft mit einer einzigen langen Sprachnachricht retten? Wer die meisten Stimmen hat, trinkt 2 Schlucke.",
+      "en": "Who is most likely to save a friendship with one very long voice message? Whoever gets the most votes drinks 2 sips.",
+      "drunkLevel": 2,
+      "deepness": 3,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Wer würde am ehesten Sprachnachrichten mit über fünf Minuten verschicken? Wer die meisten Stimmen hat, trinkt 2 Schlucke.",
+      "en": "Who is most likely to send voice messages longer than five minutes? Whoever gets the most votes drinks 2 sips.",
+      "drunkLevel": 2,
       "deepness": 1,
       "drink": true,
       "drinking": true,
       "manual_approval": 0
     },
     {
-      "de": "Wer würde am ehesten als Erstes ein eigenes Unternehmen gründen? Person trinkt 2 Schlucke.",
-      "en": "Who is most likely to start their own company first? That person drinks 2 sips.",
+      "de": "Wer würde am ehesten den Geburtstag aller Freunde im Kopf haben, ohne Kalender? Wer die meisten Stimmen hat, trinkt 2 Schlucke.",
+      "en": "Who is most likely to remember everyone's birthday without a calendar? Whoever gets the most votes drinks 2 sips.",
       "drunkLevel": 2,
+      "deepness": 1,
       "drink": true,
       "drinking": true,
       "manual_approval": 0
     },
     {
-      "de": "Wer würde am ehesten auf einer einsamen Insel überleben? Person trinkt 2 Schlucke.",
-      "en": "Who is most likely to survive on a deserted island? That person drinks 2 sips.",
+      "de": "Wer würde am ehesten am Valentinstag bewusst nichts machen und darüber einen Vortrag halten? Wer die meisten Stimmen hat, trinkt 2 Schlucke.",
+      "en": "Who is most likely to skip Valentine's Day on purpose and give a talk about why? Whoever gets the most votes drinks 2 sips.",
       "drunkLevel": 2,
+      "deepness": 2,
       "drink": true,
       "drinking": true,
       "manual_approval": 0
     },
     {
-      "de": "Wer würde am ehesten in einem Actionfilm die Hauptrolle spielen? Person trinkt 2 Schlucke.",
-      "en": "Who is most likely to play the lead in an action movie? That person drinks 2 sips.",
+      "de": "Wer würde am ehesten eine Hochzeit so planen, dass alle Gäste eine Aufgabe haben? Wer die meisten Stimmen hat, trinkt 2 Schlucke.",
+      "en": "Who is most likely to plan a wedding where every guest gets a job? Whoever gets the most votes drinks 2 sips.",
       "drunkLevel": 2,
+      "deepness": 2,
       "drink": true,
       "drinking": true,
       "manual_approval": 0
     },
     {
-      "de": "Wer würde am ehesten ein Buch über die Runde schreiben? Person trinkt 2 Schlucke.",
-      "en": "Who is most likely to write a book about this group? That person drinks 2 sips.",
-      "drunkLevel": 2,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Wer würde am ehesten als Erstes graue Haare bekommen? Person trinkt 2 Schlucke.",
-      "en": "Who is most likely to get grey hair first? That person drinks 2 sips.",
-      "drunkLevel": 2,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Wer würde am ehesten mitten in der Nacht kochen anfangen? Person trinkt 2 Schlucke.",
-      "en": "Who is most likely to start cooking in the middle of the night? That person drinks 2 sips.",
-      "drunkLevel": 2,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Wer würde am ehesten ein Haustier adoptieren, das niemand erwartet? Person trinkt 2 Schlucke.",
-      "en": "Who is most likely to adopt a pet nobody expects? That person drinks 2 sips.",
-      "drunkLevel": 2,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Wer würde am ehesten bei einer Gameshow gewinnen? Person trinkt 2 Schlucke.",
-      "en": "Who is most likely to win a game show? That person drinks 2 sips.",
-      "drunkLevel": 2,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Wer würde am ehesten ihren Job kündigen, um zu reisen? Person trinkt 2 Schlucke.",
-      "en": "Who is most likely to quit their job to travel? That person drinks 2 sips.",
-      "drunkLevel": 2,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Wer würde am ehesten ein virales Video drehen? Person trinkt 2 Schlucke.",
-      "en": "Who is most likely to make a video that goes viral? That person drinks 2 sips.",
-      "drunkLevel": 2,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Wer würde am ehesten auf einer Beerdigung lachen müssen? Person trinkt 2 Schlucke.",
-      "en": "Who is most likely to burst out laughing at a funeral? That person drinks 2 sips.",
-      "drunkLevel": 2,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Wer würde am ehesten als Detektiv erfolgreich sein? Person trinkt 2 Schlucke.",
-      "en": "Who is most likely to succeed as a detective? That person drinks 2 sips.",
-      "drunkLevel": 2,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Wer würde am ehesten einen Marathon aus Versehen gewinnen? Person trinkt 2 Schlucke.",
-      "en": "Who is most likely to accidentally win a marathon? That person drinks 2 sips.",
-      "drunkLevel": 2,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Wer würde am ehesten ein Haus komplett selbst renovieren? Person trinkt 2 Schlucke.",
-      "en": "Who is most likely to fully renovate a house alone? That person drinks 2 sips.",
-      "drunkLevel": 2,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Wer würde am ehesten auf einem Festival die Bühne stürmen? Person trinkt 2 Schlucke.",
-      "en": "Who is most likely to storm a festival stage? That person drinks 2 sips.",
-      "drunkLevel": 2,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Wer würde am ehesten ein Vermögen verschenken? Person trinkt 2 Schlucke.",
-      "en": "Who is most likely to give away a fortune? That person drinks 2 sips.",
-      "drunkLevel": 2,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Wer würde am ehesten ohne Plan ins Ausland ziehen? Person trinkt 2 Schlucke.",
-      "en": "Who is most likely to move abroad with no plan? That person drinks 2 sips.",
-      "drunkLevel": 2,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Wer würde am ehesten die Runde zu einem Abenteuer überreden? Person trinkt 2 Schlucke.",
-      "en": "Who is most likely to convince the group to go on an adventure? That person drinks 2 sips.",
-      "drunkLevel": 2,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Wer würde am ehesten ihre eigene Trauerrede schreiben, aus Spaß? Person trinkt 2 Schlucke.",
-      "en": "Who is most likely to write their own eulogy, just for fun? That person drinks 2 sips.",
-      "drunkLevel": 2,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Wer würde am ehesten im Fernsehen interviewt werden? Person trinkt 2 Schlucke.",
-      "en": "Who is most likely to get interviewed on TV? That person drinks 2 sips.",
-      "drunkLevel": 2,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Wer würde am ehesten die peinlichste Geschichte behalten, ohne sie je zu erzählen? Person trinkt 2 Schlucke.",
-      "en": "Who is most likely to keep the most embarrassing story untold forever? That person drinks 2 sips.",
-      "drunkLevel": 2,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Wer würde am ehesten ein Startup mit einer verrückten Idee gründen? Person trinkt 2 Schlucke.",
-      "en": "Who is most likely to start a company with a crazy idea? That person drinks 2 sips.",
-      "drunkLevel": 2,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Wer würde am ehesten den perfekten Streich planen? Person trinkt 2 Schlucke.",
-      "en": "Who is most likely to plan the perfect prank? That person drinks 2 sips.",
-      "drunkLevel": 2,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Wer würde am ehesten als Erstes eine Patchwork-Familie haben? Person trinkt 2 Schlucke.",
-      "en": "Who is most likely to have a blended family first? That person drinks 2 sips.",
-      "drunkLevel": 2,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Wer würde am ehesten in einem Escape Room stecken bleiben? Person trinkt 2 Schlucke.",
-      "en": "Who is most likely to get stuck in an escape room? That person drinks 2 sips.",
-      "drunkLevel": 2,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Wer würde am ehesten auf einem Konzert weinen? Person trinkt 2 Schlucke.",
-      "en": "Who is most likely to cry at a concert? That person drinks 2 sips.",
-      "drunkLevel": 2,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Wer würde am ehesten die Gruppe nach 10 Jahren wieder zusammenbringen? Person trinkt 2 Schlucke.",
-      "en": "Who is most likely to reunite the group after 10 years? That person drinks 2 sips.",
-      "drunkLevel": 2,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Wer würde am ehesten ein Comeback nach einer Blamage hinlegen? Person trinkt 2 Schlucke.",
-      "en": "Who is most likely to make a comeback after an embarrassment? That person drinks 2 sips.",
-      "drunkLevel": 2,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Wer würde am ehesten eine Sprache in einem Jahr fließend lernen? Person trinkt 2 Schlucke.",
-      "en": "Who is most likely to learn a language fluently in a year? That person drinks 2 sips.",
-      "drunkLevel": 2,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Wer würde am ehesten den Nobelpreis für etwas Absurdes gewinnen? Person trinkt 2 Schlucke.",
-      "en": "Who is most likely to win a Nobel Prize for something absurd? That person drinks 2 sips.",
-      "drunkLevel": 2,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Wer würde am ehesten als Kind schon wie ein Erwachsener geredet haben? Person trinkt 2 Schlucke.",
-      "en": "Who is most likely to have talked like an adult as a kid? That person drinks 2 sips.",
-      "drunkLevel": 2,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Wer würde am ehesten ein Haus voller Pflanzen haben? Person trinkt 2 Schlucke.",
-      "en": "Who is most likely to have a house full of plants? That person drinks 2 sips.",
-      "drunkLevel": 2,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Wer würde am ehesten den gleichen Witz zehnmal erzählen? Person trinkt 2 Schlucke.",
-      "en": "Who is most likely to tell the same joke ten times? That person drinks 2 sips.",
-      "drunkLevel": 2,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Wer würde am ehesten auf einer Cruise-Reise verloren gehen? Person trinkt 2 Schlucke.",
-      "en": "Who is most likely to get lost on a cruise ship? That person drinks 2 sips.",
-      "drunkLevel": 2,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Wer würde am ehesten das teuerste Souvenir kaufen? Person trinkt 2 Schlucke.",
-      "en": "Who is most likely to buy the most expensive souvenir? That person drinks 2 sips.",
-      "drunkLevel": 2,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Wer würde am ehesten im Urlaub ein Auto mieten und sich verfahren? Person trinkt 2 Schlucke.",
-      "en": "Who is most likely to rent a car on vacation and get lost? That person drinks 2 sips.",
-      "drunkLevel": 2,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Wer würde am ehesten auf einer Party zum Türsteher werden? Person trinkt 2 Schlucke.",
-      "en": "Who is most likely to become the bouncer at a party? That person drinks 2 sips.",
-      "drunkLevel": 2,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Wer würde am ehesten den letzten Zug verpassen? Person trinkt 2 Schlucke.",
-      "en": "Who is most likely to miss the last train? That person drinks 2 sips.",
-      "drunkLevel": 2,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Wer würde am ehesten als Rentner noch Vollgas geben? Person trinkt 2 Schlucke.",
-      "en": "Who is most likely to still go full throttle as a retiree? That person drinks 2 sips.",
-      "drunkLevel": 2,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Wer würde am ehesten die Gruppe mit einem Geheimnis überraschen? Person trinkt 2 Schlucke.",
-      "en": "Who is most likely to surprise the group with a secret? That person drinks 2 sips.",
-      "drunkLevel": 2,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Wer würde am ehesten ihre Kindheitsträume tatsächlich verwirklichen? Person trinkt 2 Schlucke.",
-      "en": "Who is most likely to actually make their childhood dreams come true? That person drinks 2 sips.",
-      "drunkLevel": 2,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Wer würde am ehesten ein Wochenende komplett offline verbringen? Person trinkt 2 Schlucke.",
-      "en": "Who is most likely to spend a whole weekend completely offline? That person drinks 2 sips.",
-      "drunkLevel": 2,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Wer würde am ehesten eine spontane Karaoke-Nacht organisieren? Person trinkt 2 Schlucke.",
-      "en": "Who is most likely to organize a spontaneous karaoke night? That person drinks 2 sips.",
-      "drunkLevel": 2,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Wer würde am ehesten ein Haustier mit auf Reisen nehmen? Person trinkt 2 Schlucke.",
-      "en": "Who is most likely to bring a pet along on a trip? That person drinks 2 sips.",
-      "drunkLevel": 2,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Wer würde am ehesten ein komplettes Menü nur aus Resten zaubern? Person trinkt 2 Schlucke.",
-      "en": "Who is most likely to whip up a full menu only from leftovers? That person drinks 2 sips.",
-      "drunkLevel": 2,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Wer würde am ehesten sich in einem Escape Room als Anführer aufspielen? Person trinkt 2 Schlucke.",
-      "en": "Who is most likely to take charge as the leader in an escape room? That person drinks 2 sips.",
-      "drunkLevel": 2,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Wer würde am ehesten ein Geschenk noch am selben Tag zurückgeben? Person trinkt 2 Schlucke.",
-      "en": "Who is most likely to return a gift the same day they got it? That person drinks 2 sips.",
-      "drunkLevel": 2,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Wer würde am ehesten während eines Films laut mitkommentieren? Person trinkt 2 Schlucke.",
-      "en": "Who is most likely to loudly comment along during a movie? That person drinks 2 sips.",
-      "drunkLevel": 2,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Wer würde am ehesten eine Bewerbung auf den letzten Drücker abschicken? Person trinkt 2 Schlucke.",
-      "en": "Who is most likely to send a job application at the very last minute? That person drinks 2 sips.",
-      "drunkLevel": 2,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Wer würde am ehesten mit Fremden über Nacht Freundschaft schließen? Person trinkt 2 Schlucke.",
-      "en": "Who is most likely to make lifelong friends with strangers overnight? That person drinks 2 sips.",
-      "drunkLevel": 2,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Wer würde am ehesten ein Missverständnis wochenlang nicht aufklären? Person trinkt 2 Schlucke.",
-      "en": "Who is most likely to leave a misunderstanding uncorrected for weeks? That person drinks 2 sips.",
-      "drunkLevel": 2,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Wer würde am ehesten ein Konzert auswendig mitsingen, ohne die Band zu kennen? Person trinkt 2 Schlucke.",
-      "en": "Who is most likely to sing along to a whole concert without knowing the band? That person drinks 2 sips.",
-      "drunkLevel": 2,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Wer würde am ehesten die Gruppe zu einem Kostümabend überreden? Person trinkt 2 Schlucke.",
-      "en": "Who is most likely to convince the group to have a costume night? That person drinks 2 sips.",
-      "drunkLevel": 2,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Wer würde am ehesten nach einem Umzug sofort das ganze Viertel kennen? Person trinkt 2 Schlucke.",
-      "en": "Who is most likely to know the whole neighborhood right after moving in? That person drinks 2 sips.",
-      "drunkLevel": 2,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Wer würde am ehesten bei einem Spiel absichtlich verlieren, um nett zu sein? Person trinkt 2 Schlucke.",
-      "en": "Who is most likely to deliberately lose a game to be nice? That person drinks 2 sips.",
-      "drunkLevel": 2,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Wer würde am ehesten eine Bewerbung für eine Reality-Show abschicken? Person trinkt 2 Schlucke.",
-      "en": "Who is most likely to apply for a reality TV show? That person drinks 2 sips.",
-      "drunkLevel": 2,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Wer würde am ehesten ein Handy-Update sofort installieren, ohne zu lesen was es macht? Person trinkt 2 Schlucke.",
-      "en": "Who is most likely to install a phone update instantly without reading what it does? That person drinks 2 sips.",
-      "drunkLevel": 2,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Wer würde am ehesten einen kompletten Tag im Bademantel verbringen? Person trinkt 2 Schlucke.",
-      "en": "Who is most likely to spend a whole day in a bathrobe? That person drinks 2 sips.",
-      "drunkLevel": 2,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Wer würde am ehesten die Gruppe zu einem 5-Uhr-Sonnenaufgang schleppen? Person trinkt 2 Schlucke.",
-      "en": "Who is most likely to drag the group to a 5am sunrise? That person drinks 2 sips.",
-      "drunkLevel": 2,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Wer würde am ehesten ihr halbes Gehalt für ein Hobby ausgeben? Person trinkt 2 Schlucke.",
-      "en": "Who is most likely to spend half their paycheck on a hobby? That person drinks 2 sips.",
-      "drunkLevel": 2,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Wer würde am ehesten mit dem Nachbarn eine Freundschaft fürs Leben schließen? Person trinkt 2 Schlucke.",
-      "en": "Who is most likely to become lifelong friends with a neighbor? That person drinks 2 sips.",
-      "drunkLevel": 2,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Wer würde am ehesten als Erstes eine Patenschaft für ein Tier übernehmen? Person trinkt 2 Schlucke.",
-      "en": "Who is most likely to adopt an animal sponsorship first? That person drinks 2 sips.",
-      "drunkLevel": 2,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Wer würde am ehesten ihre Wohnung nach Feng Shui einrichten? Person trinkt 2 Schlucke.",
-      "en": "Who is most likely to arrange their apartment according to feng shui? That person drinks 2 sips.",
-      "drunkLevel": 2,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Wer würde am ehesten einen Marathon im Kostüm laufen? Person trinkt 2 Schlucke.",
-      "en": "Who is most likely to run a marathon in costume? That person drinks 2 sips.",
-      "drunkLevel": 2,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Wer würde am ehesten ein ganzes Wochenende nur Brettspiele spielen? Person trinkt 2 Schlucke.",
-      "en": "Who is most likely to spend a whole weekend only playing board games? That person drinks 2 sips.",
-      "drunkLevel": 2,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Wer würde am ehesten versehentlich auf einer falschen Hochzeit landen? Person trinkt 2 Schlucke.",
-      "en": "Who is most likely to accidentally end up at the wrong wedding? That person drinks 2 sips.",
-      "drunkLevel": 2,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Wer würde am ehesten ein Zimmer komplett in einer Farbe streichen? Person trinkt 2 Schlucke.",
-      "en": "Who is most likely to paint an entire room a single color? That person drinks 2 sips.",
-      "drunkLevel": 2,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Wer würde am ehesten mit Fremden im Zug ins Gespräch kommen? Person trinkt 2 Schlucke.",
-      "en": "Who is most likely to strike up a conversation with strangers on a train? That person drinks 2 sips.",
-      "drunkLevel": 2,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Wer würde am ehesten ein eigenes Podcast-Studio zu Hause einrichten? Person trinkt 2 Schlucke.",
-      "en": "Who is most likely to set up a home podcast studio? That person drinks 2 sips.",
-      "drunkLevel": 2,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Wer würde am ehesten auf einem Flohmarkt alles verkaufen, was sie besitzen? Person trinkt 2 Schlucke.",
-      "en": "Who is most likely to sell everything they own at a flea market? That person drinks 2 sips.",
-      "drunkLevel": 2,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Wer würde am ehesten eine Standing Ovation für sich selbst organisieren? Person trinkt 2 Schlucke.",
-      "en": "Who is most likely to organize a standing ovation for themselves? That person drinks 2 sips.",
-      "drunkLevel": 2,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Wer würde am ehesten auf einer Beerdigung die falsche Person trösten? Person trinkt 2 Schlucke.",
-      "en": "Who is most likely to console the wrong person at a funeral? That person drinks 2 sips.",
-      "drunkLevel": 2,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Wer würde am ehesten ein Buch nur wegen des Covers kaufen? Person trinkt 2 Schlucke.",
-      "en": "Who is most likely to buy a book purely for its cover? That person drinks 2 sips.",
-      "drunkLevel": 2,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Wer würde am ehesten mitten im Winter ins kalte Meer springen? Person trinkt 2 Schlucke.",
-      "en": "Who is most likely to jump into the cold sea in the middle of winter? That person drinks 2 sips.",
-      "drunkLevel": 2,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Wer würde am ehesten ihre Handynummer bei einem Gewinnspiel eintragen? Person trinkt 2 Schlucke.",
-      "en": "Who is most likely to enter their phone number for a random raffle? That person drinks 2 sips.",
-      "drunkLevel": 2,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Wer würde am ehesten eine Nacht durchtanzen und am nächsten Tag joggen gehen? Person trinkt 2 Schlucke.",
-      "en": "Who is most likely to dance all night and still go jogging the next day? That person drinks 2 sips.",
-      "drunkLevel": 2,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Wer würde am ehesten ein Haustier nach einer Berühmtheit benennen? Person trinkt 2 Schlucke.",
-      "en": "Who is most likely to name a pet after a celebrity? That person drinks 2 sips.",
-      "drunkLevel": 2,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Wer würde am ehesten bei einem Feuerwerk am lautesten jubeln? Person trinkt 2 Schlucke.",
-      "en": "Who is most likely to cheer loudest at a fireworks display? That person drinks 2 sips.",
-      "drunkLevel": 2,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Wer würde am ehesten eine WG-Regel erfinden, die alle befolgen müssen? Person trinkt 2 Schlucke.",
-      "en": "Who is most likely to invent a shared-flat rule everyone must follow? That person drinks 2 sips.",
-      "drunkLevel": 2,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Wer würde am ehesten auf Reisen ein Souvenir für alle mitbringen? Person trinkt 2 Schlucke.",
-      "en": "Who is most likely to bring back a souvenir for everyone from a trip? That person drinks 2 sips.",
-      "drunkLevel": 2,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Wer würde am ehesten ein Gespräch mit einem Roboter führen, als wäre es ein Mensch? Person trinkt 2 Schlucke.",
-      "en": "Who is most likely to talk to a robot as if it were a person? That person drinks 2 sips.",
-      "drunkLevel": 2,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Wer würde am ehesten mit vollem Ernst an einem Kinderquiz teilnehmen? Person trinkt 2 Schlucke.",
-      "en": "Who is most likely to take part in a kids' quiz completely seriously? That person drinks 2 sips.",
-      "drunkLevel": 2,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Wer würde am ehesten die Gruppe zu einem spontanen Ausflug ans Meer überreden? Person trinkt 2 Schlucke.",
-      "en": "Who is most likely to convince the group to take a spontaneous trip to the sea? That person drinks 2 sips.",
-      "drunkLevel": 2,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Wer würde am ehesten ein Fahrrad reparieren, ohne die Anleitung zu lesen? Person trinkt 2 Schlucke.",
-      "en": "Who is most likely to fix a bike without reading the instructions? That person drinks 2 sips.",
-      "drunkLevel": 2,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Wer würde am ehesten auf einer Party als Erste*r tanzen? Person trinkt 2 Schlucke.",
-      "en": "Who is most likely to be the first to dance at a party? That person drinks 2 sips.",
-      "drunkLevel": 2,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Wer würde am ehesten ein Interview mit sich selbst führen, aus Spass? Person trinkt 2 Schlucke.",
-      "en": "Who is most likely to interview themselves just for fun? That person drinks 2 sips.",
-      "drunkLevel": 2,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Wer würde am ehesten auf einer langen Fahrt alle Beifahrer mit Musik nerven? Person trinkt 2 Schlucke.",
-      "en": "Who is most likely to annoy everyone in the car with their music choice on a long ride? That person drinks 2 sips.",
-      "drunkLevel": 2,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Wer würde am ehesten ein Missgeschick posten, statt es zu verstecken? Person trinkt 2 Schlucke.",
-      "en": "Who is most likely to post an embarrassing mishap instead of hiding it? That person drinks 2 sips.",
-      "drunkLevel": 2,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Wer würde am ehesten auf einer Insel gestrandet die Führung übernehmen? Person trinkt 2 Schlucke.",
-      "en": "Who is most likely to take charge if stranded on an island? That person drinks 2 sips.",
-      "drunkLevel": 2,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Wer würde am ehesten den ganzen Kühlschrank nach einer Party leeren? Person trinkt 2 Schlucke.",
-      "en": "Who is most likely to empty the whole fridge after a party? That person drinks 2 sips.",
-      "drunkLevel": 2,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Wer würde am ehesten ihre eigene Biografie schreiben, bevor etwas Besonderes passiert ist? Person trinkt 2 Schlucke.",
-      "en": "Who is most likely to write their own biography before anything notable has happened? That person drinks 2 sips.",
-      "drunkLevel": 2,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Wer würde am ehesten während eines Films laut die Handlung vorhersagen? Person trinkt 2 Schlucke.",
-      "en": "Who is most likely to loudly predict the plot during a movie? That person drinks 2 sips.",
-      "drunkLevel": 2,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Wer würde am ehesten auf einem Roadtrip die Route komplett spontan ändern? Person trinkt 2 Schlucke.",
-      "en": "Who is most likely to completely change the route on a road trip on a whim? That person drinks 2 sips.",
-      "drunkLevel": 2,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Wer würde am ehesten allen in der Runde einen Spitznamen geben? Person trinkt 2 Schlucke.",
-      "en": "Who is most likely to give everyone in the group a nickname? That person drinks 2 sips.",
-      "drunkLevel": 2,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Wer würde am ehesten ein Duett mit einem Fremden auf der Strasse singen? Person trinkt 2 Schlucke.",
-      "en": "Who is most likely to sing a duet with a stranger on the street? That person drinks 2 sips.",
-      "drunkLevel": 2,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Wer würde am ehesten am Ende eines Urlaubs weinen, weil er vorbei ist? Person trinkt 2 Schlucke.",
-      "en": "Who is most likely to cry at the end of a vacation because it's over? That person drinks 2 sips.",
-      "drunkLevel": 2,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Wer würde am ehesten eine Umfrage starten, nur um recht zu behalten? Person trinkt 2 Schlucke.",
-      "en": "Who is most likely to start a poll just to prove a point? That person drinks 2 sips.",
-      "drunkLevel": 2,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Wer würde am ehesten den Wetterbericht besser vorhersagen als die Profis? Person trinkt 2 Schlucke.",
-      "en": "Who is most likely to predict the weather better than the professionals? That person drinks 2 sips.",
-      "drunkLevel": 2,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Wer würde am ehesten auf einem Spaziergang eine ganze Stadtführung improvisieren? Person trinkt 2 Schlucke.",
-      "en": "Who is most likely to improvise a full city tour on a walk? That person drinks 2 sips.",
-      "drunkLevel": 2,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Wer würde am ehesten eine Nacht im Auto übernachten, nur aus Neugier? Person trinkt 2 Schlucke.",
-      "en": "Who is most likely to sleep in the car for a night just out of curiosity? That person drinks 2 sips.",
-      "drunkLevel": 2,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Wer würde am ehesten die Gruppe zu einem gemeinsamen Fastenbrechen überreden? Person trinkt 2 Schlucke.",
-      "en": "Who is most likely to convince the group to break a fast together? That person drinks 2 sips.",
-      "drunkLevel": 2,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Wer würde am ehesten auf einem Konzert die Setlist auswendig kennen? Person trinkt 2 Schlucke.",
-      "en": "Who is most likely to know the setlist by heart at a concert? That person drinks 2 sips.",
-      "drunkLevel": 2,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Wer würde am ehesten einen Rap über die Gruppe freistylen? Person trinkt 2 Schlucke.",
-      "en": "Who is most likely to freestyle-rap about the group? That person drinks 2 sips.",
-      "drunkLevel": 2,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Wer würde am ehesten eine Nachricht an den falschen Empfänger schicken und es nie merken? Person trinkt 2 Schlucke.",
-      "en": "Who is most likely to send a message to the wrong recipient and never notice? That person drinks 2 sips.",
-      "drunkLevel": 2,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Wer würde am ehesten ein komplettes Puzzle an einem Abend fertigstellen? Person trinkt 2 Schlucke.",
-      "en": "Who is most likely to finish an entire puzzle in one evening? That person drinks 2 sips.",
-      "drunkLevel": 2,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Wer würde am ehesten auf einem Trampolin bis zur Erschöpfung springen? Person trinkt 2 Schlucke.",
-      "en": "Who is most likely to jump on a trampoline until exhausted? That person drinks 2 sips.",
-      "drunkLevel": 2,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Wer würde am ehesten eine Diskussion mit einem Fakt beenden, den niemand überprüfen kann? Person trinkt 2 Schlucke.",
-      "en": "Who is most likely to end a discussion with a fact nobody can verify? That person drinks 2 sips.",
-      "drunkLevel": 2,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Wer würde am ehesten ihr Zimmer nach einer einzigen Aufräum-Challenge komplett umkrempeln? Person trinkt 2 Schlucke.",
-      "en": "Who is most likely to completely overhaul their room after one cleaning challenge? That person drinks 2 sips.",
-      "drunkLevel": 2,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Wer würde am ehesten auf einer Wanderung den Wegweiser falsch lesen? Person trinkt 2 Schlucke.",
-      "en": "Who is most likely to misread the trail sign on a hike? That person drinks 2 sips.",
-      "drunkLevel": 2,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Wer würde am ehesten ein Comeback nach einem peinlichen Moment perfekt hinlegen? Person trinkt 2 Schlucke.",
-      "en": "Who is most likely to nail a comeback after an embarrassing moment? That person drinks 2 sips.",
-      "drunkLevel": 2,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Wer würde am ehesten mit einem Fremden den ganzen Abend über ein Hobby reden? Person trinkt 2 Schlucke.",
-      "en": "Who is most likely to talk to a stranger all night about a shared hobby? That person drinks 2 sips.",
-      "drunkLevel": 2,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Wer würde am ehesten ein Rezept ohne Waage nur nach Gefühl kochen? Person trinkt 2 Schlucke.",
-      "en": "Who is most likely to cook a recipe by feel with no scale? That person drinks 2 sips.",
-      "drunkLevel": 2,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Wer würde am ehesten bei einem Spieleabend die Regeln neu erfinden? Person trinkt 2 Schlucke.",
-      "en": "Who is most likely to reinvent the rules during game night? That person drinks 2 sips.",
-      "drunkLevel": 2,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Wer würde am ehesten ein Zimmer nur mit Kerzenlicht dekorieren? Person trinkt 2 Schlucke.",
-      "en": "Who is most likely to decorate a room using only candlelight? That person drinks 2 sips.",
-      "drunkLevel": 2,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Wer würde am ehesten den ganzen Abend über das Wetter von morgen reden? Person trinkt 2 Schlucke.",
-      "en": "Who is most likely to talk about tomorrow's weather the entire evening? That person drinks 2 sips.",
-      "drunkLevel": 2,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Wer würde am ehesten auf einer Party zum inoffiziellen DJ werden? Person trinkt 2 Schlucke.",
-      "en": "Who is most likely to become the unofficial DJ at a party? That person drinks 2 sips.",
-      "drunkLevel": 2,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Wer würde am ehesten ein Missverständnis erst Wochen später aufklären? Person trinkt 2 Schlucke.",
-      "en": "Who is most likely to only clear up a misunderstanding weeks later? That person drinks 2 sips.",
-      "drunkLevel": 2,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Wer würde am ehesten sich für ein Vorstellungsgespräch drei Outfits überlegen? Person trinkt 2 Schlucke.",
-      "en": "Who is most likely to plan three outfits for one job interview? That person drinks 2 sips.",
-      "drunkLevel": 2,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Wer würde am ehesten auf einem Ausflug alle Insidergags im Kopf behalten? Person trinkt 2 Schlucke.",
-      "en": "Who is most likely to remember every inside joke from a trip? That person drinks 2 sips.",
-      "drunkLevel": 2,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Wer würde am ehesten ein Handy-Update installieren und danach alles neu einrichten müssen? Person trinkt 2 Schlucke.",
-      "en": "Who is most likely to install a phone update and have to set everything up again? That person drinks 2 sips.",
-      "drunkLevel": 2,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Wer würde am ehesten bei einem Ratespiel absichtlich falsche Hinweise geben? Person trinkt 2 Schlucke.",
-      "en": "Who is most likely to deliberately give wrong hints during a guessing game? That person drinks 2 sips.",
-      "drunkLevel": 2,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Wer würde am ehesten ein Lieblingsrestaurant so oft besuchen, dass man beim Namen gegrüßt wird? Person trinkt 2 Schlucke.",
-      "en": "Who is most likely to visit a favorite restaurant so often they're greeted by name? That person drinks 2 sips.",
-      "drunkLevel": 2,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Wer würde am ehesten während eines Spaziergangs eine komplette Lebensgeschichte erzählen? Person trinkt 2 Schlucke.",
-      "en": "Who is most likely to tell their whole life story during a walk? That person drinks 2 sips.",
-      "drunkLevel": 2,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Wer würde am ehesten auf einer Zugfahrt mit dem Sitznachbarn Freundschaft schließen? Person trinkt 2 Schlucke.",
-      "en": "Who is most likely to become friends with a stranger on a train? That person drinks 2 sips.",
-      "drunkLevel": 2,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Wer würde am ehesten ein Grillfest wetterunabhängig durchziehen? Person trinkt 2 Schlucke.",
-      "en": "Who is most likely to have a barbecue no matter the weather? That person drinks 2 sips.",
-      "drunkLevel": 2,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Wer würde am ehesten beim Kartenspielen ein Pokerface perfektionieren? Person trinkt 2 Schlucke.",
-      "en": "Who is most likely to perfect a poker face while playing cards? That person drinks 2 sips.",
-      "drunkLevel": 2,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Wer würde am ehesten ein Missgeschick in eine gute Geschichte verwandeln? Person trinkt 2 Schlucke.",
-      "en": "Who is most likely to turn a mishap into a great story? That person drinks 2 sips.",
-      "drunkLevel": 2,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Wer würde am ehesten auf einer Wanderung barfuß weitergehen, wenn die Schuhe drückten? Person trinkt 2 Schlucke.",
-      "en": "Who is most likely to keep hiking barefoot if their shoes started to hurt? That person drinks 2 sips.",
-      "drunkLevel": 2,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Wer würde am ehesten bei einem Umzug die schwerste Kiste freiwillig tragen? Person trinkt 2 Schlucke.",
-      "en": "Who is most likely to voluntarily carry the heaviest box during a move? That person drinks 2 sips.",
-      "drunkLevel": 2,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Wer würde am ehesten eine Verabredung wegen des perfekten Sonnenuntergangs verschieben? Person trinkt 2 Schlucke.",
-      "en": "Who is most likely to postpone a date because of a perfect sunset? That person drinks 2 sips.",
-      "drunkLevel": 2,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Wer würde am ehesten auf einem Roadtrip das Autoradio zum Mitsingkonzert machen? Person trinkt 2 Schlucke.",
-      "en": "Who is most likely to turn the car radio into a singalong concert on a road trip? That person drinks 2 sips.",
-      "drunkLevel": 2,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Wer würde am ehesten ein Gespräch retten, das gerade kippt? Person trinkt 2 Schlucke.",
-      "en": "Who is most likely to save a conversation that's about to go south? That person drinks 2 sips.",
-      "drunkLevel": 2,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Wer würde am ehesten spontan ein Zimmer im eigenen Zuhause neu tapezieren? Person trinkt 2 Schlucke.",
-      "en": "Who is most likely to spontaneously re-wallpaper a room in their own home? That person drinks 2 sips.",
-      "drunkLevel": 2,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Wer würde am ehesten auf einem Familienfest die Tanzfläche eröffnen? Person trinkt 2 Schlucke.",
-      "en": "Who is most likely to open the dance floor at a family celebration? That person drinks 2 sips.",
-      "drunkLevel": 2,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Wer würde am ehesten einen Screenshot machen, nur um ihn nie wieder anzuschauen? Person trinkt 2 Schlucke.",
-      "en": "Who is most likely to take a screenshot just to never look at it again? That person drinks 2 sips.",
-      "drunkLevel": 2,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Wer würde am ehesten ein alte Freundschaft nach Jahren wieder aufleben lassen? Person trinkt 2 Schlucke.",
-      "en": "Who is most likely to revive an old friendship after years? That person drinks 2 sips.",
-      "drunkLevel": 2,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Wer würde am ehesten bei einem Regenschauer draußen weiterfeiern? Person trinkt 2 Schlucke.",
-      "en": "Who is most likely to keep partying outside during a rain shower? That person drinks 2 sips.",
-      "drunkLevel": 2,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Wer würde am ehesten eine Nachricht mit drei Anläufen neu formulieren? Person trinkt 2 Schlucke.",
-      "en": "Who is most likely to rewrite a message three times before sending? That person drinks 2 sips.",
-      "drunkLevel": 2,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Wer würde am ehesten ihr Zimmer nach Sternzeichen einrichten? Person trinkt 2 Schlucke.",
-      "en": "Who is most likely to decorate their room based on their zodiac sign? That person drinks 2 sips.",
-      "drunkLevel": 2,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Wer würde am ehesten auf einer Reise das Gepäck komplett vergessen? Person trinkt 2 Schlucke.",
-      "en": "Who is most likely to completely forget their luggage on a trip? That person drinks 2 sips.",
-      "drunkLevel": 2,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Wer würde am ehesten bei einem Spaziergang eine Pflanze bestimmen wollen und komplett falschliegen? Person trinkt 2 Schlucke.",
-      "en": "Who is most likely to try to identify a plant on a walk and get it completely wrong? That person drinks 2 sips.",
-      "drunkLevel": 2,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Wer würde am ehesten ein Gespräch mit einem Kompliment retten? Person trinkt 2 Schlucke.",
-      "en": "Who is most likely to save a conversation with a compliment? That person drinks 2 sips.",
-      "drunkLevel": 2,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Wer würde am ehesten bei einer Verkostung übertrieben fachmännisch klingen? Person trinkt 2 Schlucke.",
-      "en": "Who is most likely to sound overly professional at a tasting? That person drinks 2 sips.",
-      "drunkLevel": 2,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Wer würde am ehesten eine Standpauke halten und danach lachen müssen? Person trinkt 2 Schlucke.",
-      "en": "Who is most likely to give a stern lecture and then crack up laughing? That person drinks 2 sips.",
-      "drunkLevel": 2,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Wer würde am ehesten auf einem Ausflug die Wegbeschreibung ignorieren und trotzdem ankommen? Person trinkt 2 Schlucke.",
-      "en": "Who is most likely to ignore the directions on a trip and still arrive? That person drinks 2 sips.",
-      "drunkLevel": 2,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Wer würde am ehesten ihre Gedanken laut aussprechen, ohne es zu merken? Person trinkt 2 Schlucke.",
-      "en": "Who is most likely to say their thoughts out loud without realizing it? That person drinks 2 sips.",
-      "drunkLevel": 2,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Wer würde am ehesten ein Missgeschick mit einem Trinkspruch retten? Person trinkt 2 Schlucke.",
-      "en": "Who is most likely to save an awkward moment with a toast? That person drinks 2 sips.",
-      "drunkLevel": 2,
-      "drink": true,
-      "drinking": true,
-      "manual_approval": 0
-    },
-    {
-      "de": "Wer würde am ehesten auf einer Feier zum Fotografen der Gruppe werden? Person trinkt 2 Schlucke.",
-      "en": "Who is most likely to become the group's photographer at a party? That person drinks 2 sips.",
-      "drunkLevel": 2,
+      "de": "Wer würde am ehesten als Erstes aus dieser Runde Kinder bekommen? Wer die meisten Stimmen hat, trinkt 2 Schlucke.",
+      "en": "Who is most likely to be the first of this group to have kids? Whoever gets the most votes drinks 2 sips.",
+      "drunkLevel": 3,
+      "deepness": 3,
       "drink": true,
       "drinking": true,
       "manual_approval": 0
     },
     {
-      "de": "Wer würde am ehesten eine Verabredung mit einem Insider-Witz beginnen? Person trinkt 2 Schlucke.",
-      "en": "Who is most likely to start a date with an inside joke? That person drinks 2 sips.",
+      "de": "Wer würde am ehesten in zehn Jahren noch genau so mit allen hier befreundet sein? Wer die meisten Stimmen hat, trinkt 2 Schlucke.",
+      "en": "Who is most likely to still be friends with everyone here in ten years? Whoever gets the most votes drinks 2 sips.",
       "drunkLevel": 2,
+      "deepness": 3,
       "drink": true,
       "drinking": true,
       "manual_approval": 0
     },
     {
-      "de": "Wer würde am ehesten den Wetterbericht ignorieren und ohne Regenschirm losziehen? Person trinkt 2 Schlucke.",
-      "en": "Who is most likely to ignore the forecast and head out without an umbrella? That person drinks 2 sips.",
+      "de": "Wer würde am ehesten nach einem Streit als Erstes einlenken? Wer die meisten Stimmen hat, trinkt 2 Schlucke.",
+      "en": "Who is most likely to be the first to make up after a fight? Whoever gets the most votes drinks 2 sips.",
       "drunkLevel": 2,
+      "deepness": 3,
       "drink": true,
       "drinking": true,
       "manual_approval": 0
     },
     {
-      "de": "Wer würde am ehesten auf einer Wanderung als Erste*r die Aussicht bewundern? Person trinkt 2 Schlucke.",
-      "en": "Who is most likely to be the first to admire the view on a hike? That person drinks 2 sips.",
+      "de": "Wer würde am ehesten eine Nachricht stundenlang formulieren und dann nur „ok“ schicken? Wer die meisten Stimmen hat, trinkt 2 Schlucke.",
+      "en": "Who is most likely to spend hours drafting a message and then just send \"ok\"? Whoever gets the most votes drinks 2 sips.",
       "drunkLevel": 2,
+      "deepness": 2,
       "drink": true,
       "drinking": true,
       "manual_approval": 0
     },
     {
-      "de": "Wer würde am ehesten eine Gruppenreise mit einer Excel-Tabelle planen? Person trinkt 2 Schlucke.",
-      "en": "Who is most likely to plan a group trip using a spreadsheet? That person drinks 2 sips.",
-      "drunkLevel": 2,
+      "de": "Wer würde am ehesten auf dem Handy des oder der Ex noch als Favorit gespeichert sein? Wer die meisten Stimmen hat, trinkt 2 Schlucke.",
+      "en": "Who is most likely to still be a favourite contact in their ex's phone? Whoever gets the most votes drinks 2 sips.",
+      "drunkLevel": 3,
+      "deepness": 3,
       "drink": true,
       "drinking": true,
       "manual_approval": 0
     },
     {
-      "de": "Wer würde am ehesten spontan einen Segelschein machen? Person trinkt 2 Schlucke.",
-      "en": "Who is most likely to spontaneously get a sailing license? That person drinks 2 sips.",
-      "drunkLevel": 2,
+      "de": "Wer würde am ehesten sich nach drei Wochen schon die gemeinsame Wohnung anschauen? Wer die meisten Stimmen hat, trinkt 2 Schlucke.",
+      "en": "Who is most likely to go flat-hunting together after three weeks of dating? Whoever gets the most votes drinks 2 sips.",
+      "drunkLevel": 3,
+      "deepness": 3,
       "drink": true,
       "drinking": true,
       "manual_approval": 0
     },
     {
-      "de": "Wer würde am ehesten mitten im Gespräch einschlafen? Person trinkt 2 Schlucke.",
-      "en": "Who is most likely to fall asleep mid-conversation? That person drinks 2 sips.",
-      "drunkLevel": 2,
+      "de": "Wer würde am ehesten eine Diskussion mit einem Fakt gewinnen, den er oder sie gerade erfunden hat? Wer die meisten Stimmen hat, trinkt 2 Schlucke.",
+      "en": "Who is most likely to win an argument with a fact they just made up? Whoever gets the most votes drinks 2 sips.",
+      "drunkLevel": 3,
+      "deepness": 1,
       "drink": true,
       "drinking": true,
       "manual_approval": 0
     },
     {
-      "de": "Wer würde am ehesten eine Fremdsprache nur wegen einer Serie lernen? Person trinkt 2 Schlucke.",
-      "en": "Who is most likely to learn a foreign language just because of a show? That person drinks 2 sips.",
+      "de": "Wer würde am ehesten Wikipedia-Artikel bis 3 Uhr nachts lesen, über Dinge, die niemanden interessieren? Wer die meisten Stimmen hat, trinkt 2 Schlucke.",
+      "en": "Who is most likely to read Wikipedia until 3 am about things nobody cares about? Whoever gets the most votes drinks 2 sips.",
       "drunkLevel": 2,
+      "deepness": 1,
       "drink": true,
       "drinking": true,
       "manual_approval": 0
     },
     {
-      "de": "Wer würde am ehesten ein Haustier adoptieren, das niemand erwartet hätte? Person trinkt 2 Schlucke.",
-      "en": "Who is most likely to adopt a pet nobody would have expected? That person drinks 2 sips.",
+      "de": "Wer würde am ehesten im Kino laut lachen, wenn sonst niemand lacht? Wer die meisten Stimmen hat, trinkt 2 Schlucke.",
+      "en": "Who is most likely to laugh out loud in the cinema when nobody else does? Whoever gets the most votes drinks 2 sips.",
       "drunkLevel": 2,
+      "deepness": 1,
       "drink": true,
       "drinking": true,
       "manual_approval": 0
     },
     {
-      "de": "Wer würde am ehesten auf einer Karaoke-Nacht das Mikrofon nicht mehr abgeben? Person trinkt 2 Schlucke.",
-      "en": "Who is most likely to refuse to give up the mic at karaoke night? That person drinks 2 sips.",
+      "de": "Wer würde am ehesten eine Serie dreimal schauen, statt eine neue anzufangen? Wer die meisten Stimmen hat, trinkt 2 Schlucke.",
+      "en": "Who is most likely to rewatch a series three times instead of starting a new one? Whoever gets the most votes drinks 2 sips.",
       "drunkLevel": 2,
+      "deepness": 1,
       "drink": true,
       "drinking": true,
       "manual_approval": 0
     },
     {
-      "de": "Wer würde am ehesten einen kompletten Tag im Bett verbringen, ohne schlecht zu fühlen? Person trinkt 2 Schlucke.",
-      "en": "Who is most likely to spend a whole day in bed without feeling bad about it? That person drinks 2 sips.",
+      "de": "Wer würde am ehesten ein Brettspiel so ernst nehmen, dass die Freundschaft kurz wackelt? Wer die meisten Stimmen hat, trinkt 2 Schlucke.",
+      "en": "Who is most likely to take a board game so seriously a friendship briefly wobbles? Whoever gets the most votes drinks 2 sips.",
       "drunkLevel": 2,
+      "deepness": 2,
       "drink": true,
       "drinking": true,
       "manual_approval": 0
     },
     {
-      "de": "Wer würde am ehesten spontan bei einem Flohmarkt alles verkaufen? Person trinkt 2 Schlucke.",
-      "en": "Who is most likely to spontaneously sell everything at a flea market? That person drinks 2 sips.",
+      "de": "Wer würde am ehesten im Restaurant immer dasselbe bestellen und es verteidigen? Wer die meisten Stimmen hat, trinkt 2 Schlucke.",
+      "en": "Who is most likely to always order the same dish and defend it? Whoever gets the most votes drinks 2 sips.",
       "drunkLevel": 2,
+      "deepness": 1,
       "drink": true,
       "drinking": true,
       "manual_approval": 0
     },
     {
-      "de": "Wer würde am ehesten eine Wette mit einem Handschlag besiegeln? Person trinkt 2 Schlucke.",
-      "en": "Who is most likely to seal a bet with a handshake? That person drinks 2 sips.",
+      "de": "Wer würde am ehesten eine Meinung zu Schriftarten haben? Wer die meisten Stimmen hat, trinkt 2 Schlucke.",
+      "en": "Who is most likely to have strong opinions about fonts? Whoever gets the most votes drinks 2 sips.",
       "drunkLevel": 2,
+      "deepness": 1,
       "drink": true,
       "drinking": true,
       "manual_approval": 0
     },
     {
-      "de": "Wer würde am ehesten auf einem Roadtrip die Musik komplett übernehmen? Person trinkt 2 Schlucke.",
-      "en": "Who is most likely to completely take over the music on a road trip? That person drinks 2 sips.",
+      "de": "Wer würde am ehesten Spoiler verraten, aus Versehen und mit voller Absicht zugleich? Wer die meisten Stimmen hat, trinkt 2 Schlucke.",
+      "en": "Who is most likely to drop a spoiler both by accident and completely on purpose? Whoever gets the most votes drinks 2 sips.",
       "drunkLevel": 2,
+      "deepness": 1,
       "drink": true,
       "drinking": true,
       "manual_approval": 0
     },
     {
-      "de": "Wer würde am ehesten ein Rezept aus dem Internet blind nachkochen? Person trinkt 2 Schlucke.",
-      "en": "Who is most likely to blindly cook a recipe found online? That person drinks 2 sips.",
+      "de": "Wer würde am ehesten eine Reklamation schreiben, die so gut ist, dass sie jemand einrahmt? Wer die meisten Stimmen hat, trinkt 2 Schlucke.",
+      "en": "Who is most likely to write a complaint so good someone frames it? Whoever gets the most votes drinks 2 sips.",
       "drunkLevel": 2,
+      "deepness": 1,
       "drink": true,
       "drinking": true,
       "manual_approval": 0
     },
     {
-      "de": "Wer würde am ehesten bei einem Umzug alles in letzter Minute packen? Person trinkt 2 Schlucke.",
-      "en": "Who is most likely to pack everything last minute during a move? That person drinks 2 sips.",
+      "de": "Wer würde am ehesten das Ende eines Films vorhersagen und recht behalten? Wer die meisten Stimmen hat, trinkt 2 Schlucke.",
+      "en": "Who is most likely to predict a film's ending and be right? Whoever gets the most votes drinks 2 sips.",
       "drunkLevel": 2,
+      "deepness": 1,
       "drink": true,
       "drinking": true,
       "manual_approval": 0
     },
     {
-      "de": "Wer würde am ehesten eine Verabredung mit einem Fremden aus dem Zug vereinbaren? Person trinkt 2 Schlucke.",
-      "en": "Who is most likely to arrange a meetup with a stranger from the train? That person drinks 2 sips.",
+      "de": "Wer würde am ehesten eine Liste mit Listen haben? Wer die meisten Stimmen hat, trinkt 2 Schlucke.",
+      "en": "Who is most likely to keep a list of lists? Whoever gets the most votes drinks 2 sips.",
       "drunkLevel": 2,
+      "deepness": 1,
       "drink": true,
       "drinking": true,
       "manual_approval": 0
     },
     {
-      "de": "Wer würde am ehesten ein ganzes Wochenende ohne Handy verbringen? Person trinkt 2 Schlucke.",
-      "en": "Who is most likely to spend a whole weekend without a phone? That person drinks 2 sips.",
+      "de": "Wer würde am ehesten eine Sprache nur für einen Urlaub lernen und sie danach nie wieder benutzen? Wer die meisten Stimmen hat, trinkt 2 Schlucke.",
+      "en": "Who is most likely to learn a language for one holiday and never use it again? Whoever gets the most votes drinks 2 sips.",
       "drunkLevel": 2,
+      "deepness": 1,
       "drink": true,
       "drinking": true,
       "manual_approval": 0
     },
     {
-      "de": "Wer würde am ehesten bei einem Spieleabend die Regeln zu ihren Gunsten auslegen? Person trinkt 2 Schlucke.",
-      "en": "Who is most likely to interpret the rules in their favor during game night? That person drinks 2 sips.",
+      "de": "Wer würde am ehesten sich im eigenen Viertel verlaufen? Wer die meisten Stimmen hat, trinkt 2 Schlucke.",
+      "en": "Who is most likely to get lost in their own neighbourhood? Whoever gets the most votes drinks 2 sips.",
       "drunkLevel": 2,
+      "deepness": 1,
       "drink": true,
       "drinking": true,
       "manual_approval": 0
     },
     {
-      "de": "Wer würde am ehesten spontan eine Bewerbung für ein Auslandsjahr abschicken? Person trinkt 2 Schlucke.",
-      "en": "Who is most likely to spontaneously send in an application for a year abroad? That person drinks 2 sips.",
+      "de": "Wer würde am ehesten jemanden zu einem Spaziergang überreden, der fünf Stunden dauert? Wer die meisten Stimmen hat, trinkt 2 Schlucke.",
+      "en": "Who is most likely to talk someone into a walk that lasts five hours? Whoever gets the most votes drinks 2 sips.",
       "drunkLevel": 2,
+      "deepness": 1,
       "drink": true,
       "drinking": true,
       "manual_approval": 0
     },
     {
-      "de": "Wer würde am ehesten auf einem Konzert die Setlist mitsingen, bevor sie gespielt wird? Person trinkt 2 Schlucke.",
-      "en": "Who is most likely to sing the setlist before it's even played at a concert? That person drinks 2 sips.",
+      "de": "Wer würde am ehesten in einer Gruppe das Kommando übernehmen, ohne dass es jemand beschlossen hat? Wer die meisten Stimmen hat, trinkt 2 Schlucke.",
+      "en": "Who is most likely to take charge of a group without anyone deciding they should? Whoever gets the most votes drinks 2 sips.",
       "drunkLevel": 2,
+      "deepness": 2,
       "drink": true,
       "drinking": true,
       "manual_approval": 0
     },
     {
-      "de": "Wer würde am ehesten eine ganze Nacht Sterne beobachten? Person trinkt 2 Schlucke.",
-      "en": "Who is most likely to stargaze all night long? That person drinks 2 sips.",
+      "de": "Wer würde am ehesten beim Umzug helfen und am Ende die meisten Kisten getragen haben? Wer die meisten Stimmen hat, trinkt 2 Schlucke.",
+      "en": "Who is most likely to help with a move and end up carrying the most boxes? Whoever gets the most votes drinks 2 sips.",
       "drunkLevel": 2,
+      "deepness": 1,
       "drink": true,
       "drinking": true,
       "manual_approval": 0
     },
     {
-      "de": "Wer würde am ehesten ein Missgeschick in ein virales Video verwandeln? Person trinkt 2 Schlucke.",
-      "en": "Who is most likely to turn a mishap into a viral video? That person drinks 2 sips.",
+      "de": "Wer würde am ehesten einen Insider-Witz so oft bringen, bis er wirklich lustig wird? Wer die meisten Stimmen hat, trinkt 2 Schlucke.",
+      "en": "Who is most likely to repeat an in-joke until it actually becomes funny? Whoever gets the most votes drinks 2 sips.",
       "drunkLevel": 2,
+      "deepness": 1,
       "drink": true,
       "drinking": true,
       "manual_approval": 0
     },
     {
-      "de": "Wer würde am ehesten spontan bei einem Marathon mitlaufen, ohne angemeldet zu sein? Person trinkt 2 Schlucke.",
-      "en": "Who is most likely to spontaneously join a marathon without being registered? That person drinks 2 sips.",
+      "de": "Wer würde am ehesten eine Wette über etwas völlig Unwichtiges abschließen und ein Jahr lang daran erinnern? Wer die meisten Stimmen hat, trinkt 2 Schlucke.",
+      "en": "Who is most likely to make a bet about something trivial and bring it up for a year? Whoever gets the most votes drinks 2 sips.",
       "drunkLevel": 2,
+      "deepness": 1,
       "drink": true,
       "drinking": true,
       "manual_approval": 0
     },
     {
-      "de": "Wer würde am ehesten auf einer Reise das Hotel wegen der Aussicht wählen? Person trinkt 2 Schlucke.",
-      "en": "Who is most likely to choose a hotel purely for the view on a trip? That person drinks 2 sips.",
+      "de": "Wer würde am ehesten am Flughafen drei Stunden zu früh sein? Wer die meisten Stimmen hat, trinkt 2 Schlucke.",
+      "en": "Who is most likely to arrive at the airport three hours early? Whoever gets the most votes drinks 2 sips.",
       "drunkLevel": 2,
+      "deepness": 1,
       "drink": true,
       "drinking": true,
       "manual_approval": 0
     },
     {
-      "de": "Wer würde am ehesten ein Gespräch mit einem Fremden am Flughafen beginnen? Person trinkt 2 Schlucke.",
-      "en": "Who is most likely to start a conversation with a stranger at the airport? That person drinks 2 sips.",
+      "de": "Wer würde am ehesten den Zug knapp verpassen, jedes Mal? Wer die meisten Stimmen hat, trinkt 2 Schlucke.",
+      "en": "Who is most likely to miss the train by seconds, every time? Whoever gets the most votes drinks 2 sips.",
       "drunkLevel": 2,
+      "deepness": 1,
       "drink": true,
       "drinking": true,
       "manual_approval": 0
     },
     {
-      "de": "Wer würde am ehesten bei einem Fotoshooting die meisten Posen vorschlagen? Person trinkt 2 Schlucke.",
-      "en": "Who is most likely to suggest the most poses during a photoshoot? That person drinks 2 sips.",
+      "de": "Wer würde am ehesten einem fremden Hund länger Hallo sagen als dem Besitzer? Wer die meisten Stimmen hat, trinkt 2 Schlucke.",
+      "en": "Who is most likely to spend longer greeting a stranger's dog than its owner? Whoever gets the most votes drinks 2 sips.",
       "drunkLevel": 2,
+      "deepness": 1,
       "drink": true,
       "drinking": true,
       "manual_approval": 0
     },
     {
-      "de": "Wer würde am ehesten ein Museum wegen des Cafés besuchen? Person trinkt 2 Schlucke.",
-      "en": "Who is most likely to visit a museum just for the café? That person drinks 2 sips.",
+      "de": "Wer würde am ehesten aus einem Mückenstich ein Drama machen? Wer die meisten Stimmen hat, trinkt 2 Schlucke.",
+      "en": "Who is most likely to turn a mosquito bite into a drama? Whoever gets the most votes drinks 2 sips.",
       "drunkLevel": 2,
+      "deepness": 1,
       "drink": true,
       "drinking": true,
       "manual_approval": 0
     },
     {
-      "de": "Wer würde am ehesten spontan eine Fahrradtour über 50 Kilometer machen? Person trinkt 2 Schlucke.",
-      "en": "Who is most likely to spontaneously go on a 50-kilometer bike ride? That person drinks 2 sips.",
+      "de": "Wer würde am ehesten eine Rezension für einen Imbiss schreiben, die länger ist als die Speisekarte? Wer die meisten Stimmen hat, trinkt 2 Schlucke.",
+      "en": "Who is most likely to write a review of a snack bar longer than the menu? Whoever gets the most votes drinks 2 sips.",
       "drunkLevel": 2,
+      "deepness": 1,
       "drink": true,
       "drinking": true,
       "manual_approval": 0
     },
     {
-      "de": "Wer würde am ehesten bei einem Regenschauer draußen tanzen? Person trinkt 2 Schlucke.",
-      "en": "Who is most likely to dance outside during a rain shower? That person drinks 2 sips.",
+      "de": "Wer würde am ehesten sich ernsthaft über den Fahrplan der Bahn freuen? Wer die meisten Stimmen hat, trinkt 2 Schlucke.",
+      "en": "Who is most likely to get genuinely excited about a train timetable? Whoever gets the most votes drinks 2 sips.",
       "drunkLevel": 2,
+      "deepness": 1,
       "drink": true,
       "drinking": true,
       "manual_approval": 0
     },
     {
-      "de": "Wer würde am ehesten ein Rätsel lösen, bevor es überhaupt gestellt wird? Person trinkt 2 Schlucke.",
-      "en": "Who is most likely to solve a riddle before it's even asked? That person drinks 2 sips.",
+      "de": "Wer würde am ehesten bei einer Stadtführung mehr wissen als die Führerin? Wer die meisten Stimmen hat, trinkt 2 Schlucke.",
+      "en": "Who is most likely to know more than the guide on a city tour? Whoever gets the most votes drinks 2 sips.",
       "drunkLevel": 2,
+      "deepness": 1,
       "drink": true,
       "drinking": true,
       "manual_approval": 0
     },
     {
-      "de": "Wer würde am ehesten auf einer Feier den Kuchen heimlich probieren? Person trinkt 2 Schlucke.",
-      "en": "Who is most likely to secretly taste the cake at a party? That person drinks 2 sips.",
-      "drunkLevel": 2,
+      "de": "Wer würde am ehesten einen Roadtrip ohne Ziel starten und in einem anderen Land aufwachen? Wer die meisten Stimmen hat, trinkt 2 Schlucke.",
+      "en": "Who is most likely to start an aimless road trip and wake up in another country? Whoever gets the most votes drinks 2 sips.",
+      "drunkLevel": 3,
+      "deepness": 1,
       "drink": true,
       "drinking": true,
       "manual_approval": 0
     },
     {
-      "de": "Wer würde am ehesten spontan eine Fremdsprache vortäuschen zu sprechen? Person trinkt 2 Schlucke.",
-      "en": "Who is most likely to spontaneously pretend to speak a foreign language? That person drinks 2 sips.",
+      "de": "Wer würde am ehesten in einer Quizshow bis zur letzten Frage kommen und dann alles verzocken? Wer die meisten Stimmen hat, trinkt 2 Schlucke.",
+      "en": "Who is most likely to make it to the final question on a quiz show and lose it all? Whoever gets the most votes drinks 2 sips.",
       "drunkLevel": 2,
+      "deepness": 1,
       "drink": true,
       "drinking": true,
       "manual_approval": 0
     },
     {
-      "de": "Wer würde am ehesten ein Zelt mitten in der Stadt aufschlagen, aus Spaß? Person trinkt 2 Schlucke.",
-      "en": "Who is most likely to pitch a tent in the middle of the city just for fun? That person drinks 2 sips.",
+      "de": "Wer würde am ehesten einen Marathon laufen, nach drei Wochen Training? Wer die meisten Stimmen hat, trinkt 2 Schlucke.",
+      "en": "Who is most likely to run a marathon after three weeks of training? Whoever gets the most votes drinks 2 sips.",
       "drunkLevel": 2,
+      "deepness": 1,
       "drink": true,
       "drinking": true,
       "manual_approval": 0
     },
     {
-      "de": "Wer würde am ehesten bei einem Wettbewerb die Regeln neu erfinden? Person trinkt 2 Schlucke.",
-      "en": "Who is most likely to reinvent the rules during a competition? That person drinks 2 sips.",
-      "drunkLevel": 2,
+      "de": "Wer würde am ehesten auf einer Bühne stehen, ohne vorher gefragt worden zu sein? Wer die meisten Stimmen hat, trinkt 2 Schlucke.",
+      "en": "Who is most likely to end up on stage without being invited? Whoever gets the most votes drinks 2 sips.",
+      "drunkLevel": 3,
+      "deepness": 1,
       "drink": true,
       "drinking": true,
       "manual_approval": 0
     },
     {
-      "de": "Wer würde am ehesten eine Verabredung mit einem Picknick krönen? Person trinkt 2 Schlucke.",
-      "en": "Who is most likely to top off a hangout with a picnic? That person drinks 2 sips.",
+      "de": "Wer würde am ehesten eine Weltreise buchen und dann vergessen, Urlaub einzureichen? Wer die meisten Stimmen hat, trinkt 2 Schlucke.",
+      "en": "Who is most likely to book a trip round the world and forget to request time off? Whoever gets the most votes drinks 2 sips.",
       "drunkLevel": 2,
+      "deepness": 1,
       "drink": true,
       "drinking": true,
       "manual_approval": 0
     },
     {
-      "de": "Wer würde am ehesten auf einem Spaziergang eine ganze Wanderung improvisieren? Person trinkt 2 Schlucke.",
-      "en": "Who is most likely to improvise a whole hike during a walk? That person drinks 2 sips.",
+      "de": "Wer würde am ehesten ein eigenes Bier brauen und alle damit zwangsbeglücken? Wer die meisten Stimmen hat, trinkt 2 Schlucke.",
+      "en": "Who is most likely to brew their own beer and make everyone try it? Whoever gets the most votes drinks 2 sips.",
       "drunkLevel": 2,
+      "deepness": 1,
       "drink": true,
       "drinking": true,
       "manual_approval": 0
     },
     {
-      "de": "Wer würde am ehesten spontan bei einer Feuerwehrübung zusehen, statt weiterzugehen? Person trinkt 2 Schlucke.",
-      "en": "Who is most likely to stop to watch a fire drill instead of continuing on? That person drinks 2 sips.",
-      "drunkLevel": 2,
+      "de": "Wer würde am ehesten spontan in einen See springen, egal welche Jahreszeit? Wer die meisten Stimmen hat, trinkt 2 Schlucke.",
+      "en": "Who is most likely to jump into a lake on a whim, whatever the season? Whoever gets the most votes drinks 2 sips.",
+      "drunkLevel": 3,
+      "deepness": 1,
       "drink": true,
       "drinking": true,
       "manual_approval": 0
     },
     {
-      "de": "Wer würde am ehesten ein Fest mit einer Überraschungsband krönen? Person trinkt 2 Schlucke.",
-      "en": "Who is most likely to top off a party with a surprise band? That person drinks 2 sips.",
+      "de": "Wer würde am ehesten in einer Doku über etwas völlig Abwegiges vorkommen? Wer die meisten Stimmen hat, trinkt 2 Schlucke.",
+      "en": "Who is most likely to appear in a documentary about something completely obscure? Whoever gets the most votes drinks 2 sips.",
       "drunkLevel": 2,
+      "deepness": 1,
       "drink": true,
       "drinking": true,
       "manual_approval": 0
     },
     {
-      "de": "Wer würde am ehesten bei einem Ausflug die Kamera nie aus der Hand legen? Person trinkt 2 Schlucke.",
-      "en": "Who is most likely to never put the camera down during a trip? That person drinks 2 sips.",
+      "de": "Wer würde am ehesten einen kleinen Bauernhof kaufen und ernsthaft Ziegen halten? Wer die meisten Stimmen hat, trinkt 2 Schlucke.",
+      "en": "Who is most likely to buy a small farm and seriously keep goats? Whoever gets the most votes drinks 2 sips.",
       "drunkLevel": 2,
+      "deepness": 1,
       "drink": true,
       "drinking": true,
       "manual_approval": 0
     },
     {
-      "de": "Wer würde am ehesten spontan eine Einladung zu einer fremden Feier annehmen? Person trinkt 2 Schlucke.",
-      "en": "Who is most likely to spontaneously accept an invitation to a stranger's party? That person drinks 2 sips.",
+      "de": "Wer würde am ehesten bei einer Auktion aus Versehen mitbieten und gewinnen? Wer die meisten Stimmen hat, trinkt 2 Schlucke.",
+      "en": "Who is most likely to accidentally bid at an auction and win? Whoever gets the most votes drinks 2 sips.",
       "drunkLevel": 2,
+      "deepness": 1,
       "drink": true,
       "drinking": true,
       "manual_approval": 0
     },
     {
-      "de": "Wer würde am ehesten ein Bild malen, das niemand versteht, aber jeder lobt? Person trinkt 2 Schlucke.",
-      "en": "Who is most likely to paint a picture nobody understands but everyone praises? That person drinks 2 sips.",
+      "de": "Wer würde am ehesten mit 70 noch tätowiert werden, zum ersten Mal? Wer die meisten Stimmen hat, trinkt 2 Schlucke.",
+      "en": "Who is most likely to get their first tattoo at 70? Whoever gets the most votes drinks 2 sips.",
       "drunkLevel": 2,
+      "deepness": 1,
       "drink": true,
       "drinking": true,
       "manual_approval": 0
     },
     {
-      "de": "Wer würde am ehesten auf einer Zugfahrt das ganze Abteil zum Lachen bringen? Person trinkt 2 Schlucke.",
-      "en": "Who is most likely to make the whole train car laugh? That person drinks 2 sips.",
+      "de": "Wer würde am ehesten auf einem Kreuzfahrtschiff anheuern, als Alleinunterhalter? Wer die meisten Stimmen hat, trinkt 2 Schlucke.",
+      "en": "Who is most likely to sign on to a cruise ship as the entertainment? Whoever gets the most votes drinks 2 sips.",
       "drunkLevel": 2,
+      "deepness": 1,
       "drink": true,
       "drinking": true,
       "manual_approval": 0
     },
     {
-      "de": "Wer würde am ehesten spontan bei einem Wohltätigkeitslauf mitmachen, ohne zu trainieren? Person trinkt 2 Schlucke.",
-      "en": "Who is most likely to spontaneously join a charity run without training? That person drinks 2 sips.",
+      "de": "Wer würde am ehesten einen Weltrekord in einer Disziplin aufstellen, die es noch nicht gibt? Wer die meisten Stimmen hat, trinkt 2 Schlucke.",
+      "en": "Who is most likely to set a world record in a category that doesn't exist yet? Whoever gets the most votes drinks 2 sips.",
       "drunkLevel": 2,
+      "deepness": 1,
       "drink": true,
       "drinking": true,
       "manual_approval": 0
     },
     {
-      "de": "Wer würde am ehesten ein Missverständnis erst nach Wochen aufklären, aus Bequemlichkeit? Person trinkt 2 Schlucke.",
-      "en": "Who is most likely to only clear up a misunderstanding after weeks, out of laziness? That person drinks 2 sips.",
+      "de": "Wer würde am ehesten mit einer Spendenaktion die eigene Stammkneipe retten? Wer die meisten Stimmen hat, trinkt 2 Schlucke.",
+      "en": "Who is most likely to save a local pub with a crowdfunding campaign? Whoever gets the most votes drinks 2 sips.",
       "drunkLevel": 2,
+      "deepness": 1,
       "drink": true,
       "drinking": true,
       "manual_approval": 0
     },
     {
-      "de": "Wer würde am ehesten bei einem Ausflug die Route nach dem besten Essen planen? Person trinkt 2 Schlucke.",
-      "en": "Who is most likely to plan the route of a trip around the best food? That person drinks 2 sips.",
+      "de": "Wer würde am ehesten ein Buch schreiben, in dem jemand aus dieser Runde vorkommt? Wer die meisten Stimmen hat, trinkt 2 Schlucke.",
+      "en": "Who is most likely to write a book with someone from this group in it? Whoever gets the most votes drinks 2 sips.",
       "drunkLevel": 2,
+      "deepness": 2,
       "drink": true,
       "drinking": true,
       "manual_approval": 0
     },
     {
-      "de": "Wer würde am ehesten ein Zimmer nach den eigenen Vorstellungen komplett umgestalten? Person trinkt 2 Schlucke.",
-      "en": "Who is most likely to completely redesign a room to their own taste? That person drinks 2 sips.",
+      "de": "Wer würde am ehesten heimlich ein Tagebuch führen? Wer die meisten Stimmen hat, trinkt 2 Schlucke.",
+      "en": "Who is most likely to secretly keep a diary? Whoever gets the most votes drinks 2 sips.",
       "drunkLevel": 2,
+      "deepness": 3,
       "drink": true,
       "drinking": true,
       "manual_approval": 0
     },
     {
-      "de": "Wer würde am ehesten auf einer Reise das Gepäck strategisch nach Gewicht packen? Person trinkt 2 Schlucke.",
-      "en": "Who is most likely to strategically pack luggage by weight on a trip? That person drinks 2 sips.",
+      "de": "Wer würde am ehesten bei traurigen Werbespots weinen? Wer die meisten Stimmen hat, trinkt 2 Schlucke.",
+      "en": "Who is most likely to cry at sad adverts? Whoever gets the most votes drinks 2 sips.",
       "drunkLevel": 2,
+      "deepness": 3,
       "drink": true,
       "drinking": true,
       "manual_approval": 0
     },
     {
-      "de": "Wer würde am ehesten bei einem Spieleabend als Erstes die Anleitung ignorieren? Person trinkt 2 Schlucke.",
-      "en": "Who is most likely to be the first to ignore the instructions during game night? That person drinks 2 sips.",
+      "de": "Wer würde am ehesten eine wichtige Entscheidung per Münzwurf treffen und es nie jemandem sagen? Wer die meisten Stimmen hat, trinkt 2 Schlucke.",
+      "en": "Who is most likely to make a big decision with a coin toss and never tell anyone? Whoever gets the most votes drinks 2 sips.",
       "drunkLevel": 2,
+      "deepness": 3,
       "drink": true,
       "drinking": true,
       "manual_approval": 0
     },
     {
-      "de": "Wer würde am ehesten spontan bei einer Nachbarschaftsfeier mitmachen? Person trinkt 2 Schlucke.",
-      "en": "Who is most likely to spontaneously join a neighborhood party? That person drinks 2 sips.",
+      "de": "Wer würde am ehesten in einer Krise als Einziges ruhig bleiben? Wer die meisten Stimmen hat, trinkt 2 Schlucke.",
+      "en": "Who is most likely to be the only calm one in a crisis? Whoever gets the most votes drinks 2 sips.",
       "drunkLevel": 2,
+      "deepness": 3,
       "drink": true,
       "drinking": true,
       "manual_approval": 0
     },
     {
-      "de": "Wer würde am ehesten ein Foto so lange schießen, bis es perfekt ist? Person trinkt 2 Schlucke.",
-      "en": "Who is most likely to keep taking a photo until it's perfect? That person drinks 2 sips.",
+      "de": "Wer würde am ehesten jemanden aus dieser Runde nachts um drei abholen, ohne Fragen zu stellen? Wer die meisten Stimmen hat, trinkt 2 Schlucke.",
+      "en": "Who is most likely to pick someone here up at 3 am, no questions asked? Whoever gets the most votes drinks 2 sips.",
       "drunkLevel": 2,
+      "deepness": 3,
       "drink": true,
       "drinking": true,
       "manual_approval": 0
     },
     {
-      "de": "Wer würde am ehesten bei einem Ausflug die Wettervorhersage komplett ignorieren? Person trinkt 2 Schlucke.",
-      "en": "Who is most likely to completely ignore the forecast on a trip? That person drinks 2 sips.",
+      "de": "Wer würde am ehesten zu einem Problem zuerst einen Witz machen und erst später darüber reden? Wer die meisten Stimmen hat, trinkt 2 Schlucke.",
+      "en": "Who is most likely to joke about a problem first and only talk about it later? Whoever gets the most votes drinks 2 sips.",
       "drunkLevel": 2,
+      "deepness": 4,
       "drink": true,
       "drinking": true,
       "manual_approval": 0
     },
     {
-      "de": "Wer würde am ehesten spontan einen ganzen Tag nur mit Nachbarn verbringen? Person trinkt 2 Schlucke.",
-      "en": "Who is most likely to spend a whole day just with neighbors, on a whim? That person drinks 2 sips.",
+      "de": "Wer würde am ehesten eine Entschuldigung schreiben, die man nie abgeschickt hat? Wer die meisten Stimmen hat, trinkt 2 Schlucke.",
+      "en": "Who is most likely to have written an apology they never sent? Whoever gets the most votes drinks 2 sips.",
       "drunkLevel": 2,
+      "deepness": 4,
       "drink": true,
       "drinking": true,
       "manual_approval": 0
     },
     {
-      "de": "Wer würde am ehesten ein Gespräch mit einer steilen These beginnen und es ernst meinen? Person trinkt 2 Schlucke.",
-      "en": "Who is most likely to start a conversation with a bold claim and actually mean it? That person drinks 2 sips.",
+      "de": "Wer würde am ehesten sich über ein Geschenk mehr freuen als über das eigene Geburtstagsfest? Wer die meisten Stimmen hat, trinkt 2 Schlucke.",
+      "en": "Who is most likely to be happier about one gift than the whole birthday party? Whoever gets the most votes drinks 2 sips.",
       "drunkLevel": 2,
+      "deepness": 3,
       "drink": true,
       "drinking": true,
       "manual_approval": 0
     },
     {
-      "de": "Wer würde am ehesten bei einem Wettbewerb aus Prinzip weitermachen, obwohl er verloren ist? Person trinkt 2 Schlucke.",
-      "en": "Who is most likely to keep going in a competition out of principle even after losing? That person drinks 2 sips.",
+      "de": "Wer würde am ehesten einen Lebensplan haben, der niemandem hier bekannt ist? Wer die meisten Stimmen hat, trinkt 2 Schlucke.",
+      "en": "Who is most likely to have a life plan that nobody here knows about? Whoever gets the most votes drinks 2 sips.",
       "drunkLevel": 2,
+      "deepness": 4,
       "drink": true,
       "drinking": true,
       "manual_approval": 0
     },
     {
-      "de": "Wer würde am ehesten spontan eine Reise nur wegen eines Fotos buchen? Person trinkt 2 Schlucke.",
-      "en": "Who is most likely to book a trip purely because of one photo? That person drinks 2 sips.",
+      "de": "Wer würde am ehesten nach zehn Jahren noch wissen, wer heute Abend was getrunken hat? Wer die meisten Stimmen hat, trinkt 2 Schlucke.",
+      "en": "Who is most likely to remember in ten years who drank what tonight? Whoever gets the most votes drinks 2 sips.",
       "drunkLevel": 2,
+      "deepness": 2,
       "drink": true,
       "drinking": true,
       "manual_approval": 0
     },
     {
-      "de": "Wer würde am ehesten ein Rätsel lieber alleine als in der Gruppe lösen? Person trinkt 2 Schlucke.",
-      "en": "Who is most likely to prefer solving a puzzle alone rather than in a group? That person drinks 2 sips.",
+      "de": "Wer würde am ehesten insgeheim die beste Stimme in der Runde haben? Wer die meisten Stimmen hat, trinkt 2 Schlucke.",
+      "en": "Who is most likely to secretly have the best singing voice in the group? Whoever gets the most votes drinks 2 sips.",
       "drunkLevel": 2,
+      "deepness": 2,
       "drink": true,
       "drinking": true,
       "manual_approval": 0
     },
     {
-      "de": "Wer würde am ehesten bei einem Fest die Musikanlage eigenmächtig übernehmen? Person trinkt 2 Schlucke.",
-      "en": "Who is most likely to take over the sound system at a party without asking? That person drinks 2 sips.",
+      "de": "Wer würde am ehesten bei einem Film so tun, als hätte er oder sie ihn gesehen? Wer die meisten Stimmen hat, trinkt 2 Schlucke.",
+      "en": "Who is most likely to pretend to have seen a film they haven't? Whoever gets the most votes drinks 2 sips.",
       "drunkLevel": 2,
+      "deepness": 2,
       "drink": true,
       "drinking": true,
       "manual_approval": 0
     },
     {
-      "de": "Wer würde am ehesten spontan einen Kurs für ein Instrument buchen, das sie nie gespielt haben? Person trinkt 2 Schlucke.",
-      "en": "Who is most likely to book a class for an instrument they've never played? That person drinks 2 sips.",
-      "drunkLevel": 2,
+      "de": "Wer würde am ehesten sich an die Namen aller Ex-Partner von allen hier erinnern? Wer die meisten Stimmen hat, trinkt 2 Schlucke.",
+      "en": "Who is most likely to remember the names of everyone's exes here? Whoever gets the most votes drinks 2 sips.",
+      "drunkLevel": 3,
+      "deepness": 4,
       "drink": true,
       "drinking": true,
       "manual_approval": 0
     },
     {
-      "de": "Wer würde am ehesten ein Missgeschick mit einer perfekten Ausrede retten? Person trinkt 2 Schlucke.",
-      "en": "Who is most likely to save a mishap with a perfect excuse? That person drinks 2 sips.",
+      "de": "Wer würde am ehesten im Streit recht haben und es trotzdem auf sich beruhen lassen? Wer die meisten Stimmen hat, trinkt 2 Schlucke.",
+      "en": "Who is most likely to be right in an argument and still let it go? Whoever gets the most votes drinks 2 sips.",
       "drunkLevel": 2,
+      "deepness": 3,
       "drink": true,
       "drinking": true,
       "manual_approval": 0
     },
     {
-      "de": "Wer würde am ehesten bei einem Ausflug die Gruppe in Grüppchen aufteilen? Person trinkt 2 Schlucke.",
-      "en": "Who is most likely to split the group into smaller groups during a trip? That person drinks 2 sips.",
+      "de": "Wer würde am ehesten eine Freundschaft beenden, weil jemand unfreundlich zum Kellner war? Wer die meisten Stimmen hat, trinkt 2 Schlucke.",
+      "en": "Who is most likely to end a friendship because someone was rude to a waiter? Whoever gets the most votes drinks 2 sips.",
       "drunkLevel": 2,
+      "deepness": 3,
       "drink": true,
       "drinking": true,
       "manual_approval": 0
     },
     {
-      "de": "Wer würde am ehesten spontan bei einem Casting mitmachen, obwohl sie nervös sind? Person trinkt 2 Schlucke.",
-      "en": "Who is most likely to spontaneously join a casting call despite being nervous? That person drinks 2 sips.",
+      "de": "Wer würde am ehesten einen Streit mit einem Sprachassistenten anfangen? Wer die meisten Stimmen hat, trinkt 2 Schlucke.",
+      "en": "Who is most likely to start an argument with a voice assistant? Whoever gets the most votes drinks 2 sips.",
       "drunkLevel": 2,
+      "deepness": 1,
       "drink": true,
       "drinking": true,
       "manual_approval": 0
     },
     {
-      "de": "Wer würde am ehesten ein Zimmer nach Duft statt nach Optik einrichten? Person trinkt 2 Schlucke.",
-      "en": "Who is most likely to furnish a room based on scent rather than looks? That person drinks 2 sips.",
+      "de": "Wer würde am ehesten den Hund der Nachbarn besser erziehen als die Nachbarn selbst? Wer die meisten Stimmen hat, trinkt 2 Schlucke.",
+      "en": "Who is most likely to train the neighbours' dog better than they do? Whoever gets the most votes drinks 2 sips.",
       "drunkLevel": 2,
+      "deepness": 1,
       "drink": true,
       "drinking": true,
       "manual_approval": 0
     },
     {
-      "de": "Wer würde am ehesten bei einer Wette alles auf eine Karte setzen? Person trinkt 2 Schlucke.",
-      "en": "Who is most likely to bet everything on one outcome? That person drinks 2 sips.",
+      "de": "Wer würde am ehesten eine Spinne aus der Wohnung tragen und ihr einen Namen geben? Wer die meisten Stimmen hat, trinkt 2 Schlucke.",
+      "en": "Who is most likely to carry a spider outside and name it? Whoever gets the most votes drinks 2 sips.",
       "drunkLevel": 2,
+      "deepness": 1,
       "drink": true,
       "drinking": true,
       "manual_approval": 0
     },
     {
-      "de": "Wer würde am ehesten spontan eine Verabredung mit einem Rätsel ankündigen? Person trinkt 2 Schlucke.",
-      "en": "Who is most likely to spontaneously announce a hangout with a riddle? That person drinks 2 sips.",
+      "de": "Wer würde am ehesten eine Tupperdose zehn Jahre lang zurückfordern? Wer die meisten Stimmen hat, trinkt 2 Schlucke.",
+      "en": "Who is most likely to keep asking for a lunchbox back for ten years? Whoever gets the most votes drinks 2 sips.",
       "drunkLevel": 2,
+      "deepness": 1,
       "drink": true,
       "drinking": true,
       "manual_approval": 0
     },
     {
-      "de": "Wer würde am ehesten ein Gespräch retten, das schon halb gescheitert war? Person trinkt 2 Schlucke.",
-      "en": "Who is most likely to save a conversation that was already half-failed? That person drinks 2 sips.",
+      "de": "Wer würde am ehesten mit einer Taube ein Gespräch anfangen? Wer die meisten Stimmen hat, trinkt 2 Schlucke.",
+      "en": "Who is most likely to strike up a conversation with a pigeon? Whoever gets the most votes drinks 2 sips.",
       "drunkLevel": 2,
+      "deepness": 1,
       "drink": true,
       "drinking": true,
       "manual_approval": 0
     },
     {
-      "de": "Wer würde am ehesten bei einem Ausflug die teuersten Souvenirs kaufen? Person trinkt 2 Schlucke.",
-      "en": "Who is most likely to buy the most expensive souvenirs on a trip? That person drinks 2 sips.",
+      "de": "Wer würde am ehesten aus Höflichkeit ein Gericht essen, das er oder sie hasst, und dafür noch mal Nachschlag bekommen? Wer die meisten Stimmen hat, trinkt 2 Schlucke.",
+      "en": "Who is most likely to eat a dish they hate to be polite and get served seconds? Whoever gets the most votes drinks 2 sips.",
       "drunkLevel": 2,
+      "deepness": 1,
       "drink": true,
       "drinking": true,
       "manual_approval": 0
     },
     {
-      "de": "Wer würde am ehesten spontan bei einer Fremdsprachen-Challenge mitmachen? Person trinkt 2 Schlucke.",
-      "en": "Who is most likely to spontaneously join a foreign-language challenge? That person drinks 2 sips.",
+      "de": "Wer würde am ehesten im Supermarkt die Schlange nach der kürzesten Wartezeit berechnen? Wer die meisten Stimmen hat, trinkt 2 Schlucke.",
+      "en": "Who is most likely to calculate which supermarket queue is fastest? Whoever gets the most votes drinks 2 sips.",
       "drunkLevel": 2,
+      "deepness": 1,
       "drink": true,
       "drinking": true,
       "manual_approval": 0
     },
     {
-      "de": "Wer würde am ehesten ein Foto posten und sofort wieder löschen, aus Unsicherheit? Person trinkt 2 Schlucke.",
-      "en": "Who is most likely to post a photo and immediately delete it out of insecurity? That person drinks 2 sips.",
+      "de": "Wer würde am ehesten beim Wandern einen Stein mitnehmen und ihn jahrelang aufbewahren? Wer die meisten Stimmen hat, trinkt 2 Schlucke.",
+      "en": "Who is most likely to take a stone home from a hike and keep it for years? Whoever gets the most votes drinks 2 sips.",
       "drunkLevel": 2,
+      "deepness": 1,
       "drink": true,
       "drinking": true,
       "manual_approval": 0
     },
     {
-      "de": "Wer würde am ehesten bei einem Fest bis zum bitteren Ende bleiben? Person trinkt 2 Schlucke.",
-      "en": "Who is most likely to stay at a party until the bitter end? That person drinks 2 sips.",
+      "de": "Wer würde am ehesten eine Wetter-App nach drei Tagen Regen löschen, aus Protest? Wer die meisten Stimmen hat, trinkt 2 Schlucke.",
+      "en": "Who is most likely to delete a weather app in protest after three rainy days? Whoever gets the most votes drinks 2 sips.",
       "drunkLevel": 2,
+      "deepness": 1,
       "drink": true,
       "drinking": true,
       "manual_approval": 0
     },
     {
-      "de": "Wer würde am ehesten spontan eine Verabredung mit einem Fremden vereinbaren? Person trinkt 2 Schlucke.",
-      "en": "Who is most likely to spontaneously arrange a hangout with a stranger? That person drinks 2 sips.",
+      "de": "Wer würde am ehesten eine Bewerbung für die Raumfahrt abschicken, nur um zu sehen, was passiert? Wer die meisten Stimmen hat, trinkt 2 Schlucke.",
+      "en": "Who is most likely to apply to be an astronaut just to see what happens? Whoever gets the most votes drinks 2 sips.",
       "drunkLevel": 2,
+      "deepness": 1,
       "drink": true,
       "drinking": true,
       "manual_approval": 0
     },
     {
-      "de": "Wer würde am ehesten ein Rezept doppelt so würzig machen wie empfohlen? Person trinkt 2 Schlucke.",
-      "en": "Who is most likely to make a recipe twice as spicy as recommended? That person drinks 2 sips.",
+      "de": "Wer würde am ehesten die Bedienungsanleitung komplett lesen, bevor er oder sie etwas aufbaut? Wer die meisten Stimmen hat, trinkt 2 Schlucke.",
+      "en": "Who is most likely to read the full manual before assembling anything? Whoever gets the most votes drinks 2 sips.",
       "drunkLevel": 2,
+      "deepness": 1,
       "drink": true,
       "drinking": true,
       "manual_approval": 0
     },
     {
-      "de": "Wer würde am ehesten bei einem Ausflug ständig Fotos von Essen machen? Person trinkt 2 Schlucke.",
-      "en": "Who is most likely to constantly take photos of food during a trip? That person drinks 2 sips.",
+      "de": "Wer würde am ehesten ein Gruppenfoto organisieren und selbst nicht drauf sein? Wer die meisten Stimmen hat, trinkt 2 Schlucke.",
+      "en": "Who is most likely to organise the group photo and not be in it? Whoever gets the most votes drinks 2 sips.",
       "drunkLevel": 2,
+      "deepness": 1,
       "drink": true,
       "drinking": true,
       "manual_approval": 0
     },
     {
-      "de": "Wer würde am ehesten spontan bei einem Nachtmarkt alles probieren? Person trinkt 2 Schlucke.",
-      "en": "Who is most likely to spontaneously try everything at a night market? That person drinks 2 sips.",
+      "de": "Wer würde am ehesten bei einem Escape Room nach zehn Minuten nach Tipps fragen? Wer die meisten Stimmen hat, trinkt 2 Schlucke.",
+      "en": "Who is most likely to ask for hints ten minutes into an escape room? Whoever gets the most votes drinks 2 sips.",
       "drunkLevel": 2,
+      "deepness": 1,
       "drink": true,
       "drinking": true,
       "manual_approval": 0
     },
     {
-      "de": "Wer würde am ehesten ein Gespräch retten, indem sie über sich selbst lachen? Person trinkt 2 Schlucke.",
-      "en": "Who is most likely to save a conversation by laughing at themselves? That person drinks 2 sips.",
+      "de": "Wer würde am ehesten bei einem Picknick an alles gedacht haben, sogar an Salz? Wer die meisten Stimmen hat, trinkt 2 Schlucke.",
+      "en": "Who is most likely to bring everything to a picnic, even salt? Whoever gets the most votes drinks 2 sips.",
       "drunkLevel": 2,
+      "deepness": 1,
       "drink": true,
       "drinking": true,
       "manual_approval": 0
     },
     {
-      "de": "Wer würde am ehesten bei einem Fest als Letzte*r das Licht ausmachen? Person trinkt 2 Schlucke.",
-      "en": "Who is most likely to be the last to turn off the lights at a party? That person drinks 2 sips.",
+      "de": "Wer würde am ehesten nach einem Abend mit diesen Leuten einen Podcast starten wollen? Wer die meisten Stimmen hat, trinkt 2 Schlucke.",
+      "en": "Who is most likely to want to start a podcast after a night out with this group? Whoever gets the most votes drinks 2 sips.",
       "drunkLevel": 2,
+      "deepness": 1,
       "drink": true,
       "drinking": true,
       "manual_approval": 0
