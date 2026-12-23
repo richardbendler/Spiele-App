@@ -5,8 +5,8 @@
   "poolKey": "estimation",
   "items": [
     {
-      "de": "Schätzen: Wie viele Länder sind Mitglied der Vereinten Nationen? Alle tippen, wer am nächsten liegt, verteilt 3 Schlucke.",
-      "en": "Estimate: How many countries are members of the United Nations? Everyone guesses, the closest hands out 3 sips.",
+      "de": "Schätzen: Wie viele Länder sind Mitglied der Vereinten Nationen? Alle in der Runde schätzen. Wer am nächsten dran liegt, verteilt einen Schluck. Wer am weitesten weg liegt, trinkt einen.",
+      "en": "Estimate: How many countries are members of the United Nations? Everyone guesses. The closest guess hands out one sip, the furthest drinks one.",
       "drunkLevel": 3,
       "deepness": 1,
       "drink": true,
@@ -18,16 +18,16 @@
           {
             "id": "question",
             "text": {
-              "de": "Wie viele Länder sind Mitglied der Vereinten Nationen?",
-              "en": "How many countries are members of the United Nations?"
+              "de": "Wie viele Länder sind Mitglied der Vereinten Nationen? Alle in der Runde schätzen. Wer am nächsten dran liegt, verteilt einen Schluck. Wer am weitesten weg liegt, trinkt einen.",
+              "en": "How many countries are members of the United Nations? Everyone guesses. The closest guess hands out one sip, the furthest drinks one."
             },
             "hidden": false
           },
           {
             "id": "answer",
             "text": {
-              "de": "Antwort: 193. Wer am nächsten dran ist, verteilt 3 Schlucke.",
-              "en": "Answer: 193. Closest guess hands out 3 sips."
+              "de": "Antwort: 193. Wer am nächsten dran liegt, verteilt einen Schluck. Wer am weitesten weg liegt, trinkt einen.",
+              "en": "Answer: 193. Closest hands out one sip, furthest drinks one."
             },
             "hidden": true,
             "revealLabel": {
@@ -39,8 +39,8 @@
       }
     },
     {
-      "de": "Schätzen: Wie hoch ist der Mount Everest in Metern? Alle tippen, wer am nächsten liegt, verteilt 2 Schlucke.",
-      "en": "Estimate: How tall is Mount Everest in metres? Everyone guesses, the closest hands out 2 sips.",
+      "de": "Schätzen: Wie hoch ist der Mount Everest in Metern? Alle in der Runde schätzen. Wer am nächsten dran liegt, verteilt einen Schluck. Wer am weitesten weg liegt, trinkt einen.",
+      "en": "Estimate: How tall is Mount Everest in metres? Everyone guesses. The closest guess hands out one sip, the furthest drinks one.",
       "drunkLevel": 3,
       "deepness": 1,
       "drink": true,
@@ -52,16 +52,16 @@
           {
             "id": "question",
             "text": {
-              "de": "Wie hoch ist der Mount Everest in Metern?",
-              "en": "How tall is Mount Everest in metres?"
+              "de": "Wie hoch ist der Mount Everest in Metern? Alle in der Runde schätzen. Wer am nächsten dran liegt, verteilt einen Schluck. Wer am weitesten weg liegt, trinkt einen.",
+              "en": "How tall is Mount Everest in metres? Everyone guesses. The closest guess hands out one sip, the furthest drinks one."
             },
             "hidden": false
           },
           {
             "id": "answer",
             "text": {
-              "de": "Antwort: 8.849 Meter. Wer am nächsten dran ist, verteilt 2 Schlucke.",
-              "en": "Answer: 8,849 metres. Closest guess hands out 2 sips."
+              "de": "Antwort: 8.849 Meter. Wer am nächsten dran liegt, verteilt einen Schluck. Wer am weitesten weg liegt, trinkt einen.",
+              "en": "Answer: 8,849 metres. Closest hands out one sip, furthest drinks one."
             },
             "hidden": true,
             "revealLabel": {
@@ -73,8 +73,8 @@
       }
     },
     {
-      "de": "Schätzen: Wie viele Knochen hat ein erwachsener Mensch? Alle tippen, wer am nächsten liegt, verteilt 3 Schlucke.",
-      "en": "Estimate: How many bones does an adult human have? Everyone guesses, the closest hands out 3 sips.",
+      "de": "Schätzen: Wie viele Knochen hat ein erwachsener Mensch? Alle in der Runde schätzen. Wer am nächsten dran liegt, verteilt einen Schluck. Wer am weitesten weg liegt, trinkt einen.",
+      "en": "Estimate: How many bones does an adult human have? Everyone guesses. The closest guess hands out one sip, the furthest drinks one.",
       "drunkLevel": 3,
       "deepness": 1,
       "drink": true,
@@ -86,16 +86,16 @@
           {
             "id": "question",
             "text": {
-              "de": "Wie viele Knochen hat ein erwachsener Mensch?",
-              "en": "How many bones does an adult human have?"
+              "de": "Wie viele Knochen hat ein erwachsener Mensch? Alle in der Runde schätzen. Wer am nächsten dran liegt, verteilt einen Schluck. Wer am weitesten weg liegt, trinkt einen.",
+              "en": "How many bones does an adult human have? Everyone guesses. The closest guess hands out one sip, the furthest drinks one."
             },
             "hidden": false
           },
           {
             "id": "answer",
             "text": {
-              "de": "Antwort: 206. Wer am nächsten dran ist, verteilt 3 Schlucke.",
-              "en": "Answer: 206. Closest guess hands out 3 sips."
+              "de": "Antwort: 206. Wer am nächsten dran liegt, verteilt einen Schluck. Wer am weitesten weg liegt, trinkt einen.",
+              "en": "Answer: 206. Closest hands out one sip, furthest drinks one."
             },
             "hidden": true,
             "revealLabel": {
@@ -107,8 +107,8 @@
       }
     },
     {
-      "de": "Schätzen: Wie viele Tasten hat ein Klavier? Alle tippen, wer am nächsten liegt, verteilt 2 Schlucke.",
-      "en": "Estimate: How many keys does a piano have? Everyone guesses, the closest hands out 2 sips.",
+      "de": "Schätzen: Wie viele Tasten hat ein Klavier? Alle in der Runde schätzen. Wer am nächsten dran liegt, verteilt einen Schluck. Wer am weitesten weg liegt, trinkt einen.",
+      "en": "Estimate: How many keys does a piano have? Everyone guesses. The closest guess hands out one sip, the furthest drinks one.",
       "drunkLevel": 3,
       "deepness": 1,
       "drink": true,
@@ -120,16 +120,16 @@
           {
             "id": "question",
             "text": {
-              "de": "Wie viele Tasten hat ein Klavier?",
-              "en": "How many keys does a piano have?"
+              "de": "Wie viele Tasten hat ein Klavier? Alle in der Runde schätzen. Wer am nächsten dran liegt, verteilt einen Schluck. Wer am weitesten weg liegt, trinkt einen.",
+              "en": "How many keys does a piano have? Everyone guesses. The closest guess hands out one sip, the furthest drinks one."
             },
             "hidden": false
           },
           {
             "id": "answer",
             "text": {
-              "de": "Antwort: 88. Wer am nächsten dran ist, verteilt 2 Schlucke.",
-              "en": "Answer: 88. Closest guess hands out 2 sips."
+              "de": "Antwort: 88. Wer am nächsten dran liegt, verteilt einen Schluck. Wer am weitesten weg liegt, trinkt einen.",
+              "en": "Answer: 88. Closest hands out one sip, furthest drinks one."
             },
             "hidden": true,
             "revealLabel": {
@@ -141,8 +141,8 @@
       }
     },
     {
-      "de": "Schätzen: Wie hoch ist der Berliner Fernsehturm in Metern? Alle tippen, wer am nächsten liegt, verteilt 3 Schlucke.",
-      "en": "Estimate: How tall is the Berlin TV tower in metres? Everyone guesses, the closest hands out 3 sips.",
+      "de": "Schätzen: Wie hoch ist der Berliner Fernsehturm in Metern? Alle in der Runde schätzen. Wer am nächsten dran liegt, verteilt einen Schluck. Wer am weitesten weg liegt, trinkt einen.",
+      "en": "Estimate: How tall is the Berlin TV tower in metres? Everyone guesses. The closest guess hands out one sip, the furthest drinks one.",
       "drunkLevel": 3,
       "deepness": 1,
       "drink": true,
@@ -154,16 +154,16 @@
           {
             "id": "question",
             "text": {
-              "de": "Wie hoch ist der Berliner Fernsehturm in Metern?",
-              "en": "How tall is the Berlin TV tower in metres?"
+              "de": "Wie hoch ist der Berliner Fernsehturm in Metern? Alle in der Runde schätzen. Wer am nächsten dran liegt, verteilt einen Schluck. Wer am weitesten weg liegt, trinkt einen.",
+              "en": "How tall is the Berlin TV tower in metres? Everyone guesses. The closest guess hands out one sip, the furthest drinks one."
             },
             "hidden": false
           },
           {
             "id": "answer",
             "text": {
-              "de": "Antwort: 368 Meter. Wer am nächsten dran ist, verteilt 3 Schlucke.",
-              "en": "Answer: 368 metres. Closest guess hands out 3 sips."
+              "de": "Antwort: 368 Meter. Wer am nächsten dran liegt, verteilt einen Schluck. Wer am weitesten weg liegt, trinkt einen.",
+              "en": "Answer: 368 metres. Closest hands out one sip, furthest drinks one."
             },
             "hidden": true,
             "revealLabel": {
@@ -175,8 +175,8 @@
       }
     },
     {
-      "de": "Schätzen: Wie viele Herzen hat ein Oktopus? Alle tippen, wer am nächsten liegt, verteilt 2 Schlucke.",
-      "en": "Estimate: How many hearts does an octopus have? Everyone guesses, the closest hands out 2 sips.",
+      "de": "Schätzen: Wie viele Herzen hat ein Oktopus? Alle in der Runde schätzen. Wer am nächsten dran liegt, verteilt einen Schluck. Wer am weitesten weg liegt, trinkt einen.",
+      "en": "Estimate: How many hearts does an octopus have? Everyone guesses. The closest guess hands out one sip, the furthest drinks one.",
       "drunkLevel": 3,
       "deepness": 1,
       "drink": true,
@@ -188,16 +188,16 @@
           {
             "id": "question",
             "text": {
-              "de": "Wie viele Herzen hat ein Oktopus?",
-              "en": "How many hearts does an octopus have?"
+              "de": "Wie viele Herzen hat ein Oktopus? Alle in der Runde schätzen. Wer am nächsten dran liegt, verteilt einen Schluck. Wer am weitesten weg liegt, trinkt einen.",
+              "en": "How many hearts does an octopus have? Everyone guesses. The closest guess hands out one sip, the furthest drinks one."
             },
             "hidden": false
           },
           {
             "id": "answer",
             "text": {
-              "de": "Antwort: 3. Wer am nächsten dran ist, verteilt 2 Schlucke.",
-              "en": "Answer: 3. Closest guess hands out 2 sips."
+              "de": "Antwort: 3. Wer am nächsten dran liegt, verteilt einen Schluck. Wer am weitesten weg liegt, trinkt einen.",
+              "en": "Answer: 3. Closest hands out one sip, furthest drinks one."
             },
             "hidden": true,
             "revealLabel": {
@@ -209,8 +209,8 @@
       }
     },
     {
-      "de": "Schätzen: Wie viele Felder hat ein Monopoly-Brett? Alle tippen, wer am nächsten liegt, verteilt 3 Schlucke.",
-      "en": "Estimate: How many spaces are on a Monopoly board? Everyone guesses, the closest hands out 3 sips.",
+      "de": "Schätzen: Wie viele Felder hat ein Monopoly-Brett? Alle in der Runde schätzen. Wer am nächsten dran liegt, verteilt einen Schluck. Wer am weitesten weg liegt, trinkt einen.",
+      "en": "Estimate: How many spaces are on a Monopoly board? Everyone guesses. The closest guess hands out one sip, the furthest drinks one.",
       "drunkLevel": 3,
       "deepness": 1,
       "drink": true,
@@ -222,16 +222,16 @@
           {
             "id": "question",
             "text": {
-              "de": "Wie viele Felder hat ein Monopoly-Brett?",
-              "en": "How many spaces are on a Monopoly board?"
+              "de": "Wie viele Felder hat ein Monopoly-Brett? Alle in der Runde schätzen. Wer am nächsten dran liegt, verteilt einen Schluck. Wer am weitesten weg liegt, trinkt einen.",
+              "en": "How many spaces are on a Monopoly board? Everyone guesses. The closest guess hands out one sip, the furthest drinks one."
             },
             "hidden": false
           },
           {
             "id": "answer",
             "text": {
-              "de": "Antwort: 40. Wer am nächsten dran ist, verteilt 3 Schlucke.",
-              "en": "Answer: 40. Closest guess hands out 3 sips."
+              "de": "Antwort: 40. Wer am nächsten dran liegt, verteilt einen Schluck. Wer am weitesten weg liegt, trinkt einen.",
+              "en": "Answer: 40. Closest hands out one sip, furthest drinks one."
             },
             "hidden": true,
             "revealLabel": {
@@ -243,8 +243,8 @@
       }
     },
     {
-      "de": "Schätzen: Wie lang ist der Rhein in Kilometern? Alle tippen, wer am nächsten liegt, verteilt 2 Schlucke.",
-      "en": "Estimate: How long is the Rhine in kilometres? Everyone guesses, the closest hands out 2 sips.",
+      "de": "Schätzen: Wie lang ist der Rhein in Kilometern? Alle in der Runde schätzen. Wer am nächsten dran liegt, verteilt einen Schluck. Wer am weitesten weg liegt, trinkt einen.",
+      "en": "Estimate: How long is the Rhine in kilometres? Everyone guesses. The closest guess hands out one sip, the furthest drinks one.",
       "drunkLevel": 3,
       "deepness": 1,
       "drink": true,
@@ -256,16 +256,16 @@
           {
             "id": "question",
             "text": {
-              "de": "Wie lang ist der Rhein in Kilometern?",
-              "en": "How long is the Rhine in kilometres?"
+              "de": "Wie lang ist der Rhein in Kilometern? Alle in der Runde schätzen. Wer am nächsten dran liegt, verteilt einen Schluck. Wer am weitesten weg liegt, trinkt einen.",
+              "en": "How long is the Rhine in kilometres? Everyone guesses. The closest guess hands out one sip, the furthest drinks one."
             },
             "hidden": false
           },
           {
             "id": "answer",
             "text": {
-              "de": "Antwort: etwa 1.230 Kilometer. Wer am nächsten dran ist, verteilt 2 Schlucke.",
-              "en": "Answer: about 1,230 kilometres. Closest guess hands out 2 sips."
+              "de": "Antwort: etwa 1.230 Kilometer. Wer am nächsten dran liegt, verteilt einen Schluck. Wer am weitesten weg liegt, trinkt einen.",
+              "en": "Answer: about 1,230 kilometres. Closest hands out one sip, furthest drinks one."
             },
             "hidden": true,
             "revealLabel": {
@@ -277,8 +277,8 @@
       }
     },
     {
-      "de": "Schätzen: Wie viele Stockwerke hat der Burj Khalifa? Alle tippen, wer am nächsten liegt, verteilt 3 Schlucke.",
-      "en": "Estimate: How many floors does the Burj Khalifa have? Everyone guesses, the closest hands out 3 sips.",
+      "de": "Schätzen: Wie viele Stockwerke hat der Burj Khalifa? Alle in der Runde schätzen. Wer am nächsten dran liegt, verteilt einen Schluck. Wer am weitesten weg liegt, trinkt einen.",
+      "en": "Estimate: How many floors does the Burj Khalifa have? Everyone guesses. The closest guess hands out one sip, the furthest drinks one.",
       "drunkLevel": 3,
       "deepness": 1,
       "drink": true,
@@ -290,16 +290,16 @@
           {
             "id": "question",
             "text": {
-              "de": "Wie viele Stockwerke hat der Burj Khalifa?",
-              "en": "How many floors does the Burj Khalifa have?"
+              "de": "Wie viele Stockwerke hat der Burj Khalifa? Alle in der Runde schätzen. Wer am nächsten dran liegt, verteilt einen Schluck. Wer am weitesten weg liegt, trinkt einen.",
+              "en": "How many floors does the Burj Khalifa have? Everyone guesses. The closest guess hands out one sip, the furthest drinks one."
             },
             "hidden": false
           },
           {
             "id": "answer",
             "text": {
-              "de": "Antwort: 163. Wer am nächsten dran ist, verteilt 3 Schlucke.",
-              "en": "Answer: 163. Closest guess hands out 3 sips."
+              "de": "Antwort: 163. Wer am nächsten dran liegt, verteilt einen Schluck. Wer am weitesten weg liegt, trinkt einen.",
+              "en": "Answer: 163. Closest hands out one sip, furthest drinks one."
             },
             "hidden": true,
             "revealLabel": {
@@ -311,8 +311,8 @@
       }
     },
     {
-      "de": "Schätzen: Wie viele Jahre dauerte der Hundertjährige Krieg wirklich? Alle tippen, wer am nächsten liegt, verteilt 2 Schlucke.",
-      "en": "Estimate: How many years did the Hundred Years' War actually last? Everyone guesses, the closest hands out 2 sips.",
+      "de": "Schätzen: Wie viele Jahre dauerte der Hundertjährige Krieg wirklich? Alle in der Runde schätzen. Wer am nächsten dran liegt, verteilt einen Schluck. Wer am weitesten weg liegt, trinkt einen.",
+      "en": "Estimate: How many years did the Hundred Years' War actually last? Everyone guesses. The closest guess hands out one sip, the furthest drinks one.",
       "drunkLevel": 3,
       "deepness": 1,
       "drink": true,
@@ -324,16 +324,16 @@
           {
             "id": "question",
             "text": {
-              "de": "Wie viele Jahre dauerte der Hundertjährige Krieg wirklich?",
-              "en": "How many years did the Hundred Years' War actually last?"
+              "de": "Wie viele Jahre dauerte der Hundertjährige Krieg wirklich? Alle in der Runde schätzen. Wer am nächsten dran liegt, verteilt einen Schluck. Wer am weitesten weg liegt, trinkt einen.",
+              "en": "How many years did the Hundred Years' War actually last? Everyone guesses. The closest guess hands out one sip, the furthest drinks one."
             },
             "hidden": false
           },
           {
             "id": "answer",
             "text": {
-              "de": "Antwort: 116 Jahre. Wer am nächsten dran ist, verteilt 2 Schlucke.",
-              "en": "Answer: 116 years. Closest guess hands out 2 sips."
+              "de": "Antwort: 116 Jahre. Wer am nächsten dran liegt, verteilt einen Schluck. Wer am weitesten weg liegt, trinkt einen.",
+              "en": "Answer: 116 years. Closest hands out one sip, furthest drinks one."
             },
             "hidden": true,
             "revealLabel": {
@@ -345,8 +345,8 @@
       }
     },
     {
-      "de": "Schätzen: Wie viele Länder gibt es in Afrika? Alle tippen, wer am nächsten liegt, verteilt 3 Schlucke.",
-      "en": "Estimate: How many countries are there in Africa? Everyone guesses, the closest hands out 3 sips.",
+      "de": "Schätzen: Wie viele Länder gibt es in Afrika? Alle in der Runde schätzen. Wer am nächsten dran liegt, verteilt einen Schluck. Wer am weitesten weg liegt, trinkt einen.",
+      "en": "Estimate: How many countries are there in Africa? Everyone guesses. The closest guess hands out one sip, the furthest drinks one.",
       "drunkLevel": 3,
       "deepness": 1,
       "drink": true,
@@ -358,16 +358,16 @@
           {
             "id": "question",
             "text": {
-              "de": "Wie viele Länder gibt es in Afrika?",
-              "en": "How many countries are there in Africa?"
+              "de": "Wie viele Länder gibt es in Afrika? Alle in der Runde schätzen. Wer am nächsten dran liegt, verteilt einen Schluck. Wer am weitesten weg liegt, trinkt einen.",
+              "en": "How many countries are there in Africa? Everyone guesses. The closest guess hands out one sip, the furthest drinks one."
             },
             "hidden": false
           },
           {
             "id": "answer",
             "text": {
-              "de": "Antwort: 54. Wer am nächsten dran ist, verteilt 3 Schlucke.",
-              "en": "Answer: 54. Closest guess hands out 3 sips."
+              "de": "Antwort: 54. Wer am nächsten dran liegt, verteilt einen Schluck. Wer am weitesten weg liegt, trinkt einen.",
+              "en": "Answer: 54. Closest hands out one sip, furthest drinks one."
             },
             "hidden": true,
             "revealLabel": {
@@ -379,8 +379,8 @@
       }
     },
     {
-      "de": "Schätzen: Wie viele Einwohner hat Berlin? Alle tippen, wer am nächsten liegt, verteilt 2 Schlucke.",
-      "en": "Estimate: How many people live in Berlin? Everyone guesses, the closest hands out 2 sips.",
+      "de": "Schätzen: Wie viele Einwohner hat Berlin? Alle in der Runde schätzen. Wer am nächsten dran liegt, verteilt einen Schluck. Wer am weitesten weg liegt, trinkt einen.",
+      "en": "Estimate: How many people live in Berlin? Everyone guesses. The closest guess hands out one sip, the furthest drinks one.",
       "drunkLevel": 3,
       "deepness": 1,
       "drink": true,
@@ -392,16 +392,16 @@
           {
             "id": "question",
             "text": {
-              "de": "Wie viele Einwohner hat Berlin?",
-              "en": "How many people live in Berlin?"
+              "de": "Wie viele Einwohner hat Berlin? Alle in der Runde schätzen. Wer am nächsten dran liegt, verteilt einen Schluck. Wer am weitesten weg liegt, trinkt einen.",
+              "en": "How many people live in Berlin? Everyone guesses. The closest guess hands out one sip, the furthest drinks one."
             },
             "hidden": false
           },
           {
             "id": "answer",
             "text": {
-              "de": "Antwort: rund 3,9 Millionen. Wer am nächsten dran ist, verteilt 2 Schlucke.",
-              "en": "Answer: about 3.9 million. Closest guess hands out 2 sips."
+              "de": "Antwort: rund 3,9 Millionen. Wer am nächsten dran liegt, verteilt einen Schluck. Wer am weitesten weg liegt, trinkt einen.",
+              "en": "Answer: about 3.9 million. Closest hands out one sip, furthest drinks one."
             },
             "hidden": true,
             "revealLabel": {
@@ -413,8 +413,8 @@
       }
     },
     {
-      "de": "Schätzen: Wie weit ist es von Berlin nach München, Luftlinie in Kilometern? Alle tippen, wer am nächsten liegt, verteilt 3 Schlucke.",
-      "en": "Estimate: How far is it from Berlin to Munich as the crow flies, in kilometres? Everyone guesses, the closest hands out 3 sips.",
+      "de": "Schätzen: Wie weit ist es von Berlin nach München, Luftlinie in Kilometern? Alle in der Runde schätzen. Wer am nächsten dran liegt, verteilt einen Schluck. Wer am weitesten weg liegt, trinkt einen.",
+      "en": "Estimate: How far is it from Berlin to Munich as the crow flies, in kilometres? Everyone guesses. The closest guess hands out one sip, the furthest drinks one.",
       "drunkLevel": 3,
       "deepness": 1,
       "drink": true,
@@ -426,16 +426,16 @@
           {
             "id": "question",
             "text": {
-              "de": "Wie weit ist es von Berlin nach München, Luftlinie in Kilometern?",
-              "en": "How far is it from Berlin to Munich as the crow flies, in kilometres?"
+              "de": "Wie weit ist es von Berlin nach München, Luftlinie in Kilometern? Alle in der Runde schätzen. Wer am nächsten dran liegt, verteilt einen Schluck. Wer am weitesten weg liegt, trinkt einen.",
+              "en": "How far is it from Berlin to Munich as the crow flies, in kilometres? Everyone guesses. The closest guess hands out one sip, the furthest drinks one."
             },
             "hidden": false
           },
           {
             "id": "answer",
             "text": {
-              "de": "Antwort: rund 500 Kilometer. Wer am nächsten dran ist, verteilt 3 Schlucke.",
-              "en": "Answer: about 500 kilometres. Closest guess hands out 3 sips."
+              "de": "Antwort: rund 500 Kilometer. Wer am nächsten dran liegt, verteilt einen Schluck. Wer am weitesten weg liegt, trinkt einen.",
+              "en": "Answer: about 500 kilometres. Closest hands out one sip, furthest drinks one."
             },
             "hidden": true,
             "revealLabel": {
@@ -447,8 +447,8 @@
       }
     },
     {
-      "de": "Schätzen: Wie hoch ist der Eiffelturm in Metern? Alle tippen, wer am nächsten liegt, verteilt 2 Schlucke.",
-      "en": "Estimate: How tall is the Eiffel Tower in metres? Everyone guesses, the closest hands out 2 sips.",
+      "de": "Schätzen: Wie hoch ist der Eiffelturm in Metern? Alle in der Runde schätzen. Wer am nächsten dran liegt, verteilt einen Schluck. Wer am weitesten weg liegt, trinkt einen.",
+      "en": "Estimate: How tall is the Eiffel Tower in metres? Everyone guesses. The closest guess hands out one sip, the furthest drinks one.",
       "drunkLevel": 3,
       "deepness": 1,
       "drink": true,
@@ -460,16 +460,16 @@
           {
             "id": "question",
             "text": {
-              "de": "Wie hoch ist der Eiffelturm in Metern?",
-              "en": "How tall is the Eiffel Tower in metres?"
+              "de": "Wie hoch ist der Eiffelturm in Metern? Alle in der Runde schätzen. Wer am nächsten dran liegt, verteilt einen Schluck. Wer am weitesten weg liegt, trinkt einen.",
+              "en": "How tall is the Eiffel Tower in metres? Everyone guesses. The closest guess hands out one sip, the furthest drinks one."
             },
             "hidden": false
           },
           {
             "id": "answer",
             "text": {
-              "de": "Antwort: rund 330 Meter. Wer am nächsten dran ist, verteilt 2 Schlucke.",
-              "en": "Answer: about 330 metres. Closest guess hands out 2 sips."
+              "de": "Antwort: rund 330 Meter. Wer am nächsten dran liegt, verteilt einen Schluck. Wer am weitesten weg liegt, trinkt einen.",
+              "en": "Answer: about 330 metres. Closest hands out one sip, furthest drinks one."
             },
             "hidden": true,
             "revealLabel": {
@@ -481,8 +481,8 @@
       }
     },
     {
-      "de": "Schätzen: Wie viele Liter Bier trinkt man in Deutschland im Schnitt pro Kopf und Jahr? Alle tippen, wer am nächsten liegt, verteilt 3 Schlucke.",
-      "en": "Estimate: How many litres of beer does the average person in Germany drink per year? Everyone guesses, the closest hands out 3 sips.",
+      "de": "Schätzen: Wie viele Liter Bier trinkt man in Deutschland im Schnitt pro Kopf und Jahr? Alle in der Runde schätzen. Wer am nächsten dran liegt, verteilt einen Schluck. Wer am weitesten weg liegt, trinkt einen.",
+      "en": "Estimate: How many litres of beer does the average person in Germany drink per year? Everyone guesses. The closest guess hands out one sip, the furthest drinks one.",
       "drunkLevel": 3,
       "deepness": 1,
       "drink": true,
@@ -494,16 +494,16 @@
           {
             "id": "question",
             "text": {
-              "de": "Wie viele Liter Bier trinkt man in Deutschland im Schnitt pro Kopf und Jahr?",
-              "en": "How many litres of beer does the average person in Germany drink per year?"
+              "de": "Wie viele Liter Bier trinkt man in Deutschland im Schnitt pro Kopf und Jahr? Alle in der Runde schätzen. Wer am nächsten dran liegt, verteilt einen Schluck. Wer am weitesten weg liegt, trinkt einen.",
+              "en": "How many litres of beer does the average person in Germany drink per year? Everyone guesses. The closest guess hands out one sip, the furthest drinks one."
             },
             "hidden": false
           },
           {
             "id": "answer",
             "text": {
-              "de": "Antwort: rund 90 Liter. Wer am nächsten dran ist, verteilt 3 Schlucke.",
-              "en": "Answer: about 90 litres. Closest guess hands out 3 sips."
+              "de": "Antwort: rund 90 Liter. Wer am nächsten dran liegt, verteilt einen Schluck. Wer am weitesten weg liegt, trinkt einen.",
+              "en": "Answer: about 90 litres. Closest hands out one sip, furthest drinks one."
             },
             "hidden": true,
             "revealLabel": {
@@ -515,8 +515,8 @@
       }
     },
     {
-      "de": "Schätzen: Wie viele Maß Bier wurden auf dem Oktoberfest 2023 ausgeschenkt? Alle tippen, wer am nächsten liegt, verteilt 2 Schlucke.",
-      "en": "Estimate: How many litre steins of beer were served at Oktoberfest 2023? Everyone guesses, the closest hands out 2 sips.",
+      "de": "Schätzen: Wie viele Maß Bier wurden auf dem Oktoberfest 2023 ausgeschenkt? Alle in der Runde schätzen. Wer am nächsten dran liegt, verteilt einen Schluck. Wer am weitesten weg liegt, trinkt einen.",
+      "en": "Estimate: How many litre steins of beer were served at Oktoberfest 2023? Everyone guesses. The closest guess hands out one sip, the furthest drinks one.",
       "drunkLevel": 3,
       "deepness": 1,
       "drink": true,
@@ -528,16 +528,16 @@
           {
             "id": "question",
             "text": {
-              "de": "Wie viele Maß Bier wurden auf dem Oktoberfest 2023 ausgeschenkt?",
-              "en": "How many litre steins of beer were served at Oktoberfest 2023?"
+              "de": "Wie viele Maß Bier wurden auf dem Oktoberfest 2023 ausgeschenkt? Alle in der Runde schätzen. Wer am nächsten dran liegt, verteilt einen Schluck. Wer am weitesten weg liegt, trinkt einen.",
+              "en": "How many litre steins of beer were served at Oktoberfest 2023? Everyone guesses. The closest guess hands out one sip, the furthest drinks one."
             },
             "hidden": false
           },
           {
             "id": "answer",
             "text": {
-              "de": "Antwort: rund 7 Millionen. Wer am nächsten dran ist, verteilt 2 Schlucke.",
-              "en": "Answer: about 7 million. Closest guess hands out 2 sips."
+              "de": "Antwort: rund 7 Millionen. Wer am nächsten dran liegt, verteilt einen Schluck. Wer am weitesten weg liegt, trinkt einen.",
+              "en": "Answer: about 7 million. Closest hands out one sip, furthest drinks one."
             },
             "hidden": true,
             "revealLabel": {
@@ -549,8 +549,8 @@
       }
     },
     {
-      "de": "Schätzen: Wie lang war die Berliner Mauer rund um West-Berlin in Kilometern? Alle tippen, wer am nächsten liegt, verteilt 3 Schlucke.",
-      "en": "Estimate: How long was the Berlin Wall around West Berlin in kilometres? Everyone guesses, the closest hands out 3 sips.",
+      "de": "Schätzen: Wie lang war die Berliner Mauer rund um West-Berlin in Kilometern? Alle in der Runde schätzen. Wer am nächsten dran liegt, verteilt einen Schluck. Wer am weitesten weg liegt, trinkt einen.",
+      "en": "Estimate: How long was the Berlin Wall around West Berlin in kilometres? Everyone guesses. The closest guess hands out one sip, the furthest drinks one.",
       "drunkLevel": 3,
       "deepness": 1,
       "drink": true,
@@ -562,16 +562,16 @@
           {
             "id": "question",
             "text": {
-              "de": "Wie lang war die Berliner Mauer rund um West-Berlin in Kilometern?",
-              "en": "How long was the Berlin Wall around West Berlin in kilometres?"
+              "de": "Wie lang war die Berliner Mauer rund um West-Berlin in Kilometern? Alle in der Runde schätzen. Wer am nächsten dran liegt, verteilt einen Schluck. Wer am weitesten weg liegt, trinkt einen.",
+              "en": "How long was the Berlin Wall around West Berlin in kilometres? Everyone guesses. The closest guess hands out one sip, the furthest drinks one."
             },
             "hidden": false
           },
           {
             "id": "answer",
             "text": {
-              "de": "Antwort: rund 155 Kilometer. Wer am nächsten dran ist, verteilt 3 Schlucke.",
-              "en": "Answer: about 155 kilometres. Closest guess hands out 3 sips."
+              "de": "Antwort: rund 155 Kilometer. Wer am nächsten dran liegt, verteilt einen Schluck. Wer am weitesten weg liegt, trinkt einen.",
+              "en": "Answer: about 155 kilometres. Closest hands out one sip, furthest drinks one."
             },
             "hidden": true,
             "revealLabel": {
@@ -583,8 +583,8 @@
       }
     },
     {
-      "de": "Schätzen: Wie weit ist der Mond von der Erde entfernt, in Kilometern? Alle tippen, wer am nächsten liegt, verteilt 2 Schlucke.",
-      "en": "Estimate: How far is the Moon from Earth in kilometres? Everyone guesses, the closest hands out 2 sips.",
+      "de": "Schätzen: Wie weit ist der Mond von der Erde entfernt, in Kilometern? Alle in der Runde schätzen. Wer am nächsten dran liegt, verteilt einen Schluck. Wer am weitesten weg liegt, trinkt einen.",
+      "en": "Estimate: How far is the Moon from Earth in kilometres? Everyone guesses. The closest guess hands out one sip, the furthest drinks one.",
       "drunkLevel": 3,
       "deepness": 1,
       "drink": true,
@@ -596,16 +596,16 @@
           {
             "id": "question",
             "text": {
-              "de": "Wie weit ist der Mond von der Erde entfernt, in Kilometern?",
-              "en": "How far is the Moon from Earth in kilometres?"
+              "de": "Wie weit ist der Mond von der Erde entfernt, in Kilometern? Alle in der Runde schätzen. Wer am nächsten dran liegt, verteilt einen Schluck. Wer am weitesten weg liegt, trinkt einen.",
+              "en": "How far is the Moon from Earth in kilometres? Everyone guesses. The closest guess hands out one sip, the furthest drinks one."
             },
             "hidden": false
           },
           {
             "id": "answer",
             "text": {
-              "de": "Antwort: rund 384.000 Kilometer. Wer am nächsten dran ist, verteilt 2 Schlucke.",
-              "en": "Answer: about 384,000 kilometres. Closest guess hands out 2 sips."
+              "de": "Antwort: rund 384.000 Kilometer. Wer am nächsten dran liegt, verteilt einen Schluck. Wer am weitesten weg liegt, trinkt einen.",
+              "en": "Answer: about 384,000 kilometres. Closest hands out one sip, furthest drinks one."
             },
             "hidden": true,
             "revealLabel": {
@@ -617,8 +617,8 @@
       }
     },
     {
-      "de": "Schätzen: Wie viele Kilometer misst die Erde einmal um den Äquator? Alle tippen, wer am nächsten liegt, verteilt 3 Schlucke.",
-      "en": "Estimate: How many kilometres is it once around the equator? Everyone guesses, the closest hands out 3 sips.",
+      "de": "Schätzen: Wie viele Kilometer misst die Erde einmal um den Äquator? Alle in der Runde schätzen. Wer am nächsten dran liegt, verteilt einen Schluck. Wer am weitesten weg liegt, trinkt einen.",
+      "en": "Estimate: How many kilometres is it once around the equator? Everyone guesses. The closest guess hands out one sip, the furthest drinks one.",
       "drunkLevel": 3,
       "deepness": 1,
       "drink": true,
@@ -630,16 +630,16 @@
           {
             "id": "question",
             "text": {
-              "de": "Wie viele Kilometer misst die Erde einmal um den Äquator?",
-              "en": "How many kilometres is it once around the equator?"
+              "de": "Wie viele Kilometer misst die Erde einmal um den Äquator? Alle in der Runde schätzen. Wer am nächsten dran liegt, verteilt einen Schluck. Wer am weitesten weg liegt, trinkt einen.",
+              "en": "How many kilometres is it once around the equator? Everyone guesses. The closest guess hands out one sip, the furthest drinks one."
             },
             "hidden": false
           },
           {
             "id": "answer",
             "text": {
-              "de": "Antwort: rund 40.000 Kilometer. Wer am nächsten dran ist, verteilt 3 Schlucke.",
-              "en": "Answer: about 40,000 kilometres. Closest guess hands out 3 sips."
+              "de": "Antwort: rund 40.000 Kilometer. Wer am nächsten dran liegt, verteilt einen Schluck. Wer am weitesten weg liegt, trinkt einen.",
+              "en": "Answer: about 40,000 kilometres. Closest hands out one sip, furthest drinks one."
             },
             "hidden": true,
             "revealLabel": {
@@ -651,8 +651,8 @@
       }
     },
     {
-      "de": "Schätzen: Wie viele U-Bahnhöfe hat Berlin? Alle tippen, wer am nächsten liegt, verteilt 2 Schlucke.",
-      "en": "Estimate: How many U-Bahn stations does Berlin have? Everyone guesses, the closest hands out 2 sips.",
+      "de": "Schätzen: Wie viele U-Bahnhöfe hat Berlin? Alle in der Runde schätzen. Wer am nächsten dran liegt, verteilt einen Schluck. Wer am weitesten weg liegt, trinkt einen.",
+      "en": "Estimate: How many U-Bahn stations does Berlin have? Everyone guesses. The closest guess hands out one sip, the furthest drinks one.",
       "drunkLevel": 3,
       "deepness": 1,
       "drink": true,
@@ -664,16 +664,16 @@
           {
             "id": "question",
             "text": {
-              "de": "Wie viele U-Bahnhöfe hat Berlin?",
-              "en": "How many U-Bahn stations does Berlin have?"
+              "de": "Wie viele U-Bahnhöfe hat Berlin? Alle in der Runde schätzen. Wer am nächsten dran liegt, verteilt einen Schluck. Wer am weitesten weg liegt, trinkt einen.",
+              "en": "How many U-Bahn stations does Berlin have? Everyone guesses. The closest guess hands out one sip, the furthest drinks one."
             },
             "hidden": false
           },
           {
             "id": "answer",
             "text": {
-              "de": "Antwort: 175. Wer am nächsten dran ist, verteilt 2 Schlucke.",
-              "en": "Answer: 175. Closest guess hands out 2 sips."
+              "de": "Antwort: 175. Wer am nächsten dran liegt, verteilt einen Schluck. Wer am weitesten weg liegt, trinkt einen.",
+              "en": "Answer: 175. Closest hands out one sip, furthest drinks one."
             },
             "hidden": true,
             "revealLabel": {
@@ -685,8 +685,8 @@
       }
     },
     {
-      "de": "Schätzen: Wie alt wurde Goethe? Alle tippen, wer am nächsten liegt, verteilt 3 Schlucke.",
-      "en": "Estimate: How old was Goethe when he died? Everyone guesses, the closest hands out 3 sips.",
+      "de": "Schätzen: Wie alt wurde Goethe? Alle in der Runde schätzen. Wer am nächsten dran liegt, verteilt einen Schluck. Wer am weitesten weg liegt, trinkt einen.",
+      "en": "Estimate: How old was Goethe when he died? Everyone guesses. The closest guess hands out one sip, the furthest drinks one.",
       "drunkLevel": 3,
       "deepness": 1,
       "drink": true,
@@ -698,16 +698,16 @@
           {
             "id": "question",
             "text": {
-              "de": "Wie alt wurde Goethe?",
-              "en": "How old was Goethe when he died?"
+              "de": "Wie alt wurde Goethe? Alle in der Runde schätzen. Wer am nächsten dran liegt, verteilt einen Schluck. Wer am weitesten weg liegt, trinkt einen.",
+              "en": "How old was Goethe when he died? Everyone guesses. The closest guess hands out one sip, the furthest drinks one."
             },
             "hidden": false
           },
           {
             "id": "answer",
             "text": {
-              "de": "Antwort: 82. Wer am nächsten dran ist, verteilt 3 Schlucke.",
-              "en": "Answer: 82. Closest guess hands out 3 sips."
+              "de": "Antwort: 82. Wer am nächsten dran liegt, verteilt einen Schluck. Wer am weitesten weg liegt, trinkt einen.",
+              "en": "Answer: 82. Closest hands out one sip, furthest drinks one."
             },
             "hidden": true,
             "revealLabel": {
@@ -719,8 +719,8 @@
       }
     },
     {
-      "de": "Schätzen: Wie viele Kalorien hat ein halber Liter Pils? Alle tippen, wer am nächsten liegt, verteilt 2 Schlucke.",
-      "en": "Estimate: How many calories are in half a litre of lager? Everyone guesses, the closest hands out 2 sips.",
+      "de": "Schätzen: Wie viele Kalorien hat ein halber Liter Pils? Alle in der Runde schätzen. Wer am nächsten dran liegt, verteilt einen Schluck. Wer am weitesten weg liegt, trinkt einen.",
+      "en": "Estimate: How many calories are in half a litre of lager? Everyone guesses. The closest guess hands out one sip, the furthest drinks one.",
       "drunkLevel": 3,
       "deepness": 1,
       "drink": true,
@@ -732,16 +732,16 @@
           {
             "id": "question",
             "text": {
-              "de": "Wie viele Kalorien hat ein halber Liter Pils?",
-              "en": "How many calories are in half a litre of lager?"
+              "de": "Wie viele Kalorien hat ein halber Liter Pils? Alle in der Runde schätzen. Wer am nächsten dran liegt, verteilt einen Schluck. Wer am weitesten weg liegt, trinkt einen.",
+              "en": "How many calories are in half a litre of lager? Everyone guesses. The closest guess hands out one sip, the furthest drinks one."
             },
             "hidden": false
           },
           {
             "id": "answer",
             "text": {
-              "de": "Antwort: rund 210. Wer am nächsten dran ist, verteilt 2 Schlucke.",
-              "en": "Answer: about 210. Closest guess hands out 2 sips."
+              "de": "Antwort: rund 210. Wer am nächsten dran liegt, verteilt einen Schluck. Wer am weitesten weg liegt, trinkt einen.",
+              "en": "Answer: about 210. Closest hands out one sip, furthest drinks one."
             },
             "hidden": true,
             "revealLabel": {
@@ -753,8 +753,8 @@
       }
     },
     {
-      "de": "Schätzen: Wie viele Folgen hat die Serie Friends? Alle tippen, wer am nächsten liegt, verteilt 3 Schlucke.",
-      "en": "Estimate: How many episodes does Friends have? Everyone guesses, the closest hands out 3 sips.",
+      "de": "Schätzen: Wie viele Folgen hat die Serie Friends? Alle in der Runde schätzen. Wer am nächsten dran liegt, verteilt einen Schluck. Wer am weitesten weg liegt, trinkt einen.",
+      "en": "Estimate: How many episodes does Friends have? Everyone guesses. The closest guess hands out one sip, the furthest drinks one.",
       "drunkLevel": 3,
       "deepness": 1,
       "drink": true,
@@ -766,16 +766,16 @@
           {
             "id": "question",
             "text": {
-              "de": "Wie viele Folgen hat die Serie Friends?",
-              "en": "How many episodes does Friends have?"
+              "de": "Wie viele Folgen hat die Serie Friends? Alle in der Runde schätzen. Wer am nächsten dran liegt, verteilt einen Schluck. Wer am weitesten weg liegt, trinkt einen.",
+              "en": "How many episodes does Friends have? Everyone guesses. The closest guess hands out one sip, the furthest drinks one."
             },
             "hidden": false
           },
           {
             "id": "answer",
             "text": {
-              "de": "Antwort: 236. Wer am nächsten dran ist, verteilt 3 Schlucke.",
-              "en": "Answer: 236. Closest guess hands out 3 sips."
+              "de": "Antwort: 236. Wer am nächsten dran liegt, verteilt einen Schluck. Wer am weitesten weg liegt, trinkt einen.",
+              "en": "Answer: 236. Closest hands out one sip, furthest drinks one."
             },
             "hidden": true,
             "revealLabel": {
@@ -787,8 +787,8 @@
       }
     },
     {
-      "de": "Schätzen: Wie lang ist die Chinesische Mauer mit allen Abschnitten, in Kilometern? Alle tippen, wer am nächsten liegt, verteilt 2 Schlucke.",
-      "en": "Estimate: How long is the Great Wall of China including all sections, in kilometres? Everyone guesses, the closest hands out 2 sips.",
+      "de": "Schätzen: Wie lang ist die Chinesische Mauer mit allen Abschnitten, in Kilometern? Alle in der Runde schätzen. Wer am nächsten dran liegt, verteilt einen Schluck. Wer am weitesten weg liegt, trinkt einen.",
+      "en": "Estimate: How long is the Great Wall of China including all sections, in kilometres? Everyone guesses. The closest guess hands out one sip, the furthest drinks one.",
       "drunkLevel": 3,
       "deepness": 1,
       "drink": true,
@@ -800,16 +800,16 @@
           {
             "id": "question",
             "text": {
-              "de": "Wie lang ist die Chinesische Mauer mit allen Abschnitten, in Kilometern?",
-              "en": "How long is the Great Wall of China including all sections, in kilometres?"
+              "de": "Wie lang ist die Chinesische Mauer mit allen Abschnitten, in Kilometern? Alle in der Runde schätzen. Wer am nächsten dran liegt, verteilt einen Schluck. Wer am weitesten weg liegt, trinkt einen.",
+              "en": "How long is the Great Wall of China including all sections, in kilometres? Everyone guesses. The closest guess hands out one sip, the furthest drinks one."
             },
             "hidden": false
           },
           {
             "id": "answer",
             "text": {
-              "de": "Antwort: rund 21.000 Kilometer. Wer am nächsten dran ist, verteilt 2 Schlucke.",
-              "en": "Answer: about 21,000 kilometres. Closest guess hands out 2 sips."
+              "de": "Antwort: rund 21.000 Kilometer. Wer am nächsten dran liegt, verteilt einen Schluck. Wer am weitesten weg liegt, trinkt einen.",
+              "en": "Answer: about 21,000 kilometres. Closest hands out one sip, furthest drinks one."
             },
             "hidden": true,
             "revealLabel": {
@@ -821,8 +821,8 @@
       }
     },
     {
-      "de": "Schätzen: Wie lang wird ein Blauwal höchstens, in Metern? Alle tippen, wer am nächsten liegt, verteilt 3 Schlucke.",
-      "en": "Estimate: How long can a blue whale grow, in metres? Everyone guesses, the closest hands out 3 sips.",
+      "de": "Schätzen: Wie lang wird ein Blauwal höchstens, in Metern? Alle in der Runde schätzen. Wer am nächsten dran liegt, verteilt einen Schluck. Wer am weitesten weg liegt, trinkt einen.",
+      "en": "Estimate: How long can a blue whale grow, in metres? Everyone guesses. The closest guess hands out one sip, the furthest drinks one.",
       "drunkLevel": 3,
       "deepness": 1,
       "drink": true,
@@ -834,16 +834,16 @@
           {
             "id": "question",
             "text": {
-              "de": "Wie lang wird ein Blauwal höchstens, in Metern?",
-              "en": "How long can a blue whale grow, in metres?"
+              "de": "Wie lang wird ein Blauwal höchstens, in Metern? Alle in der Runde schätzen. Wer am nächsten dran liegt, verteilt einen Schluck. Wer am weitesten weg liegt, trinkt einen.",
+              "en": "How long can a blue whale grow, in metres? Everyone guesses. The closest guess hands out one sip, the furthest drinks one."
             },
             "hidden": false
           },
           {
             "id": "answer",
             "text": {
-              "de": "Antwort: rund 30 Meter. Wer am nächsten dran ist, verteilt 3 Schlucke.",
-              "en": "Answer: about 30 metres. Closest guess hands out 3 sips."
+              "de": "Antwort: rund 30 Meter. Wer am nächsten dran liegt, verteilt einen Schluck. Wer am weitesten weg liegt, trinkt einen.",
+              "en": "Answer: about 30 metres. Closest hands out one sip, furthest drinks one."
             },
             "hidden": true,
             "revealLabel": {
@@ -855,8 +855,8 @@
       }
     },
     {
-      "de": "Schätzen: Wie viele Sprachen werden auf der Welt gesprochen? Alle tippen, wer am nächsten liegt, verteilt 2 Schlucke.",
-      "en": "Estimate: How many languages are spoken in the world? Everyone guesses, the closest hands out 2 sips.",
+      "de": "Schätzen: Wie viele Sprachen werden auf der Welt gesprochen? Alle in der Runde schätzen. Wer am nächsten dran liegt, verteilt einen Schluck. Wer am weitesten weg liegt, trinkt einen.",
+      "en": "Estimate: How many languages are spoken in the world? Everyone guesses. The closest guess hands out one sip, the furthest drinks one.",
       "drunkLevel": 3,
       "deepness": 1,
       "drink": true,
@@ -868,16 +868,16 @@
           {
             "id": "question",
             "text": {
-              "de": "Wie viele Sprachen werden auf der Welt gesprochen?",
-              "en": "How many languages are spoken in the world?"
+              "de": "Wie viele Sprachen werden auf der Welt gesprochen? Alle in der Runde schätzen. Wer am nächsten dran liegt, verteilt einen Schluck. Wer am weitesten weg liegt, trinkt einen.",
+              "en": "How many languages are spoken in the world? Everyone guesses. The closest guess hands out one sip, the furthest drinks one."
             },
             "hidden": false
           },
           {
             "id": "answer",
             "text": {
-              "de": "Antwort: rund 7.000. Wer am nächsten dran ist, verteilt 2 Schlucke.",
-              "en": "Answer: about 7,000. Closest guess hands out 2 sips."
+              "de": "Antwort: rund 7.000. Wer am nächsten dran liegt, verteilt einen Schluck. Wer am weitesten weg liegt, trinkt einen.",
+              "en": "Answer: about 7,000. Closest hands out one sip, furthest drinks one."
             },
             "hidden": true,
             "revealLabel": {
@@ -889,8 +889,8 @@
       }
     },
     {
-      "de": "Schätzen: Wie viele Tore hat Miroslav Klose für die deutsche Nationalmannschaft geschossen? Alle tippen, wer am nächsten liegt, verteilt 3 Schlucke.",
-      "en": "Estimate: How many goals did Miroslav Klose score for Germany? Everyone guesses, the closest hands out 3 sips.",
+      "de": "Schätzen: Wie viele Tore hat Miroslav Klose für die deutsche Nationalmannschaft geschossen? Alle in der Runde schätzen. Wer am nächsten dran liegt, verteilt einen Schluck. Wer am weitesten weg liegt, trinkt einen.",
+      "en": "Estimate: How many goals did Miroslav Klose score for Germany? Everyone guesses. The closest guess hands out one sip, the furthest drinks one.",
       "drunkLevel": 3,
       "deepness": 1,
       "drink": true,
@@ -902,16 +902,16 @@
           {
             "id": "question",
             "text": {
-              "de": "Wie viele Tore hat Miroslav Klose für die deutsche Nationalmannschaft geschossen?",
-              "en": "How many goals did Miroslav Klose score for Germany?"
+              "de": "Wie viele Tore hat Miroslav Klose für die deutsche Nationalmannschaft geschossen? Alle in der Runde schätzen. Wer am nächsten dran liegt, verteilt einen Schluck. Wer am weitesten weg liegt, trinkt einen.",
+              "en": "How many goals did Miroslav Klose score for Germany? Everyone guesses. The closest guess hands out one sip, the furthest drinks one."
             },
             "hidden": false
           },
           {
             "id": "answer",
             "text": {
-              "de": "Antwort: 71. Wer am nächsten dran ist, verteilt 3 Schlucke.",
-              "en": "Answer: 71. Closest guess hands out 3 sips."
+              "de": "Antwort: 71. Wer am nächsten dran liegt, verteilt einen Schluck. Wer am weitesten weg liegt, trinkt einen.",
+              "en": "Answer: 71. Closest hands out one sip, furthest drinks one."
             },
             "hidden": true,
             "revealLabel": {
@@ -923,8 +923,8 @@
       }
     },
     {
-      "de": "Schätzen: Wie hoch ist die Zugspitze in Metern? Alle tippen, wer am nächsten liegt, verteilt 2 Schlucke.",
-      "en": "Estimate: How tall is the Zugspitze in metres? Everyone guesses, the closest hands out 2 sips.",
+      "de": "Schätzen: Wie hoch ist die Zugspitze in Metern? Alle in der Runde schätzen. Wer am nächsten dran liegt, verteilt einen Schluck. Wer am weitesten weg liegt, trinkt einen.",
+      "en": "Estimate: How tall is the Zugspitze in metres? Everyone guesses. The closest guess hands out one sip, the furthest drinks one.",
       "drunkLevel": 3,
       "deepness": 1,
       "drink": true,
@@ -936,16 +936,16 @@
           {
             "id": "question",
             "text": {
-              "de": "Wie hoch ist die Zugspitze in Metern?",
-              "en": "How tall is the Zugspitze in metres?"
+              "de": "Wie hoch ist die Zugspitze in Metern? Alle in der Runde schätzen. Wer am nächsten dran liegt, verteilt einen Schluck. Wer am weitesten weg liegt, trinkt einen.",
+              "en": "How tall is the Zugspitze in metres? Everyone guesses. The closest guess hands out one sip, the furthest drinks one."
             },
             "hidden": false
           },
           {
             "id": "answer",
             "text": {
-              "de": "Antwort: 2.962 Meter. Wer am nächsten dran ist, verteilt 2 Schlucke.",
-              "en": "Answer: 2,962 metres. Closest guess hands out 2 sips."
+              "de": "Antwort: 2.962 Meter. Wer am nächsten dran liegt, verteilt einen Schluck. Wer am weitesten weg liegt, trinkt einen.",
+              "en": "Answer: 2,962 metres. Closest hands out one sip, furthest drinks one."
             },
             "hidden": true,
             "revealLabel": {
@@ -957,8 +957,8 @@
       }
     },
     {
-      "de": "Schätzen: Wie viele offizielle James-Bond-Filme gibt es? Alle tippen, wer am nächsten liegt, verteilt 3 Schlucke.",
-      "en": "Estimate: How many official James Bond films are there? Everyone guesses, the closest hands out 3 sips.",
+      "de": "Schätzen: Wie viele offizielle James-Bond-Filme gibt es? Alle in der Runde schätzen. Wer am nächsten dran liegt, verteilt einen Schluck. Wer am weitesten weg liegt, trinkt einen.",
+      "en": "Estimate: How many official James Bond films are there? Everyone guesses. The closest guess hands out one sip, the furthest drinks one.",
       "drunkLevel": 3,
       "deepness": 1,
       "drink": true,
@@ -970,16 +970,16 @@
           {
             "id": "question",
             "text": {
-              "de": "Wie viele offizielle James-Bond-Filme gibt es?",
-              "en": "How many official James Bond films are there?"
+              "de": "Wie viele offizielle James-Bond-Filme gibt es? Alle in der Runde schätzen. Wer am nächsten dran liegt, verteilt einen Schluck. Wer am weitesten weg liegt, trinkt einen.",
+              "en": "How many official James Bond films are there? Everyone guesses. The closest guess hands out one sip, the furthest drinks one."
             },
             "hidden": false
           },
           {
             "id": "answer",
             "text": {
-              "de": "Antwort: 25. Wer am nächsten dran ist, verteilt 3 Schlucke.",
-              "en": "Answer: 25. Closest guess hands out 3 sips."
+              "de": "Antwort: 25. Wer am nächsten dran liegt, verteilt einen Schluck. Wer am weitesten weg liegt, trinkt einen.",
+              "en": "Answer: 25. Closest hands out one sip, furthest drinks one."
             },
             "hidden": true,
             "revealLabel": {
@@ -991,8 +991,8 @@
       }
     },
     {
-      "de": "Schätzen: Wie viele Brücken hat Berlin? Alle tippen, wer am nächsten liegt, verteilt 2 Schlucke.",
-      "en": "Estimate: How many bridges does Berlin have? Everyone guesses, the closest hands out 2 sips.",
+      "de": "Schätzen: Wie viele Brücken hat Berlin? Alle in der Runde schätzen. Wer am nächsten dran liegt, verteilt einen Schluck. Wer am weitesten weg liegt, trinkt einen.",
+      "en": "Estimate: How many bridges does Berlin have? Everyone guesses. The closest guess hands out one sip, the furthest drinks one.",
       "drunkLevel": 3,
       "deepness": 1,
       "drink": true,
@@ -1004,16 +1004,16 @@
           {
             "id": "question",
             "text": {
-              "de": "Wie viele Brücken hat Berlin?",
-              "en": "How many bridges does Berlin have?"
+              "de": "Wie viele Brücken hat Berlin? Alle in der Runde schätzen. Wer am nächsten dran liegt, verteilt einen Schluck. Wer am weitesten weg liegt, trinkt einen.",
+              "en": "How many bridges does Berlin have? Everyone guesses. The closest guess hands out one sip, the furthest drinks one."
             },
             "hidden": false
           },
           {
             "id": "answer",
             "text": {
-              "de": "Antwort: rund 1.700. Wer am nächsten dran ist, verteilt 2 Schlucke.",
-              "en": "Answer: about 1,700. Closest guess hands out 2 sips."
+              "de": "Antwort: rund 1.700. Wer am nächsten dran liegt, verteilt einen Schluck. Wer am weitesten weg liegt, trinkt einen.",
+              "en": "Answer: about 1,700. Closest hands out one sip, furthest drinks one."
             },
             "hidden": true,
             "revealLabel": {

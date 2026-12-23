@@ -114,14 +114,14 @@ def rules():
 
 def est():
     out = []
-    for i, (qde, qen, ade, aen) in enumerate(EST):
-        n = 2 if i % 2 else 3
+    rde = "Alle in der Runde schätzen. Wer am nächsten dran liegt, verteilt einen Schluck. Wer am weitesten weg liegt, trinkt einen."
+    ren = "Everyone guesses. The closest guess hands out one sip, the furthest drinks one."
+    for qde, qen, ade, aen in EST:
         payload = {"type": "hiddenReveal", "sections": [
-            {"id": "question", "text": {"de": qde, "en": qen}, "hidden": False},
-            {"id": "answer", "text": {"de": f"Antwort: {ade}. Wer am nächsten dran ist, verteilt {n} Schlucke.", "en": f"Answer: {aen}. Closest guess hands out {n} sips."},
+            {"id": "question", "text": {"de": f"{qde} {rde}", "en": f"{qen} {ren}"}, "hidden": False},
+            {"id": "answer", "text": {"de": f"Antwort: {ade}. Wer am nächsten dran liegt, verteilt einen Schluck. Wer am weitesten weg liegt, trinkt einen.", "en": f"Answer: {aen}. Closest hands out one sip, furthest drinks one."},
              "hidden": True, "revealLabel": {"de": "Auflösung", "en": "Reveal answer"}}]}
-        out.append(item(f"Schätzen: {qde} Alle tippen, wer am nächsten liegt, verteilt {n} Schlucke.",
-                        f"Estimate: {qen} Everyone guesses, the closest hands out {n} sips.", 3, 1, payload))
+        out.append(item(f"Schätzen: {qde} {rde}", f"Estimate: {qen} {ren}", 3, 1, payload))
     return out
 
 
