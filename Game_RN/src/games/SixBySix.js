@@ -236,7 +236,7 @@ const styles = StyleSheet.create({
   title: { fontSize: 34, color: 'white', fontFamily: 'BarlowCondensed_800ExtraBold', textTransform: 'uppercase' },
   miniRule: {
     fontSize: 13,
-    color: '#2F9158',
+    color: '#5CC28A',
     fontFamily: 'Barlow_700Bold',
     textAlign: 'center',
     lineHeight: 18,
@@ -316,7 +316,7 @@ const styles = StyleSheet.create({
   drinkBadgeText: { fontSize: 9, fontFamily: 'Barlow_700Bold', color: '#FFFFFF' },
   actionsRow: { flexDirection: 'row', justifyContent: 'center', alignItems: 'center' },
   resetButton: { paddingHorizontal: 20, paddingVertical: 12, borderRadius: 4, borderWidth: 1, borderColor: 'rgba(47,145,88,0.7)', backgroundColor: 'transparent' },
-  resetButtonText: { color: '#2F9158', fontFamily: 'Barlow_700Bold', fontSize: 15 },
+  resetButtonText: { color: '#5CC28A', fontFamily: 'Barlow_700Bold', fontSize: 15 },
   transientTip: {
     position: 'absolute',
     left: 16,
@@ -350,7 +350,7 @@ const styles = StyleSheet.create({
     textAlign: 'center',
   },
   transientTipTurn: {
-    color: '#2F9158',
+    color: '#5CC28A',
     fontSize: 16,
     lineHeight: 21,
     fontFamily: 'Barlow_700Bold',

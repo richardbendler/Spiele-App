@@ -455,7 +455,7 @@ const styles = StyleSheet.create({
     marginTop: 4,
   },
   verdictText: {
-    color: '#2F9158',
+    color: '#5CC28A',
     fontSize: 15,
     lineHeight: 20,
     textAlign: 'center',
@@ -492,7 +492,7 @@ const styles = StyleSheet.create({
   },
   resultArea: { minHeight: 22, justifyContent: 'center', alignItems: 'center' },
   resultLabel: {
-    color: '#2F9158',
+    color: '#5CC28A',
     fontSize: 20,
     fontFamily: 'Barlow_700Bold',
     textAlign: 'center',
@@ -564,7 +564,7 @@ const styles = StyleSheet.create({
   secondaryButtonText: {
     fontSize: 16,
     fontFamily: 'Barlow_700Bold',
-    color: '#2F9158',
+    color: '#5CC28A',
   },
 });
 

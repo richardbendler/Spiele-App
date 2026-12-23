@@ -680,7 +680,7 @@ const styles = StyleSheet.create({
   },
   highlightText: {
     fontFamily: 'Barlow_700Bold',
-    color: '#2F9158',
+    color: '#5CC28A',
     fontSize: 18,
     textAlign: 'center',
     paddingHorizontal: 12,

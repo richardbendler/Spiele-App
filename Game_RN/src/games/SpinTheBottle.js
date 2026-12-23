@@ -273,7 +273,7 @@ const SpinTheBottle = ({ route }) => {
         const n = outcome.count;
         return {
           chip: de ? 'Schlucke' : 'Sips',
-          color: colors.accent,
+          color: colors.accentLight,
           text: de ? `${n} ${n === 1 ? 'Schluck' : 'Schlucke'} trinken` : `Drink ${n} ${n === 1 ? 'sip' : 'sips'}`,
           big: true,
         };
