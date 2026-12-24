@@ -139,6 +139,11 @@ export async function registerWithPassword({ email, username, displayName, passw
   }));
 }
 
+/** Link zum Passwort-Setzen per Mail, klappt auch für Konten ohne Passwort */
+export async function forgotPassword(email, locale) {
+  await request('/auth/forgot', { body: { email, locale, pow: await takePow('forgot') } });
+}
+
 export async function loginWithPassword(login, password) {
   await saveSession(await request('/auth/login', { body: { login, password, pow: await takePow('login') } }));
 }

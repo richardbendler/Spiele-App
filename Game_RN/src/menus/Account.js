@@ -10,8 +10,8 @@ import * as A from '../utils/account';
 import { restoreAndMerge } from '../utils/backup';
 
 const SAFE = initialWindowMetrics?.insets ?? { top: 0, bottom: 0 };
-// Code per E-Mail anbieten? Aus, bis die Mails über einen Versanddienst schnell ankommen.
-const CODE_LOGIN_ENABLED = false;
+// Code per E-Mail anbieten? Vorerst nur auf Android und als Test, bis die Mails über einen Versanddienst schnell ankommen.
+const CODE_LOGIN_ENABLED = Platform.OS === 'android';
 const PRIVACY = { de: 'https://trinkspielbar.bendlerstudios.de/datenschutz.html', en: 'https://trinkspielbar.bendlerstudios.de/privacy.html' };
 
 const ERR = {
@@ -27,7 +27,7 @@ const ERR = {
     username_chars: 'Nur Buchstaben, Zahlen, Punkt und Unterstrich (3 bis 24 Zeichen).',
     password_short: 'Das Passwort braucht mindestens 8 Zeichen.',
     invalid_credentials: 'E-Mail/Benutzername oder Passwort stimmt nicht.',
-    no_password: 'Dieses Konto hat kein Passwort. Melde dich mit Code an.',
+    no_password: 'Dieses Konto hat noch kein Passwort. Leg es über „Passwort vergessen?“ an.',
     wrong_password: 'Das Passwort stimmt nicht.',
     captcha_failed: 'Die Sicherheitsprüfung hat nicht geklappt. Bitte versuch es noch einmal.',
     error: 'Das hat nicht geklappt. Bitte versuch es später noch einmal.',
@@ -44,7 +44,7 @@ const ERR = {
     username_chars: 'Only letters, numbers, dot and underscore (3 to 24 characters).',
     password_short: 'The password needs at least 8 characters.',
     invalid_credentials: 'Email/username or password is wrong.',
-    no_password: 'This account has no password. Sign in with a code.',
+    no_password: 'This account has no password yet. Set one with “Forgot password?”.',
     wrong_password: 'The password is wrong.',
     captcha_failed: "The security check didn't work. Please try again.",
     error: "That didn't work. Please try again later.",
@@ -145,7 +145,7 @@ const Account = ({ navigation }) => {
     try {
       await A.loginWithPassword(login.trim(), password);
     } catch (e) {
-      if (e?.code === 'no_password') { setStep('enter'); }
+      if (e?.code === 'no_password' && CODE_LOGIN_ENABLED) { setStep('enter'); }
       throw e;
     }
     setPassword('');
@@ -161,6 +161,16 @@ const Account = ({ navigation }) => {
       setPassword('');
       setStep('password');
       await afterSignIn();
+    });
+  };
+  const forgot = () => {
+    if (!/^\S+@\S+\.\S+$/.test(login.trim())) return setError(errText({ code: 'invalid_email' }));
+    run(async () => {
+      await A.forgotPassword(login.trim(), de ? 'de' : 'en');
+      Alert.alert(
+        L('Mail ist unterwegs', 'Email on its way'),
+        L('Falls es ein Konto mit dieser Adresse gibt, bekommst du einen Link, mit dem du ein Passwort festlegst. Die Mail kann ein paar Minuten dauern.', 'If there is an account with this address, you will get a link to set a password. The email can take a few minutes.'),
+      );
     });
   };
   const signOut = () => run(async () => { await A.logout(); setMe(null); setStep('password'); });
@@ -248,7 +258,7 @@ const Account = ({ navigation }) => {
           {login.includes('@')
             ? L(`Wir haben einen Code an ${login.trim()} geschickt.`, `We sent a code to ${login.trim()}.`)
             : L('Falls es das Konto gibt, ist ein Code an die hinterlegte E-Mail-Adresse unterwegs.', 'If the account exists, a code is on its way to the email address on file.')}
-          {' '}{L('Die Mail kann bis zu 3 Minuten brauchen. Schau notfalls auch im Spam-Ordner nach.', 'The email can take up to 3 minutes. Check your spam folder if needed.')}
+          {' '}{L('Die Mail kann ein paar Minuten dauern, schau auch im Spam-Ordner nach. Das Anmelden per Code ist noch ein Test. Dauert es zu lange, melde dich stattdessen mit Passwort an. Hast du noch keins, leg es über „Passwort vergessen?“ an.', 'The email can take a few minutes, check your spam folder too. Signing in with a code is still a test. If it takes too long, sign in with your password instead. No password yet? Set one with “Forgot password?”.')}
         </Text>
         <Input
           value={code}
@@ -299,7 +309,7 @@ const Account = ({ navigation }) => {
         {errorView}
         <PrimaryButton label={L('Konto erstellen', 'Create account')} disabled={!email.trim() || !username.trim() || !password || busy} onPress={registerPassword} style={{ marginTop: 16 }} />
         <GhostButton label={L('Ich habe schon ein Konto', 'I already have an account')} onPress={() => { setStep('password'); setError(null); }} style={{ marginTop: 10 }} />
-        {CODE_LOGIN_ENABLED && <GhostButton label={L('Stattdessen Code per E-Mail', 'Use an email code instead')} onPress={() => { setStep('enter'); setError(null); }} style={{ marginTop: 4 }} />}
+        {CODE_LOGIN_ENABLED && <GhostButton label={L('Stattdessen Code per E-Mail (Test)', 'Use an email code instead (test)')} onPress={() => { setStep('enter'); setError(null); }} style={{ marginTop: 4 }} />}
       </Card>
     );
   } else if (step === 'password') {
@@ -316,8 +326,9 @@ const Account = ({ navigation }) => {
         <Input value={password} onChangeText={setPassword} secureTextEntry placeholder={L('Passwort', 'Password')} autoComplete="password" onSubmitEditing={signInPassword} />
         {errorView}
         <PrimaryButton label={L('Anmelden', 'Sign in')} disabled={!login.trim() || !password || busy} onPress={signInPassword} style={{ marginTop: 16 }} />
+        <Link label={L('Passwort vergessen? (E-Mail eingeben)', 'Forgot password? (enter your email)')} disabled={busy} onPress={forgot} />
         <GhostButton label={L('Noch kein Konto? Registrieren', 'No account yet? Sign up')} onPress={() => { setStep('register'); setError(null); }} style={{ marginTop: 10 }} />
-        {CODE_LOGIN_ENABLED && <GhostButton label={L('Stattdessen Code per E-Mail', 'Use an email code instead')} onPress={() => { setStep('enter'); setError(null); }} style={{ marginTop: 4 }} />}
+        {CODE_LOGIN_ENABLED && <GhostButton label={L('Stattdessen Code per E-Mail (Test)', 'Use an email code instead (test)')} onPress={() => { setStep('enter'); setError(null); }} style={{ marginTop: 4 }} />}
       </Card>
       <Text style={[styles.hint, { marginTop: 14 }]}>
         {L('Das Konto ist freiwillig. Alle Spiele funktionieren auch ohne.', 'The account is optional. All games work without it.')}
@@ -330,8 +341,8 @@ const Account = ({ navigation }) => {
         <Card>
           <Text style={styles.text}>
             {L(
-              'Mit einem Pubology-Konto sicherst du deinen Getränkezähler, damit nichts verloren geht, wenn das Handy weg ist. Das Konto gilt auch in der Pubology-App. Gib deine E-Mail-Adresse oder deinen Benutzernamen ein, wir schicken dir einen Code. Ist die Adresse neu, legen wir dir ein Konto an.',
-              'A Pubology account backs up your drink counter, so nothing is lost if your phone is gone. The account also works in the Pubology app. Enter your email or username and we will send you a code. If the address is new, we create an account for you.',
+              'Mit einem Pubology-Konto sicherst du deinen Getränkezähler, damit nichts verloren geht, wenn das Handy weg ist. Das Konto gilt auch in der Pubology-App. Gib deine E-Mail-Adresse oder deinen Benutzernamen ein, wir schicken dir einen Code. Ist die Adresse neu, legen wir dir ein Konto an. Das ist noch ein Test, die Mail kann ein paar Minuten dauern. Mit Passwort geht es schneller.',
+              'A Pubology account backs up your drink counter, so nothing is lost if your phone is gone. The account also works in the Pubology app. Enter your email or username and we will send you a code. If the address is new, we create an account for you. This is still a test and the email can take a few minutes. Using a password is quicker.',
             )}
           </Text>
           <Input value={login} onChangeText={setLogin} placeholder={L('E-Mail oder Benutzername', 'Email or username')} keyboardType="email-address" autoComplete="email" onSubmitEditing={send} />
