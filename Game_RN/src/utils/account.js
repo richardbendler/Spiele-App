@@ -133,6 +133,12 @@ export async function registerWithCode({ signupToken, username, displayName, pas
   await saveSession(await request('/auth/code/register', { body }));
 }
 
+export async function registerWithPassword({ email, username, displayName, password, locale }) {
+  await saveSession(await request('/auth/register', {
+    body: { email, username, displayName: displayName || username, password, locale, pow: await takePow('register') },
+  }));
+}
+
 export async function loginWithPassword(login, password) {
   await saveSession(await request('/auth/login', { body: { login, password, pow: await takePow('login') } }));
 }

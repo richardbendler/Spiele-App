@@ -63,13 +63,14 @@ const Account = ({ navigation }) => {
   const errText = (e) => (ERR[de ? 'de' : 'en'][e?.code] ?? ERR[de ? 'de' : 'en'].error);
 
   const [me, setMe] = useState(undefined); // undefined = lädt, null = abgemeldet
-  const [step, setStep] = useState('enter'); // enter | code | profile | password | delete
+  const [step, setStep] = useState('password'); // password | register | enter (Code) | code | profile | delete
   const [login, setLogin] = useState('');
   const [code, setCode] = useState('');
   const [password, setPassword] = useState('');
   const [signup, setSignup] = useState(null);
   const [username, setUsername] = useState('');
   const [displayName, setDisplayName] = useState('');
+  const [email, setEmail] = useState('');
   const [error, setError] = useState(null);
   const [busy, setBusy] = useState(false);
   const [wait, setWait] = useState(0);
@@ -96,6 +97,7 @@ const Account = ({ navigation }) => {
   // Bot-Schutz im Hintergrund vorrechnen, solange abgemeldet
   useEffect(() => { if (me === null) A.warmPow('code'); }, [me]);
   useEffect(() => { if (me === null && step === 'password') A.warmPow('login'); }, [me, step]);
+  useEffect(() => { if (me === null && step === 'register') A.warmPow('register'); }, [me, step]);
   useEffect(() => {
     if (wait <= 0) return;
     timer.current = setTimeout(() => setWait((w) => w - 1), 1000);
@@ -148,7 +150,18 @@ const Account = ({ navigation }) => {
     setStep('enter');
     await afterSignIn();
   });
-  const signOut = () => run(async () => { await A.logout(); setMe(null); setStep('enter'); });
+  const registerPassword = () => {
+    if (!/^\S+@\S+\.\S+$/.test(email.trim())) return setError(errText({ code: 'invalid_email' }));
+    if (!/^[a-zA-Z0-9_.]{3,24}$/.test(username.trim())) return setError(errText({ code: 'username_chars' }));
+    if (password.length < 8) return setError(errText({ code: 'password_short' }));
+    run(async () => {
+      await A.registerWithPassword({ email: email.trim(), username: username.trim(), displayName: displayName.trim(), password, locale: de ? 'de' : 'en' });
+      setPassword('');
+      setStep('password');
+      await afterSignIn();
+    });
+  };
+  const signOut = () => run(async () => { await A.logout(); setMe(null); setStep('password'); });
   const startDelete = () => { setStep('delete'); setPassword(''); setCodeSent(false); setError(null); };
   const reallyDelete = () => {
     Alert.alert(
@@ -162,7 +175,7 @@ const Account = ({ navigation }) => {
           onPress: () => run(async () => {
             await A.deleteAccount(me?.hasPassword === false ? { code: password.trim() } : { password });
             setMe(null);
-            setStep('enter');
+            setStep('password');
             Alert.alert(L('Dein Konto ist gelöscht.', 'Your account has been deleted.'));
           }),
         },
@@ -271,15 +284,43 @@ const Account = ({ navigation }) => {
         <PrimaryButton label={L('Konto erstellen', 'Create account')} disabled={!username.trim() || busy} onPress={create} style={{ marginTop: 16 }} />
       </Card>
     );
-  } else if (step === 'password') {
+  } else if (step === 'register') {
     body = (
       <Card>
+        <Input value={email} onChangeText={setEmail} placeholder={L('E-Mail', 'Email')} keyboardType="email-address" autoCapitalize="none" autoComplete="email" />
+        <Input value={username} onChangeText={setUsername} placeholder={L('Benutzername', 'Username')} autoCapitalize="none" autoComplete="username-new" />
+        <Input value={displayName} onChangeText={setDisplayName} autoCapitalize="words" placeholder={L(`Anzeigename (sonst ${username || 'Benutzername'})`, `Display name (otherwise ${username || 'username'})`)} />
+        <Input value={password} onChangeText={setPassword} secureTextEntry placeholder={L('Passwort (mindestens 8 Zeichen)', 'Password (at least 8 characters)')} autoComplete="new-password" onSubmitEditing={registerPassword} />
+        <TouchableOpacity onPress={() => Linking.openURL(PRIVACY[de ? 'de' : 'en'])}>
+          <Text style={styles.hint}>{L('Mit der Registrierung akzeptierst du die Datenschutzerklärung von Pubology.', 'By signing up you accept the Pubology privacy policy.')}</Text>
+        </TouchableOpacity>
+        {errorView}
+        <PrimaryButton label={L('Konto erstellen', 'Create account')} disabled={!email.trim() || !username.trim() || !password || busy} onPress={registerPassword} style={{ marginTop: 16 }} />
+        <GhostButton label={L('Ich habe schon ein Konto', 'I already have an account')} onPress={() => { setStep('password'); setError(null); }} style={{ marginTop: 10 }} />
+        <GhostButton label={L('Stattdessen Code per E-Mail', 'Use an email code instead')} onPress={() => { setStep('enter'); setError(null); }} style={{ marginTop: 4 }} />
+      </Card>
+    );
+  } else if (step === 'password') {
+    body = (
+      <>
+      <Card>
+        <Text style={styles.text}>
+          {L(
+            'Mit einem Pubology-Konto sicherst du deinen Getränkezähler, damit nichts verloren geht, wenn das Handy weg ist. Das Konto gilt auch in der Pubology-App.',
+            'A Pubology account backs up your drink counter, so nothing is lost if your phone is gone. The account also works in the Pubology app.',
+          )}
+        </Text>
         <Input value={login} onChangeText={setLogin} placeholder={L('E-Mail oder Benutzername', 'Email or username')} keyboardType="email-address" autoComplete="username" />
         <Input value={password} onChangeText={setPassword} secureTextEntry placeholder={L('Passwort', 'Password')} autoComplete="password" onSubmitEditing={signInPassword} />
         {errorView}
         <PrimaryButton label={L('Anmelden', 'Sign in')} disabled={!login.trim() || !password || busy} onPress={signInPassword} style={{ marginTop: 16 }} />
-        <GhostButton label={L('Stattdessen Code per E-Mail', 'Use an email code instead')} onPress={() => { setStep('enter'); setError(null); }} style={{ marginTop: 10 }} />
+        <GhostButton label={L('Noch kein Konto? Registrieren', 'No account yet? Sign up')} onPress={() => { setStep('register'); setError(null); }} style={{ marginTop: 10 }} />
+        <GhostButton label={L('Stattdessen Code per E-Mail', 'Use an email code instead')} onPress={() => { setStep('enter'); setError(null); }} style={{ marginTop: 4 }} />
       </Card>
+      <Text style={[styles.hint, { marginTop: 14 }]}>
+        {L('Das Konto ist freiwillig. Alle Spiele funktionieren auch ohne.', 'The account is optional. All games work without it.')}
+      </Text>
+      </>
     );
   } else {
     body = (
