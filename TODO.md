@@ -44,6 +44,7 @@ Stand: 22.12.2026. Ganz oben stehen die offenen Schritte in der richtigen Reihen
 
 ## Erledigt
 
+- **24.12.2026** Claude: 1.4.0 (71) in der Produktion zur Prüfung, Datensicherheit bei Google ergänzt, Store-Icon, Feature-Grafik und Webseiten-Icon in Orange. Bei Apple fehlt noch der Datenschutz-Fragebogen (Richard)
 - **24.12.2026** Claude: 1.4.0 mit freiwilligem Pubology-Konto (Code per E-Mail oder Passwort, gemeinsam mit Pubology), Sicherung des Getränkezählers im Konto, Hinweis im Getränkezähler ohne Konto. Datenschutz online. Vor der Produktion müssen die Datenangaben in Play Console und App Store Connect angepasst werden (siehe übergreifende TODO.md)
 - **24.12.2026** Google: 1.3.0 mit neuem Design ist live
 - **22.12.2026** Ich: Datenschutz-URL in der Play Console umgestellt, Dienstkonto-Rechte erweitert, App-Datenschutz bei Apple („Keine Daten erfasst“) veröffentlicht
