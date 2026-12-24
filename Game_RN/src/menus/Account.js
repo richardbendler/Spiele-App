@@ -233,7 +233,7 @@ const Account = ({ navigation }) => {
           {login.includes('@')
             ? L(`Wir haben einen Code an ${login.trim()} geschickt.`, `We sent a code to ${login.trim()}.`)
             : L('Falls es das Konto gibt, ist ein Code an die hinterlegte E-Mail-Adresse unterwegs.', 'If the account exists, a code is on its way to the email address on file.')}
-          {' '}{L('Schau notfalls auch im Spam-Ordner nach.', 'Check your spam folder if needed.')}
+          {' '}{L('Die Mail kann bis zu 3 Minuten brauchen. Schau notfalls auch im Spam-Ordner nach.', 'The email can take up to 3 minutes. Check your spam folder if needed.')}
         </Text>
         <Input
           value={code}
