@@ -29,7 +29,7 @@
       "adaptiveIcon": {
         "foregroundImage": "./assets/images/logo/pubology_games_adaptive.png",
         "monochromeImage": "./assets/images/logo/pubology_games_monochrome.png",
-        "backgroundColor": "#191917"
+        "backgroundColor": "#E07A39"
       },
       "permissions": [
         "android.permission.INTERNET"
