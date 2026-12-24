@@ -10,6 +10,8 @@ import * as A from '../utils/account';
 import { restoreAndMerge } from '../utils/backup';
 
 const SAFE = initialWindowMetrics?.insets ?? { top: 0, bottom: 0 };
+// Code per E-Mail anbieten? Aus, bis die Mails über einen Versanddienst schnell ankommen.
+const CODE_LOGIN_ENABLED = false;
 const PRIVACY = { de: 'https://trinkspielbar.bendlerstudios.de/datenschutz.html', en: 'https://trinkspielbar.bendlerstudios.de/privacy.html' };
 
 const ERR = {
@@ -297,7 +299,7 @@ const Account = ({ navigation }) => {
         {errorView}
         <PrimaryButton label={L('Konto erstellen', 'Create account')} disabled={!email.trim() || !username.trim() || !password || busy} onPress={registerPassword} style={{ marginTop: 16 }} />
         <GhostButton label={L('Ich habe schon ein Konto', 'I already have an account')} onPress={() => { setStep('password'); setError(null); }} style={{ marginTop: 10 }} />
-        <GhostButton label={L('Stattdessen Code per E-Mail', 'Use an email code instead')} onPress={() => { setStep('enter'); setError(null); }} style={{ marginTop: 4 }} />
+        {CODE_LOGIN_ENABLED && <GhostButton label={L('Stattdessen Code per E-Mail', 'Use an email code instead')} onPress={() => { setStep('enter'); setError(null); }} style={{ marginTop: 4 }} />}
       </Card>
     );
   } else if (step === 'password') {
@@ -315,7 +317,7 @@ const Account = ({ navigation }) => {
         {errorView}
         <PrimaryButton label={L('Anmelden', 'Sign in')} disabled={!login.trim() || !password || busy} onPress={signInPassword} style={{ marginTop: 16 }} />
         <GhostButton label={L('Noch kein Konto? Registrieren', 'No account yet? Sign up')} onPress={() => { setStep('register'); setError(null); }} style={{ marginTop: 10 }} />
-        <GhostButton label={L('Stattdessen Code per E-Mail', 'Use an email code instead')} onPress={() => { setStep('enter'); setError(null); }} style={{ marginTop: 4 }} />
+        {CODE_LOGIN_ENABLED && <GhostButton label={L('Stattdessen Code per E-Mail', 'Use an email code instead')} onPress={() => { setStep('enter'); setError(null); }} style={{ marginTop: 4 }} />}
       </Card>
       <Text style={[styles.hint, { marginTop: 14 }]}>
         {L('Das Konto ist freiwillig. Alle Spiele funktionieren auch ohne.', 'The account is optional. All games work without it.')}
