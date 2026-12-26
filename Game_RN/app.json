@@ -3,7 +3,7 @@
     "name": "PubologyGames",
     "slug": "Trinkspiel_RN",
     "scheme": "theone",
-    "version": "1.4.0",
+    "version": "1.4.1",
     "orientation": "portrait",
     "icon": "./assets/images/logo/pubology_games_icon.png",
     "userInterfaceStyle": "light",
