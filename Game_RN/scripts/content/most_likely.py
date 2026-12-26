@@ -159,7 +159,10 @@ ITEMS = [
     ("nach einem Abend mit diesen Leuten einen Podcast starten wollen", "want to start a podcast after a night out with this group", 2, 1),
 ]
 
-N_SIPS = {2: 2, 3: 2, 4: 3}
+from more_content import ML_MORE  # noqa: E402
+ITEMS = ITEMS + ML_MORE
+
+N_SIPS = {2: 2, 3: 2, 4: 3, 5: 3}
 
 
 def build():

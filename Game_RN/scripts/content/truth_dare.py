@@ -255,7 +255,14 @@ DARE = {
 }
 
 
-def write(name, var, data, base, header):
+from more_content import TRUTH_MORE, DARE_MORE  # noqa: E402
+
+# Neue Karten bekommen eigene Nummern ab base + 500, damit die alten Nummern gleich bleiben
+# (das Gerät merkt sich gespielte Karten über die Nummer).
+EXTRA_OFFSET = 500
+
+
+def write(name, var, data, base, header, extra=None):
     root = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
     p = os.path.join(root, "src", "data", name)
     lines = [header, f"export const {var} = ["]
@@ -265,10 +272,18 @@ def write(name, var, data, base, header):
         for de, en in data[level]:
             qid += 1
             lines.append("  " + json.dumps({"question_id": qid, "content": de, "content_en": en, "intensity": level}, ensure_ascii=False) + ",")
+    n = qid - base
+    xid = base + EXTRA_OFFSET
+    for level in sorted(extra or {}):
+        lines.append(f"  // --- Stufe {level}, ergänzt am 26.12.2026 ---")
+        for de, en in extra[level]:
+            xid += 1
+            n += 1
+            lines.append("  " + json.dumps({"question_id": xid, "content": de, "content_en": en, "intensity": level}, ensure_ascii=False) + ",")
     lines.append("];")
     with open(p, "w", encoding="utf-8", newline="\n") as f:
         f.write("\n".join(lines) + "\n")
-    return qid - base
+    return n
 
 
 HEADER = """// {what} für Flaschendrehen. Erzeugt von scripts/content/truth_dare.py, dort bearbeiten.
@@ -276,6 +291,6 @@ HEADER = """// {what} für Flaschendrehen. Erzeugt von scripts/content/truth_dar
 // Der Regler im Spiel bestimmt, bis zu welcher Stufe Karten kommen."""
 
 if __name__ == "__main__":
-    a = write("spinTheBottleTruth.js", "spinTheBottleTruthTexts", TRUTH, 20000, HEADER.format(what="Wahrheitsfragen"))
-    b = write("spinTheBottleDare.js", "spinTheBottleDareTexts", DARE, 21000, HEADER.format(what="Pflichtaufgaben"))
+    a = write("spinTheBottleTruth.js", "spinTheBottleTruthTexts", TRUTH, 20000, HEADER.format(what="Wahrheitsfragen"), TRUTH_MORE)
+    b = write("spinTheBottleDare.js", "spinTheBottleDareTexts", DARE, 21000, HEADER.format(what="Pflichtaufgaben"), DARE_MORE)
     print(a, "Wahrheit,", b, "Pflicht")

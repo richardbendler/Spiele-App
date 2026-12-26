@@ -6,9 +6,9 @@
 // - "Wie gut kennt ihr euch schon?" (familiarity, 0-9): wie persönlich eine Karte höchstens sein
 //   darf, und bei hohen Werten werden persönlichere Karten bevorzugt.
 //
-// Die Stufen der Inhalte sind ungleich verteilt (viele sanfte, wenige wilde Karten). Deshalb wird
-// die Wildheit über den Rang innerhalb des Pools verglichen: Minimum heißt "die sanftesten Karten
-// dieses Spiels", Maximum "die wildesten dieses Spiels".
+// Die Wildheit wird auf der Skala des Pools verglichen (sanfteste bis wildeste Stufe dieses Spiels).
+// Halb zählt die feste Stufe, halb der Rang: so heißt "gemütlich" wirklich mittlere Karten, und bei
+// ungleich verteilten Stufen landet trotzdem nicht alles auf denselben wenigen Karten.
 //
 // Zusätzlich gilt das Gedächtnis aus contentMemory.js: nie gesehene Karten schlagen gesehene, und
 // lange nicht gesehene schlagen gerade gesehene. Ein kleiner Zufallsanteil sorgt dafür, dass zwei
@@ -85,7 +85,10 @@ export function buildTunedDeck(items, options = {}) {
   } = options;
   const prefs = readSettings(settings);
 
-  const intensity = rankNormalise(list.map((x) => num(getIntensity(x), 1)));
+  const rawIntensity = list.map((x) => num(getIntensity(x), 1));
+  const byRank = rankNormalise(rawIntensity);
+  const byLevel = rangeNormalise(rawIntensity);
+  const intensity = byRank.map((r, i) => 0.25 * r + 0.75 * byLevel[i]);
   const depth = rangeNormalise(list.map((x) => num(getDepth(x), 1)));
 
   // Gedächtnis: 0 = nie gesehen, sonst 0.5 (vor langer Zeit) bis 1 (gerade eben)

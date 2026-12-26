@@ -1263,6 +1263,1356 @@
       "drink": true,
       "drinking": true,
       "manual_approval": 0
+    },
+    {
+      "de": "Wer würde am ehesten beim Bowling jede Kugel mit einem eigenen Tanz feiern? Wer die meisten Stimmen hat, trinkt 2 Schlucke.",
+      "en": "Who is most likely to celebrate every bowling ball with its own dance? Whoever gets the most votes drinks 2 sips.",
+      "drunkLevel": 2,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Wer würde am ehesten einen Kaktus mit nach Hause nehmen, weil er einsam aussah? Wer die meisten Stimmen hat, trinkt 2 Schlucke.",
+      "en": "Who is most likely to take a cactus home because it looked lonely? Whoever gets the most votes drinks 2 sips.",
+      "drunkLevel": 2,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Wer würde am ehesten bei einem Quiz die Antwort wissen, aber zu leise sagen? Wer die meisten Stimmen hat, trinkt 2 Schlucke.",
+      "en": "Who is most likely to know the quiz answer but say it too quietly? Whoever gets the most votes drinks 2 sips.",
+      "drunkLevel": 2,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Wer würde am ehesten den Kellner aus Versehen mit „Mama“ oder „Papa“ ansprechen? Wer die meisten Stimmen hat, trinkt 2 Schlucke.",
+      "en": "Who is most likely to accidentally call the waiter \"mum\" or \"dad\"? Whoever gets the most votes drinks 2 sips.",
+      "drunkLevel": 2,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Wer würde am ehesten eine Pizza mit Ananas verteidigen, als ginge es um Leben und Tod? Wer die meisten Stimmen hat, trinkt 2 Schlucke.",
+      "en": "Who is most likely to defend pineapple pizza like their life depends on it? Whoever gets the most votes drinks 2 sips.",
+      "drunkLevel": 2,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Wer würde am ehesten eine Playlist für jede Stimmung haben, sogar für Montagmorgen? Wer die meisten Stimmen hat, trinkt 2 Schlucke.",
+      "en": "Who is most likely to have a playlist for every mood, even Monday morning? Whoever gets the most votes drinks 2 sips.",
+      "drunkLevel": 2,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Wer würde am ehesten im Kino bei der Werbung schon das ganze Popcorn aufessen? Wer die meisten Stimmen hat, trinkt 2 Schlucke.",
+      "en": "Who is most likely to finish all the popcorn during the cinema ads? Whoever gets the most votes drinks 2 sips.",
+      "drunkLevel": 2,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Wer würde am ehesten bei einem Umzug nur die leichtesten Kartons tragen? Wer die meisten Stimmen hat, trinkt 2 Schlucke.",
+      "en": "Who is most likely to carry only the lightest boxes when helping someone move? Whoever gets the most votes drinks 2 sips.",
+      "drunkLevel": 2,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Wer würde am ehesten bei IKEA den Ausgang nicht finden? Wer die meisten Stimmen hat, trinkt 2 Schlucke.",
+      "en": "Who is most likely to fail to find the exit at IKEA? Whoever gets the most votes drinks 2 sips.",
+      "drunkLevel": 2,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Wer würde am ehesten auf jedem Gruppenfoto die Augen zu haben? Wer die meisten Stimmen hat, trinkt 2 Schlucke.",
+      "en": "Who is most likely to have their eyes closed in every group photo? Whoever gets the most votes drinks 2 sips.",
+      "drunkLevel": 2,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Wer würde am ehesten einen ganzen Abend über einen Film reden, den sonst niemand gesehen hat? Wer die meisten Stimmen hat, trinkt 2 Schlucke.",
+      "en": "Who is most likely to talk all evening about a film nobody else has seen? Whoever gets the most votes drinks 2 sips.",
+      "drunkLevel": 2,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Wer würde am ehesten eine Wanderung in Turnschuhen antreten und es bereuen? Wer die meisten Stimmen hat, trinkt 2 Schlucke.",
+      "en": "Who is most likely to start a hike in sneakers and regret it? Whoever gets the most votes drinks 2 sips.",
+      "drunkLevel": 2,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Wer würde am ehesten in einer Bar mit dem Personal schneller per Du sein als mit der eigenen Runde? Wer die meisten Stimmen hat, trinkt 2 Schlucke.",
+      "en": "Who is most likely to be on first-name terms with the bar staff faster than with their own group? Whoever gets the most votes drinks 2 sips.",
+      "drunkLevel": 3,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Wer würde am ehesten auf einer Party die Musik übernehmen, ohne zu fragen? Wer die meisten Stimmen hat, trinkt 2 Schlucke.",
+      "en": "Who is most likely to take over the music at a party without asking? Whoever gets the most votes drinks 2 sips.",
+      "drunkLevel": 3,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Wer würde am ehesten beim Karaoke das Mikrofon nicht mehr hergeben? Wer die meisten Stimmen hat, trinkt 2 Schlucke.",
+      "en": "Who is most likely to refuse to give back the karaoke mic? Whoever gets the most votes drinks 2 sips.",
+      "drunkLevel": 3,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Wer würde am ehesten auf einer Hochzeit als Erstes auf der Tanzfläche stehen? Wer die meisten Stimmen hat, trinkt 2 Schlucke.",
+      "en": "Who is most likely to be first on the dance floor at a wedding? Whoever gets the most votes drinks 2 sips.",
+      "drunkLevel": 3,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Wer würde am ehesten mit „nur noch ein Getränk“ die nächsten drei Stunden einläuten? Wer die meisten Stimmen hat, trinkt 2 Schlucke.",
+      "en": "Who is most likely to kick off three more hours with \"just one more drink\"? Whoever gets the most votes drinks 2 sips.",
+      "drunkLevel": 3,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Wer würde am ehesten eine fremde Person auf der Straße für eine alte Bekanntschaft halten und umarmen? Wer die meisten Stimmen hat, trinkt 2 Schlucke.",
+      "en": "Who is most likely to hug a stranger on the street thinking it's an old friend? Whoever gets the most votes drinks 2 sips.",
+      "drunkLevel": 3,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Wer würde am ehesten nach einem Abend in der Bar mit einer neuen besten Bekanntschaft nach Hause kommen? Wer die meisten Stimmen hat, trinkt 2 Schlucke.",
+      "en": "Who is most likely to come home from a bar with a new best friend? Whoever gets the most votes drinks 2 sips.",
+      "drunkLevel": 3,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Wer würde am ehesten eine Wette über etwas Unsinniges annehmen und ernst nehmen? Wer die meisten Stimmen hat, trinkt 2 Schlucke.",
+      "en": "Who is most likely to take a silly bet way too seriously? Whoever gets the most votes drinks 2 sips.",
+      "drunkLevel": 3,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Wer würde am ehesten bei einem Spieleabend am lautesten jubeln und am schlechtesten verlieren? Wer die meisten Stimmen hat, trinkt 2 Schlucke.",
+      "en": "Who is most likely to cheer loudest and lose worst at a game night? Whoever gets the most votes drinks 2 sips.",
+      "drunkLevel": 3,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Wer würde am ehesten um Mitternacht vorschlagen, noch woanders hinzugehen? Wer die meisten Stimmen hat, trinkt 2 Schlucke.",
+      "en": "Who is most likely to suggest going somewhere else at midnight? Whoever gets the most votes drinks 2 sips.",
+      "drunkLevel": 3,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Wer würde am ehesten auf einer Party mit dem Hund der Gastgebenden die meiste Zeit verbringen? Wer die meisten Stimmen hat, trinkt 2 Schlucke.",
+      "en": "Who is most likely to spend most of a party with the host's dog? Whoever gets the most votes drinks 2 sips.",
+      "drunkLevel": 3,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Wer würde am ehesten die Rechnung im Restaurant auf den Cent genau aufteilen wollen? Wer die meisten Stimmen hat, trinkt 2 Schlucke.",
+      "en": "Who is most likely to want to split the restaurant bill down to the cent? Whoever gets the most votes drinks 2 sips.",
+      "drunkLevel": 3,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Wer würde am ehesten in einem Club die Toilettenschlange in eine Party verwandeln? Wer die meisten Stimmen hat, trinkt 2 Schlucke.",
+      "en": "Who is most likely to turn the club bathroom queue into a party? Whoever gets the most votes drinks 2 sips.",
+      "drunkLevel": 3,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Wer würde am ehesten bei einem Konzert auf die Schultern von jemandem klettern? Wer die meisten Stimmen hat, trinkt 2 Schlucke.",
+      "en": "Who is most likely to climb onto someone's shoulders at a concert? Whoever gets the most votes drinks 2 sips.",
+      "drunkLevel": 3,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Wer würde am ehesten aus Versehen eine Runde für die ganze Bar bestellen? Wer die meisten Stimmen hat, trinkt 2 Schlucke.",
+      "en": "Who is most likely to accidentally order a round for the whole bar? Whoever gets the most votes drinks 2 sips.",
+      "drunkLevel": 3,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Wer würde am ehesten die Gruppe in eine Bar schleppen, die sich als Reinfall herausstellt? Wer die meisten Stimmen hat, trinkt 2 Schlucke.",
+      "en": "Who is most likely to drag the group to a bar that turns out to be a flop? Whoever gets the most votes drinks 2 sips.",
+      "drunkLevel": 3,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Wer würde am ehesten einen Tanzkurs anfangen, nur um auf einer Hochzeit zu glänzen? Wer die meisten Stimmen hat, trinkt 2 Schlucke.",
+      "en": "Who is most likely to take dance lessons just to shine at a wedding? Whoever gets the most votes drinks 2 sips.",
+      "drunkLevel": 3,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Wer würde am ehesten auf einer Party ein Kompliment verteilen, das ein bisschen zu ehrlich ist? Wer die meisten Stimmen hat, trinkt 2 Schlucke.",
+      "en": "Who is most likely to give a compliment at a party that's a little too honest? Whoever gets the most votes drinks 2 sips.",
+      "drunkLevel": 3,
+      "deepness": 2,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Wer würde am ehesten im Urlaub mit Einheimischen feiern und die Gruppe vergessen? Wer die meisten Stimmen hat, trinkt 2 Schlucke.",
+      "en": "Who is most likely to party with locals on holiday and forget the group? Whoever gets the most votes drinks 2 sips.",
+      "drunkLevel": 3,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Wer würde am ehesten eine Sprachnachricht von einem Abend schicken, die fünf Minuten lang ist? Wer die meisten Stimmen hat, trinkt 2 Schlucke.",
+      "en": "Who is most likely to send a five-minute voice note from a night out? Whoever gets the most votes drinks 2 sips.",
+      "drunkLevel": 3,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Wer würde am ehesten eine Bar nur wegen der Toilettendeko weiterempfehlen? Wer die meisten Stimmen hat, trinkt 2 Schlucke.",
+      "en": "Who is most likely to recommend a bar just for its bathroom decor? Whoever gets the most votes drinks 2 sips.",
+      "drunkLevel": 3,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Wer würde am ehesten beim Billard verlieren und eine Revanche nach der anderen fordern? Wer die meisten Stimmen hat, trinkt 2 Schlucke.",
+      "en": "Who is most likely to lose at pool and demand rematch after rematch? Whoever gets the most votes drinks 2 sips.",
+      "drunkLevel": 3,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Wer würde am ehesten den Abend mit einer Pommes-Runde für alle retten? Wer die meisten Stimmen hat, trinkt 2 Schlucke.",
+      "en": "Who is most likely to save the night with fries for everyone? Whoever gets the most votes drinks 2 sips.",
+      "drunkLevel": 3,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Wer würde am ehesten auf einer Party ein Gespräch mit dem Satz „Ich muss dir was erzählen“ anfangen und nie aufhören? Wer die meisten Stimmen hat, trinkt 2 Schlucke.",
+      "en": "Who is most likely to start a party chat with \"I have to tell you something\" and never stop? Whoever gets the most votes drinks 2 sips.",
+      "drunkLevel": 3,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Wer würde am ehesten eine Bar-Bekanntschaft zu Weihnachten einladen? Wer die meisten Stimmen hat, trinkt 2 Schlucke.",
+      "en": "Who is most likely to invite a bar acquaintance to Christmas? Whoever gets the most votes drinks 2 sips.",
+      "drunkLevel": 3,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Wer würde am ehesten einen Witz so lange erklären, bis niemand mehr lacht? Wer die meisten Stimmen hat, trinkt 2 Schlucke.",
+      "en": "Who is most likely to explain a joke until nobody's laughing anymore? Whoever gets the most votes drinks 2 sips.",
+      "drunkLevel": 3,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Wer würde am ehesten sich nach einem Abend in einem Fotoautomaten verlieben, in die Fotos? Wer die meisten Stimmen hat, trinkt 2 Schlucke.",
+      "en": "Who is most likely to fall in love with photo booth pictures after a night out? Whoever gets the most votes drinks 2 sips.",
+      "drunkLevel": 3,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Wer würde am ehesten auf einem Tisch tanzen, bevor es Mitternacht ist? Wer die meisten Stimmen hat, trinkt 3 Schlucke.",
+      "en": "Who is most likely to dance on a table before midnight? Whoever gets the most votes drinks 3 sips.",
+      "drunkLevel": 4,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Wer würde am ehesten mit dem DJ befreundet sein, bevor die Nacht vorbei ist? Wer die meisten Stimmen hat, trinkt 3 Schlucke.",
+      "en": "Who is most likely to be friends with the DJ before the night is over? Whoever gets the most votes drinks 3 sips.",
+      "drunkLevel": 4,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Wer würde am ehesten den Sonnenaufgang von einer Party aus sehen? Wer die meisten Stimmen hat, trinkt 3 Schlucke.",
+      "en": "Who is most likely to watch the sunrise from a party? Whoever gets the most votes drinks 3 sips.",
+      "drunkLevel": 4,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Wer würde am ehesten auf einer Party zwei Leute verkuppeln und sich dann selbst verlieben? Wer die meisten Stimmen hat, trinkt 3 Schlucke.",
+      "en": "Who is most likely to set two people up at a party and fall in love themselves? Whoever gets the most votes drinks 3 sips.",
+      "drunkLevel": 4,
+      "deepness": 2,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Wer würde am ehesten in einer Nacht das Handy, die Jacke und den Schlüssel verlieren? Wer die meisten Stimmen hat, trinkt 3 Schlucke.",
+      "en": "Who is most likely to lose their phone, jacket and keys in one night? Whoever gets the most votes drinks 3 sips.",
+      "drunkLevel": 4,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Wer würde am ehesten am Ende eines Abends die Telefonnummer der halben Bar haben? Wer die meisten Stimmen hat, trinkt 3 Schlucke.",
+      "en": "Who is most likely to end the night with half the bar's phone numbers? Whoever gets the most votes drinks 3 sips.",
+      "drunkLevel": 4,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Wer würde am ehesten eine After-Party bei sich zu Hause ausrufen, ohne aufgeräumt zu haben? Wer die meisten Stimmen hat, trinkt 3 Schlucke.",
+      "en": "Who is most likely to announce an afterparty at their place without having tidied up? Whoever gets the most votes drinks 3 sips.",
+      "drunkLevel": 4,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Wer würde am ehesten auf einer Party barfuß den Heimweg antreten? Wer die meisten Stimmen hat, trinkt 3 Schlucke.",
+      "en": "Who is most likely to walk home barefoot from a party? Whoever gets the most votes drinks 3 sips.",
+      "drunkLevel": 4,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Wer würde am ehesten auf der Tanzfläche einen Kreis bilden und in der Mitte landen? Wer die meisten Stimmen hat, trinkt 3 Schlucke.",
+      "en": "Who is most likely to start a dance circle and end up in the middle? Whoever gets the most votes drinks 3 sips.",
+      "drunkLevel": 4,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Wer würde am ehesten in einer Nacht durch drei Stadtteile ziehen? Wer die meisten Stimmen hat, trinkt 3 Schlucke.",
+      "en": "Who is most likely to bar-hop through three neighbourhoods in one night? Whoever gets the most votes drinks 3 sips.",
+      "drunkLevel": 4,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Wer würde am ehesten nach einer Party in einem fremden Bett aufwachen und erst mal überlegen müssen, wo? Wer die meisten Stimmen hat, trinkt 3 Schlucke.",
+      "en": "Who is most likely to wake up somewhere unfamiliar after a party and have to think about where? Whoever gets the most votes drinks 3 sips.",
+      "drunkLevel": 4,
+      "deepness": 3,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Wer würde am ehesten auf einer Feier einen Toast ausbringen, der ein bisschen zu emotional wird? Wer die meisten Stimmen hat, trinkt 3 Schlucke.",
+      "en": "Who is most likely to give a toast at a party that gets a bit too emotional? Whoever gets the most votes drinks 3 sips.",
+      "drunkLevel": 4,
+      "deepness": 2,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Wer würde am ehesten am nächsten Morgen eine Gruppenchat-Entschuldigung schreiben? Wer die meisten Stimmen hat, trinkt 3 Schlucke.",
+      "en": "Who is most likely to write a group-chat apology the next morning? Whoever gets the most votes drinks 3 sips.",
+      "drunkLevel": 4,
+      "deepness": 2,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Wer würde am ehesten auf einem Festival mit Fremden das Zelt tauschen? Wer die meisten Stimmen hat, trinkt 3 Schlucke.",
+      "en": "Who is most likely to swap tents with strangers at a festival? Whoever gets the most votes drinks 3 sips.",
+      "drunkLevel": 4,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Wer würde am ehesten beim Flirten an der Bar so tun, als wäre es nur ein Gespräch übers Wetter? Wer die meisten Stimmen hat, trinkt 3 Schlucke.",
+      "en": "Who is most likely to flirt at the bar while pretending it's just small talk about the weather? Whoever gets the most votes drinks 3 sips.",
+      "drunkLevel": 4,
+      "deepness": 2,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Wer würde am ehesten in einer fremden Stadt bis zum Morgen feiern und den Flug fast verpassen? Wer die meisten Stimmen hat, trinkt 3 Schlucke.",
+      "en": "Who is most likely to party until morning in a new city and nearly miss the flight? Whoever gets the most votes drinks 3 sips.",
+      "drunkLevel": 4,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Wer würde am ehesten einen Abend mit einem Shot anfangen und mit Kamillentee beenden? Wer die meisten Stimmen hat, trinkt 3 Schlucke.",
+      "en": "Who is most likely to start a night with a shot and end it with chamomile tea? Whoever gets the most votes drinks 3 sips.",
+      "drunkLevel": 4,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Wer würde am ehesten einen Tanzwettbewerb gegen völlig Fremde gewinnen? Wer die meisten Stimmen hat, trinkt 3 Schlucke.",
+      "en": "Who is most likely to win a dance-off against total strangers? Whoever gets the most votes drinks 3 sips.",
+      "drunkLevel": 4,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Wer würde am ehesten im Club die Garderobenmarke verlieren und eine Stunde verhandeln? Wer die meisten Stimmen hat, trinkt 3 Schlucke.",
+      "en": "Who is most likely to lose the cloakroom ticket at a club and negotiate for an hour? Whoever gets the most votes drinks 3 sips.",
+      "drunkLevel": 4,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Wer würde am ehesten auf einer Party allen erzählen, dass sie Geburtstag hat, obwohl es nicht stimmt? Wer die meisten Stimmen hat, trinkt 3 Schlucke.",
+      "en": "Who is most likely to tell everyone at a party it's their birthday when it isn't? Whoever gets the most votes drinks 3 sips.",
+      "drunkLevel": 4,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Wer würde am ehesten eine Bar dazu bringen, die Musik für ein einziges Lied zu wechseln? Wer die meisten Stimmen hat, trinkt 3 Schlucke.",
+      "en": "Who is most likely to get a bar to change the music for one single song? Whoever gets the most votes drinks 3 sips.",
+      "drunkLevel": 4,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Wer würde am ehesten auf einer Hochzeit den Brautstrauß fangen, obwohl sie gar nicht wollte? Wer die meisten Stimmen hat, trinkt 3 Schlucke.",
+      "en": "Who is most likely to catch the bouquet at a wedding without wanting to? Whoever gets the most votes drinks 3 sips.",
+      "drunkLevel": 4,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Wer würde am ehesten am Ende eines Abends mit einer Pizza in der Hand eine Rede auf die Freundschaft halten? Wer die meisten Stimmen hat, trinkt 3 Schlucke.",
+      "en": "Who is most likely to give a speech on friendship at the end of the night, pizza in hand? Whoever gets the most votes drinks 3 sips.",
+      "drunkLevel": 4,
+      "deepness": 2,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Wer würde am ehesten mit einer fremden Person knutschen und am nächsten Tag zusammen frühstücken? Wer die meisten Stimmen hat, trinkt 3 Schlucke.",
+      "en": "Who is most likely to make out with a stranger and have breakfast together the next day? Whoever gets the most votes drinks 3 sips.",
+      "drunkLevel": 5,
+      "deepness": 3,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Wer würde am ehesten einen Abend mit einer Nachricht an den Ex beenden? Wer die meisten Stimmen hat, trinkt 3 Schlucke.",
+      "en": "Who is most likely to end a night by texting their ex? Whoever gets the most votes drinks 3 sips.",
+      "drunkLevel": 5,
+      "deepness": 4,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Wer würde am ehesten auf einer Party mit zwei Leuten gleichzeitig flirten und beide verwechseln? Wer die meisten Stimmen hat, trinkt 3 Schlucke.",
+      "en": "Who is most likely to flirt with two people at once at a party and mix them up? Whoever gets the most votes drinks 3 sips.",
+      "drunkLevel": 5,
+      "deepness": 3,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Wer würde am ehesten in einer Nacht so legendär feiern, dass noch Jahre später davon erzählt wird? Wer die meisten Stimmen hat, trinkt 3 Schlucke.",
+      "en": "Who is most likely to party so legendarily that people still talk about it years later? Whoever gets the most votes drinks 3 sips.",
+      "drunkLevel": 5,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Wer würde am ehesten auf einer Party in einen Pool springen, angezogen? Wer die meisten Stimmen hat, trinkt 3 Schlucke.",
+      "en": "Who is most likely to jump into a pool at a party, fully dressed? Whoever gets the most votes drinks 3 sips.",
+      "drunkLevel": 5,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Wer würde am ehesten die Nummer von jemandem bekommen und unter einem erfundenen Spitznamen speichern? Wer die meisten Stimmen hat, trinkt 3 Schlucke.",
+      "en": "Who is most likely to get someone's number and save it under a made-up nickname? Whoever gets the most votes drinks 3 sips.",
+      "drunkLevel": 5,
+      "deepness": 2,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Wer würde am ehesten einen Kuss bei einem Flaschendrehen ein bisschen zu ernst nehmen? Wer die meisten Stimmen hat, trinkt 3 Schlucke.",
+      "en": "Who is most likely to take a spin-the-bottle kiss a bit too seriously? Whoever gets the most votes drinks 3 sips.",
+      "drunkLevel": 5,
+      "deepness": 3,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Wer würde am ehesten einen Abend in einer Bar anfangen und in einem anderen Land beenden? Wer die meisten Stimmen hat, trinkt 3 Schlucke.",
+      "en": "Who is most likely to start a night in a bar and end it in another country? Whoever gets the most votes drinks 3 sips.",
+      "drunkLevel": 5,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Wer würde am ehesten auf einem Junggesellenabschied den ganzen Abend ein Kostüm tragen und nicht ausziehen wollen? Wer die meisten Stimmen hat, trinkt 3 Schlucke.",
+      "en": "Who is most likely to wear a costume all night at a stag or hen party and refuse to take it off? Whoever gets the most votes drinks 3 sips.",
+      "drunkLevel": 5,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Wer würde am ehesten auf der Tanzfläche einen Heiratsantrag aus Spaß machen, der ernst genommen wird? Wer die meisten Stimmen hat, trinkt 3 Schlucke.",
+      "en": "Who is most likely to propose as a joke on the dance floor and be taken seriously? Whoever gets the most votes drinks 3 sips.",
+      "drunkLevel": 5,
+      "deepness": 2,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Wer würde am ehesten eine Bar-Bekanntschaft zum Date machen und am selben Abend noch die Eltern anrufen? Wer die meisten Stimmen hat, trinkt 3 Schlucke.",
+      "en": "Who is most likely to turn a bar acquaintance into a date and call their parents the same night? Whoever gets the most votes drinks 3 sips.",
+      "drunkLevel": 5,
+      "deepness": 3,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Wer würde am ehesten nach einer Nacht mit falschem Namen in ein Taxi steigen, weil der eigene zu kompliziert war? Wer die meisten Stimmen hat, trinkt 3 Schlucke.",
+      "en": "Who is most likely to give a fake name to a taxi driver because their own was too complicated? Whoever gets the most votes drinks 3 sips.",
+      "drunkLevel": 5,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Wer würde am ehesten heimlich in jemanden aus dieser Runde verknallt sein? Wer die meisten Stimmen hat, trinkt 3 Schlucke.",
+      "en": "Who is most likely to secretly have a crush on someone in this group? Whoever gets the most votes drinks 3 sips.",
+      "drunkLevel": 5,
+      "deepness": 6,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Wer würde am ehesten einen Liebesbrief schreiben und ihn nie abschicken? Wer die meisten Stimmen hat, trinkt 3 Schlucke.",
+      "en": "Who is most likely to write a love letter and never send it? Whoever gets the most votes drinks 3 sips.",
+      "drunkLevel": 4,
+      "deepness": 5,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Wer würde am ehesten bei einem Date die ganze Zeit über den Ex reden? Wer die meisten Stimmen hat, trinkt 3 Schlucke.",
+      "en": "Who is most likely to talk about their ex the whole date? Whoever gets the most votes drinks 3 sips.",
+      "drunkLevel": 4,
+      "deepness": 4,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Wer würde am ehesten eine Beziehung über ein Jahr geheim halten? Wer die meisten Stimmen hat, trinkt 3 Schlucke.",
+      "en": "Who is most likely to keep a relationship secret for over a year? Whoever gets the most votes drinks 3 sips.",
+      "drunkLevel": 5,
+      "deepness": 5,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Wer würde am ehesten nach einer Trennung am meisten Eis essen und es zugeben? Wer die meisten Stimmen hat, trinkt 3 Schlucke.",
+      "en": "Who is most likely to eat the most ice cream after a breakup and admit it? Whoever gets the most votes drinks 3 sips.",
+      "drunkLevel": 4,
+      "deepness": 4,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Wer würde am ehesten sich in die Person verlieben, die alle vor ihr gewarnt haben? Wer die meisten Stimmen hat, trinkt 3 Schlucke.",
+      "en": "Who is most likely to fall for the person everyone warned them about? Whoever gets the most votes drinks 3 sips.",
+      "drunkLevel": 5,
+      "deepness": 5,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Wer würde am ehesten einen Schwarm aus der Schulzeit heute noch heimlich googeln? Wer die meisten Stimmen hat, trinkt 3 Schlucke.",
+      "en": "Who is most likely to still secretly google a school crush? Whoever gets the most votes drinks 3 sips.",
+      "drunkLevel": 4,
+      "deepness": 5,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Wer würde am ehesten in einer Beziehung als Erstes „Ich liebe dich“ sagen und dann rot werden? Wer die meisten Stimmen hat, trinkt 3 Schlucke.",
+      "en": "Who is most likely to say \"I love you\" first in a relationship and blush? Whoever gets the most votes drinks 3 sips.",
+      "drunkLevel": 4,
+      "deepness": 5,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Wer würde am ehesten auf einer Party das Mikrofon klauen und eine Ansage machen? Wer die meisten Stimmen hat, trinkt 3 Schlucke.",
+      "en": "Who is most likely to grab the mic at a party and make an announcement? Whoever gets the most votes drinks 3 sips.",
+      "drunkLevel": 5,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Wer würde am ehesten eine Nacht durchfeiern und direkt zur Arbeit gehen? Wer die meisten Stimmen hat, trinkt 3 Schlucke.",
+      "en": "Who is most likely to party all night and go straight to work? Whoever gets the most votes drinks 3 sips.",
+      "drunkLevel": 5,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Wer würde am ehesten eine Party crashen, zu der niemand eingeladen hat? Wer die meisten Stimmen hat, trinkt 3 Schlucke.",
+      "en": "Who is most likely to crash a party nobody invited them to? Whoever gets the most votes drinks 3 sips.",
+      "drunkLevel": 5,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Wer würde am ehesten in einem Club auf die Bühne klettern und mittanzen? Wer die meisten Stimmen hat, trinkt 3 Schlucke.",
+      "en": "Who is most likely to climb on stage at a club and dance along? Whoever gets the most votes drinks 3 sips.",
+      "drunkLevel": 5,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Wer würde am ehesten mit einer fremden Gruppe Geburtstag feiern und als bester Gast in Erinnerung bleiben? Wer die meisten Stimmen hat, trinkt 3 Schlucke.",
+      "en": "Who is most likely to celebrate a stranger's birthday and be remembered as the best guest? Whoever gets the most votes drinks 3 sips.",
+      "drunkLevel": 5,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Wer würde am ehesten auf einem Festival die ganze Nacht mit Fremden durchtanzen? Wer die meisten Stimmen hat, trinkt 3 Schlucke.",
+      "en": "Who is most likely to dance all night with strangers at a festival? Whoever gets the most votes drinks 3 sips.",
+      "drunkLevel": 5,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Wer würde am ehesten in einer Bar bis zum Aufräumen bleiben und mithelfen? Wer die meisten Stimmen hat, trinkt 3 Schlucke.",
+      "en": "Who is most likely to stay at a bar until closing and help clean up? Whoever gets the most votes drinks 3 sips.",
+      "drunkLevel": 5,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Wer würde am ehesten auf einer Party eine Wette annehmen und in kaltes Wasser springen? Wer die meisten Stimmen hat, trinkt 3 Schlucke.",
+      "en": "Who is most likely to take a bet at a party and jump into cold water? Whoever gets the most votes drinks 3 sips.",
+      "drunkLevel": 5,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Wer würde am ehesten auf einer Hochzeit mit dem Personal weiterfeiern? Wer die meisten Stimmen hat, trinkt 3 Schlucke.",
+      "en": "Who is most likely to keep partying with the staff at a wedding? Whoever gets the most votes drinks 3 sips.",
+      "drunkLevel": 5,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Wer würde am ehesten ein Taxi mit Fremden teilen und mit ihnen weiterziehen? Wer die meisten Stimmen hat, trinkt 3 Schlucke.",
+      "en": "Who is most likely to share a taxi with strangers and keep the night going with them? Whoever gets the most votes drinks 3 sips.",
+      "drunkLevel": 5,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Wer würde am ehesten eine kleine Feier zu Hause in eine Party mit fünfzig Leuten verwandeln? Wer die meisten Stimmen hat, trinkt 3 Schlucke.",
+      "en": "Who is most likely to turn a small get-together into a party of fifty? Whoever gets the most votes drinks 3 sips.",
+      "drunkLevel": 5,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Wer würde am ehesten in einer Nacht dreimal das Outfit wechseln? Wer die meisten Stimmen hat, trinkt 3 Schlucke.",
+      "en": "Who is most likely to change outfits three times in one night? Whoever gets the most votes drinks 3 sips.",
+      "drunkLevel": 5,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Wer würde am ehesten sich ohne Ausweis in eine Bar reinreden? Wer die meisten Stimmen hat, trinkt 3 Schlucke.",
+      "en": "Who is most likely to talk their way into a bar without ID? Whoever gets the most votes drinks 3 sips.",
+      "drunkLevel": 5,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Wer würde am ehesten auf einer Party die Schuhe ausziehen und barfuß weitertanzen? Wer die meisten Stimmen hat, trinkt 3 Schlucke.",
+      "en": "Who is most likely to take off their shoes at a party and keep dancing barefoot? Whoever gets the most votes drinks 3 sips.",
+      "drunkLevel": 5,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Wer würde am ehesten nach einer Party in die falsche Bahn steigen und in einer anderen Stadt aufwachen? Wer die meisten Stimmen hat, trinkt 3 Schlucke.",
+      "en": "Who is most likely to get on the wrong train after a party and wake up in another town? Whoever gets the most votes drinks 3 sips.",
+      "drunkLevel": 5,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Wer würde am ehesten auf einer Party eine Stunde lang so tun, als wäre sie jemand ganz anderes? Wer die meisten Stimmen hat, trinkt 3 Schlucke.",
+      "en": "Who is most likely to pretend to be someone completely different at a party for an hour? Whoever gets the most votes drinks 3 sips.",
+      "drunkLevel": 5,
+      "deepness": 1,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Wer würde am ehesten mit dem Personal hinter dem Tresen flirten und Freigetränke bekommen? Wer die meisten Stimmen hat, trinkt 3 Schlucke.",
+      "en": "Who is most likely to flirt with the bartender and get free drinks? Whoever gets the most votes drinks 3 sips.",
+      "drunkLevel": 5,
+      "deepness": 2,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Wer würde am ehesten auf der Tanzfläche jemanden ansprechen, nur weil die Person gut tanzt? Wer die meisten Stimmen hat, trinkt 3 Schlucke.",
+      "en": "Who is most likely to approach someone on the dance floor just because they dance well? Whoever gets the most votes drinks 3 sips.",
+      "drunkLevel": 5,
+      "deepness": 2,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Wer würde am ehesten jemandem in der Bar einen Zettel mit der Nummer zustecken? Wer die meisten Stimmen hat, trinkt 3 Schlucke.",
+      "en": "Who is most likely to slip someone a note with their number at a bar? Whoever gets the most votes drinks 3 sips.",
+      "drunkLevel": 5,
+      "deepness": 2,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Wer würde am ehesten auf einer Party „nur kurz frische Luft“ schnappen und zwei Stunden verschwinden? Wer die meisten Stimmen hat, trinkt 3 Schlucke.",
+      "en": "Who is most likely to go out for \"some fresh air\" at a party and vanish for two hours? Whoever gets the most votes drinks 3 sips.",
+      "drunkLevel": 5,
+      "deepness": 2,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Wer würde am ehesten beim Flaschendrehen schummeln? Wer die meisten Stimmen hat, trinkt 3 Schlucke.",
+      "en": "Who is most likely to cheat at spin the bottle? Whoever gets the most votes drinks 3 sips.",
+      "drunkLevel": 5,
+      "deepness": 2,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Wer würde am ehesten im Urlaub mit jemandem flirten, ohne ein Wort der Sprache zu können? Wer die meisten Stimmen hat, trinkt 3 Schlucke.",
+      "en": "Who is most likely to flirt on holiday without speaking a word of the language? Whoever gets the most votes drinks 3 sips.",
+      "drunkLevel": 5,
+      "deepness": 2,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Wer würde am ehesten eine Nacht mit jemandem durchreden, den sie gerade erst kennengelernt hat? Wer die meisten Stimmen hat, trinkt 3 Schlucke.",
+      "en": "Who is most likely to talk all night with someone they just met? Whoever gets the most votes drinks 3 sips.",
+      "drunkLevel": 5,
+      "deepness": 2,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Wer würde am ehesten auf einer Party ein Spiel erfinden, nur um mit jemandem zu flirten? Wer die meisten Stimmen hat, trinkt 3 Schlucke.",
+      "en": "Who is most likely to invent a party game just to flirt with someone? Whoever gets the most votes drinks 3 sips.",
+      "drunkLevel": 5,
+      "deepness": 2,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Wer würde am ehesten in einem Club jemanden küssen und dann sofort die eigene Gruppe suchen? Wer die meisten Stimmen hat, trinkt 3 Schlucke.",
+      "en": "Who is most likely to kiss someone in a club and then immediately look for their group? Whoever gets the most votes drinks 3 sips.",
+      "drunkLevel": 5,
+      "deepness": 3,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Wer würde am ehesten auf einer Party knutschen, während alle zuschauen? Wer die meisten Stimmen hat, trinkt 3 Schlucke.",
+      "en": "Who is most likely to make out at a party with everyone watching? Whoever gets the most votes drinks 3 sips.",
+      "drunkLevel": 5,
+      "deepness": 3,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Wer würde am ehesten ein Date in einer Bar haben und mit jemand anderem nach Hause gehen? Wer die meisten Stimmen hat, trinkt 3 Schlucke.",
+      "en": "Who is most likely to go on a date at a bar and leave with someone else? Whoever gets the most votes drinks 3 sips.",
+      "drunkLevel": 5,
+      "deepness": 3,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Wer würde am ehesten in einer Nacht zwei Dates in zwei Bars unterbringen? Wer die meisten Stimmen hat, trinkt 3 Schlucke.",
+      "en": "Who is most likely to fit two dates in two bars into one night? Whoever gets the most votes drinks 3 sips.",
+      "drunkLevel": 5,
+      "deepness": 3,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Wer würde am ehesten eine Bar-Bekanntschaft am nächsten Morgen zum Frühstück einladen? Wer die meisten Stimmen hat, trinkt 3 Schlucke.",
+      "en": "Who is most likely to invite a bar acquaintance to breakfast the next morning? Whoever gets the most votes drinks 3 sips.",
+      "drunkLevel": 5,
+      "deepness": 3,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Wer würde am ehesten auf einer Party jemanden küssen, der mit einer anderen Person gekommen ist? Wer die meisten Stimmen hat, trinkt 3 Schlucke.",
+      "en": "Who is most likely to kiss someone at a party who came with someone else? Whoever gets the most votes drinks 3 sips.",
+      "drunkLevel": 5,
+      "deepness": 3,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Wer würde am ehesten mit jemandem aus diesem Freundeskreis etwas anfangen? Wer die meisten Stimmen hat, trinkt 3 Schlucke.",
+      "en": "Who is most likely to get together with someone from this friend group? Whoever gets the most votes drinks 3 sips.",
+      "drunkLevel": 5,
+      "deepness": 5,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Wer würde am ehesten einen Schwarm anschreiben und eine Woche nicht aufs Handy schauen? Wer die meisten Stimmen hat, trinkt 3 Schlucke.",
+      "en": "Who is most likely to text a crush and not look at their phone for a week? Whoever gets the most votes drinks 3 sips.",
+      "drunkLevel": 5,
+      "deepness": 4,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Wer würde am ehesten mit jemandem flirten, nur um jemanden hier am Tisch eifersüchtig zu machen? Wer die meisten Stimmen hat, trinkt 3 Schlucke.",
+      "en": "Who is most likely to flirt with someone just to make someone at this table jealous? Whoever gets the most votes drinks 3 sips.",
+      "drunkLevel": 5,
+      "deepness": 5,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Wer würde am ehesten ein super Date haben und allen erzählen, es sei schlecht gewesen? Wer die meisten Stimmen hat, trinkt 3 Schlucke.",
+      "en": "Who is most likely to have a great date and tell everyone it was bad? Whoever gets the most votes drinks 3 sips.",
+      "drunkLevel": 5,
+      "deepness": 4,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Wer würde am ehesten heimlich jemanden daten, den diese Runde nicht mag? Wer die meisten Stimmen hat, trinkt 3 Schlucke.",
+      "en": "Who is most likely to secretly date someone this group doesn't like? Whoever gets the most votes drinks 3 sips.",
+      "drunkLevel": 5,
+      "deepness": 5,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Wer würde am ehesten den Ex von jemandem hier attraktiv finden und es nie sagen? Wer die meisten Stimmen hat, trinkt 3 Schlucke.",
+      "en": "Who is most likely to find someone's ex here attractive and never say it? Whoever gets the most votes drinks 3 sips.",
+      "drunkLevel": 5,
+      "deepness": 5,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Wer würde am ehesten eine Nacht bei einem Date verbringen und behaupten, bei Freund*innen geschlafen zu haben? Wer die meisten Stimmen hat, trinkt 3 Schlucke.",
+      "en": "Who is most likely to spend the night with a date and claim they stayed at a friend's? Whoever gets the most votes drinks 3 sips.",
+      "drunkLevel": 5,
+      "deepness": 5,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Wer würde am ehesten eine Liebesgeschichte erleben, die hier niemand ganz kennt? Wer die meisten Stimmen hat, trinkt 3 Schlucke.",
+      "en": "Who is most likely to have a love story nobody here fully knows about? Whoever gets the most votes drinks 3 sips.",
+      "drunkLevel": 5,
+      "deepness": 5,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Wer würde am ehesten der eigenen ersten Liebe heute noch eine Geburtstagskarte schicken? Wer die meisten Stimmen hat, trinkt 3 Schlucke.",
+      "en": "Who is most likely to still send their first love a birthday card? Whoever gets the most votes drinks 3 sips.",
+      "drunkLevel": 4,
+      "deepness": 4,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Wer würde am ehesten nach einer Trennung als Erstes die Haare schneiden? Wer die meisten Stimmen hat, trinkt 3 Schlucke.",
+      "en": "Who is most likely to get a haircut first thing after a breakup? Whoever gets the most votes drinks 3 sips.",
+      "drunkLevel": 4,
+      "deepness": 3,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Wer würde am ehesten eine Hochzeit platzen lassen, wie im Film? Wer die meisten Stimmen hat, trinkt 3 Schlucke.",
+      "en": "Who is most likely to stop a wedding like in the movies? Whoever gets the most votes drinks 3 sips.",
+      "drunkLevel": 5,
+      "deepness": 4,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Wer würde am ehesten bei der Hochzeit von jemandem hier heimlich weinen? Wer die meisten Stimmen hat, trinkt 3 Schlucke.",
+      "en": "Who is most likely to secretly cry at the wedding of someone here? Whoever gets the most votes drinks 3 sips.",
+      "drunkLevel": 4,
+      "deepness": 4,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Wer würde am ehesten ein Date nach zehn Minuten mit einem erfundenen Notfall beenden? Wer die meisten Stimmen hat, trinkt 3 Schlucke.",
+      "en": "Who is most likely to end a date after ten minutes with a fake emergency? Whoever gets the most votes drinks 3 sips.",
+      "drunkLevel": 4,
+      "deepness": 3,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Wer würde am ehesten mit einer Person aus der Schulzeit zusammenkommen, nach zwanzig Jahren? Wer die meisten Stimmen hat, trinkt 3 Schlucke.",
+      "en": "Who is most likely to get together with someone from school, twenty years later? Whoever gets the most votes drinks 3 sips.",
+      "drunkLevel": 4,
+      "deepness": 4,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Wer würde am ehesten auf einer Hochzeit mit der Trauzeugin oder dem Trauzeugen flirten? Wer die meisten Stimmen hat, trinkt 3 Schlucke.",
+      "en": "Who is most likely to flirt with the best man or maid of honour at a wedding? Whoever gets the most votes drinks 3 sips.",
+      "drunkLevel": 5,
+      "deepness": 4,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Wer würde am ehesten eine Liebeserklärung per Sprachnachricht machen und sie dann löschen wollen? Wer die meisten Stimmen hat, trinkt 3 Schlucke.",
+      "en": "Who is most likely to make a declaration of love by voice note and then want to delete it? Whoever gets the most votes drinks 3 sips.",
+      "drunkLevel": 5,
+      "deepness": 4,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Wer würde am ehesten eine Beziehung mit jemandem anfangen, den alle hier für eine schlechte Idee halten? Wer die meisten Stimmen hat, trinkt 3 Schlucke.",
+      "en": "Who is most likely to start a relationship with someone everyone here thinks is a bad idea? Whoever gets the most votes drinks 3 sips.",
+      "drunkLevel": 5,
+      "deepness": 5,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Wer würde am ehesten mit einem Ex befreundet bleiben und es wirklich schaffen? Wer die meisten Stimmen hat, trinkt 3 Schlucke.",
+      "en": "Who is most likely to stay friends with an ex and actually make it work? Whoever gets the most votes drinks 3 sips.",
+      "drunkLevel": 4,
+      "deepness": 4,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Wer würde am ehesten dem Schwarm ein Gedicht schreiben und es vorlesen? Wer die meisten Stimmen hat, trinkt 3 Schlucke.",
+      "en": "Who is most likely to write their crush a poem and read it out? Whoever gets the most votes drinks 3 sips.",
+      "drunkLevel": 4,
+      "deepness": 4,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Wer würde am ehesten ein erstes Date bei sich zu Hause kochen und alles anbrennen lassen? Wer die meisten Stimmen hat, trinkt 3 Schlucke.",
+      "en": "Who is most likely to cook a first date at home and burn everything? Whoever gets the most votes drinks 3 sips.",
+      "drunkLevel": 4,
+      "deepness": 3,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Wer würde am ehesten einen Antrag machen, bevor die andere Person überhaupt weiß, dass es ernst ist? Wer die meisten Stimmen hat, trinkt 3 Schlucke.",
+      "en": "Who is most likely to propose before the other person even knows it's serious? Whoever gets the most votes drinks 3 sips.",
+      "drunkLevel": 5,
+      "deepness": 4,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Wer würde am ehesten sich auf einer Hochzeit in eine Person aus der anderen Familie verlieben? Wer die meisten Stimmen hat, trinkt 3 Schlucke.",
+      "en": "Who is most likely to fall for someone from the other family at a wedding? Whoever gets the most votes drinks 3 sips.",
+      "drunkLevel": 5,
+      "deepness": 4,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Wer würde am ehesten nach einem Abend mit dieser Runde jemandem eine ehrliche Nachricht schreiben, die alles verändert? Wer die meisten Stimmen hat, trinkt 3 Schlucke.",
+      "en": "Who is most likely to send someone an honest message after a night with this group that changes everything? Whoever gets the most votes drinks 3 sips.",
+      "drunkLevel": 5,
+      "deepness": 5,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Wer würde am ehesten eine Liste mit Eigenschaften der Traumperson auf dem Handy haben? Wer die meisten Stimmen hat, trinkt 3 Schlucke.",
+      "en": "Who is most likely to keep a list of their dream partner's qualities on their phone? Whoever gets the most votes drinks 3 sips.",
+      "drunkLevel": 4,
+      "deepness": 4,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Wer würde am ehesten sich von einer Person aus dieser Runde verkuppeln lassen und es dann heiraten? Wer die meisten Stimmen hat, trinkt 3 Schlucke.",
+      "en": "Who is most likely to let someone from this group set them up and end up marrying them? Whoever gets the most votes drinks 3 sips.",
+      "drunkLevel": 4,
+      "deepness": 4,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Wer würde am ehesten eine Fernbeziehung über drei Zeitzonen führen? Wer die meisten Stimmen hat, trinkt 3 Schlucke.",
+      "en": "Who is most likely to have a long-distance relationship across three time zones? Whoever gets the most votes drinks 3 sips.",
+      "drunkLevel": 4,
+      "deepness": 4,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Wer würde am ehesten auf dem ersten Date schon die Namen der gemeinsamen Kinder planen? Wer die meisten Stimmen hat, trinkt 3 Schlucke.",
+      "en": "Who is most likely to plan the names of their future kids on the first date? Whoever gets the most votes drinks 3 sips.",
+      "drunkLevel": 5,
+      "deepness": 4,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Wer würde am ehesten der Ex-Person aus Versehen ein Foto von heute Abend schicken? Wer die meisten Stimmen hat, trinkt 3 Schlucke.",
+      "en": "Who is most likely to accidentally send their ex a photo from tonight? Whoever gets the most votes drinks 3 sips.",
+      "drunkLevel": 5,
+      "deepness": 5,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Wer würde am ehesten ein Date mitbringen, ohne vorher Bescheid zu sagen, und alle hier überraschen? Wer die meisten Stimmen hat, trinkt 3 Schlucke.",
+      "en": "Who is most likely to bring a date without warning and surprise everyone here? Whoever gets the most votes drinks 3 sips.",
+      "drunkLevel": 4,
+      "deepness": 4,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Wer würde am ehesten in einer Beziehung die Passwörter tauschen und es bereuen? Wer die meisten Stimmen hat, trinkt 3 Schlucke.",
+      "en": "Who is most likely to swap passwords in a relationship and regret it? Whoever gets the most votes drinks 3 sips.",
+      "drunkLevel": 5,
+      "deepness": 5,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Wer würde am ehesten sich in die beste Freundin oder den besten Freund verlieben und es Jahre verschweigen? Wer die meisten Stimmen hat, trinkt 3 Schlucke.",
+      "en": "Who is most likely to fall for their best friend and keep it quiet for years? Whoever gets the most votes drinks 3 sips.",
+      "drunkLevel": 5,
+      "deepness": 5,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Wer würde am ehesten einen Liebeskummer mit einer spontanen Reise heilen? Wer die meisten Stimmen hat, trinkt 3 Schlucke.",
+      "en": "Who is most likely to cure heartbreak with a spontaneous trip? Whoever gets the most votes drinks 3 sips.",
+      "drunkLevel": 4,
+      "deepness": 4,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Wer würde am ehesten das Handy der Partnerin oder des Partners nach dem Ex durchsuchen und erwischt werden? Wer die meisten Stimmen hat, trinkt 3 Schlucke.",
+      "en": "Who is most likely to go through their partner's phone looking for the ex and get caught? Whoever gets the most votes drinks 3 sips.",
+      "drunkLevel": 5,
+      "deepness": 5,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Wer würde am ehesten allen hier zuerst von einer neuen Liebe erzählen, noch bevor es offiziell ist? Wer die meisten Stimmen hat, trinkt 3 Schlucke.",
+      "en": "Who is most likely to tell everyone here about a new love before it's official? Whoever gets the most votes drinks 3 sips.",
+      "drunkLevel": 4,
+      "deepness": 4,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Wer würde am ehesten nach einer Trennung genau die Lieder hören, die alles schlimmer machen? Wer die meisten Stimmen hat, trinkt 3 Schlucke.",
+      "en": "Who is most likely to listen to exactly the songs that make a breakup worse? Whoever gets the most votes drinks 3 sips.",
+      "drunkLevel": 4,
+      "deepness": 4,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Wer würde am ehesten eine alte Flamme auf dem Klassentreffen wiedertreffen und schwach werden? Wer die meisten Stimmen hat, trinkt 3 Schlucke.",
+      "en": "Who is most likely to meet an old flame at a reunion and give in? Whoever gets the most votes drinks 3 sips.",
+      "drunkLevel": 5,
+      "deepness": 5,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Wer würde am ehesten ein Liebes-Comeback mit einem Ex starten und es diesmal ernst meinen? Wer die meisten Stimmen hat, trinkt 3 Schlucke.",
+      "en": "Who is most likely to start a romantic comeback with an ex and mean it this time? Whoever gets the most votes drinks 3 sips.",
+      "drunkLevel": 5,
+      "deepness": 5,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Wer würde am ehesten die erste Person hier sein, die heiratet, und es niemandem vorher sagen? Wer die meisten Stimmen hat, trinkt 3 Schlucke.",
+      "en": "Who is most likely to be the first one here to get married and tell nobody beforehand? Whoever gets the most votes drinks 3 sips.",
+      "drunkLevel": 4,
+      "deepness": 5,
+      "drink": true,
+      "drinking": true,
+      "manual_approval": 0
     }
   ]
 }

@@ -156,6 +156,9 @@ ITEMS = [
     ("Ich hab noch nie einen Menschen vermisst, den ich nur einen Abend lang gekannt habe.", "Never have I ever missed someone I only knew for one night.", 3, 5),
 ]
 
+from more_content import NHIE_MORE  # noqa: E402
+ITEMS = ITEMS + NHIE_MORE
+
 
 def build():
     out = []

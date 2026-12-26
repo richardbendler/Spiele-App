@@ -1,4 +1,4 @@
-import { orderBySeenPriorityForPopFromEnd } from '../../utils/contentMemory';
+import { orderBySeenPriorityForPopFromEnd, getSeenSequence } from '../../utils/contentMemory';
 import { stripRedundantPrefix } from '../../utils/promptText';
 
 // Der ganze restliche Deck-Aufbau unten (Buckets nach Betrunkenheitsstufe, Pool-Balance,
@@ -353,6 +353,8 @@ export const buildTheOneDeck = (prompts, settings, options = {}) => {
   overflowPool.length = 0;
   overflowPool.push(...orderedOverflow);
 
+  const isSeen = (prompt) => getSeenSequence(THE_ONE_NAMESPACE, getPromptContentId(prompt)) >= 0;
+
   const deck = [];
   // Ein Abend hat selten mehr als 100 Karten. Ein kurzer Stapel ist schnell gebaut, und der
   // Anstieg von der jetzigen zur gewünschten Stimmung passiert wirklich innerhalb des Abends.
@@ -387,14 +389,15 @@ export const buildTheOneDeck = (prompts, settings, options = {}) => {
     };
 
     let chosenFromBucket = false;
-    const tryBucket = (bucketKey) => {
+    const tryBucket = (bucketKey, onlyUnseen = false) => {
       const bucket = buckets.get(bucketKey);
       if (!bucket) {
         return null;
       }
-      let candidate = popFairCandidate(bucket, makeBucketPredicate(true));
+      const withSeen = (pred) => (onlyUnseen ? (c) => pred(c) && !isSeen(c) : pred);
+      let candidate = popFairCandidate(bucket, withSeen(makeBucketPredicate(true)));
       if (!candidate && lastPoolId != null) {
-        candidate = popFairCandidate(bucket, makeBucketPredicate(false));
+        candidate = popFairCandidate(bucket, withSeen(makeBucketPredicate(false)));
       }
       if (candidate) {
         chosenFromBucket = true;
@@ -402,7 +405,25 @@ export const buildTheOneDeck = (prompts, settings, options = {}) => {
       return candidate;
     };
 
-    let chosen = tryBucket(desiredBucket);
+    // Erst eine noch nie gespielte Karte auf der Zielstufe oder bis zu zwei Stufen daneben, bevor eine schon
+    // gespielte Karte genau auf der Zielstufe drankommt. Sonst wiederholen sich bei den seltenen
+    // wilden Stufen schon am dritten Abend dieselben Karten.
+    let chosen = tryBucket(desiredBucket, true);
+    for (let offset = 1; offset <= 2 && !chosen; offset += 1) {
+      if (desiredBucket - offset >= 1) chosen = tryBucket(desiredBucket - offset, true);
+      if (!chosen && desiredBucket + offset <= 10) chosen = tryBucket(desiredBucket + offset, true);
+    }
+    // Lieber eine neue Karte aus einer Kategorie, die schon öfter dran war, als eine Wiederholung
+    for (let offset = 0; offset <= 2 && !chosen; offset += 1) {
+      for (const key of offset === 0 ? [desiredBucket] : [desiredBucket - offset, desiredBucket + offset]) {
+        if (chosen || key < 1 || key > 10) continue;
+        const bucket = buckets.get(key);
+        chosen = popMatching(bucket, (c) => predicate(c) && !isSeen(c) && c?.pool?.id !== lastPoolId)
+          || popMatching(bucket, (c) => predicate(c) && !isSeen(c));
+        if (chosen) chosenFromBucket = true;
+      }
+    }
+    if (!chosen) chosen = tryBucket(desiredBucket);
 
     if (!chosen) {
       for (let offset = 1; offset < 10 && !chosen; offset += 1) {

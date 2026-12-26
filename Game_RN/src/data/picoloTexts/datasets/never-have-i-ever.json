@@ -1115,6 +1115,1198 @@
       "deepness": 5,
       "drinking": true,
       "manual_approval": 0
+    },
+    {
+      "de": "Ich hab noch nie ein Lied falsch mitgesungen und es jahrelang nicht gemerkt.",
+      "en": "Never have I ever sung the wrong lyrics to a song for years without noticing.",
+      "drunkLevel": 2,
+      "deepness": 1,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Ich hab noch nie im Restaurant das Gleiche bestellt wie die Person neben mir, weil ich mich nicht entscheiden konnte.",
+      "en": "Never have I ever ordered the same as the person next to me because I couldn't decide.",
+      "drunkLevel": 2,
+      "deepness": 1,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Ich hab noch nie einen Regenschirm in der Bahn liegen lassen.",
+      "en": "Never have I ever left an umbrella on the train.",
+      "drunkLevel": 2,
+      "deepness": 1,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Ich hab noch nie eine Pflanze nach einer Person aus meiner Familie benannt.",
+      "en": "Never have I ever named a plant after a family member.",
+      "drunkLevel": 2,
+      "deepness": 1,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Ich hab noch nie beim Bäcker „Gleichfalls“ gesagt, obwohl mir niemand etwas gewünscht hat.",
+      "en": "Never have I ever said \"you too\" at the bakery when nobody wished me anything.",
+      "drunkLevel": 2,
+      "deepness": 1,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Ich hab noch nie eine Folge einer Serie übersprungen und so getan, als hätte ich sie gesehen.",
+      "en": "Never have I ever skipped an episode and pretended I'd watched it.",
+      "drunkLevel": 2,
+      "deepness": 1,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Ich hab noch nie ein Selfie gemacht und es dann zwanzig Mal wiederholt.",
+      "en": "Never have I ever taken a selfie and retaken it twenty times.",
+      "drunkLevel": 2,
+      "deepness": 1,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Ich hab noch nie einen Parkplatz gesucht, der länger gedauert hat als die eigentliche Fahrt.",
+      "en": "Never have I ever spent longer looking for parking than on the actual drive.",
+      "drunkLevel": 2,
+      "deepness": 1,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Ich hab noch nie eine Gruppenchat-Nachricht nur mit einem Daumen beantwortet, um meine Ruhe zu haben.",
+      "en": "Never have I ever replied to a group chat with just a thumbs-up to be left alone.",
+      "drunkLevel": 2,
+      "deepness": 1,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Ich hab noch nie auf einer Party den Hund oder die Katze der Gastgebenden länger gestreichelt als mit Menschen geredet.",
+      "en": "Never have I ever spent more time petting the host's pet at a party than talking to people.",
+      "drunkLevel": 2,
+      "deepness": 1,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Ich hab noch nie aus Versehen jemandem zugewunken, der gar nicht mich gemeint hat.",
+      "en": "Never have I ever waved back at someone who wasn't waving at me.",
+      "drunkLevel": 2,
+      "deepness": 1,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Ich hab noch nie ein Spiel auf dem Handy bis tief in die Nacht gespielt, obwohl ich früh rausmusste.",
+      "en": "Never have I ever played a phone game late into the night when I had to get up early.",
+      "drunkLevel": 2,
+      "deepness": 1,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Ich hab noch nie eine Wegbeschreibung gegeben, obwohl ich selbst keine Ahnung hatte.",
+      "en": "Never have I ever given directions when I had no idea myself.",
+      "drunkLevel": 2,
+      "deepness": 1,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Ich hab noch nie eine Rechnung im Kopf überschlagen und mich dabei um zehn Euro vertan.",
+      "en": "Never have I ever done mental maths on a bill and been off by ten euros.",
+      "drunkLevel": 2,
+      "deepness": 1,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Ich hab noch nie Weihnachtsdeko bis in den Februar hängen lassen.",
+      "en": "Never have I ever left Christmas decorations up until February.",
+      "drunkLevel": 2,
+      "deepness": 1,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Ich hab noch nie ein Tier im Zoo länger angestarrt als die Tiere mich.",
+      "en": "Never have I ever stared at a zoo animal longer than it stared back.",
+      "drunkLevel": 2,
+      "deepness": 1,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Ich hab noch nie den Wecker im Schlaf ausgemacht und mich am Morgen nicht daran erinnert.",
+      "en": "Never have I ever turned off my alarm in my sleep and not remembered it.",
+      "drunkLevel": 2,
+      "deepness": 1,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Ich hab noch nie einen Witz erst Stunden später verstanden.",
+      "en": "Never have I ever got a joke hours later.",
+      "drunkLevel": 2,
+      "deepness": 1,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Ich hab noch nie im Urlaub ein Souvenir gekauft, das zu Hause sofort im Schrank verschwunden ist.",
+      "en": "Never have I ever bought a holiday souvenir that vanished into a cupboard at home.",
+      "drunkLevel": 2,
+      "deepness": 1,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Ich hab noch nie eine Sprachnachricht auf doppelter Geschwindigkeit angehört.",
+      "en": "Never have I ever listened to a voice message at double speed.",
+      "drunkLevel": 2,
+      "deepness": 1,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Ich hab noch nie in einer fremden Stadt die ganze Zeit aufs Handy gestarrt statt auf die Sehenswürdigkeiten.",
+      "en": "Never have I ever stared at my phone instead of the sights in a new city.",
+      "drunkLevel": 2,
+      "deepness": 2,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Ich hab noch nie ein Rezept genau befolgt und es ist trotzdem schiefgegangen.",
+      "en": "Never have I ever followed a recipe exactly and it still went wrong.",
+      "drunkLevel": 2,
+      "deepness": 1,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Ich hab noch nie in einer Bar so getan, als wäre ich Stammgast, obwohl ich zum ersten Mal da war.",
+      "en": "Never have I ever acted like a regular at a bar on my first visit.",
+      "drunkLevel": 3,
+      "deepness": 1,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Ich hab noch nie einen Tanzschritt aus einem Musikvideo in der Öffentlichkeit ausprobiert.",
+      "en": "Never have I ever tried a dance move from a music video in public.",
+      "drunkLevel": 3,
+      "deepness": 1,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Ich hab noch nie in der Karaoke-Bar ein Lied gewählt, dessen Strophen ich gar nicht kannte.",
+      "en": "Never have I ever picked a karaoke song without knowing the verses.",
+      "drunkLevel": 3,
+      "deepness": 1,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Ich hab noch nie einer fremden Person auf einer Party meine halbe Lebensgeschichte erzählt.",
+      "en": "Never have I ever told a stranger at a party half my life story.",
+      "drunkLevel": 3,
+      "deepness": 1,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Ich hab noch nie auf einer Hochzeit eine Rede gehalten, die niemand bestellt hatte.",
+      "en": "Never have I ever given a wedding speech nobody asked for.",
+      "drunkLevel": 3,
+      "deepness": 1,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Ich hab noch nie den letzten Bus verpasst und bin dann einfach weitergezogen.",
+      "en": "Never have I ever missed the last bus and just kept the night going.",
+      "drunkLevel": 3,
+      "deepness": 1,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Ich hab noch nie in einer Bar ein Getränk nur wegen des lustigen Namens bestellt.",
+      "en": "Never have I ever ordered a drink at a bar just for its funny name.",
+      "drunkLevel": 3,
+      "deepness": 1,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Ich hab noch nie beim Feiern meine Jacke vergessen und sie nie wieder gesehen.",
+      "en": "Never have I ever left my jacket at a party and never seen it again.",
+      "drunkLevel": 3,
+      "deepness": 1,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Ich hab noch nie auf einem Konzert lauter gesungen als die Band.",
+      "en": "Never have I ever sung louder than the band at a concert.",
+      "drunkLevel": 3,
+      "deepness": 1,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Ich hab noch nie jemandem eine falsche Telefonnummer gegeben.",
+      "en": "Never have I ever given someone a fake phone number.",
+      "drunkLevel": 3,
+      "deepness": 2,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Ich hab noch nie in einer Schlange vor einem Club so getan, als stünde ich auf der Gästeliste.",
+      "en": "Never have I ever pretended to be on the guest list in a club queue.",
+      "drunkLevel": 3,
+      "deepness": 1,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Ich hab noch nie den DJ nach einem Lied gefragt und es dann verpasst, weil ich auf der Toilette war.",
+      "en": "Never have I ever requested a song from the DJ and missed it because I was in the loo.",
+      "drunkLevel": 3,
+      "deepness": 1,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Ich hab noch nie eine Nacht durchgetanzt und am nächsten Tag Muskelkater gehabt.",
+      "en": "Never have I ever danced all night and had sore muscles the next day.",
+      "drunkLevel": 3,
+      "deepness": 1,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Ich hab noch nie in einer fremden Küche auf einer Party den Kühlschrank geplündert.",
+      "en": "Never have I ever raided the fridge in a stranger's kitchen at a party.",
+      "drunkLevel": 3,
+      "deepness": 1,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Ich hab noch nie ein Handy-Video von einem Abend gesehen und mich selbst nicht wiedererkannt.",
+      "en": "Never have I ever watched a video from a night out and not recognised myself.",
+      "drunkLevel": 3,
+      "deepness": 1,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Ich hab noch nie in einer Bar eine Runde für Leute ausgegeben, die ich gerade erst kennengelernt hatte.",
+      "en": "Never have I ever bought a round for people I'd only just met.",
+      "drunkLevel": 3,
+      "deepness": 1,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Ich hab noch nie meine Stimme auf einer Party komplett verloren.",
+      "en": "Never have I ever completely lost my voice at a party.",
+      "drunkLevel": 3,
+      "deepness": 1,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Ich hab noch nie auf dem Heimweg noch etwas zu essen geholt, das ich am Morgen bereut habe.",
+      "en": "Never have I ever grabbed food on the way home that I regretted in the morning.",
+      "drunkLevel": 3,
+      "deepness": 1,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Ich hab noch nie bei einem Spieleabend geschummelt und bin damit durchgekommen.",
+      "en": "Never have I ever cheated at a game night and got away with it.",
+      "drunkLevel": 3,
+      "deepness": 1,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Ich hab noch nie auf einer Party so getan, als würde ich die Musik kennen.",
+      "en": "Never have I ever pretended to know the music at a party.",
+      "drunkLevel": 3,
+      "deepness": 1,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Ich hab noch nie den Namen von jemandem vergessen, den ich schon fünfmal getroffen hatte.",
+      "en": "Never have I ever forgotten the name of someone I'd met five times.",
+      "drunkLevel": 3,
+      "deepness": 1,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Ich hab noch nie eine Verabredung abgesagt, um auf dem Sofa zu bleiben, und eine dramatische Ausrede erfunden.",
+      "en": "Never have I ever cancelled plans to stay on the sofa and invented a dramatic excuse.",
+      "drunkLevel": 3,
+      "deepness": 1,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Ich hab noch nie in einem Taxi oder Bus eingeschlafen und bin an der falschen Haltestelle aufgewacht.",
+      "en": "Never have I ever fallen asleep in a taxi or bus and woken up at the wrong stop.",
+      "drunkLevel": 3,
+      "deepness": 1,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Ich hab noch nie einen Flirt-Tipp aus dem Internet ausprobiert.",
+      "en": "Never have I ever tried a flirting tip from the internet.",
+      "drunkLevel": 3,
+      "deepness": 2,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Ich hab noch nie bei einem Wettbewerb in einer Bar mitgemacht, nur wegen des Preises.",
+      "en": "Never have I ever entered a bar contest just for the prize.",
+      "drunkLevel": 3,
+      "deepness": 1,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Ich hab noch nie auf einem Festival meine Gruppe verloren und erst am nächsten Morgen wiedergefunden.",
+      "en": "Never have I ever lost my group at a festival and only found them the next morning.",
+      "drunkLevel": 3,
+      "deepness": 1,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Ich hab noch nie ein Lied auf einer Party so oft gewünscht, bis es endlich lief.",
+      "en": "Never have I ever requested a song at a party until they finally played it.",
+      "drunkLevel": 3,
+      "deepness": 1,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Ich hab noch nie eine Wette angenommen, die ich nie hätte annehmen sollen.",
+      "en": "Never have I ever accepted a bet I never should have taken.",
+      "drunkLevel": 3,
+      "deepness": 1,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Ich hab noch nie einer Person in der Bahn über die Schulter geschaut, um ihre Nachrichten zu lesen.",
+      "en": "Never have I ever read someone's messages over their shoulder on the train.",
+      "drunkLevel": 3,
+      "deepness": 2,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Ich hab noch nie auf einem Tisch getanzt.",
+      "en": "Never have I ever danced on a table.",
+      "drunkLevel": 4,
+      "deepness": 1,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Ich hab noch nie eine Party verlassen, ohne mich zu verabschieden, und es am nächsten Tag behauptet.",
+      "en": "Never have I ever left a party without saying goodbye and claimed otherwise the next day.",
+      "drunkLevel": 4,
+      "deepness": 1,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Ich hab noch nie in einer Nacht drei verschiedene Bars besucht.",
+      "en": "Never have I ever been to three different bars in one night.",
+      "drunkLevel": 4,
+      "deepness": 1,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Ich hab noch nie am nächsten Morgen in meinem Handy eine Nummer gefunden, die ich nicht zuordnen konnte.",
+      "en": "Never have I ever found a number in my phone the next morning that I couldn't place.",
+      "drunkLevel": 4,
+      "deepness": 2,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Ich hab noch nie eine Party mit Leuten gefeiert, die ich vorher gar nicht kannte, und bin bis zum Schluss geblieben.",
+      "en": "Never have I ever partied with total strangers and stayed until the end.",
+      "drunkLevel": 4,
+      "deepness": 1,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Ich hab noch nie in der Nacht einen spontanen Ausflug gemacht, den ich am Morgen bereut habe.",
+      "en": "Never have I ever gone on a spontaneous late-night trip I regretted in the morning.",
+      "drunkLevel": 4,
+      "deepness": 1,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Ich hab noch nie auf einer Party ein Kostüm getragen, als einzige Person.",
+      "en": "Never have I ever been the only one in costume at a party.",
+      "drunkLevel": 4,
+      "deepness": 1,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Ich hab noch nie mit einer fremden Person einen Tanzwettbewerb angefangen.",
+      "en": "Never have I ever started a dance-off with a stranger.",
+      "drunkLevel": 4,
+      "deepness": 1,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Ich hab noch nie mein Handy in einer Bar liegen lassen und es am nächsten Tag abgeholt.",
+      "en": "Never have I ever left my phone at a bar and picked it up the next day.",
+      "drunkLevel": 4,
+      "deepness": 1,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Ich hab noch nie eine Story gepostet, die ich am nächsten Morgen schnell gelöscht habe.",
+      "en": "Never have I ever posted a story I quickly deleted the next morning.",
+      "drunkLevel": 4,
+      "deepness": 2,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Ich hab noch nie den Sonnenaufgang von einer Party aus gesehen und mich wie in einem Film gefühlt.",
+      "en": "Never have I ever watched the sunrise from a party and felt like I was in a film.",
+      "drunkLevel": 4,
+      "deepness": 1,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Ich hab noch nie mit jemandem aus der Band nach dem Konzert gefeiert.",
+      "en": "Never have I ever partied with someone from the band after the gig.",
+      "drunkLevel": 4,
+      "deepness": 1,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Ich hab noch nie in einer Nacht mehr Geld ausgegeben als für den Wocheneinkauf.",
+      "en": "Never have I ever spent more in one night than on a week's groceries.",
+      "drunkLevel": 4,
+      "deepness": 1,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Ich hab noch nie in einem Club die Toilette mit einer Gruppe Fremder zur Krisensitzung gemacht.",
+      "en": "Never have I ever held a crisis meeting with strangers in a club bathroom.",
+      "drunkLevel": 4,
+      "deepness": 1,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Ich hab noch nie auf einer Party einen Streit geschlichtet, den ich selbst angefangen hatte.",
+      "en": "Never have I ever settled an argument at a party that I'd started.",
+      "drunkLevel": 4,
+      "deepness": 2,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Ich hab noch nie in einer Bar mit dem Personal so lange gequatscht, bis sie uns rausgeschmissen haben.",
+      "en": "Never have I ever chatted with the bar staff until they kicked us out.",
+      "drunkLevel": 4,
+      "deepness": 1,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Ich hab noch nie meine Schuhe auf dem Heimweg in der Hand getragen.",
+      "en": "Never have I ever carried my shoes on the way home.",
+      "drunkLevel": 4,
+      "deepness": 1,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Ich hab noch nie bei einer Feier eine Rede gehalten, an die ich mich nicht mehr erinnere.",
+      "en": "Never have I ever given a speech at a party that I can't remember.",
+      "drunkLevel": 4,
+      "deepness": 2,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Ich hab noch nie eine Nacht bei Leuten auf dem Sofa geschlafen, die ich erst an dem Abend kennengelernt hatte.",
+      "en": "Never have I ever crashed on the sofa of people I'd only met that night.",
+      "drunkLevel": 4,
+      "deepness": 2,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Ich hab noch nie einen Abend mit „nur ein Getränk“ angefangen und um vier Uhr morgens beendet.",
+      "en": "Never have I ever started a night with \"just one drink\" and ended it at 4 am.",
+      "drunkLevel": 4,
+      "deepness": 1,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Ich hab noch nie in einer Gruppe gesungen, bis sich jemand aus der Nachbarschaft beschwert hat.",
+      "en": "Never have I ever sung with friends until a neighbour complained.",
+      "drunkLevel": 4,
+      "deepness": 1,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Ich hab noch nie auf einer Party jemanden geküsst, nur weil Silvester war.",
+      "en": "Never have I ever kissed someone at a party just because it was New Year's.",
+      "drunkLevel": 4,
+      "deepness": 3,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Ich hab noch nie in einem Club so lange getanzt, bis das Licht anging.",
+      "en": "Never have I ever danced in a club until the lights came on.",
+      "drunkLevel": 4,
+      "deepness": 1,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Ich hab noch nie eine Nachricht mit zu vielen Herzchen an die falsche Person geschickt.",
+      "en": "Never have I ever sent a message with too many hearts to the wrong person.",
+      "drunkLevel": 4,
+      "deepness": 2,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Ich hab noch nie ein Lied auf einer Party so laut mitgesungen, dass es danach alle im Kopf hatten.",
+      "en": "Never have I ever sung along so loudly at a party that everyone had the song stuck in their head.",
+      "drunkLevel": 4,
+      "deepness": 1,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Ich hab noch nie mit jemandem geflirtet, nur um einen besseren Platz zu bekommen.",
+      "en": "Never have I ever flirted with someone just to get a better seat.",
+      "drunkLevel": 4,
+      "deepness": 2,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Ich hab noch nie auf einer Party ein Getränk aus einem Schuh angeboten bekommen und Ja gesagt.",
+      "en": "Never have I ever been offered a drink from a shoe at a party and said yes.",
+      "drunkLevel": 5,
+      "deepness": 1,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Ich hab noch nie jemandem auf der Tanzfläche meine Nummer gegeben, ohne ein Wort gewechselt zu haben.",
+      "en": "Never have I ever given someone my number on the dance floor without exchanging a word.",
+      "drunkLevel": 5,
+      "deepness": 2,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Ich hab noch nie einen Abend gehabt, von dem ich nur noch Fotos als Beweis habe.",
+      "en": "Never have I ever had a night I only know about from the photos.",
+      "drunkLevel": 5,
+      "deepness": 2,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Ich hab noch nie in einer Bar mit einer fremden Person auf ein Lied geknutscht.",
+      "en": "Never have I ever made out with a stranger at a bar to a song.",
+      "drunkLevel": 5,
+      "deepness": 3,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Ich hab noch nie auf einer Party eine Wette verloren und musste den Rest des Abends etwas Albernes tragen.",
+      "en": "Never have I ever lost a bet at a party and had to wear something silly all night.",
+      "drunkLevel": 5,
+      "deepness": 1,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Ich hab noch nie an einem Abend zwei Personen meine Nummer gegeben.",
+      "en": "Never have I ever given my number to two people in one night.",
+      "drunkLevel": 5,
+      "deepness": 3,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Ich hab noch nie eine After-Party organisiert, ohne vorher zu fragen, wem die Wohnung gehört.",
+      "en": "Never have I ever organised an afterparty without asking whose flat it was.",
+      "drunkLevel": 5,
+      "deepness": 2,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Ich hab noch nie bei einem Flirt mit falschem Namen vorgestellt.",
+      "en": "Never have I ever introduced myself with a fake name while flirting.",
+      "drunkLevel": 5,
+      "deepness": 3,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Ich hab noch nie auf einer Party ohne Badesachen in einen Pool gesprungen.",
+      "en": "Never have I ever jumped into a pool at a party without swimwear.",
+      "drunkLevel": 5,
+      "deepness": 2,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Ich hab noch nie in einer Nacht so viel gefeiert, dass ich am nächsten Tag den ganzen Tag verschlafen habe.",
+      "en": "Never have I ever partied so hard I slept through the whole next day.",
+      "drunkLevel": 5,
+      "deepness": 1,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Ich hab noch nie einer Person aus der Bar am nächsten Tag geschrieben, nur um zu fragen, was passiert ist.",
+      "en": "Never have I ever texted someone from the bar the next day just to ask what happened.",
+      "drunkLevel": 5,
+      "deepness": 2,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Ich hab noch nie am Ende eines Abends mit Leuten geknutscht, deren Namen ich nie erfahren habe.",
+      "en": "Never have I ever made out with someone at the end of a night and never learned their name.",
+      "drunkLevel": 5,
+      "deepness": 3,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Ich hab noch nie jemanden aus dieser Runde attraktiver gefunden, als ich zugeben würde.",
+      "en": "Never have I ever found someone in this group more attractive than I'd admit.",
+      "drunkLevel": 5,
+      "deepness": 6,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Ich hab noch nie ein Date gehabt, das ich nach zehn Minuten am liebsten beendet hätte.",
+      "en": "Never have I ever wanted to end a date after ten minutes.",
+      "drunkLevel": 4,
+      "deepness": 4,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Ich hab noch nie jemandem geschrieben, nur weil ich die Person gerade in einer Story gesehen habe.",
+      "en": "Never have I ever texted someone just because I saw them in a story.",
+      "drunkLevel": 4,
+      "deepness": 4,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Ich hab noch nie heimlich ein Profil von einem Ex durchgescrollt, bis ganz nach unten.",
+      "en": "Never have I ever scrolled an ex's profile all the way to the bottom.",
+      "drunkLevel": 4,
+      "deepness": 5,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Ich hab noch nie auf einer Feier mit dem Ex von jemandem aus meinem Freundeskreis geflirtet.",
+      "en": "Never have I ever flirted with a friend's ex at a party.",
+      "drunkLevel": 5,
+      "deepness": 6,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Ich hab noch nie gesagt „Ich liebe dich“ und es nicht gemeint.",
+      "en": "Never have I ever said \"I love you\" without meaning it.",
+      "drunkLevel": 5,
+      "deepness": 6,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Ich hab noch nie jemanden geküsst und mir dabei gewünscht, es wäre eine andere Person.",
+      "en": "Never have I ever kissed someone and wished they were someone else.",
+      "drunkLevel": 6,
+      "deepness": 7,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Ich hab noch nie in einer Beziehung heimlich eine Dating-App behalten.",
+      "en": "Never have I ever secretly kept a dating app while in a relationship.",
+      "drunkLevel": 6,
+      "deepness": 7,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Ich hab noch nie einen Kuss bereut, über den hier jemand Bescheid weiß.",
+      "en": "Never have I ever regretted a kiss someone here knows about.",
+      "drunkLevel": 6,
+      "deepness": 7,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Ich hab noch nie ein Date nur angenommen, um nicht allein essen zu gehen.",
+      "en": "Never have I ever accepted a date just so I wouldn't eat alone.",
+      "drunkLevel": 4,
+      "deepness": 4,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Ich hab noch nie einen Schwarm gehabt, von dem diese Runde nichts weiß.",
+      "en": "Never have I ever had a crush this group doesn't know about.",
+      "drunkLevel": 5,
+      "deepness": 6,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Ich hab noch nie jemanden ghosted und es dann bereut.",
+      "en": "Never have I ever ghosted someone and regretted it.",
+      "drunkLevel": 4,
+      "deepness": 5,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Ich hab noch nie mit jemandem Schluss gemacht und am selben Abend wieder geschrieben.",
+      "en": "Never have I ever broken up with someone and texted them again that same night.",
+      "drunkLevel": 5,
+      "deepness": 6,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Ich hab noch nie auf einem Date über den Ex geredet, bis es peinlich wurde.",
+      "en": "Never have I ever talked about my ex on a date until it got awkward.",
+      "drunkLevel": 4,
+      "deepness": 4,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Ich hab noch nie jemanden geküsst, mit dem ich vorher nur geschrieben hatte, beim allerersten Treffen.",
+      "en": "Never have I ever kissed someone on the very first meeting after only texting.",
+      "drunkLevel": 5,
+      "deepness": 5,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Ich hab noch nie auf einer Party das Mikrofon geklaut und eine Ansage gemacht.",
+      "en": "Never have I ever grabbed the mic at a party and made an announcement.",
+      "drunkLevel": 5,
+      "deepness": 1,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Ich hab noch nie in einer Bar eine Runde auf Kosten einer fremden Person getrunken, die ich danach nie wieder gesehen habe.",
+      "en": "Never have I ever had a drink on a stranger at a bar and never seen them again.",
+      "drunkLevel": 5,
+      "deepness": 1,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Ich hab noch nie in einem Club auf der Bühne getanzt, obwohl ich da nicht hingehörte.",
+      "en": "Never have I ever danced on the club stage where I didn't belong.",
+      "drunkLevel": 5,
+      "deepness": 1,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Ich hab noch nie eine Nacht durchgefeiert und bin direkt zur Arbeit oder Uni gegangen.",
+      "en": "Never have I ever partied all night and gone straight to work or uni.",
+      "drunkLevel": 5,
+      "deepness": 1,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Ich hab noch nie an einem Abend so viele neue Leute kennengelernt, dass ich am nächsten Tag zwanzig neue Kontakte hatte.",
+      "en": "Never have I ever met so many people in one night that I had twenty new contacts the next day.",
+      "drunkLevel": 5,
+      "deepness": 1,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Ich hab noch nie auf einer Party eine Wette angenommen, die mit einem Sprung in kaltes Wasser endete.",
+      "en": "Never have I ever taken a bet at a party that ended with a jump into cold water.",
+      "drunkLevel": 5,
+      "deepness": 1,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Ich hab noch nie in einer Bar so lange gefeiert, dass ich beim Aufräumen geholfen habe.",
+      "en": "Never have I ever partied at a bar so long I helped clean up.",
+      "drunkLevel": 5,
+      "deepness": 1,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Ich hab noch nie auf einem Festival auf den Schultern von jemand Fremdem gesessen.",
+      "en": "Never have I ever sat on a stranger's shoulders at a festival.",
+      "drunkLevel": 5,
+      "deepness": 1,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Ich hab noch nie eine Party gecrasht, zu der ich nicht eingeladen war.",
+      "en": "Never have I ever crashed a party I wasn't invited to.",
+      "drunkLevel": 5,
+      "deepness": 1,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Ich hab noch nie am Ende eines Abends ein Taxi mit völlig Fremden geteilt und mit ihnen weitergefeiert.",
+      "en": "Never have I ever shared a taxi with total strangers and kept partying with them.",
+      "drunkLevel": 5,
+      "deepness": 1,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Ich hab noch nie auf einer Hochzeit bis zum Schluss getanzt und dann noch mit dem Personal gefeiert.",
+      "en": "Never have I ever danced until the end of a wedding and then partied with the staff.",
+      "drunkLevel": 5,
+      "deepness": 1,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Ich hab noch nie einen Abend gehabt, an dem ich drei Mal das Outfit gewechselt habe.",
+      "en": "Never have I ever changed outfits three times in one night.",
+      "drunkLevel": 5,
+      "deepness": 1,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Ich hab noch nie in einer Bar meinen Ausweis vergessen und mich trotzdem reingeredet.",
+      "en": "Never have I ever forgotten my ID and still talked my way into a bar.",
+      "drunkLevel": 5,
+      "deepness": 1,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Ich hab noch nie mit einer fremden Gruppe Geburtstag gefeiert, obwohl ich niemanden kannte.",
+      "en": "Never have I ever celebrated a birthday with a group of strangers.",
+      "drunkLevel": 5,
+      "deepness": 1,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Ich hab noch nie meinen Heimweg vergessen und bin in die falsche Richtung gefahren.",
+      "en": "Never have I ever forgotten my way home and gone in the wrong direction.",
+      "drunkLevel": 5,
+      "deepness": 1,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Ich hab noch nie in einem Club die Schuhe ausgezogen, um besser tanzen zu können.",
+      "en": "Never have I ever taken my shoes off in a club to dance better.",
+      "drunkLevel": 5,
+      "deepness": 1,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Ich hab noch nie eine Party geschmissen, die größer wurde, als geplant war.",
+      "en": "Never have I ever thrown a party that got way bigger than planned.",
+      "drunkLevel": 5,
+      "deepness": 1,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Ich hab noch nie auf einer Party mit jemandem getanzt und mich danach nicht mehr getraut, Hallo zu sagen.",
+      "en": "Never have I ever danced with someone at a party and been too shy to say hi afterwards.",
+      "drunkLevel": 5,
+      "deepness": 2,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Ich hab noch nie in einer Nacht mit mehr als einer Person getanzt, die mir gefallen hat.",
+      "en": "Never have I ever danced with more than one person I fancied in one night.",
+      "drunkLevel": 5,
+      "deepness": 2,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Ich hab noch nie jemandem in der Bar einen Zettel mit meiner Nummer zugesteckt.",
+      "en": "Never have I ever slipped someone a note with my number at a bar.",
+      "drunkLevel": 5,
+      "deepness": 2,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Ich hab noch nie auf einer Party einen Flirt mit einem Spiel angefangen, das ich mir gerade ausgedacht hatte.",
+      "en": "Never have I ever started a flirt at a party with a game I'd just made up.",
+      "drunkLevel": 5,
+      "deepness": 2,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Ich hab noch nie jemanden auf der Tanzfläche angesprochen, nur weil die Person gut getanzt hat.",
+      "en": "Never have I ever approached someone on the dance floor just because they danced well.",
+      "drunkLevel": 5,
+      "deepness": 2,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Ich hab noch nie auf einer Party eine Nacht lang so getan, als wäre ich jemand ganz anderes.",
+      "en": "Never have I ever pretended to be someone completely different for a whole party.",
+      "drunkLevel": 5,
+      "deepness": 2,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Ich hab noch nie in einer Bar mit jemandem geflirtet, der hinter dem Tresen stand.",
+      "en": "Never have I ever flirted with the bartender.",
+      "drunkLevel": 5,
+      "deepness": 2,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Ich hab noch nie auf einer Party gesagt, ich gehe nur kurz frische Luft schnappen, und kam erst zwei Stunden später wieder.",
+      "en": "Never have I ever said I was getting some fresh air at a party and came back two hours later.",
+      "drunkLevel": 5,
+      "deepness": 2,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Ich hab noch nie ein Date in einer Bar gehabt und bin mit jemand anderem nach Hause gegangen.",
+      "en": "Never have I ever had a date at a bar and gone home with someone else.",
+      "drunkLevel": 5,
+      "deepness": 3,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Ich hab noch nie auf einer Party geknutscht, während alle zugeschaut haben.",
+      "en": "Never have I ever made out at a party with everyone watching.",
+      "drunkLevel": 5,
+      "deepness": 3,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Ich hab noch nie im Urlaub mit jemandem geflirtet, dessen Sprache ich nicht konnte.",
+      "en": "Never have I ever flirted on holiday with someone whose language I didn't speak.",
+      "drunkLevel": 5,
+      "deepness": 2,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Ich hab noch nie jemanden in einem Club geküsst und dann sofort meine Gruppe gesucht.",
+      "en": "Never have I ever kissed someone in a club and then immediately looked for my group.",
+      "drunkLevel": 5,
+      "deepness": 3,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Ich hab noch nie eine Bar-Bekanntschaft am nächsten Tag zum Frühstück eingeladen.",
+      "en": "Never have I ever invited someone I met at a bar to breakfast the next day.",
+      "drunkLevel": 5,
+      "deepness": 3,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Ich hab noch nie in einer Nacht zwei Dates in zwei verschiedenen Bars gehabt.",
+      "en": "Never have I ever had two dates in two different bars in one night.",
+      "drunkLevel": 5,
+      "deepness": 3,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Ich hab noch nie beim Flaschendrehen geschummelt.",
+      "en": "Never have I ever cheated at spin the bottle.",
+      "drunkLevel": 5,
+      "deepness": 2,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Ich hab noch nie auf einer Party einen Liebesbrief vorgelesen, den mir jemand anderes geschrieben hatte.",
+      "en": "Never have I ever read out a love letter someone else wrote me at a party.",
+      "drunkLevel": 5,
+      "deepness": 3,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Ich hab noch nie eine Nacht mit jemandem durchgeredet, den ich gerade erst kennengelernt hatte.",
+      "en": "Never have I ever talked all night with someone I'd only just met.",
+      "drunkLevel": 5,
+      "deepness": 2,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Ich hab noch nie jemanden geküsst, der eigentlich mit jemand anderem auf die Party gekommen war.",
+      "en": "Never have I ever kissed someone who came to the party with someone else.",
+      "drunkLevel": 5,
+      "deepness": 3,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Ich hab noch nie mit jemandem aus diesem Freundeskreis geknutscht.",
+      "en": "Never have I ever made out with someone from this friend group.",
+      "drunkLevel": 6,
+      "deepness": 6,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Ich hab noch nie heimlich jemanden gedatet, den diese Runde nicht mag.",
+      "en": "Never have I ever secretly dated someone this group doesn't like.",
+      "drunkLevel": 5,
+      "deepness": 5,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Ich hab noch nie eine Nachricht an einen Schwarm geschrieben und mich danach eine Woche nicht getraut, das Handy anzuschauen.",
+      "en": "Never have I ever texted a crush and been afraid to look at my phone for a week.",
+      "drunkLevel": 5,
+      "deepness": 5,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Ich hab noch nie mit jemandem geflirtet, um jemanden hier am Tisch eifersüchtig zu machen.",
+      "en": "Never have I ever flirted with someone to make someone at this table jealous.",
+      "drunkLevel": 6,
+      "deepness": 6,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Ich hab noch nie ein Date gehabt, von dem ich hier allen erzählt habe, es sei schlecht gewesen, obwohl es super war.",
+      "en": "Never have I ever told everyone here a date was bad when it was great.",
+      "drunkLevel": 5,
+      "deepness": 5,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Ich hab noch nie jemanden aus einer Dating-App getroffen, den ich vorher hier im Kreis gezeigt habe.",
+      "en": "Never have I ever met someone from a dating app after showing them to this group.",
+      "drunkLevel": 5,
+      "deepness": 5,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Ich hab noch nie den Ex von jemandem hier attraktiv gefunden.",
+      "en": "Never have I ever found someone's ex here attractive.",
+      "drunkLevel": 6,
+      "deepness": 6,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Ich hab noch nie in einer Beziehung von jemand anderem geträumt und es am Morgen erzählt.",
+      "en": "Never have I ever dreamt about someone else while in a relationship and told them in the morning.",
+      "drunkLevel": 5,
+      "deepness": 6,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Ich hab noch nie eine Nacht bei einem Date verbracht und behauptet, ich hätte bei Freund*innen geschlafen.",
+      "en": "Never have I ever spent the night with a date and claimed I stayed with friends.",
+      "drunkLevel": 6,
+      "deepness": 6,
+      "drinking": true,
+      "manual_approval": 0
+    },
+    {
+      "de": "Ich hab noch nie eine Liebesgeschichte erlebt, die hier niemand ganz kennt.",
+      "en": "Never have I ever had a love story nobody here fully knows about.",
+      "drunkLevel": 5,
+      "deepness": 6,
+      "drinking": true,
+      "manual_approval": 0
     }
   ]
 }

@@ -139,11 +139,20 @@ DEPTH = {
     **{i: 2 for i in (5, 7, 12, 13, 17, 22, 27, 28, 30, 32, 37, 38, 42, 49, 51, 54, 55, 57, 61, 62, 67, 71, 86, 94, 104, 111)},
 }
 
+from more_content import MQ_MORE  # noqa: E402
+MORE_START = len(ITEMS)
+ITEMS = ITEMS + [(t, de, en) for t, de, en, _s, _d in MQ_MORE]
+for _i, (_t, _de, _en, _s, _d) in enumerate(MQ_MORE):
+    if _s > 1:
+        SPICE[MORE_START + _i + 1] = _s
+    if _d > 1:
+        DEPTH[MORE_START + _i + 1] = _d
+
 
 if __name__ == "__main__":
     root = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
     p = os.path.join(root, "src", "data", "manyQuestionsTexts.js")
-    lines = ["// 100 Fragen. Erzeugt von scripts/content/many_questions.py, dort bearbeiten.",
+    lines = [f"// {len(ITEMS)} Fragen. Erzeugt von scripts/content/many_questions.py, dort bearbeiten.",
              "// question_type: A Eigenschaft, B Gewohnheit, C Wer würde am ehesten. spice/depth: Stufen für die Regler.",
              "export const manyQuestionsSampleTexts = ["]
     for i, (t, de, en) in enumerate(ITEMS):
