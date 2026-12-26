@@ -127,15 +127,27 @@ ITEMS = [
     ("C", "Wer würde am ehesten einen Abend wie heute in einem Fotoalbum festhalten?", "Who'd most likely put a night like tonight in a photo album?"),
 ]
 
+# Stufen für die Regler vor dem Spiel (Nummer = Position in ITEMS, ab 1). Nicht genannt = 1.
+# spice: wie frech oder partylastig (Regler "Stimmung" und "wie wild")
+# depth: wie gut man sich kennen muss, um ehrlich zu antworten (Regler "wie gut kennt ihr euch")
+SPICE = {
+    **{i: 3 for i in (5, 6, 8, 20, 22, 42, 45, 48, 63, 67, 75, 85, 89, 93, 101, 106, 109, 111)},
+    **{i: 2 for i in (7, 11, 14, 17, 19, 27, 28, 37, 38, 40, 41, 47, 49, 53, 61, 65, 66, 71, 77, 92, 99, 105, 112)},
+}
+DEPTH = {
+    **{i: 3 for i in (3, 6, 10, 21, 23, 25, 29, 35, 39, 40, 76, 83, 85, 87, 91, 101, 107)},
+    **{i: 2 for i in (5, 7, 12, 13, 17, 22, 27, 28, 30, 32, 37, 38, 42, 49, 51, 54, 55, 57, 61, 62, 67, 71, 86, 94, 104, 111)},
+}
+
 
 if __name__ == "__main__":
     root = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
     p = os.path.join(root, "src", "data", "manyQuestionsTexts.js")
     lines = ["// 100 Fragen. Erzeugt von scripts/content/many_questions.py, dort bearbeiten.",
-             "// question_type: A Eigenschaft, B Gewohnheit, C Wer würde am ehesten.",
+             "// question_type: A Eigenschaft, B Gewohnheit, C Wer würde am ehesten. spice/depth: Stufen für die Regler.",
              "export const manyQuestionsSampleTexts = ["]
     for i, (t, de, en) in enumerate(ITEMS):
-        lines.append("  " + json.dumps({"question_id": 30000 + i + 1, "question_type": t, "content": de, "content_en": en}, ensure_ascii=False) + ",")
+        lines.append("  " + json.dumps({"question_id": 30000 + i + 1, "question_type": t, "spice": SPICE.get(i + 1, 1), "depth": DEPTH.get(i + 1, 1), "content": de, "content_en": en}, ensure_ascii=False) + ",")
     lines.append("];")
     with open(p, "w", encoding="utf-8", newline="\n") as f:
         f.write("\n".join(lines) + "\n")

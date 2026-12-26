@@ -86,6 +86,15 @@ export function markContentSeen(namespace, ids) {
   persist();
 }
 
+// Laufende Nummer, wann ein Eintrag zuletzt gezeigt wurde (höher = später), -1 = nie gesehen.
+export function getSeenSequence(namespace, id) {
+  if (!store || !namespace || id === undefined || id === null || id === '') {
+    return -1;
+  }
+  const value = store.pools[namespace]?.[String(id)];
+  return typeof value === 'number' ? value : -1;
+}
+
 // Ordnet `items` neu: nie gesehene Eintraege zuerst (untereinander zufaellig gemischt), danach
 // bereits gesehene Eintraege vom laengsten her ungesehen zum zuletzt gesehenen (ebenfalls
 // innerhalb gleicher "Aktualitaet" zufaellig gemischt, damit es sich nicht mechanisch anfuehlt).

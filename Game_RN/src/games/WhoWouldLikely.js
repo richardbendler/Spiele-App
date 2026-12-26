@@ -6,33 +6,51 @@ import TutorialOverlay from './sublements/TutorialOverlay';
 import InfoHint from './sublements/InfoHint';
 import { VariablesContext } from '../../VariablesContext';
 import { useTranslation } from '../i18n';
-import { orderBySeenPriority, markContentSeen } from '../utils/contentMemory';
+import { markContentSeen } from '../utils/contentMemory';
+import { buildTunedDeck } from '../utils/roundTuning';
 
 // "Wer würde eher" ist die einzige Quelle des most-likely-Pools UND wird gleichzeitig innerhalb
 // von "The One" mitgemischt - daher eigener Namespace, damit "in diesem Spielmodus schon
 // gesehen" nicht mit dem allgemeinen The-One-Shuffle vermischt wird (siehe contentMemory.js).
 const NAMESPACE = 'theOne:most-likely';
 const getPromptId = (entry) => entry?.content;
+// Stapel passend zu den drei Reglern (siehe utils/roundTuning.js)
+const makeDeck = (source, settings) =>
+  buildTunedDeck(source, {
+    namespace: NAMESPACE,
+    settings,
+    getId: getPromptId,
+    getIntensity: (p) => p?.metadata?.recommendedDrunkLevel,
+    getDepth: (p) => p?.metadata?.familiarityFloor,
+  });
 
 const WhoWouldLikelyGame = () => {
-  const { tutorialEnabled, setTutorialEnabled, mostLikelyPrompts } = useContext(VariablesContext);
+  const { tutorialEnabled, setTutorialEnabled, mostLikelyPrompts, theOneSettings } = useContext(VariablesContext);
   const [tutorialStep, setTutorialStep] = useState(0);
   const { t, language } = useTranslation();
 
   const copy = useMemo(() => t('whoWould'), [t]);
 
   const deckSource = useMemo(() => (Array.isArray(mostLikelyPrompts) ? mostLikelyPrompts : []), [mostLikelyPrompts]);
-  const [deck, setDeck] = useState(() => orderBySeenPriority(NAMESPACE, deckSource, getPromptId));
+  const [deck, setDeck] = useState(() => makeDeck(deckSource, theOneSettings));
   const [index, setIndex] = useState(0);
   const [finished, setFinished] = useState(false);
   const revealAnim = React.useRef(new Animated.Value(0)).current;
   const [contentVisible, setContentVisible] = useState(false);
 
+  // Beim ersten Anzeigen steht der Stapel schon (useState oben). Ein zweiter Aufbau hier würde
+  // eine nie gezeigte Karte als gesehen merken.
+  const firstBuild = React.useRef(true);
   React.useEffect(() => {
-    setDeck(orderBySeenPriority(NAMESPACE, deckSource, getPromptId));
+    if (firstBuild.current) {
+      firstBuild.current = false;
+      setFinished(deckSource.length === 0);
+      return;
+    }
+    setDeck(makeDeck(deckSource, theOneSettings));
     setIndex(0);
     setFinished(deckSource.length === 0);
-  }, [deckSource]);
+  }, [deckSource, theOneSettings]);
 
   const currentCard = finished ? null : deck[index] ?? null;
   const questionText = currentCard ? (language === 'en' ? currentCard.content_en : currentCard.content) : '';
@@ -56,7 +74,7 @@ const WhoWouldLikelyGame = () => {
 
   const advance = () => {
     if (finished) {
-      setDeck(orderBySeenPriority(NAMESPACE, deckSource, getPromptId));
+      setDeck(makeDeck(deckSource, theOneSettings));
       setIndex(0);
       setFinished(deckSource.length === 0);
       return;

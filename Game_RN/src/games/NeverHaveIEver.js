@@ -7,32 +7,50 @@ import InfoHint from './sublements/InfoHint';
 import { VariablesContext } from '../../VariablesContext';
 import { useTranslation } from '../i18n';
 import { askForRatingIfEligible } from '../utils/rating';
-import { orderBySeenPriority, markContentSeen } from '../utils/contentMemory';
+import { markContentSeen } from '../utils/contentMemory';
+import { buildTunedDeck } from '../utils/roundTuning';
 
 // Eigener Namespace, da derselbe never-have-i-ever-Pool auch innerhalb des allgemeinen
 // "The One"-Shuffles auftaucht (siehe contentMemory.js).
 const NAMESPACE = 'theOne:never-have-i-ever';
 const getPromptId = (entry) => entry?.content;
+// Stapel passend zu den drei Reglern (siehe utils/roundTuning.js)
+const makeDeck = (source, settings) =>
+  buildTunedDeck(source, {
+    namespace: NAMESPACE,
+    settings,
+    getId: getPromptId,
+    getIntensity: (p) => p?.metadata?.recommendedDrunkLevel,
+    getDepth: (p) => p?.metadata?.familiarityFloor,
+  });
 
 const NeverHaveIEverGame = () => {
-  const { tutorialEnabled, setTutorialEnabled, neverHaveIEverPrompts } = useContext(VariablesContext);
+  const { tutorialEnabled, setTutorialEnabled, neverHaveIEverPrompts, theOneSettings } = useContext(VariablesContext);
   const { t, language } = useTranslation();
 
   const copy = useMemo(() => t('neverHaveIEver'), [t]);
 
   const deckSource = useMemo(() => (Array.isArray(neverHaveIEverPrompts) ? neverHaveIEverPrompts : []), [neverHaveIEverPrompts]);
-  const [deck, setDeck] = useState(() => orderBySeenPriority(NAMESPACE, deckSource, getPromptId));
+  const [deck, setDeck] = useState(() => makeDeck(deckSource, theOneSettings));
   const [index, setIndex] = useState(0);
   const [finished, setFinished] = useState(false);
   const [tutorialStep, setTutorialStep] = useState(0);
   const revealAnim = React.useRef(new Animated.Value(0)).current;
   const [contentVisible, setContentVisible] = useState(false);
 
+  // Beim ersten Anzeigen steht der Stapel schon (useState oben). Ein zweiter Aufbau hier würde
+  // eine nie gezeigte Karte als gesehen merken.
+  const firstBuild = React.useRef(true);
   React.useEffect(() => {
-    setDeck(orderBySeenPriority(NAMESPACE, deckSource, getPromptId));
+    if (firstBuild.current) {
+      firstBuild.current = false;
+      setFinished(deckSource.length === 0);
+      return;
+    }
+    setDeck(makeDeck(deckSource, theOneSettings));
     setIndex(0);
     setFinished(deckSource.length === 0);
-  }, [deckSource]);
+  }, [deckSource, theOneSettings]);
 
   const currentCard = finished ? null : deck[index] ?? null;
   const statementText = currentCard ? (language === 'en' ? currentCard.content_en : currentCard.content) : '';
@@ -56,7 +74,7 @@ const NeverHaveIEverGame = () => {
 
   const advance = () => {
     if (finished) {
-      setDeck(orderBySeenPriority(NAMESPACE, deckSource, getPromptId));
+      setDeck(makeDeck(deckSource, theOneSettings));
       setIndex(0);
       setFinished(deckSource.length === 0);
       return;

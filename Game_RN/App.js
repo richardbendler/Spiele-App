@@ -411,11 +411,6 @@ export default function App() {
   }, []);
   const [tutorialEnabled, setTutorialEnabled] = useState(false);
 
-  const shuffledManyQuestions = useMemo(
-    () => orderBySeenPriority('manyQuestions', manyQuestions, (entry) => entry?.question_id),
-    // eslint-disable-next-line react-hooks/exhaustive-deps
-    [manyQuestions, contentMemoryReady]
-  );
   const orderedActivityWords = useMemo(
     () => orderBySeenPriority('activityWords', words, (entry) => entry?.id),
     // eslint-disable-next-line react-hooks/exhaustive-deps
@@ -492,7 +487,7 @@ export default function App() {
             <Stack.Screen name="AddPlayer" component={AddPlayer} options={{ cardStyle: {} }} />
             <Stack.Screen name="PreGameSettings" component={PreGameSettings} options={{ cardStyle: {} }} />
             <Stack.Screen name="PicoloGame" component={G.PicoloGame} initialParams={{ theOneData: approvedTheOnePrompts }} />
-            <Stack.Screen name="ManyQuestionsGame" component={G.ManyQuestionsGame} initialParams={{ manyQuestionsData: shuffledManyQuestions }} />
+            <Stack.Screen name="ManyQuestionsGame" component={G.ManyQuestionsGame} />
             <Stack.Screen name="WhoWouldLikelyGame" component={G.WhoWouldLikelyGame} />
             <Stack.Screen name="NeverHaveIEverGame" component={G.NeverHaveIEverGame} />
             <Stack.Screen name="Kingscup" component={G.Kingscup} />

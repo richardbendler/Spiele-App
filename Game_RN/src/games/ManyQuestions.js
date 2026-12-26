@@ -12,8 +12,9 @@ import HandleFeedback from './sublements/HandleFeedBack';
 import { useTranslation } from '../i18n';
 import { manyQuestionsSampleTexts } from '../data/manyQuestionsTexts';
 import { markContentSeen } from '../utils/contentMemory';
+import { buildTunedDeck } from '../utils/roundTuning';
 
-const ManyQuestionsGame = ({ route }) => {
+const ManyQuestionsGame = () => {
   const [gameEnded, setGameEnded] = useState(false);
 
   const {
@@ -22,20 +23,26 @@ const ManyQuestionsGame = ({ route }) => {
     manyQuestions: manyQuestionsContext,
     tutorialEnabled,
     setTutorialEnabled,
+    theOneSettings,
   } = useContext(VariablesContext);
   const { t } = useTranslation();
   const copy = useMemo(() => t('manyQuestions'), [t]);
-  const navigationData = route.params?.manyQuestionsData;
-
+  // Jede Runde wird neu gemischt, passend zu den Reglern und zu dem, was auf diesem Gerät schon
+  // gespielt wurde (vorher stand die Reihenfolge für die ganze App-Sitzung fest).
+  const [round, setRound] = useState(0);
   const questions = useMemo(() => {
-    if (Array.isArray(navigationData) && navigationData.length > 0) {
-      return navigationData;
-    }
-    if (Array.isArray(manyQuestionsContext) && manyQuestionsContext.length > 0) {
-      return manyQuestionsContext;
-    }
-    return manyQuestionsSampleTexts;
-  }, [navigationData, manyQuestionsContext]);
+    const source = Array.isArray(manyQuestionsContext) && manyQuestionsContext.length > 0
+      ? manyQuestionsContext
+      : manyQuestionsSampleTexts;
+    return buildTunedDeck(source, {
+      namespace: 'manyQuestions',
+      settings: theOneSettings,
+      getId: (q) => q?.question_id,
+      getIntensity: (q) => q?.spice ?? 1,
+      getDepth: (q) => q?.depth ?? 1,
+    });
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [manyQuestionsContext, theOneSettings, round]);
 
   const [questionIndex, setQuestionIndex] = useState(0);
   const [tutorialStep, setTutorialStep] = useState(0);
@@ -84,11 +91,14 @@ const ManyQuestionsGame = ({ route }) => {
 
   if (gameEnded) {
     return (
-      <View style={styles.winnerScreen}>
+      <TouchableOpacity activeOpacity={0.9} onPress={() => setRound((r) => r + 1)} style={styles.winnerScreen}>
         <View style={{ width: '90%' }}>
           <Text style={styles.winnerText}>{copy.end}</Text>
+          <Text style={[styles.winnerText, { fontSize: 18, marginTop: 18, opacity: 0.8 }]}>
+            {language === 'de' ? 'Tippen für eine neue Runde' : 'Tap for a new round'}
+          </Text>
         </View>
-      </View>
+      </TouchableOpacity>
     );
   }
 

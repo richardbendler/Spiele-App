@@ -27,30 +27,37 @@ const sliderValue = (value, fallback) => {
   return clamp(value, 0, 9);
 };
 
-const sliderToLevel10 = (value, fallbackLevel) => {
-  const scaled = Math.round((value / 9) * 10);
-  return clamp(scaled || fallbackLevel, 1, 10);
-};
+// Die Inhalte von "The One" reichen von Stufe 1 (harmlos) bis 6 (Shot-Karten). Der Regler (0-9)
+// wird auf genau diesen Bereich abgebildet: Minimum = die sanftesten Karten, Maximum = die wildesten.
+const CONTENT_MIN_LEVEL = 1;
+const CONTENT_MAX_LEVEL = 6;
+const sliderToContentLevel = (value) =>
+  CONTENT_MIN_LEVEL + (clamp(value, 0, 9) / 9) * (CONTENT_MAX_LEVEL - CONTENT_MIN_LEVEL);
+
+// Über so viele Karten steigert sich die Runde von "Stimmung gerade" zu "wie wild", danach bleibt
+// sie beim Ziel.
+const RAMP_CARDS = 40;
 
 const derivePreferences = (settings = {}) => {
   const currentSlider = sliderValue(settings.currentDrunkenness, 4);
   const desiredSlider = sliderValue(settings.desiredDrunkenness, 6);
   const familiaritySlider = sliderValue(settings.familiarity, 4);
 
-  const currentLevel = sliderToLevel10(currentSlider, 4);
-  const desiredLevel = sliderToLevel10(desiredSlider, 6);
-  const diffLevel = clamp(Math.abs(desiredSlider - currentSlider), 0, 9) + 1;
-  const familiarityPref = normaliseSlider(familiaritySlider);
-
   return {
     currentSlider,
     desiredSlider,
     familiaritySlider,
-    currentLevel,
-    desiredLevel,
-    diffLevel,
-    familiarityPref,
+    currentLevel: sliderToContentLevel(currentSlider),
+    desiredLevel: sliderToContentLevel(desiredSlider),
+    familiarityPref: normaliseSlider(familiaritySlider),
   };
+};
+
+// Ziel-Stufe an Position `index`: startet bei der Stimmung, steigt (oder sinkt) zum Wunsch.
+const levelAt = (preferences, index) => {
+  const progress = clamp(index / (RAMP_CARDS - 1), 0, 1);
+  const level = preferences.currentLevel + (preferences.desiredLevel - preferences.currentLevel) * progress;
+  return clamp(Math.round(level), 1, 10);
 };
 
 const toBucketKey = (prompt) => {
@@ -278,9 +285,6 @@ export const buildTheOneDeck = (prompts, settings, options = {}) => {
     return null;
   };
 
-  const currentLevel = preferences.currentLevel;
-  const desiredLevel = preferences.desiredLevel;
-  const drunkIntent = preferences.diffLevel;
 
   const buckets = new Map();
   for (let level = 1; level <= 10; level += 1) {
@@ -357,14 +361,10 @@ export const buildTheOneDeck = (prompts, settings, options = {}) => {
   const total = Math.min(overflowPool.length, maxCards);
 
   for (let index = 0; index < total; index += 1) {
-    const progress = total > 1 ? index / (total - 1) : 0;
-    const blendedLevel = currentLevel + (desiredLevel - currentLevel) * progress;
-    const targetLevel = clamp(
-      Math.round(drunkIntent * (1 - progress) + blendedLevel * progress),
-      1,
-      10,
-    );
-    const effectiveFamiliarity = clamp(familiarityPref + progress * 0.2, 0, 1);
+    const progress = clamp(index / (RAMP_CARDS - 1), 0, 1);
+    const targetLevel = levelAt(preferences, index);
+    // Im Lauf des Abends darf es etwas persönlicher werden als am Anfang
+    const effectiveFamiliarity = clamp(familiarityPref + progress * 0.15, 0, 1);
     const desiredBucket = clamp(targetLevel, 1, 10);
 
     const predicate = (prompt) => {
@@ -449,14 +449,8 @@ export const buildTheOneDeck = (prompts, settings, options = {}) => {
   for (let i = 0; i < enriched.length; i++) {
     result.push(enriched[i]);
     if ((i + 1) % interval === 0) {
-      const progress = enriched.length > 1 ? (i + 1) / (enriched.length - 1) : 0;
-      const blendedLevel = currentLevel + (desiredLevel - currentLevel) * progress;
-      const targetLevel = clamp(
-        Math.round(drunkIntent * (1 - progress) + blendedLevel * progress),
-        1,
-        10,
-      );
-      const teamIntensity = clamp(Math.round(targetLevel / 2), 1, 5);
+      const targetLevel = levelAt(preferences, i + 1);
+      const teamIntensity = clamp(Math.round(targetLevel), 1, 5);
       const teamCard = makeTeamCard(options.players || [], language, teamIntensity, usedTeamTemplates);
       if (teamCard) result.push(teamCard);
     }

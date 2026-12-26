@@ -7,7 +7,8 @@ import InfoText from './sublements/InfoText';
 import TutorialOverlay from './sublements/TutorialOverlay';
 import { colors, fonts } from '../theme';
 import { useTranslation } from '../i18n';
-import { orderBySeenPriority, markContentSeen } from '../utils/contentMemory';
+import { markContentSeen } from '../utils/contentMemory';
+import { pickTuned } from '../utils/roundTuning';
 
 // 0-9 Reglerwert -> 1-5 Inhalts-Stufe (2 Reglerschritte pro Stufe statt nur 3 grober Buckets).
 const intensityCeilingFromSlider = (value) => {
@@ -186,6 +187,9 @@ const SpinTheBottle = ({ route }) => {
           );
           const eligibleTruths = textsWahrheitSpinTheBottle.filter((e) => (e.intensity ?? 1) <= contentCeiling);
           const eligibleDares = textsPflichtSpinTheBottle.filter((e) => (e.intensity ?? 1) <= contentCeiling);
+          // Innerhalb der erlaubten Karten eher die, die nah an der Obergrenze liegen: bei
+          // "Gewagt" kommen dann wirklich gewagte Aufgaben statt zufällig harmloser.
+          const tunedTarget = 0.75;
 
           // Schlucke-Anteil richtet sich danach, wie weit die Gruppe noch vom Wunschziel entfernt
           // ist: große Lücke -> viele Schlucke, um aufzuholen. Ziel erreicht/überschritten ->
@@ -233,7 +237,7 @@ const SpinTheBottle = ({ route }) => {
               // Bevorzugt eine Frage, die diese Person in diesem Spielmodus noch nie (oder am
               // laengsten nicht mehr) gesehen hat, statt rein zufaellig aus allen infrage
               // kommenden Fragen zu waehlen.
-              const entry = orderBySeenPriority('spinTheBottleTruth', eligibleTruths, (e) => e.question_id)[0];
+              const entry = pickTuned(eligibleTruths, { namespace: 'spinTheBottleTruth', getId: (e) => e.question_id, getIntensity: (e) => e.intensity ?? 1, target: tunedTarget });
               if (entry) {
                 markContentSeen('spinTheBottleTruth', [entry.question_id]);
               }
@@ -241,7 +245,7 @@ const SpinTheBottle = ({ route }) => {
               break;
             }
             case 'dare': {  // Pflicht! Option
-              const entry = orderBySeenPriority('spinTheBottleDare', eligibleDares, (e) => e.question_id)[0];
+              const entry = pickTuned(eligibleDares, { namespace: 'spinTheBottleDare', getId: (e) => e.question_id, getIntensity: (e) => e.intensity ?? 1, target: tunedTarget });
               if (entry) {
                 markContentSeen('spinTheBottleDare', [entry.question_id]);
               }
